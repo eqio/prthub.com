@@ -24,8 +24,10 @@ Verify: `systemctl is-active prthub-web prthub-worker`; `curl -s -o /dev/null -w
 check a changed page's markup. Report what was actually observed. Roll back with `git reset --hard <prev>` in
 `/srv/prthub/app` then restart (migrations are not auto-reverted).
 
-## Web app (Next.js) — first enable needs its own explicit go-ahead
-Not live yet. Templates: `deploy/prthub-next.service` (Next on 127.0.0.1:3100) and `deploy/nginx-prthub-next.conf`
+## Web app (Next.js)
+Live since 2026-12-10 (`prthub-next`, include `/etc/nginx/snippets/prthub-next.conf`). On every deploy that touches
+`web/`, rebuild it as `prthub` (below) and `sudo systemctl restart prthub-next`. Server-side API calls send
+`X-Forwarded-Host` (Node fetch cannot set Host); Django's `location /` must overwrite that header. Templates: `deploy/prthub-next.service` (Next on 127.0.0.1:3100) and `deploy/nginx-prthub-next.conf`
 (include inside the 443 server block before `location /`; only rebuilt routes go to Next, removing the include rolls back).
 Build on the server as `prthub` after the pull: `cd /srv/prthub/app/web && npm ci && npm run build && npm run audit:assets`
 (prod build uses the default `API_ORIGIN=http://127.0.0.1:8001`), then `pip install -r requirements.txt` for django-ninja,

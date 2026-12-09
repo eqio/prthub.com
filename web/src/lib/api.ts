@@ -31,7 +31,7 @@ export async function api<T>(path: string, params: Record<string, string | numbe
   const h = await reqHeaders();
   const ip = h.get("x-real-ip") ?? h.get("x-forwarded-for")?.split(",")[0] ?? "";
   const res = await fetch(`${ORIGIN}/api/v1${path}${qs.size ? `?${qs}` : ""}`, {
-    headers: { cookie, accept: "application/json", host: process.env.API_HOST ?? "www.prthub.com",
+    headers: { cookie, accept: "application/json", "x-forwarded-host": process.env.API_HOST ?? "www.prthub.com",
                "x-forwarded-proto": "https", "x-prthub-ssr": "1", "x-prthub-page": h.get("x-prthub-page") ?? "",
                "user-agent": h.get("user-agent") ?? "", "accept-language": h.get("accept-language") ?? "",
                ...(ip ? { "x-real-ip": ip } : {}) },
