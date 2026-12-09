@@ -135,3 +135,19 @@ def test_variable_suggestion_template_renders_braces():
            span_start=0, span_end=0, passage="", result_item_id=None)
     html = render_to_string("library/_suggestions_panel.html", {"item": NS(pk="x"), "job": None, "sugg": [s], "names": {}})
     assert "{{audience}}" in html
+
+
+def test_no_external_resource_references(seeded, as_user):
+    """All frontend assets are served from this host: no CDN scripts, styles, fonts, images or @imports."""
+    import pathlib
+    ext = re.compile(r"""(?:src|href|action)=["']https?://|@import\s+(?:url\()?["']?https?://|url\(\s*["']?https?://""")
+    for base in ("templates", "static/css", "static/js"):
+        for f in pathlib.Path(base).rglob("*"):
+            if f.suffix in (".html", ".css", ".js") and "vendor" not in f.parts:
+                text = f.read_text(encoding="utf-8")
+                assert not ext.search(text), f"external reference in {f}"
+    c = as_user()
+    for path in ("/en/", "/en/composer/", "/en/accounts/login/"):
+        html = c.get(path).content.decode()
+        for m in re.finditer(r'<(?:script|link|img)[^>]+(?:src|href)="(https?://[^"]+)"', html):
+            assert m.group(1).startswith("http://localhost") or 'rel="canonical"' in m.group(0) or 'hreflang' in m.group(0), m.group(1)

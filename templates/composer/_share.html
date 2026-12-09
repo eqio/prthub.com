@@ -1,0 +1,9 @@
+{% load i18n %}<div class="share-box" id="share-{{ d.pk }}">
+{% if d.share_token %}
+  <input type="text" readonly value="{{ request.scheme }}://{{ request.get_host }}{% url 'composer:shared' d.share_token %}" aria-label="{% translate 'Share' %}" onfocus="this.select()">
+  <form method="post" action="{% url 'composer:share' d.pk %}" hx-post="{% url 'composer:share' d.pk %}" hx-target="#share-{{ d.pk }}" hx-swap="outerHTML">{% csrf_token %}<input type="hidden" name="on" value="0"><input type="hidden" name="next" value="{{ request.get_full_path }}"><button class="btn small" type="submit">{% translate "Stop sharing" %}</button></form>
+{% else %}
+  <form method="post" action="{% url 'composer:share' d.pk %}" hx-post="{% url 'composer:share' d.pk %}" hx-target="#share-{{ d.pk }}" hx-swap="outerHTML">{% csrf_token %}<input type="hidden" name="on" value="1"><input type="hidden" name="next" value="{{ request.get_full_path }}"><button class="btn small" type="submit">{% translate "Share" %}</button></form>
+{% endif %}
+{% if notice %}<span class="flag" role="alert">{{ notice }}</span>{% endif %}
+</div>

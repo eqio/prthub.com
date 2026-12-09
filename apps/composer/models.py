@@ -15,6 +15,8 @@ class ComposerDraft(models.Model):
     variables = models.JSONField(default=list, blank=True)  # [{name, description, default}] — never per-use values
     fused_text = models.TextField(blank=True)               # editable accepted fusion result
     fusion_run = models.ForeignKey("FusionRun", null=True, blank=True, on_delete=models.SET_NULL, related_name="+")
+    favorite = models.BooleanField(default=False)
+    share_token = models.CharField(max_length=40, blank=True, db_index=True)  # empty = not shared
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 

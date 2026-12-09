@@ -3,5 +3,26 @@
 {% block content %}
 <h1>{% translate "Composer" %}</h1>
 <p class="help">{% translate "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt." %}</p>
+<div class="fuser-bar panel">
+  {% if user.is_authenticated %}
+  <form method="post" action="{% url 'composer:switch' %}" class="fuser-switch">{% csrf_token %}
+    <label for="fuser-select">{% translate "Fuser" %}</label>
+    <select id="fuser-select" name="draft" data-autosubmit>
+      {% if not draft %}<option value="" selected>{% translate "Untitled fuser" %}</option>{% endif %}
+      {% for d in my_drafts %}<option value="{{ d.pk }}" {% if draft and d.pk == draft.pk %}selected{% endif %}>{% if d.favorite %}★ {% endif %}{{ d.title|default:_("Untitled fuser") }} · {{ d.parts.count }}</option>{% endfor %}
+    </select>
+  </form>
+  <form method="post" action="{% url 'composer:new' %}">{% csrf_token %}<button class="btn small" type="submit">＋ {% translate "New fuser" %}</button></form>
+  <a class="btn small" href="{% url 'composer:drafts' %}">{% translate "My fusers" %}</a>
+  {% if draft %}{% include "composer/_fav.html" with d=draft %}{% include "composer/_share.html" with d=draft %}{% endif %}
+  {% else %}<span class="help">{% translate "Sign in to keep several fusers." %}</span>{% endif %}
+</div>
+<section class="panel quickfind" aria-labelledby="qf-h">
+  <h2 id="qf-h">{% translate "Quick find" %}</h2>
+  <label class="visually-hidden" for="qf">{% translate "Search terms" %}</label>
+  <input id="qf" type="search" name="q" autocomplete="off" placeholder="{% translate 'Search terms' %}"
+         hx-get="{% url 'composer:find' %}" hx-trigger="input changed delay:250ms, search" hx-target="#find-results" hx-sync="this:replace">
+  <div id="find-results" aria-live="polite"></div>
+</section>
 <div id="workspace">{% include "composer/_workspace.html" %}</div>
 {% endblock %}

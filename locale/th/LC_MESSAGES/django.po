@@ -63,6 +63,12 @@ msgstr "ยอมรับพรอมต์ที่ผสานแล้ว �
 msgid "Fragment upgraded to the newer revision."
 msgstr "อัปเกรดส่วนย่อยเป็นรุ่นที่ใหม่กว่าแล้ว"
 
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "ฟิวเซอร์นี้มีส่วนย่อยที่ไม่เป็นสาธารณะ จึงแชร์ไม่ได้"
+
+msgid "Shared fuser copied to your composer."
+msgstr "คัดลอกฟิวเซอร์ที่แชร์ไปยังตัวประกอบของคุณแล้ว"
+
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr "ฉบับร่างที่ผสานถูกทำเครื่องหมาย โปรดแก้ไขหรือยืนยันการบันทึก"
 
@@ -348,6 +354,9 @@ msgstr "แทรกที่ตำแหน่งเคอร์เซอร์
 msgid "Skip to content"
 msgstr "ข้ามไปยังเนื้อหา"
 
+msgid "Prompts you can copy, save and combine."
+msgstr "พรอมต์ที่คัดลอก บันทึก และรวมได้"
+
 msgid "Main"
 msgstr "หลัก"
 
@@ -377,9 +386,6 @@ msgstr "สลับ"
 
 msgid "Sign out"
 msgstr "ออกจากระบบ"
-
-msgid "Prompts you can copy, save and combine."
-msgstr "พรอมต์ที่คัดลอก บันทึก และรวมได้"
 
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "ฟีเจอร์ AI ส่งเฉพาะข้อความที่จำเป็นต่องานไปยังผู้ให้บริการที่ตั้งค่าไว้ (ค่าเริ่มต้น OpenAI) การเรียกดู ค้นหา รายการโปรด คัดลอก และอ่านคำแปลไม่เรียกใช้โมเดลเลย"
@@ -450,6 +456,27 @@ msgstr "ข้อความส่วนตัวที่คุณวางบ
 msgid "Remove filter"
 msgstr "นำตัวกรองออก"
 
+msgid "Favorited"
+msgstr "อยู่ในรายการโปรด"
+
+msgid "Favorite"
+msgstr "เพิ่มในรายการโปรด"
+
+msgid "Nothing found."
+msgstr "ไม่พบข้อมูล"
+
+msgid "From the library"
+msgstr "จากคลัง"
+
+msgid "Add"
+msgstr "เพิ่ม"
+
+msgid "Share"
+msgstr "แชร์"
+
+msgid "Stop sharing"
+msgstr "หยุดแชร์"
+
 msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
 msgstr "การประกอบของคุณว่างเปล่า ใช้ “เพิ่มในตัวประกอบ” กับพรอมต์หรือส่วนย่อยใดก็ได้"
 
@@ -479,9 +506,6 @@ msgstr "อัปเดต"
 
 msgid "Add your own text"
 msgstr "เพิ่มข้อความของคุณเอง"
-
-msgid "Add"
-msgstr "เพิ่ม"
 
 msgid "Newer revision available"
 msgstr "มีรุ่นที่ใหม่กว่า"
@@ -606,6 +630,42 @@ msgstr "เริ่มการประกอบใหม่"
 msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
 msgstr "รวบรวมส่วนย่อยจากหลายหมวดหมู่ เรียงลำดับ เพิ่มข้อความของคุณ แล้วคัดลอกต้นฉบับตามลำดับ หรือผสานด้วย AI เป็นพรอมต์เดียวที่สอดคล้องกัน"
 
+msgid "Fuser"
+msgstr "ฟิวเซอร์"
+
+msgid "Untitled fuser"
+msgstr "ฟิวเซอร์ไม่มีชื่อ"
+
+msgid "New fuser"
+msgstr "ฟิวเซอร์ใหม่"
+
+msgid "My fusers"
+msgstr "ฟิวเซอร์ของฉัน"
+
+msgid "Sign in to keep several fusers."
+msgstr "ลงชื่อเข้าใช้เพื่อเก็บฟิวเซอร์ได้หลายรายการ"
+
+msgid "Quick find"
+msgstr "ค้นหาด่วน"
+
+msgid "Search terms"
+msgstr "คำค้นหา"
+
+msgid "%(n)s parts"
+msgstr "%(n)s ส่วน"
+
+msgid "Updated"
+msgstr "อัปเดตเมื่อ"
+
+msgid "Open"
+msgstr "เปิด"
+
+msgid "Shared fuser"
+msgstr "ฟิวเซอร์ที่แชร์"
+
+msgid "Copy to my composer"
+msgstr "คัดลอกไปยังตัวประกอบของฉัน"
+
 msgid "by"
 msgstr "โดย"
 
@@ -671,12 +731,6 @@ msgstr "นำเข้า"
 
 msgid "No results."
 msgstr "ไม่พบผลลัพธ์"
-
-msgid "Favorited"
-msgstr "อยู่ในรายการโปรด"
-
-msgid "Favorite"
-msgstr "เพิ่มในรายการโปรด"
 
 msgid "Added to favorites"
 msgstr "เพิ่มในรายการโปรดแล้ว"
@@ -1032,9 +1086,6 @@ msgstr "บันทึกคำขอก่อน แล้วดึงข้�
 msgid "Search %(n)s"
 msgstr "ค้นหา %(n)s"
 
-msgid "Search terms"
-msgstr "คำค้นหา"
-
 msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
 msgstr "วางเฉพาะเนื้อหาที่คุณมีสิทธิ์ประมวลผล บันทึกแหล่งที่มาและใบอนุญาต หากสิทธิ์แบ่งปันไม่ชัดเจนจะคงเป็นส่วนตัว"
 
@@ -1139,9 +1190,6 @@ msgstr "ตรวจสอบ"
 
 msgid "Model"
 msgstr "โมเดล"
-
-msgid "Updated"
-msgstr "อัปเดตเมื่อ"
 
 msgid "Correct and lock"
 msgstr "แก้ไขและล็อก"

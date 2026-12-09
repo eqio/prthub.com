@@ -1,0 +1,13 @@
+{% load i18n %}{% if q %}
+{% if not hits and not clips %}<p class="muted">{% translate "Nothing found." %}</p>{% endif %}
+{% if hits %}<h3>{% translate "From the library" %}</h3><ul class="find-list">
+{% for h in hits %}<li><div><strong>{{ h.title }}</strong><small class="muted">{{ h.body|truncatechars:110 }}</small></div>
+  <template id="fi-{{ h.item.pk }}">{{ h.body }}</template>
+  <span class="actions"><button class="btn small primary" type="button" hx-post="{% url 'composer:add' h.item.pk %}" hx-target="#workspace">＋ {% translate "Add" %}</button>
+  <button class="btn small" type="button" data-insert="fi-{{ h.item.pk }}" data-insert-into="fused">{% translate "Insert" %}</button></span></li>{% endfor %}</ul>{% endif %}
+{% if clips %}<h3>{% translate "My Clipboard" %}</h3><ul class="find-list">
+{% for c in clips %}<li><div><strong>{{ c.title }}</strong><small class="muted">{{ c.body|truncatechars:110 }}</small></div>
+  <template id="fc-{{ c.pk }}">{{ c.body }}</template>
+  <span class="actions"><form hx-post="{% url 'composer:add_text' %}" hx-target="#workspace" method="post" action="{% url 'composer:add_text' %}">{% csrf_token %}<input type="hidden" name="text" value="{{ c.body }}"><button class="btn small primary" type="submit">＋ {% translate "Add" %}</button></form>
+  <button class="btn small" type="button" data-insert="fc-{{ c.pk }}" data-insert-into="fused">{% translate "Insert" %}</button></span></li>{% endfor %}</ul>{% endif %}
+{% endif %}

@@ -63,6 +63,12 @@ msgstr "संयोजित प्रॉम्प्ट स्वीकार 
 msgid "Fragment upgraded to the newer revision."
 msgstr "अंश को नए संशोधन में अपग्रेड किया गया।"
 
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "इस फ्यूज़र में गैर-सार्वजनिक अंश हैं, इसलिए इसे साझा नहीं किया जा सकता।"
+
+msgid "Shared fuser copied to your composer."
+msgstr "साझा फ्यूज़र आपके कंपोज़र में कॉपी किया गया।"
+
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr "संयोजित मसौदे पर चेतावनी है। इसे ठीक करें या फिर भी सहेजने की पुष्टि करें।"
 
@@ -348,6 +354,9 @@ msgstr "कर्सर पर डाला गया"
 msgid "Skip to content"
 msgstr "सामग्री पर जाएं"
 
+msgid "Prompts you can copy, save and combine."
+msgstr "प्रॉम्प्ट जिन्हें आप कॉपी, सहेज और जोड़ सकते हैं।"
+
 msgid "Main"
 msgstr "मुख्य"
 
@@ -377,9 +386,6 @@ msgstr "बदलें"
 
 msgid "Sign out"
 msgstr "साइन आउट"
-
-msgid "Prompts you can copy, save and combine."
-msgstr "प्रॉम्प्ट जिन्हें आप कॉपी, सहेज और जोड़ सकते हैं।"
 
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "AI सुविधाएँ कॉन्फ़िगर किए गए प्रदाता (डिफ़ॉल्ट OpenAI) को केवल कार्य के लिए आवश्यक पाठ भेजती हैं। ब्राउज़ करना, खोजना, पसंदीदा, कॉपी करना और अनुवाद पढ़ना कभी मॉडल को कॉल नहीं करता।"
@@ -450,6 +456,27 @@ msgstr "आप जो निजी पाठ अक्सर पेस्ट क
 msgid "Remove filter"
 msgstr "फ़िल्टर हटाएं"
 
+msgid "Favorited"
+msgstr "पसंदीदा में है"
+
+msgid "Favorite"
+msgstr "पसंदीदा में जोड़ें"
+
+msgid "Nothing found."
+msgstr "कुछ नहीं मिला।"
+
+msgid "From the library"
+msgstr "लाइब्रेरी से"
+
+msgid "Add"
+msgstr "जोड़ें"
+
+msgid "Share"
+msgstr "साझा करें"
+
+msgid "Stop sharing"
+msgstr "साझा करना बंद करें"
+
 msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
 msgstr "आपका संयोजन खाली है। किसी भी प्रॉम्प्ट या अंश पर “कंपोज़र में जोड़ें” का उपयोग करें।"
 
@@ -479,9 +506,6 @@ msgstr "अपडेट करें"
 
 msgid "Add your own text"
 msgstr "अपना पाठ जोड़ें"
-
-msgid "Add"
-msgstr "जोड़ें"
 
 msgid "Newer revision available"
 msgstr "नया संशोधन उपलब्ध है"
@@ -606,6 +630,42 @@ msgstr "नया संयोजन शुरू करें"
 msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
 msgstr "श्रेणियों से अंश इकट्ठा करें, उन्हें क्रमबद्ध करें, अपना पाठ जोड़ें, फिर क्रमबद्ध मूल कॉपी करें या AI से एक सुसंगत प्रॉम्प्ट में संयोजित करें।"
 
+msgid "Fuser"
+msgstr "फ्यूज़र"
+
+msgid "Untitled fuser"
+msgstr "बिना शीर्षक का फ्यूज़र"
+
+msgid "New fuser"
+msgstr "नया फ्यूज़र"
+
+msgid "My fusers"
+msgstr "मेरे फ्यूज़र"
+
+msgid "Sign in to keep several fusers."
+msgstr "कई फ्यूज़र रखने के लिए साइन इन करें।"
+
+msgid "Quick find"
+msgstr "त्वरित खोज"
+
+msgid "Search terms"
+msgstr "खोज शब्द"
+
+msgid "%(n)s parts"
+msgstr "%(n)s भाग"
+
+msgid "Updated"
+msgstr "अपडेट किया गया"
+
+msgid "Open"
+msgstr "खोलें"
+
+msgid "Shared fuser"
+msgstr "साझा फ्यूज़र"
+
+msgid "Copy to my composer"
+msgstr "मेरे कंपोज़र में कॉपी करें"
+
 msgid "by"
 msgstr "द्वारा"
 
@@ -671,12 +731,6 @@ msgstr "आयात करें"
 
 msgid "No results."
 msgstr "कोई परिणाम नहीं।"
-
-msgid "Favorited"
-msgstr "पसंदीदा में है"
-
-msgid "Favorite"
-msgstr "पसंदीदा में जोड़ें"
 
 msgid "Added to favorites"
 msgstr "पसंदीदा में जोड़ा गया"
@@ -1032,9 +1086,6 @@ msgstr "अनुरोध पहले सहेजा जाता है, फ
 msgid "Search %(n)s"
 msgstr "%(n)s खोजें"
 
-msgid "Search terms"
-msgstr "खोज शब्द"
-
 msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
 msgstr "केवल वही सामग्री पेस्ट करें जिसे प्रोसेस करने का आपको अधिकार है। स्रोत और लाइसेंस दर्ज करें; अज्ञात साझाकरण अधिकार इसे निजी रखते हैं।"
 
@@ -1139,9 +1190,6 @@ msgstr "समीक्षा"
 
 msgid "Model"
 msgstr "मॉडल"
-
-msgid "Updated"
-msgstr "अपडेट किया गया"
 
 msgid "Correct and lock"
 msgstr "सुधारें और लॉक करें"

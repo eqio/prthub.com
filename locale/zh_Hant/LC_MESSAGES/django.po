@@ -63,6 +63,12 @@ msgstr "已接受融合後的提示詞，您仍可編輯、複製或儲存。"
 msgid "Fragment upgraded to the newer revision."
 msgstr "片段已升級到較新的修訂版。"
 
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "此融合器包含未公開的片段，因此無法分享。"
+
+msgid "Shared fuser copied to your composer."
+msgstr "已將共享的融合器複製到您的組合器。"
+
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr "融合草稿已被標記。請修正，或確認仍要儲存。"
 
@@ -348,6 +354,9 @@ msgstr "已插入游標處"
 msgid "Skip to content"
 msgstr "跳到內容"
 
+msgid "Prompts you can copy, save and combine."
+msgstr "可複製、可儲存、可組合的提示詞。"
+
 msgid "Main"
 msgstr "主導覽"
 
@@ -377,9 +386,6 @@ msgstr "切換"
 
 msgid "Sign out"
 msgstr "登出"
-
-msgid "Prompts you can copy, save and combine."
-msgstr "可複製、可儲存、可組合的提示詞。"
 
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "AI 功能只會把任務所需的文字傳送給已設定的服務商（預設 OpenAI）。瀏覽、搜尋、收藏、複製和閱讀譯文從不呼叫模型。"
@@ -450,6 +456,27 @@ msgstr "您常用的私有文字：純文字、程式碼或以定位字元分隔
 msgid "Remove filter"
 msgstr "移除篩選"
 
+msgid "Favorited"
+msgstr "已收藏"
+
+msgid "Favorite"
+msgstr "收藏"
+
+msgid "Nothing found."
+msgstr "未找到任何內容。"
+
+msgid "From the library"
+msgstr "來自資料庫"
+
+msgid "Add"
+msgstr "新增"
+
+msgid "Share"
+msgstr "分享"
+
+msgid "Stop sharing"
+msgstr "停止分享"
+
 msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
 msgstr "您的組合為空。請在任意提示詞或片段上點擊「加入組合器」。"
 
@@ -479,9 +506,6 @@ msgstr "更新"
 
 msgid "Add your own text"
 msgstr "新增您自己的文字"
-
-msgid "Add"
-msgstr "新增"
 
 msgid "Newer revision available"
 msgstr "有較新的修訂版"
@@ -606,6 +630,42 @@ msgstr "開始新的組合"
 msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
 msgstr "跨分類收集片段、排序、加入您自己的文字，然後複製依序的原文，或用 AI 融合成一個連貫的提示詞。"
 
+msgid "Fuser"
+msgstr "融合器"
+
+msgid "Untitled fuser"
+msgstr "未命名融合器"
+
+msgid "New fuser"
+msgstr "新增融合器"
+
+msgid "My fusers"
+msgstr "我的融合器"
+
+msgid "Sign in to keep several fusers."
+msgstr "登入後可保留多個融合器。"
+
+msgid "Quick find"
+msgstr "快速尋找"
+
+msgid "Search terms"
+msgstr "搜尋詞"
+
+msgid "%(n)s parts"
+msgstr "%(n)s 個部分"
+
+msgid "Updated"
+msgstr "更新時間"
+
+msgid "Open"
+msgstr "開啟"
+
+msgid "Shared fuser"
+msgstr "共享的融合器"
+
+msgid "Copy to my composer"
+msgstr "複製到我的組合器"
+
 msgid "by"
 msgstr "作者"
 
@@ -671,12 +731,6 @@ msgstr "匯入"
 
 msgid "No results."
 msgstr "沒有結果。"
-
-msgid "Favorited"
-msgstr "已收藏"
-
-msgid "Favorite"
-msgstr "收藏"
 
 msgid "Added to favorites"
 msgstr "已加入收藏"
@@ -1032,9 +1086,6 @@ msgstr "請求會先儲存，然後在背景擷取。"
 msgid "Search %(n)s"
 msgstr "搜尋 %(n)s"
 
-msgid "Search terms"
-msgstr "搜尋詞"
-
 msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
 msgstr "只貼上您有權處理的資料。請記錄來源與授權條款；共享權利不明時將保持私有。"
 
@@ -1139,9 +1190,6 @@ msgstr "審核"
 
 msgid "Model"
 msgstr "模型"
-
-msgid "Updated"
-msgstr "更新時間"
 
 msgid "Correct and lock"
 msgstr "更正並鎖定"

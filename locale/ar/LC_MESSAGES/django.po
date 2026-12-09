@@ -63,6 +63,12 @@ msgstr "تم قبول التعليمات المدمجة. يمكنك مواصلة
 msgid "Fragment upgraded to the newer revision."
 msgstr "تمت ترقية المقطع إلى المراجعة الأحدث."
 
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "يحتوي هذا المُدمِج على مقاطع غير عامة، لذا لا يمكن مشاركته."
+
+msgid "Shared fuser copied to your composer."
+msgstr "تم نسخ المُدمِج المشترك إلى مُركِّبك."
+
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr "المسودة المدمجة مُعلَّمة. أصلحها أو أكّد الحفظ على أي حال."
 
@@ -348,6 +354,9 @@ msgstr "تم الإدراج عند المؤشر"
 msgid "Skip to content"
 msgstr "انتقل إلى المحتوى"
 
+msgid "Prompts you can copy, save and combine."
+msgstr "تعليمات يمكنك نسخها وحفظها ودمجها."
+
 msgid "Main"
 msgstr "الرئيسية"
 
@@ -377,9 +386,6 @@ msgstr "تبديل"
 
 msgid "Sign out"
 msgstr "تسجيل الخروج"
-
-msgid "Prompts you can copy, save and combine."
-msgstr "تعليمات يمكنك نسخها وحفظها ودمجها."
 
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "تُرسل ميزات الذكاء الاصطناعي إلى المزوّد المُعدّ (OpenAI افتراضياً) النص اللازم للمهمة فقط. التصفح والبحث والمفضلة والنسخ وقراءة الترجمات لا تستدعي أي نموذج أبداً."
@@ -450,6 +456,27 @@ msgstr "نص خاص تلصقه كثيراً: نص عادي أو شيفرة أو 
 msgid "Remove filter"
 msgstr "إزالة التصفية"
 
+msgid "Favorited"
+msgstr "في المفضلة"
+
+msgid "Favorite"
+msgstr "إضافة إلى المفضلة"
+
+msgid "Nothing found."
+msgstr "لم يتم العثور على شيء."
+
+msgid "From the library"
+msgstr "من المكتبة"
+
+msgid "Add"
+msgstr "إضافة"
+
+msgid "Share"
+msgstr "مشاركة"
+
+msgid "Stop sharing"
+msgstr "إيقاف المشاركة"
+
 msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
 msgstr "تركيبك فارغ. استخدم «إضافة إلى المُركِّب» على أي تعليمات أو مقطع."
 
@@ -479,9 +506,6 @@ msgstr "تحديث"
 
 msgid "Add your own text"
 msgstr "أضف نصك الخاص"
-
-msgid "Add"
-msgstr "إضافة"
 
 msgid "Newer revision available"
 msgstr "تتوفر مراجعة أحدث"
@@ -606,6 +630,42 @@ msgstr "بدء تركيب جديد"
 msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
 msgstr "اجمع المقاطع من فئات مختلفة ورتّبها وأضف نصك، ثم انسخ الأصل المرتب أو ادمجه بالذكاء الاصطناعي في تعليمات متماسكة."
 
+msgid "Fuser"
+msgstr "المُدمِج"
+
+msgid "Untitled fuser"
+msgstr "مُدمِج بلا عنوان"
+
+msgid "New fuser"
+msgstr "مُدمِج جديد"
+
+msgid "My fusers"
+msgstr "مُدمِجاتي"
+
+msgid "Sign in to keep several fusers."
+msgstr "سجّل الدخول للاحتفاظ بعدة مُدمِجات."
+
+msgid "Quick find"
+msgstr "بحث سريع"
+
+msgid "Search terms"
+msgstr "مصطلحات البحث"
+
+msgid "%(n)s parts"
+msgstr "%(n)s أجزاء"
+
+msgid "Updated"
+msgstr "آخر تحديث"
+
+msgid "Open"
+msgstr "فتح"
+
+msgid "Shared fuser"
+msgstr "مُدمِج مشترك"
+
+msgid "Copy to my composer"
+msgstr "نسخ إلى مُركِّبي"
+
 msgid "by"
 msgstr "بواسطة"
 
@@ -671,12 +731,6 @@ msgstr "استيراد"
 
 msgid "No results."
 msgstr "لا توجد نتائج."
-
-msgid "Favorited"
-msgstr "في المفضلة"
-
-msgid "Favorite"
-msgstr "إضافة إلى المفضلة"
 
 msgid "Added to favorites"
 msgstr "تمت الإضافة إلى المفضلة"
@@ -1032,9 +1086,6 @@ msgstr "يُحفظ الطلب أولاً ثم يُجلب في الخلفية."
 msgid "Search %(n)s"
 msgstr "ابحث عن %(n)s"
 
-msgid "Search terms"
-msgstr "مصطلحات البحث"
-
 msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
 msgstr "الصق فقط مواد يحق لك معالجتها. سجّل المصدر والترخيص؛ حقوق المشاركة غير المعروفة تُبقيه خاصاً."
 
@@ -1139,9 +1190,6 @@ msgstr "مراجعة"
 
 msgid "Model"
 msgstr "النموذج"
-
-msgid "Updated"
-msgstr "آخر تحديث"
 
 msgid "Correct and lock"
 msgstr "تصحيح وقفل"

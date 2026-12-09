@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{{ d.title|default:_("Shared fuser") }} · PRTHub{% endblock %}
+{% block seo %}<meta name="robots" content="noindex, nofollow">{% endblock %}
+{% block content %}
+<h1>{{ d.title|default:_("Shared fuser") }}</h1>
+<p class="help">{% translate "Shared fuser" %}</p>
+{% if d.goal %}<p>{{ d.goal }}</p>{% endif %}
+<ol class="parts">{% for p in parts %}<li class="part"><header><strong>#{{ forloop.counter }} {% if p.kind == "fragment" %}<a href="{% url 'library:detail' p.revision.item_id %}">{{ p.revision.title }}</a>{% else %}{% translate "Own text" %}{% endif %}</strong></header>
+<pre class="prompt">{% if p.kind == "fragment" %}{{ p.revision.body }}{% else %}{{ p.text }}{% endif %}</pre></li>{% endfor %}</ol>
+<template id="shared-all">{{ assembled }}</template>
+<div class="actions">
+  <button class="btn primary" type="button" data-copy="shared-all"><span class="label">{% translate "Copy ordered original" %}</span></button>
+  <form method="post" action="{% url 'composer:shared_copy' d.share_token %}">{% csrf_token %}<button class="btn" type="submit">{% translate "Copy to my composer" %}</button></form>
+</div>
+{% endblock %}

@@ -63,6 +63,12 @@ msgstr "Объединённый промпт принят. Его по-преж
 msgid "Fragment upgraded to the newer revision."
 msgstr "Фрагмент обновлён до более новой ревизии."
 
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "В этом фьюзере есть непубличные фрагменты, поэтому им нельзя поделиться."
+
+msgid "Shared fuser copied to your composer."
+msgstr "Общий фьюзер скопирован в ваш конструктор."
+
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr "Объединённый черновик помечен. Исправьте его или подтвердите сохранение."
 
@@ -348,6 +354,9 @@ msgstr "Вставлено в позицию курсора"
 msgid "Skip to content"
 msgstr "Перейти к содержимому"
 
+msgid "Prompts you can copy, save and combine."
+msgstr "Промпты, которые можно копировать, сохранять и объединять."
+
 msgid "Main"
 msgstr "Основное"
 
@@ -377,9 +386,6 @@ msgstr "Сменить"
 
 msgid "Sign out"
 msgstr "Выйти"
-
-msgid "Prompts you can copy, save and combine."
-msgstr "Промпты, которые можно копировать, сохранять и объединять."
 
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "Функции ИИ отправляют настроенному провайдеру (по умолчанию OpenAI) только текст, необходимый для задачи. Просмотр, поиск, избранное, копирование и чтение переводов никогда не обращаются к модели."
@@ -450,6 +456,27 @@ msgstr "Личный текст, который вы часто вставляе
 msgid "Remove filter"
 msgstr "Убрать фильтр"
 
+msgid "Favorited"
+msgstr "В избранном"
+
+msgid "Favorite"
+msgstr "В избранное"
+
+msgid "Nothing found."
+msgstr "Ничего не найдено."
+
+msgid "From the library"
+msgstr "Из библиотеки"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "Share"
+msgstr "Поделиться"
+
+msgid "Stop sharing"
+msgstr "Закрыть доступ"
+
 msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
 msgstr "Композиция пуста. Нажмите «Добавить в конструктор» у любого промпта или фрагмента."
 
@@ -479,9 +506,6 @@ msgstr "Обновить"
 
 msgid "Add your own text"
 msgstr "Добавить свой текст"
-
-msgid "Add"
-msgstr "Добавить"
 
 msgid "Newer revision available"
 msgstr "Доступна более новая ревизия"
@@ -606,6 +630,42 @@ msgstr "Начать новую композицию"
 msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
 msgstr "Собирайте фрагменты из разных категорий, упорядочивайте их, добавляйте свой текст, затем копируйте исходный текст по порядку или объединяйте его с помощью ИИ в связный промпт."
 
+msgid "Fuser"
+msgstr "Фьюзер"
+
+msgid "Untitled fuser"
+msgstr "Фьюзер без названия"
+
+msgid "New fuser"
+msgstr "Новый фьюзер"
+
+msgid "My fusers"
+msgstr "Мои фьюзеры"
+
+msgid "Sign in to keep several fusers."
+msgstr "Войдите, чтобы хранить несколько фьюзеров."
+
+msgid "Quick find"
+msgstr "Быстрый поиск"
+
+msgid "Search terms"
+msgstr "Поисковые слова"
+
+msgid "%(n)s parts"
+msgstr "Частей: %(n)s"
+
+msgid "Updated"
+msgstr "Обновлено"
+
+msgid "Open"
+msgstr "Открыть"
+
+msgid "Shared fuser"
+msgstr "Общий фьюзер"
+
+msgid "Copy to my composer"
+msgstr "Скопировать в мой конструктор"
+
 msgid "by"
 msgstr "автор"
 
@@ -671,12 +731,6 @@ msgstr "Импорт"
 
 msgid "No results."
 msgstr "Ничего не найдено."
-
-msgid "Favorited"
-msgstr "В избранном"
-
-msgid "Favorite"
-msgstr "В избранное"
 
 msgid "Added to favorites"
 msgstr "Добавлено в избранное"
@@ -1032,9 +1086,6 @@ msgstr "Запрос сначала сохраняется, затем загр�
 msgid "Search %(n)s"
 msgstr "Искать: %(n)s"
 
-msgid "Search terms"
-msgstr "Поисковые слова"
-
 msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
 msgstr "Вставляйте только материалы, которые вы вправе обрабатывать. Укажите источник и лицензию; при неизвестных правах материал остаётся личным."
 
@@ -1139,9 +1190,6 @@ msgstr "Проверка"
 
 msgid "Model"
 msgstr "Модель"
-
-msgid "Updated"
-msgstr "Обновлено"
 
 msgid "Correct and lock"
 msgstr "Исправить и заблокировать"

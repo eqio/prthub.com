@@ -29,6 +29,7 @@ def _ctx(request, draft):
     parts = services.parts_of(draft) if draft else []
     run = draft.fusion_run if draft else None
     return {
+        "my_drafts": list(services.list_drafts(user)[:30]) if user.is_authenticated else [],
         "draft": draft, "parts": parts, "assembled": services.assemble(draft) if draft else "",
         "conflicts": services.conflicts_for(draft) if draft else [],
         "upgrades": services.upgrades_for(draft, user) if (draft and user.is_authenticated) else [],
@@ -176,6 +177,86 @@ def upgrade(request, part_id):
         raise Http404
     services.upgrade_part(draft, request.user, part_id)
     return _render(request, draft, notice=_("Fragment upgraded to the newer revision."))
+
+
+@login_required
+def drafts(request):
+    return mark_private(render(request, "composer/drafts.html", {"my_drafts": services.list_drafts(request.user),
+                                                                 "current": services.get_draft(request)}))
+
+
+@require_POST
+def new(request):
+    services.new_draft(request)
+    return redirect("composer:index")
+
+
+@require_POST
+def switch(request, draft_id=None):
+    did = draft_id or request.POST.get("draft")
+    request.session[services.SESSION_KEY] = services.own_draft_or_404(request, did).pk
+    return redirect("composer:index")
+
+
+@require_POST
+def delete(request, draft_id):
+    d = services.own_draft_or_404(request, draft_id)
+    if request.session.get(services.SESSION_KEY) == d.pk:
+        request.session.pop(services.SESSION_KEY, None)
+    d.delete()
+    return redirect("composer:drafts")
+
+
+@require_POST
+def favorite(request, draft_id):
+    d = services.own_draft_or_404(request, draft_id)
+    d.favorite = not d.favorite
+    d.save(update_fields=["favorite"])
+    if request.htmx:
+        return mark_private(render(request, "composer/_fav.html", {"d": d}))
+    return redirect(request.POST.get("next") or "composer:drafts")
+
+
+@require_POST
+def share(request, draft_id):
+    d = services.own_draft_or_404(request, draft_id)
+    notice = ""
+    try:
+        services.set_shared(d, request.POST.get("on") == "1")
+    except services.FusionRefused as e:
+        notice = _("This fuser contains fragments that are not public, so it cannot be shared.")
+    if request.htmx:
+        return mark_private(render(request, "composer/_share.html", {"d": d, "notice": notice, "request": request}))
+    if notice:
+        messages.error(request, notice)
+    return redirect(request.POST.get("next") or "composer:drafts")
+
+
+def shared(request, token):
+    from .models import ComposerDraft
+    d = ComposerDraft.objects.filter(share_token=token).exclude(share_token="").first()
+    if d is None:
+        raise Http404
+    parts = [p for p in services.parts_of(d) if p.kind != "fragment" or
+             Item.objects.public().filter(pk=p.revision.item_id).exists()]
+    resp = render(request, "composer/shared.html", {"d": d, "parts": parts, "noindex": True,
+                  "assembled": "\n\n".join((p.revision.body if p.kind == "fragment" else p.text) for p in parts)})
+    resp["X-Robots-Tag"] = "noindex"
+    return resp
+
+
+@require_POST
+def shared_copy(request, token):
+    services.clone_shared(request, token)
+    messages.success(request, _("Shared fuser copied to your composer."))
+    return redirect("composer:index")
+
+
+def find(request):
+    from apps.core.i18n import content_locale
+    q = request.GET.get("q", "")
+    hits, clips = services.quick_find(request.user, q, content_locale(request))
+    return mark_private(render(request, "composer/_find.html", {"hits": hits, "clips": clips, "q": q.strip()}))
 
 
 @require_POST

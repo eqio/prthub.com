@@ -63,6 +63,12 @@ msgstr "Đã chấp nhận prompt hợp nhất. Bạn vẫn có thể sửa, sao
 msgid "Fragment upgraded to the newer revision."
 msgstr "Đã nâng cấp đoạn lên bản sửa đổi mới hơn."
 
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "Fuser này chứa các đoạn không công khai nên không thể chia sẻ."
+
+msgid "Shared fuser copied to your composer."
+msgstr "Đã sao chép fuser được chia sẻ vào trình soạn của bạn."
+
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr "Bản nháp hợp nhất bị đánh dấu. Hãy sửa hoặc xác nhận vẫn lưu."
 
@@ -348,6 +354,9 @@ msgstr "Đã chèn tại con trỏ"
 msgid "Skip to content"
 msgstr "Chuyển đến nội dung"
 
+msgid "Prompts you can copy, save and combine."
+msgstr "Prompt có thể sao chép, lưu và kết hợp."
+
 msgid "Main"
 msgstr "Chính"
 
@@ -377,9 +386,6 @@ msgstr "Chuyển"
 
 msgid "Sign out"
 msgstr "Đăng xuất"
-
-msgid "Prompts you can copy, save and combine."
-msgstr "Prompt có thể sao chép, lưu và kết hợp."
 
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "Tính năng AI chỉ gửi văn bản cần thiết cho tác vụ tới nhà cung cấp đã cấu hình (mặc định OpenAI). Duyệt, tìm kiếm, yêu thích, sao chép và đọc bản dịch không bao giờ gọi mô hình."
@@ -450,6 +456,27 @@ msgstr "Văn bản riêng tư bạn hay dán: văn bản thuần, mã hoặc cá
 msgid "Remove filter"
 msgstr "Bỏ bộ lọc"
 
+msgid "Favorited"
+msgstr "Đã yêu thích"
+
+msgid "Favorite"
+msgstr "Yêu thích"
+
+msgid "Nothing found."
+msgstr "Không tìm thấy gì."
+
+msgid "From the library"
+msgstr "Từ thư viện"
+
+msgid "Add"
+msgstr "Thêm"
+
+msgid "Share"
+msgstr "Chia sẻ"
+
+msgid "Stop sharing"
+msgstr "Dừng chia sẻ"
+
 msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
 msgstr "Bản tổng hợp của bạn trống. Hãy dùng “Thêm vào trình soạn” trên bất kỳ prompt hoặc đoạn nào."
 
@@ -479,9 +506,6 @@ msgstr "Cập nhật"
 
 msgid "Add your own text"
 msgstr "Thêm văn bản của bạn"
-
-msgid "Add"
-msgstr "Thêm"
 
 msgid "Newer revision available"
 msgstr "Có bản sửa đổi mới hơn"
@@ -606,6 +630,42 @@ msgstr "Bắt đầu bản tổng hợp mới"
 msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
 msgstr "Thu thập các đoạn từ nhiều danh mục, sắp thứ tự, thêm văn bản của bạn rồi sao chép bản gốc theo thứ tự hoặc dùng AI hợp nhất thành một prompt mạch lạc."
 
+msgid "Fuser"
+msgstr "Fuser"
+
+msgid "Untitled fuser"
+msgstr "Fuser chưa đặt tên"
+
+msgid "New fuser"
+msgstr "Fuser mới"
+
+msgid "My fusers"
+msgstr "Fuser của tôi"
+
+msgid "Sign in to keep several fusers."
+msgstr "Đăng nhập để giữ nhiều fuser."
+
+msgid "Quick find"
+msgstr "Tìm nhanh"
+
+msgid "Search terms"
+msgstr "Từ khóa tìm kiếm"
+
+msgid "%(n)s parts"
+msgstr "%(n)s phần"
+
+msgid "Updated"
+msgstr "Đã cập nhật"
+
+msgid "Open"
+msgstr "Mở"
+
+msgid "Shared fuser"
+msgstr "Fuser được chia sẻ"
+
+msgid "Copy to my composer"
+msgstr "Sao chép vào trình soạn của tôi"
+
 msgid "by"
 msgstr "bởi"
 
@@ -671,12 +731,6 @@ msgstr "Nhập"
 
 msgid "No results."
 msgstr "Không có kết quả."
-
-msgid "Favorited"
-msgstr "Đã yêu thích"
-
-msgid "Favorite"
-msgstr "Yêu thích"
 
 msgid "Added to favorites"
 msgstr "Đã thêm vào yêu thích"
@@ -1032,9 +1086,6 @@ msgstr "Yêu cầu được lưu trước rồi tải ở nền."
 msgid "Search %(n)s"
 msgstr "Tìm %(n)s"
 
-msgid "Search terms"
-msgstr "Từ khóa tìm kiếm"
-
 msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
 msgstr "Chỉ dán tài liệu bạn có quyền xử lý. Ghi lại nguồn và giấy phép; quyền chia sẻ không rõ sẽ giữ nó ở chế độ riêng tư."
 
@@ -1139,9 +1190,6 @@ msgstr "Duyệt"
 
 msgid "Model"
 msgstr "Mô hình"
-
-msgid "Updated"
-msgstr "Đã cập nhật"
 
 msgid "Correct and lock"
 msgstr "Sửa và khóa"

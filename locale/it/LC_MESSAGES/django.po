@@ -63,6 +63,12 @@ msgstr "Prompt fuso accettato. Puoi ancora modificarlo, copiarlo o salvarlo."
 msgid "Fragment upgraded to the newer revision."
 msgstr "Frammento aggiornato alla revisione più recente."
 
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "Questo fusore contiene frammenti non pubblici, quindi non può essere condiviso."
+
+msgid "Shared fuser copied to your composer."
+msgstr "Il fusore condiviso è stato copiato nel tuo compositore."
+
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr "La bozza fusa è segnalata. Correggila o conferma il salvataggio comunque."
 
@@ -348,6 +354,9 @@ msgstr "Inserito nel cursore"
 msgid "Skip to content"
 msgstr "Vai al contenuto"
 
+msgid "Prompts you can copy, save and combine."
+msgstr "Prompt da copiare, salvare e combinare."
+
 msgid "Main"
 msgstr "Principale"
 
@@ -377,9 +386,6 @@ msgstr "Cambia"
 
 msgid "Sign out"
 msgstr "Esci"
-
-msgid "Prompts you can copy, save and combine."
-msgstr "Prompt da copiare, salvare e combinare."
 
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "Le funzioni IA inviano al provider configurato (OpenAI per impostazione predefinita) solo il testo necessario all'attività. Navigare, cercare, preferiti, copiare e leggere traduzioni non chiamano mai un modello."
@@ -450,6 +456,27 @@ msgstr "Testo privato che incolli spesso: testo semplice, codice o righe separat
 msgid "Remove filter"
 msgstr "Rimuovi filtro"
 
+msgid "Favorited"
+msgstr "Nei preferiti"
+
+msgid "Favorite"
+msgstr "Aggiungi ai preferiti"
+
+msgid "Nothing found."
+msgstr "Nessun risultato."
+
+msgid "From the library"
+msgstr "Dalla libreria"
+
+msgid "Add"
+msgstr "Aggiungi"
+
+msgid "Share"
+msgstr "Condividi"
+
+msgid "Stop sharing"
+msgstr "Interrompi condivisione"
+
 msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
 msgstr "La tua composizione è vuota. Usa «Aggiungi al compositore» su un prompt o un frammento."
 
@@ -479,9 +506,6 @@ msgstr "Aggiorna"
 
 msgid "Add your own text"
 msgstr "Aggiungi il tuo testo"
-
-msgid "Add"
-msgstr "Aggiungi"
 
 msgid "Newer revision available"
 msgstr "Revisione più recente disponibile"
@@ -606,6 +630,42 @@ msgstr "Inizia una nuova composizione"
 msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
 msgstr "Raccogli frammenti da varie categorie, ordinali, aggiungi il tuo testo, poi copia l'originale ordinato o fondilo con l'IA in un prompt coerente."
 
+msgid "Fuser"
+msgstr "Fusore"
+
+msgid "Untitled fuser"
+msgstr "Fusore senza titolo"
+
+msgid "New fuser"
+msgstr "Nuovo fusore"
+
+msgid "My fusers"
+msgstr "I miei fusori"
+
+msgid "Sign in to keep several fusers."
+msgstr "Accedi per conservare più fusori."
+
+msgid "Quick find"
+msgstr "Ricerca rapida"
+
+msgid "Search terms"
+msgstr "Termini di ricerca"
+
+msgid "%(n)s parts"
+msgstr "%(n)s parti"
+
+msgid "Updated"
+msgstr "Aggiornato"
+
+msgid "Open"
+msgstr "Apri"
+
+msgid "Shared fuser"
+msgstr "Fusore condiviso"
+
+msgid "Copy to my composer"
+msgstr "Copia nel mio compositore"
+
 msgid "by"
 msgstr "di"
 
@@ -671,12 +731,6 @@ msgstr "Importa"
 
 msgid "No results."
 msgstr "Nessun risultato."
-
-msgid "Favorited"
-msgstr "Nei preferiti"
-
-msgid "Favorite"
-msgstr "Aggiungi ai preferiti"
 
 msgid "Added to favorites"
 msgstr "Aggiunto ai preferiti"
@@ -1032,9 +1086,6 @@ msgstr "La richiesta viene prima salvata e poi recuperata in background."
 msgid "Search %(n)s"
 msgstr "Cerca %(n)s"
 
-msgid "Search terms"
-msgstr "Termini di ricerca"
-
 msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
 msgstr "Incolla solo materiale che hai il diritto di trattare. Registra fonte e licenza; diritti di condivisione ignoti lo mantengono privato."
 
@@ -1139,9 +1190,6 @@ msgstr "Revisione"
 
 msgid "Model"
 msgstr "Modello"
-
-msgid "Updated"
-msgstr "Aggiornato"
 
 msgid "Correct and lock"
 msgstr "Correggi e blocca"

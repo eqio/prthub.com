@@ -63,6 +63,12 @@ msgstr "統合したプロンプトを承認しました。編集・コピー・
 msgid "Fragment upgraded to the newer revision."
 msgstr "フラグメントを新しいリビジョンに更新しました。"
 
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "この融合器には非公開のフラグメントが含まれているため、共有できません。"
+
+msgid "Shared fuser copied to your composer."
+msgstr "共有された融合器をあなたのコンポーザーにコピーしました。"
+
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr "統合した下書きに警告があります。修正するか、そのまま保存を確認してください。"
 
@@ -348,6 +354,9 @@ msgstr "カーソル位置に挿入しました"
 msgid "Skip to content"
 msgstr "本文へ移動"
 
+msgid "Prompts you can copy, save and combine."
+msgstr "コピー・保存・組み合わせができるプロンプト。"
+
 msgid "Main"
 msgstr "メイン"
 
@@ -377,9 +386,6 @@ msgstr "切り替え"
 
 msgid "Sign out"
 msgstr "ログアウト"
-
-msgid "Prompts you can copy, save and combine."
-msgstr "コピー・保存・組み合わせができるプロンプト。"
 
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "AI 機能は、作業に必要なテキストだけを設定済みのプロバイダ（既定は OpenAI）に送信します。閲覧・検索・お気に入り・コピー・翻訳の閲覧ではモデルを呼び出しません。"
@@ -450,6 +456,27 @@ msgstr "よく貼り付ける非公開テキスト（プレーンテキスト、
 msgid "Remove filter"
 msgstr "フィルタを削除"
 
+msgid "Favorited"
+msgstr "お気に入り済み"
+
+msgid "Favorite"
+msgstr "お気に入りに追加"
+
+msgid "Nothing found."
+msgstr "見つかりませんでした。"
+
+msgid "From the library"
+msgstr "ライブラリから"
+
+msgid "Add"
+msgstr "追加"
+
+msgid "Share"
+msgstr "共有"
+
+msgid "Stop sharing"
+msgstr "共有を停止"
+
 msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
 msgstr "コンポジションは空です。プロンプトやフラグメントの「コンポーザーに追加」を使ってください。"
 
@@ -479,9 +506,6 @@ msgstr "更新"
 
 msgid "Add your own text"
 msgstr "独自のテキストを追加"
-
-msgid "Add"
-msgstr "追加"
 
 msgid "Newer revision available"
 msgstr "新しいリビジョンがあります"
@@ -606,6 +630,42 @@ msgstr "新しいコンポジションを開始"
 msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
 msgstr "カテゴリをまたいでフラグメントを集めて並べ替え、独自のテキストを加えて、順序どおりの原文をコピーするか AI で一貫したプロンプトに統合します。"
 
+msgid "Fuser"
+msgstr "融合器"
+
+msgid "Untitled fuser"
+msgstr "無題の融合器"
+
+msgid "New fuser"
+msgstr "新しい融合器"
+
+msgid "My fusers"
+msgstr "自分の融合器"
+
+msgid "Sign in to keep several fusers."
+msgstr "サインインすると複数の融合器を保持できます。"
+
+msgid "Quick find"
+msgstr "クイック検索"
+
+msgid "Search terms"
+msgstr "検索語"
+
+msgid "%(n)s parts"
+msgstr "%(n)s パーツ"
+
+msgid "Updated"
+msgstr "更新日時"
+
+msgid "Open"
+msgstr "開く"
+
+msgid "Shared fuser"
+msgstr "共有された融合器"
+
+msgid "Copy to my composer"
+msgstr "自分のコンポーザーにコピー"
+
 msgid "by"
 msgstr "作者："
 
@@ -671,12 +731,6 @@ msgstr "インポート"
 
 msgid "No results."
 msgstr "結果がありません。"
-
-msgid "Favorited"
-msgstr "お気に入り済み"
-
-msgid "Favorite"
-msgstr "お気に入りに追加"
 
 msgid "Added to favorites"
 msgstr "お気に入りに追加しました"
@@ -1032,9 +1086,6 @@ msgstr "リクエストを先に保存し、バックグラウンドで取得し
 msgid "Search %(n)s"
 msgstr "%(n)s を検索"
 
-msgid "Search terms"
-msgstr "検索語"
-
 msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
 msgstr "処理する権利のある素材だけを貼り付けてください。出典とライセンスを記録してください。共有権利が不明なものは非公開のままです。"
 
@@ -1139,9 +1190,6 @@ msgstr "レビュー"
 
 msgid "Model"
 msgstr "モデル"
-
-msgid "Updated"
-msgstr "更新日時"
 
 msgid "Correct and lock"
 msgstr "修正してロック"

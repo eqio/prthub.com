@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 15:43+0000\n"
+"POT-Creation-Date: 2026-12-09 17:13+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -18,656 +18,992 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+#: apps/accounts/forms.py:11 apps/accounts/forms.py:28
 msgid "Email (optional, for password recovery)"
 msgstr ""
 
+#: apps/accounts/forms.py:23 templates/base.html:39
 msgid "Interface language"
 msgstr ""
 
+#: apps/accounts/forms.py:25
 msgid "Preferred authoring language"
 msgstr ""
 
+#: apps/accounts/forms.py:26
 msgid "Content viewing and copying language"
 msgstr ""
 
+#: apps/accounts/forms.py:27
 msgid "Same as interface"
 msgstr ""
 
+#: apps/accounts/views.py:40
 msgid "Welcome to PRTHub. Your account is ready."
 msgstr ""
 
+#: apps/accounts/views.py:87
 msgid "We sent a verification link to your email address."
 msgstr ""
 
+#: apps/accounts/views.py:88
 msgid "Preferences saved."
 msgstr ""
 
+#: apps/accounts/views.py:98
 msgid "Verify your PRTHub email"
 msgstr ""
 
+#: apps/accounts/views.py:109
 msgid "Email verified. You can now use it for password recovery."
 msgstr ""
 
+#: apps/accounts/views.py:111 templates/accounts/password_reset_confirm.html:4
 msgid "This verification link is invalid or has expired."
 msgstr ""
 
+#: apps/clipboard/views.py:46
 msgid "The entry is empty."
 msgstr ""
 
+#: apps/clipboard/views.py:54 apps/clipboard/views.py:68
+#: templates/clipboard/_saved.html:1
 msgid "Saved to My Clipboard."
 msgstr ""
 
+#: apps/clipboard/views.py:76
 msgid "Deleted."
 msgstr ""
 
+#: apps/clipboard/views.py:99
 msgid "Converted to a private fragment. Your clipboard entry is unchanged."
 msgstr ""
 
+#: apps/composer/views.py:60
 msgid "Added to Composer"
 msgstr ""
 
+#: apps/composer/views.py:152
 msgid "Same request as before: showing the existing result."
 msgstr ""
 
+#: apps/composer/views.py:168
 msgid ""
 "Check the flagged items before saving: some protected text is missing or a "
 "locked passage changed."
 msgstr ""
 
+#: apps/composer/views.py:170
 msgid "Fused prompt accepted. You can still edit, copy or save it."
 msgstr ""
 
+#: apps/composer/views.py:179
 msgid "Fragment upgraded to the newer revision."
 msgstr ""
 
+#: apps/composer/views.py:227
+msgid ""
+"This fuser contains fragments that are not public, so it cannot be shared."
+msgstr ""
+
+#: apps/composer/views.py:251
+msgid "Shared fuser copied to your composer."
+msgstr ""
+
+#: apps/composer/views.py:276
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr ""
 
+#: apps/composer/views.py:278
 msgid "Composition saved privately."
 msgstr ""
 
+#: apps/favorites/views.py:45
 msgid "Folder created."
 msgstr ""
 
+#: apps/favorites/views.py:48
 msgid "Enter a folder name."
 msgstr ""
 
+#: apps/favorites/views.py:56
 msgid "Folder deleted. Its favorites remain in your default list."
 msgstr ""
 
+#: apps/favorites/views.py:78
 msgid "Favorite moved."
 msgstr ""
 
+#: apps/library/editor_views.py:56
 msgid "Saved privately. The original text is stored exactly as entered."
 msgstr ""
 
+#: apps/library/editor_views.py:68
 msgid "Enter a valid URL."
 msgstr ""
 
+#: apps/library/editor_views.py:72
 msgid ""
 "This URL is not a supported source. Use “Paste from another platform” and "
 "record the source and licence."
 msgstr ""
 
+#: apps/library/editor_views.py:119
 msgid "The source could not be reached. Try again later."
 msgstr ""
 
+#: apps/library/editor_views.py:139 templates/library/_card.html:4
+#: templates/library/detail.html:18
 msgid "Composition"
 msgstr ""
 
+#: apps/library/editor_views.py:154
 msgid "Saved as a new private revision. Any published version is unchanged."
 msgstr ""
 
+#: apps/library/editor_views.py:257
 msgid "This item cannot be published yet. Resolve the issues listed below."
 msgstr ""
 
+#: apps/library/editor_views.py:260
 msgid "Submitted for review. It becomes public after an operator approves it."
 msgstr ""
 
+#: apps/library/editor_views.py:262
 msgid "Published. Translations into all site languages have been queued."
 msgstr ""
 
+#: apps/library/editor_views.py:273
 msgid "The item is private again. Public links no longer show it."
 msgstr ""
 
+#: apps/library/editor_views.py:276
 msgid "Publication withdrawn. Public access stopped immediately."
 msgstr ""
 
+#: apps/library/editor_views.py:285
 msgid "Moved to trash. You can restore it from My Library."
 msgstr ""
 
+#: apps/library/editor_views.py:294
 msgid "Restored."
 msgstr ""
 
+#: apps/library/editor_views.py:352
 msgid "Translation saved and marked human-reviewed."
 msgstr ""
 
+#: apps/library/forms.py:35 templates/library/my_library.html:6
 msgid "Type"
 msgstr ""
 
+#: apps/library/forms.py:35 templates/library/_card.html:4
+#: templates/library/detail.html:18
 msgid "Complete prompt"
 msgstr ""
 
+#: apps/library/forms.py:35 templates/library/_card.html:4
+#: templates/library/detail.html:18
 msgid "Fragment"
 msgstr ""
 
+#: apps/library/forms.py:36 templates/composer/_workspace.html:93
+#: templates/library/publish.html:20 templates/library/revisions.html:5
+#: templates/library/translation_edit.html:8 templates/manage/content.html:10
 msgid "Title"
 msgstr ""
 
+#: apps/library/forms.py:37 templates/library/publish.html:21
+#: templates/library/translation_edit.html:9
 msgid "Summary"
 msgstr ""
 
+#: apps/library/forms.py:38
 msgid "Prompt text"
 msgstr ""
 
+#: apps/library/forms.py:40 templates/manage/glossary.html:5
 msgid "Source language"
 msgstr ""
 
+#: apps/library/forms.py:40
 msgid "Detect automatically"
 msgstr ""
 
+#: apps/library/forms.py:42
 msgid "Primary category"
 msgstr ""
 
+#: apps/library/forms.py:43
 msgid "Additional categories"
 msgstr ""
 
+#: apps/library/forms.py:45 templates/library/publish.html:26
+#: templates/manage/taxonomy.html:17
 msgid "Tags"
 msgstr ""
 
+#: apps/library/forms.py:46 templates/library/detail.html:44
+#: templates/library/publish.html:23
 msgid "License"
 msgstr ""
 
+#: apps/library/forms.py:47
 msgid "Sharing rights"
 msgstr ""
 
+#: apps/library/forms.py:48
 msgid "I may share this publicly"
 msgstr ""
 
+#: apps/library/forms.py:49
 msgid "Unknown"
 msgstr ""
 
+#: apps/library/forms.py:49
 msgid "Not allowed"
 msgstr ""
 
+#: apps/library/forms.py:50 templates/library/detail.html:45
+#: templates/library/publish.html:24
 msgid "Attribution"
 msgstr ""
 
+#: apps/library/forms.py:51
 msgid "Allow others to save copies"
 msgstr ""
 
+#: apps/library/forms.py:52
 msgid "Variables (one per line: name | description)"
 msgstr ""
 
+#: apps/library/forms.py:54
 msgid "Keep-verbatim passages (separate with a line containing ---)"
 msgstr ""
 
+#: apps/library/forms.py:89
 msgid "Source platform"
 msgstr ""
 
+#: apps/library/forms.py:90 apps/library/forms.py:95
 msgid "Source URL"
 msgstr ""
 
+#: apps/library/forms.py:91
 msgid "Original author"
 msgstr ""
 
+#: apps/library/views.py:264
 msgid "The author does not permit copies of this item."
 msgstr ""
 
+#: apps/library/views.py:266
 msgid "Saved a private copy. The original and its author are unchanged."
 msgstr ""
 
+#: apps/library/views.py:277
 msgid "Thank you. An operator will review this report."
 msgstr ""
 
+#: apps/manage/views.py:80
 msgid "Only site administrators can change roles."
 msgstr ""
 
+#: apps/manage/views.py:90
 msgid "You cannot suspend yourself."
 msgstr ""
 
+#: apps/manage/views.py:111 apps/manage/views.py:138 apps/manage/views.py:288
 msgid "Saved."
 msgstr ""
 
+#: apps/manage/views.py:168
 msgid "Choose a new, unique category ID."
 msgstr ""
 
+#: apps/manage/views.py:185
 msgid "Choose a new, unique tag ID."
 msgstr ""
 
+#: apps/manage/views.py:209
 msgid "Enter the alias term."
 msgstr ""
 
+#: apps/manage/views.py:265
 #, python-format
 msgid "Glossary updated (version %(v)s)."
 msgstr ""
 
+#: apps/manage/views.py:388
 #, python-format
 msgid "%(n)s of %(m)s items changed."
 msgstr ""
 
+#: apps/manage/views.py:526
 msgid "The file is not valid JSON."
 msgstr ""
 
+#: apps/manage/views.py:549
 msgid "Unsupported import scope."
 msgstr ""
 
+#: apps/manage/views.py:552
 #, python-format
 msgid "Imported %(n)s records."
 msgstr ""
 
+#: apps/manage/views.py:568
 #, python-format
 msgid "Key saved: %(m)s"
 msgstr ""
 
+#: apps/manage/views.py:570
 #, python-format
 msgid "Key not saved: %(e)s"
 msgstr ""
 
+#: apps/manage/views.py:580
 #, python-format
 msgid "Rotated. Active key: %(m)s"
 msgstr ""
 
+#: apps/manage/views.py:593
 #, python-format
 msgid "Model %(m)s is not verified for this account. Run the catalog check."
 msgstr ""
 
+#: apps/manage/views.py:613
 msgid "Enter valid prices."
 msgstr ""
 
+#: apps/manage/views.py:620
 msgid "Enter a valid amount."
 msgstr ""
 
+#: apps/manage/views.py:650
 #, python-format
 msgid "Key works: %(n)s models visible."
 msgstr ""
 
+#: apps/manage/views.py:652 apps/manage/views.py:654
 #, python-format
 msgid "Key test failed: %(e)s"
 msgstr ""
 
+#: apps/manage/views.py:662
 #, python-format
 msgid "Catalog check failed: %(e)s"
 msgstr ""
 
+#: apps/manage/views.py:680
 #, python-format
 msgid "Catalog checked: %(n)s models visible to this account."
 msgstr ""
 
+#: templates/403.html:2
 msgid "Access denied"
 msgstr ""
 
+#: templates/403.html:2
 msgid "You do not have permission for this action."
 msgstr ""
 
+#: templates/404.html:2 templates/404.html:4
 msgid "Not found"
 msgstr ""
 
+#: templates/404.html:4
 msgid "This page does not exist or is not available to you."
 msgstr ""
 
+#: templates/404.html:4
 msgid "Back to the library"
 msgstr ""
 
+#: templates/accounts/login.html:2 templates/accounts/login.html:5
+#: templates/accounts/login.html:9 templates/accounts/register.html:10
+#: templates/base.html:49 templates/composer/_workspace.html:114
 msgid "Sign in"
 msgstr ""
 
+#: templates/accounts/login.html:6
 msgid "Too many failed attempts. Please wait 15 minutes and try again."
 msgstr ""
 
+#: templates/accounts/login.html:10
 msgid "Forgot your password?"
 msgstr ""
 
+#: templates/accounts/login.html:10 templates/accounts/register.html:2
+#: templates/accounts/register.html:9 templates/base.html:50
+#: templates/composer/_workspace.html:114
 msgid "Register"
 msgstr ""
 
+#: templates/accounts/password_reset.html:2
 msgid "Reset password"
 msgstr ""
 
+#: templates/accounts/password_reset.html:3
 msgid "Recovery links are sent only to verified email addresses."
 msgstr ""
 
+#: templates/accounts/password_reset.html:4
 msgid "Send link"
 msgstr ""
 
+#: templates/accounts/password_reset_confirm.html:2
 msgid "Choose a new password"
 msgstr ""
 
+#: templates/accounts/password_reset_confirm.html:3
+#: templates/accounts/preferences.html:9 templates/clipboard/edit.html:11
+#: templates/composer/_workspace.html:106 templates/manage/_source_form.html:12
+#: templates/manage/ai.html:23 templates/manage/ai.html:40
+#: templates/manage/sources.html:14
 msgid "Save"
 msgstr ""
 
+#: templates/accounts/password_reset_done.html:2
 msgid "Check your email"
 msgstr ""
 
+#: templates/accounts/password_reset_done.html:2
 msgid "If a verified account uses that address, a reset link is on its way."
 msgstr ""
 
+#: templates/accounts/password_reset_email.txt:1
 msgid "Reset your PRTHub password:"
 msgstr ""
 
+#: templates/accounts/preferences.html:2 templates/accounts/preferences.html:5
 msgid "Preferences"
 msgstr ""
 
+#: templates/accounts/preferences.html:8
 msgid "Email verified"
 msgstr ""
 
+#: templates/accounts/preferences.html:8
 msgid "Email not verified yet — check your inbox."
 msgstr ""
 
+#: templates/accounts/register.html:5
 msgid "Create your account"
 msgstr ""
 
+#: templates/accounts/register.html:6
 msgid ""
 "A username and password are enough. Email is optional and only used for "
 "password recovery after you verify it."
 msgstr ""
 
+#: templates/accounts/register.html:10
 msgid "Already registered?"
 msgstr ""
 
+#: templates/base.html:7
 msgid ""
 "Find industry-specific AI prompts, copy them instantly, save fragments and "
 "combine them into complete prompts."
 msgstr ""
 
+#: templates/base.html:17
 msgid "Copied"
 msgstr ""
 
+#: templates/base.html:17
 msgid "Copy failed"
 msgstr ""
 
+#: templates/base.html:17
 msgid "Inserted at cursor"
 msgstr ""
 
+#: templates/base.html:18
 msgid "Skip to content"
 msgstr ""
 
-msgid "Main"
-msgstr ""
-
-msgid "Library"
-msgstr ""
-
-msgid "My Library"
-msgstr ""
-
-msgid "Favorites"
-msgstr ""
-
-msgid "Composer"
-msgstr ""
-
-msgid "My Clipboard"
-msgstr ""
-
-msgid "New or Import"
-msgstr ""
-
-msgid "Manage"
-msgstr ""
-
-msgid "Switch"
-msgstr ""
-
-msgid "Sign out"
-msgstr ""
-
+#: templates/base.html:21 templates/base.html:23 templates/base.html:62
 msgid "Prompts you can copy, save and combine."
 msgstr ""
 
+#: templates/base.html:25
+msgid "Main"
+msgstr ""
+
+#: templates/base.html:28 templates/library/category.html:6
+#: templates/library/detail.html:10 templates/library/tag.html:4
+msgid "Library"
+msgstr ""
+
+#: templates/base.html:29 templates/library/edit.html:4
+#: templates/library/my_library.html:2 templates/library/my_library.html:4
+msgid "My Library"
+msgstr ""
+
+#: templates/base.html:30 templates/favorites/index.html:2
+#: templates/favorites/index.html:4
+msgid "Favorites"
+msgstr ""
+
+#: templates/base.html:31 templates/composer/composer.html:2
+#: templates/composer/composer.html:4
+msgid "Composer"
+msgstr ""
+
+#: templates/base.html:32 templates/clipboard/_panel.html:1
+#: templates/clipboard/index.html:2 templates/clipboard/index.html:4
+#: templates/composer/_find.html:8 templates/library/edit.html:37
+#: templates/library/new.html:35
+msgid "My Clipboard"
+msgstr ""
+
+#: templates/base.html:33 templates/library/my_library.html:18
+#: templates/library/new.html:2 templates/library/new.html:4
+msgid "New or Import"
+msgstr ""
+
+#: templates/base.html:34
+msgid "Manage"
+msgstr ""
+
+#: templates/base.html:43
+msgid "Switch"
+msgstr ""
+
+#: templates/base.html:47
+msgid "Sign out"
+msgstr ""
+
+#: templates/base.html:63
 msgid ""
 "AI features send only the text needed for the task to the configured "
 "provider (OpenAI by default). Browsing, searching, favorites, copying and "
 "reading translations never call a model."
 msgstr ""
 
+#: templates/clipboard/_entry.html:3
 msgid "converted to fragment"
 msgstr ""
 
+#: templates/clipboard/_entry.html:7 templates/clipboard/_panel.html:7
+#: templates/favorites/index.html:14 templates/library/_card.html:13
+#: templates/library/_rendition.html:18 templates/library/edit.html:25
+#: templates/library/my_library.html:31
 msgid "Copy"
 msgstr ""
 
+#: templates/clipboard/_entry.html:8
 msgid "Unpin"
 msgstr ""
 
+#: templates/clipboard/_entry.html:8
 msgid "Pin"
 msgstr ""
 
+#: templates/clipboard/_entry.html:9 templates/library/detail.html:31
+#: templates/library/edit.html:2 templates/library/edit.html:4
+#: templates/library/my_library.html:33 templates/library/publish.html:6
+#: templates/manage/translations.html:10
 msgid "Edit"
 msgstr ""
 
+#: templates/clipboard/_entry.html:10
 msgid "Convert to Prompt Fragment"
 msgstr ""
 
+#: templates/clipboard/_entry.html:11 templates/composer/drafts.html:15
+#: templates/manage/glossary.html:11
 msgid "Delete"
 msgstr ""
 
+#: templates/clipboard/_list.html:1
 msgid "Your clipboard is empty or nothing matches."
 msgstr ""
 
+#: templates/clipboard/_panel.html:2 templates/clipboard/index.html:8
+#: templates/clipboard/index.html:9
 msgid "Search clipboard"
 msgstr ""
 
+#: templates/clipboard/_panel.html:3
 msgid "Insert puts the entry at the cursor in the prompt text."
 msgstr ""
 
+#: templates/clipboard/_panel.html:6 templates/composer/_find.html:7
+#: templates/composer/_find.html:12
 msgid "Insert"
 msgstr ""
 
+#: templates/clipboard/_panel.html:8
 msgid "No entries."
 msgstr ""
 
+#: templates/clipboard/_panel.html:8 templates/clipboard/index.html:11
 msgid "New entry"
 msgstr ""
 
+#: templates/clipboard/edit.html:3
 msgid "Edit clipboard entry"
 msgstr ""
 
+#: templates/clipboard/edit.html:3
 msgid "New clipboard entry"
 msgstr ""
 
+#: templates/clipboard/edit.html:5
 msgid "Title (optional — the first line is used)"
 msgstr ""
 
+#: templates/clipboard/edit.html:6
 msgid "Text"
 msgstr ""
 
+#: templates/clipboard/edit.html:9
 msgid "Whitespace, tabs, indentation and line breaks are kept exactly."
 msgstr ""
 
+#: templates/clipboard/edit.html:10
 msgid "Tags (comma-separated)"
 msgstr ""
 
+#: templates/clipboard/edit.html:11 templates/manage/bulk_confirm.html:8
+#: templates/manage/jobs.html:11
 msgid "Cancel"
 msgstr ""
 
+#: templates/clipboard/index.html:5
 msgid ""
 "Private text you paste often — plain text, code or tab-separated rows. "
 "Available on every device you sign in to. Ordinary entries never use AI."
 msgstr ""
 
+#: templates/clipboard/index.html:12 templates/library/_results.html:3
+#: templates/library/_results.html:4
 msgid "Remove filter"
 msgstr ""
 
+#: templates/composer/_fav.html:1 templates/library/_fav_button.html:3
+msgid "Favorited"
+msgstr ""
+
+#: templates/composer/_fav.html:1 templates/library/_fav_button.html:3
+msgid "Favorite"
+msgstr ""
+
+#: templates/composer/_find.html:2
+msgid "Nothing found."
+msgstr ""
+
+#: templates/composer/_find.html:3
+msgid "From the library"
+msgstr ""
+
+#: templates/composer/_find.html:6 templates/composer/_find.html:11
+#: templates/composer/_workspace.html:30 templates/manage/sources.html:17
+#: templates/manage/taxonomy.html:14 templates/manage/taxonomy.html:22
+msgid "Add"
+msgstr ""
+
+#: templates/composer/_share.html:3 templates/composer/_share.html:6
+msgid "Share"
+msgstr ""
+
+#: templates/composer/_share.html:4
+msgid "Stop sharing"
+msgstr ""
+
+#: templates/composer/_workspace.html:4 templates/composer/drafts.html:18
 msgid ""
 "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
 msgstr ""
 
+#: templates/composer/_workspace.html:4
 msgid "Browse the library"
 msgstr ""
 
+#: templates/composer/_workspace.html:9
 msgid "Ordered fragments"
 msgstr ""
 
+#: templates/composer/_workspace.html:13 templates/composer/_workspace.html:23
+#: templates/composer/shared.html:8
 msgid "Own text"
 msgstr ""
 
+#: templates/composer/_workspace.html:15
 msgid "Move up"
 msgstr ""
 
+#: templates/composer/_workspace.html:16
 msgid "Move down"
 msgstr ""
 
+#: templates/composer/_workspace.html:17
 msgid "Keep verbatim"
 msgstr ""
 
+#: templates/composer/_workspace.html:18
 msgid "Remove"
 msgstr ""
 
+#: templates/composer/_workspace.html:24
 msgid "Update"
 msgstr ""
 
+#: templates/composer/_workspace.html:29
 msgid "Add your own text"
 msgstr ""
 
-msgid "Add"
-msgstr ""
-
+#: templates/composer/_workspace.html:33
 msgid "Newer revision available"
 msgstr ""
 
+#: templates/composer/_workspace.html:36
 msgid "Upgrade this composition"
 msgstr ""
 
+#: templates/composer/_workspace.html:39 templates/composer/_workspace.html:110
 msgid "Ordered original"
 msgstr ""
 
+#: templates/composer/_workspace.html:40
 msgid "Always available — no AI needed."
 msgstr ""
 
+#: templates/composer/_workspace.html:43 templates/library/_rendition.html:12
 msgid "Preview with your values"
 msgstr ""
 
+#: templates/composer/_workspace.html:45 templates/composer/shared.html:12
 msgid "Copy ordered original"
 msgstr ""
 
+#: templates/composer/_workspace.html:51
 msgid "Conflicting requirements"
 msgstr ""
 
+#: templates/composer/_workspace.html:52
 msgid "Output format conflict"
 msgstr ""
 
+#: templates/composer/_workspace.html:55
 msgid "Apply my choice and fuse"
 msgstr ""
 
+#: templates/composer/_workspace.html:59 templates/composer/_workspace.html:84
 msgid "Fuse with AI"
 msgstr ""
 
+#: templates/composer/_workspace.html:62
 msgid "Fusing… the ordered original stays available above."
 msgstr ""
 
+#: templates/composer/_workspace.html:63
 msgid "Fusion did not complete:"
 msgstr ""
 
+#: templates/composer/_workspace.html:63
 msgid "Copy or edit the ordered original instead."
 msgstr ""
 
+#: templates/composer/_workspace.html:65
 msgid "All protected text and locked passages are present."
 msgstr ""
 
+#: templates/composer/_workspace.html:66
 msgid "Check before confirming:"
 msgstr ""
 
+#: templates/composer/_workspace.html:67
 msgid "locked passage missing"
 msgstr ""
 
+#: templates/composer/_workspace.html:68
 msgid "Your conflict decisions were applied."
 msgstr ""
 
+#: templates/composer/_workspace.html:70
 msgid "Fused draft (editable)"
 msgstr ""
 
+#: templates/composer/_workspace.html:71
 msgid "Fused draft"
 msgstr ""
 
+#: templates/composer/_workspace.html:74
 msgid "Accept edits"
 msgstr ""
 
+#: templates/composer/_workspace.html:75
 msgid "Copy fused prompt"
 msgstr ""
 
+#: templates/composer/_workspace.html:76
 msgid "Source fragments"
 msgstr ""
 
+#: templates/composer/_workspace.html:84
 msgid "Fuse again (same request)"
 msgstr ""
 
+#: templates/composer/_workspace.html:85
 msgid "Regenerate (new request)"
 msgstr ""
 
+#: templates/composer/_workspace.html:86
 msgid "AI is not configured; copying the ordered original still works."
 msgstr ""
 
+#: templates/composer/_workspace.html:92
 msgid "Goal and variables"
 msgstr ""
 
+#: templates/composer/_workspace.html:94
 msgid "Task goal (optional)"
 msgstr ""
 
+#: templates/composer/_workspace.html:96
 msgid "Named variables"
 msgstr ""
 
+#: templates/composer/_workspace.html:97
 msgid "Variable name"
 msgstr ""
 
+#: templates/composer/_workspace.html:97 templates/composer/_workspace.html:98
 msgid "Description"
 msgstr ""
 
+#: templates/composer/_workspace.html:98
 msgid "New variable name"
 msgstr ""
 
+#: templates/composer/_workspace.html:99
 msgid "Save goal and variables"
 msgstr ""
 
+#: templates/composer/_workspace.html:101
 msgid "Your values (this device only)"
 msgstr ""
 
+#: templates/composer/_workspace.html:102
 msgid ""
 "Values such as customer names stay in this browser. They are used only for "
 "preview and copy, never saved or published."
 msgstr ""
 
+#: templates/composer/_workspace.html:104 templates/library/_rendition.html:16
 msgid "Clear values"
 msgstr ""
 
+#: templates/composer/_workspace.html:111
 msgid "Accepted fused prompt"
 msgstr ""
 
+#: templates/composer/_workspace.html:112
 msgid "Save even though the draft is flagged"
 msgstr ""
 
+#: templates/composer/_workspace.html:113
 msgid "Save composition privately"
 msgstr ""
 
+#: templates/composer/_workspace.html:114
 msgid "Sign in to save. Your selection is kept."
 msgstr ""
 
+#: templates/composer/_workspace.html:115
 msgid "Start a new composition"
 msgstr ""
 
+#: templates/composer/composer.html:5
 msgid ""
 "Collect fragments across categories, order them, add your own text, then "
 "copy the ordered original or fuse it with AI into one coherent prompt."
 msgstr ""
 
+#: templates/composer/composer.html:9
+msgid "Fuser"
+msgstr ""
+
+#: templates/composer/composer.html:11 templates/composer/composer.html:12
+#: templates/composer/drafts.html:9
+msgid "Untitled fuser"
+msgstr ""
+
+#: templates/composer/composer.html:15 templates/composer/drafts.html:5
+msgid "New fuser"
+msgstr ""
+
+#: templates/composer/composer.html:16 templates/composer/drafts.html:2
+#: templates/composer/drafts.html:4
+msgid "My fusers"
+msgstr ""
+
+#: templates/composer/composer.html:18
+msgid "Sign in to keep several fusers."
+msgstr ""
+
+#: templates/composer/composer.html:21
+msgid "Quick find"
+msgstr ""
+
+#: templates/composer/composer.html:22 templates/composer/composer.html:23
+#: templates/library/new.html:22
+msgid "Search terms"
+msgstr ""
+
+#: templates/composer/drafts.html:10
+#, python-format
+msgid "%(n)s parts"
+msgstr ""
+
+#: templates/composer/drafts.html:10 templates/library/translations.html:5
+msgid "Updated"
+msgstr ""
+
+#: templates/composer/drafts.html:12
+msgid "Open"
+msgstr ""
+
+#: templates/composer/shared.html:2 templates/composer/shared.html:5
+#: templates/composer/shared.html:6
+msgid "Shared fuser"
+msgstr ""
+
+#: templates/composer/shared.html:13
+msgid "Copy to my composer"
+msgstr ""
+
+#: templates/favorites/index.html:11
 msgid "by"
 msgstr ""
 
+#: templates/favorites/index.html:16 templates/library/_card.html:15
+#: templates/library/detail.html:27
 msgid "Add to Composer"
 msgstr ""
 
+#: templates/favorites/index.html:19
 msgid "Folder"
 msgstr ""
 
+#: templates/favorites/index.html:20
 msgid "No folder"
 msgstr ""
 
+#: templates/favorites/index.html:21 templates/manage/taxonomy.html:6
+#: templates/manage/taxonomy.html:9
 msgid "Move"
 msgstr ""
 
+#: templates/favorites/index.html:24
 msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
 msgstr ""
 
+#: templates/favorites/index.html:26
 #, python-format
 msgid "%(n)s favorite is no longer available (withdrawn or made private)."
 msgid_plural ""
@@ -675,1133 +1011,1519 @@ msgid_plural ""
 msgstr[0] ""
 msgstr[1] ""
 
+#: templates/favorites/index.html:29
 msgid "Folders"
 msgstr ""
 
+#: templates/favorites/index.html:31
 msgid "All favorites (default list)"
 msgstr ""
 
+#: templates/favorites/index.html:34
 msgid "New folder"
 msgstr ""
 
+#: templates/favorites/index.html:34
 msgid "Create"
 msgstr ""
 
+#: templates/favorites/index.html:36
 msgid "Rename folder"
 msgstr ""
 
+#: templates/favorites/index.html:36
 msgid "Rename"
 msgstr ""
 
+#: templates/favorites/index.html:37
 msgid "Delete folder"
 msgstr ""
 
+#: templates/library/_card.html:6
 msgid "Language shown"
 msgstr ""
 
+#: templates/library/_card.html:6 templates/library/_preview.html:2
+#: templates/library/detail.html:19 templates/library/detail.html:37
+#: templates/library/detail.html:46
 msgid "original"
 msgstr ""
 
+#: templates/library/_card.html:7 templates/library/detail.html:20
+#: templates/library/my_library.html:14 templates/manage/content.html:5
 msgid "Published"
 msgstr ""
 
+#: templates/library/_card.html:7 templates/library/detail.html:20
+#: templates/library/my_library.html:15 templates/manage/content.html:5
 msgid "Withdrawn"
 msgstr ""
 
+#: templates/library/_card.html:7 templates/library/detail.html:20
+#: templates/library/my_library.html:13
 msgid "Private"
 msgstr ""
 
+#: templates/library/_card.html:16 templates/library/home.html:62
 msgid "Quick preview"
 msgstr ""
 
+#: templates/library/_connector_results.html:3
+#: templates/library/import_status.html:2 templates/library/new.html:14
+#: templates/manage/export.html:6
 msgid "Import"
 msgstr ""
 
+#: templates/library/_connector_results.html:4
 msgid "No results."
 msgstr ""
 
-msgid "Favorited"
-msgstr ""
-
-msgid "Favorite"
-msgstr ""
-
+#: templates/library/_fav_button.html:4
 msgid "Added to favorites"
 msgstr ""
 
+#: templates/library/_fav_button.html:4
 msgid "Removed from favorites"
 msgstr ""
 
+#: templates/library/_form_fields.html:5
 msgid "Optional — the first line is used if empty."
 msgstr ""
 
+#: templates/library/_import_status.html:2 templates/library/my_library.html:11
+#: templates/library/translations.html:5 templates/manage/user_detail.html:4
+#: templates/manage/users.html:5
 msgid "Status"
 msgstr ""
 
+#: templates/library/_import_status.html:3
 msgid ""
 "Already in your library with identical content. The existing revision was "
 "reused; nothing was charged."
 msgstr ""
 
+#: templates/library/_import_status.html:5
 msgid "Open the imported prompt"
 msgstr ""
 
+#: templates/library/_preview.html:4
 msgid "Open full page"
 msgstr ""
 
+#: templates/library/_rendition.html:2
 #, python-format
 msgid "Showing the original (%(lang)s). The %(req)s version is not ready yet."
 msgstr ""
 
+#: templates/library/_rendition.html:3
 msgid "This translation is flagged for review."
 msgstr ""
 
+#: templates/library/_rendition.html:7
 msgid "Fill variables (kept on this device only)"
 msgstr ""
 
+#: templates/library/_rendition.html:14
 msgid "Copy with values"
 msgstr ""
 
+#: templates/library/_rendition.html:15
 msgid "Copy template"
 msgstr ""
 
+#: templates/library/_results.html:2
 msgid "Active filters"
 msgstr ""
 
+#: templates/library/_results.html:3 templates/manage/content.html:6
 msgid "Category"
 msgstr ""
 
+#: templates/library/_results.html:7
 #, python-format
 msgid "%(n)s result"
 msgid_plural "%(n)s results"
 msgstr[0] ""
 msgstr[1] ""
 
+#: templates/library/_results.html:10
 msgid "No clipboard entries match."
 msgstr ""
 
+#: templates/library/_results.html:14
 msgid ""
 "Nothing matches yet. Try fewer words, another spelling or a parent category."
 msgstr ""
 
+#: templates/library/_results.html:14
 msgid "No prompts here yet."
 msgstr ""
 
+#: templates/library/_results.html:19
 msgid "Pages"
 msgstr ""
 
+#: templates/library/_results.html:20 templates/manage/_pager.html:2
 msgid "Previous"
 msgstr ""
 
+#: templates/library/_results.html:21
 #, python-format
 msgid "Page %(a)s of %(b)s"
 msgstr ""
 
+#: templates/library/_results.html:22 templates/manage/_pager.html:4
 msgid "Next"
 msgstr ""
 
+#: templates/library/_suggestions_panel.html:2
 msgid "AI suggestions"
 msgstr ""
 
+#: templates/library/_suggestions_panel.html:3
 msgid "No AI organisation was requested for this revision."
 msgstr ""
 
+#: templates/library/_suggestions_panel.html:4
 msgid "Organising in the background… you can keep editing and copying."
 msgstr ""
 
+#: templates/library/_suggestions_panel.html:5
 msgid "AI organisation is unavailable for this revision:"
 msgstr ""
 
+#: templates/library/_suggestions_panel.html:5
 msgid ""
 "Your original is saved and can be copied, categorised and tagged manually."
 msgstr ""
 
+#: templates/library/_suggestions_panel.html:10
 msgid "operator review"
 msgstr ""
 
+#: templates/library/_suggestions_panel.html:12
 msgid "Source passage"
 msgstr ""
 
+#: templates/library/_suggestions_panel.html:21
 msgid "Edit suggestion"
 msgstr ""
 
+#: templates/library/_suggestions_panel.html:24
 msgid "Accept edited"
 msgstr ""
 
+#: templates/library/_suggestions_panel.html:25
 msgid "Accept"
 msgstr ""
 
+#: templates/library/_suggestions_panel.html:26
 msgid "Discard"
 msgstr ""
 
+#: templates/library/_suggestions_panel.html:28
 msgid "Open the new fragment"
 msgstr ""
 
+#: templates/library/category.html:2 templates/library/tag.html:2
 msgid "prompts"
 msgstr ""
 
+#: templates/library/category.html:3
 #, python-format
 msgid "Copy-ready AI prompts and reusable fragments for %(c)s."
 msgstr ""
 
+#: templates/library/category.html:5 templates/library/detail.html:9
+#: templates/library/tag.html:4
 msgid "Breadcrumb"
 msgstr ""
 
+#: templates/library/detail.html:19 templates/library/detail.html:37
 msgid "human-reviewed"
 msgstr ""
 
+#: templates/library/detail.html:19
 msgid "translation"
 msgstr ""
 
+#: templates/library/detail.html:28
 msgid "Save a copy"
 msgstr ""
 
+#: templates/library/detail.html:29 templates/library/edit.html:29
+#: templates/library/edit.html:32
 msgid "Save to My Clipboard"
 msgstr ""
 
+#: templates/library/detail.html:30
 msgid "Plain text"
 msgstr ""
 
+#: templates/library/detail.html:31 templates/library/edit.html:12
 msgid "Open in Composer"
 msgstr ""
 
+#: templates/library/detail.html:36
 msgid "Languages"
 msgstr ""
 
+#: templates/library/detail.html:37
 msgid "ready"
 msgstr ""
 
+#: templates/library/detail.html:38
 msgid "Translation status"
 msgstr ""
 
+#: templates/library/detail.html:41
 msgid "About"
 msgstr ""
 
+#: templates/library/detail.html:43 templates/library/publish.html:22
 msgid "Author"
 msgstr ""
 
+#: templates/library/detail.html:46 templates/library/translation_edit.html:5
 msgid "Source"
 msgstr ""
 
+#: templates/library/detail.html:47
 msgid "Copied from"
 msgstr ""
 
+#: templates/library/detail.html:48 templates/library/revisions.html:5
 msgid "Revision"
 msgstr ""
 
+#: templates/library/detail.html:49 templates/library/home.html:49
+#: templates/library/publish.html:25 templates/manage/taxonomy.html:5
 msgid "Categories"
 msgstr ""
 
+#: templates/library/detail.html:52
 msgid "Built from"
 msgstr ""
 
+#: templates/library/detail.html:53
 msgid "Report"
 msgstr ""
 
+#: templates/library/detail.html:55 templates/manage/moderation.html:7
+#: templates/manage/user_detail.html:12
 msgid "Reason"
 msgstr ""
 
+#: templates/library/detail.html:56
 msgid "Copyright / license"
 msgstr ""
 
+#: templates/library/detail.html:56
 msgid "Spam"
 msgstr ""
 
+#: templates/library/detail.html:56
 msgid "Harmful content"
 msgstr ""
 
+#: templates/library/detail.html:56
 msgid "Wrong or broken"
 msgstr ""
 
+#: templates/library/detail.html:56
 msgid "Other"
 msgstr ""
 
+#: templates/library/detail.html:57
 msgid "Details"
 msgstr ""
 
+#: templates/library/detail.html:58
 msgid "Send report"
 msgstr ""
 
+#: templates/library/edit.html:8
 msgid ""
 "This draft differs from the published version, which stays unchanged until "
 "you publish again."
 msgstr ""
 
+#: templates/library/edit.html:9
 msgid "View"
 msgstr ""
 
+#: templates/library/edit.html:10 templates/library/revisions.html:3
 msgid "Revisions"
 msgstr ""
 
+#: templates/library/edit.html:11 templates/library/translations.html:3
+#: templates/manage/base.html:15 templates/manage/glossary.html:7
+#: templates/manage/glossary.html:9 templates/manage/translations.html:3
 msgid "Translations"
 msgstr ""
 
+#: templates/library/edit.html:13
 msgid "Publish this revision"
 msgstr ""
 
+#: templates/library/edit.html:13
 msgid "Publish…"
 msgstr ""
 
+#: templates/library/edit.html:15 templates/manage/content.html:14
 msgid "Withdraw"
 msgstr ""
 
+#: templates/library/edit.html:16
 msgid "Make private"
 msgstr ""
 
+#: templates/library/edit.html:18 templates/manage/content.html:16
 msgid "Move to trash"
 msgstr ""
 
+#: templates/library/edit.html:24
 msgid "Save new revision"
 msgstr ""
 
+#: templates/library/edit.html:26
 msgid "Selection → clipboard form"
 msgstr ""
 
+#: templates/library/edit.html:34
 msgid "Loading AI suggestions…"
 msgstr ""
 
+#: templates/library/edit.html:37 templates/library/new.html:35
 msgid "Loading clipboard…"
 msgstr ""
 
+#: templates/library/edit.html:39
 msgid "Background work"
 msgstr ""
 
+#: templates/library/edit.html:40
 msgid "None"
 msgstr ""
 
+#: templates/library/home.html:2
 msgid "PRTHub — industry prompts to copy, save and combine"
 msgstr ""
 
+#: templates/library/home.html:5
 msgid "Prompt library"
 msgstr ""
 
+#: templates/library/home.html:7
 msgid "Industry categories"
 msgstr ""
 
+#: templates/library/home.html:8
 msgid "Industries"
 msgstr ""
 
+#: templates/library/home.html:8 templates/library/home.html:62
 msgid "Close"
 msgstr ""
 
+#: templates/library/home.html:10
 msgid "All industries"
 msgstr ""
 
+#: templates/library/home.html:13
 msgid "Popular tags"
 msgstr ""
 
+#: templates/library/home.html:22
 msgid "Search prompts"
 msgstr ""
 
+#: templates/library/home.html:23
 msgid "e.g. RS-485, 运放, schematic review"
 msgstr ""
 
+#: templates/library/home.html:25
 msgid "Suggestions"
 msgstr ""
 
+#: templates/library/home.html:28
 msgid "Scope"
 msgstr ""
 
+#: templates/library/home.html:30
 msgid "All public"
 msgstr ""
 
+#: templates/library/home.html:31
 msgid "Current category"
 msgstr ""
 
+#: templates/library/home.html:33
 msgid "My favorites"
 msgstr ""
 
+#: templates/library/home.html:34
 msgid "My private prompts"
 msgstr ""
 
+#: templates/library/home.html:35
 msgid "My clipboard"
 msgstr ""
 
+#: templates/library/home.html:40
 msgid "Sort"
 msgstr ""
 
+#: templates/library/home.html:42
 msgid "Relevance"
 msgstr ""
 
+#: templates/library/home.html:43
 msgid "Newest"
 msgstr ""
 
+#: templates/library/home.html:44
 msgid "Most favorited"
 msgstr ""
 
+#: templates/library/home.html:48 templates/library/new.html:23
+#: templates/manage/audit.html:4 templates/manage/content.html:4
+#: templates/manage/jobs.html:5 templates/manage/users.html:4
 msgid "Search"
 msgstr ""
 
+#: templates/library/home.html:52
 msgid ""
 "Exact identifiers, aliases, partial words and typos all work. Searching "
 "never uses AI."
 msgstr ""
 
+#: templates/library/my_library.html:7
 msgid "All types"
 msgstr ""
 
+#: templates/library/my_library.html:8
 msgid "Complete prompts"
 msgstr ""
 
+#: templates/library/my_library.html:9
 msgid "Fragments"
 msgstr ""
 
+#: templates/library/my_library.html:10
 msgid "Compositions"
 msgstr ""
 
+#: templates/library/my_library.html:12
 msgid "Any status"
 msgstr ""
 
+#: templates/library/my_library.html:16 templates/manage/content.html:7
 msgid "Trash"
 msgstr ""
 
+#: templates/library/my_library.html:17 templates/manage/content.html:8
+#: templates/manage/jobs.html:8 templates/manage/translations.html:7
 msgid "Filter"
 msgstr ""
 
+#: templates/library/my_library.html:20
 msgid ""
 "Search your private prompts from the Library with the scope “My private "
 "prompts”."
 msgstr ""
 
+#: templates/library/my_library.html:27
 msgid "translations pending"
 msgstr ""
 
+#: templates/library/my_library.html:28
 msgid "draft differs from published"
 msgstr ""
 
+#: templates/library/my_library.html:32
 msgid "Restore"
 msgstr ""
 
+#: templates/library/my_library.html:36
 msgid "Nothing here yet. Write a prompt, save a fragment or import one."
 msgstr ""
 
+#: templates/library/new.html:6
 msgid "Write a prompt or fragment"
 msgstr ""
 
+#: templates/library/new.html:7
 msgid "Paste from another platform"
 msgstr ""
 
+#: templates/library/new.html:8
 msgid "Import from a supported source"
 msgstr ""
 
+#: templates/library/new.html:12
 msgid "Import by URL"
 msgstr ""
 
+#: templates/library/new.html:13
 msgid "Supported sources:"
 msgstr ""
 
+#: templates/library/new.html:13
 msgid "The request is saved first and fetched in the background."
 msgstr ""
 
+#: templates/library/new.html:18
 #, python-format
 msgid "Search %(n)s"
 msgstr ""
 
-msgid "Search terms"
-msgstr ""
-
+#: templates/library/new.html:30
 msgid ""
 "Paste only material you have the right to process. Record the source and "
 "licence; unknown sharing rights keep it private."
 msgstr ""
 
+#: templates/library/new.html:32
 msgid "Save privately"
 msgstr ""
 
+#: templates/library/new.html:33
 msgid ""
 "The original is saved immediately; AI organisation runs in the background."
 msgstr ""
 
+#: templates/library/publish.html:3
 msgid "Publish"
 msgstr ""
 
+#: templates/library/publish.html:4
 msgid ""
 "This is exactly what becomes public. Per-use variable values are never "
 "published; placeholders stay as they are."
 msgstr ""
 
+#: templates/library/publish.html:5
 msgid "Resolve before publishing"
 msgstr ""
 
+#: templates/library/publish.html:6
 msgid ""
 "Sharing rights are unclear or not allowed for this licence. Choose a "
 "shareable licence and confirm you may share it."
 msgstr ""
 
+#: templates/library/publish.html:7
 msgid "This licence requires an attribution notice."
 msgstr ""
 
+#: templates/library/publish.html:8
 msgid ""
 "This composition uses fragments that are not public. Remove them, or publish "
 "a shareable version you own and select it."
 msgstr ""
 
+#: templates/library/publish.html:12
 msgid "Public template"
 msgstr ""
 
+#: templates/library/publish.html:15
 msgid "Variables"
 msgstr ""
 
+#: templates/library/publish.html:18
 msgid "Public fields"
 msgstr ""
 
+#: templates/library/publish.html:28
 msgid "Referenced revisions"
 msgstr ""
 
+#: templates/library/publish.html:29
 msgid "public"
 msgstr ""
 
+#: templates/library/publish.html:29
 msgid "your private fragment"
 msgstr ""
 
+#: templates/library/publish.html:29
 msgid "withdrawn"
 msgstr ""
 
+#: templates/library/publish.html:29
 msgid "not public"
 msgstr ""
 
+#: templates/library/publish.html:30
 msgid "Publish that fragment"
 msgstr ""
 
+#: templates/library/publish.html:31
 msgid ""
 "Pre-publication moderation is on: an operator reviews this before it becomes "
 "public."
 msgstr ""
 
+#: templates/library/publish.html:32
 msgid "Confirm and publish"
 msgstr ""
 
+#: templates/library/revisions.html:3 templates/library/translations.html:4
 msgid "Back to editor"
 msgstr ""
 
+#: templates/library/revisions.html:5
 msgid "Origin"
 msgstr ""
 
+#: templates/library/revisions.html:5
 msgid "Created"
 msgstr ""
 
+#: templates/library/revisions.html:7
 msgid "published"
 msgstr ""
 
+#: templates/library/revisions.html:7
 msgid "current"
 msgstr ""
 
+#: templates/library/revisions.html:8
 msgid "Compare"
 msgstr ""
 
+#: templates/library/tag.html:3
 #, python-format
 msgid "Prompts tagged %(t)s."
 msgstr ""
 
+#: templates/library/translation_edit.html:3
 msgid "Correct translation"
 msgstr ""
 
+#: templates/library/translation_edit.html:10
 msgid "Translation"
 msgstr ""
 
+#: templates/library/translation_edit.html:11
 msgid ""
 "Lock this human correction (retries and late results will not overwrite it)"
 msgstr ""
 
+#: templates/library/translation_edit.html:13
 msgid "Save as human-reviewed"
 msgstr ""
 
+#: templates/library/translations.html:4
 msgid "Original language"
 msgstr ""
 
+#: templates/library/translations.html:5 templates/manage/glossary.html:9
+#: templates/manage/jobs.html:9 templates/manage/translations.html:5
+#: templates/manage/translations.html:8
 msgid "Language"
 msgstr ""
 
+#: templates/library/translations.html:5
 msgid "Review"
 msgstr ""
 
+#: templates/library/translations.html:5 templates/manage/ai.html:19
+#: templates/manage/ai.html:21 templates/manage/ai.html:29
 msgid "Model"
 msgstr ""
 
-msgid "Updated"
-msgstr ""
-
+#: templates/library/translations.html:8
 msgid "Correct and lock"
 msgstr ""
 
+#: templates/library/translations.html:9 templates/manage/jobs.html:11
+#: templates/manage/translations.html:11
 msgid "Retry"
 msgstr ""
 
+#: templates/library/translations.html:10
 msgid "No translations scheduled for this revision."
 msgstr ""
 
+#: templates/manage/_estimate.html:1
 msgid ""
 "Estimate pending: no usable cost sample yet. Enter sample token counts on "
 "the capacity page or run a few jobs."
 msgstr ""
 
+#: templates/manage/_estimate.html:3
 msgid "Estimated available funds"
 msgstr ""
 
+#: templates/manage/_estimate.html:4
 msgid "Private-only items"
 msgstr ""
 
+#: templates/manage/_estimate.html:5
 msgid "Public-only items"
 msgstr ""
 
+#: templates/manage/_estimate.html:6
 msgid "Weighted mix"
 msgstr ""
 
+#: templates/manage/_estimate.html:7
 msgid "Per item"
 msgstr ""
 
+#: templates/manage/_estimate.html:7
 msgid "Hosting costs are separate."
 msgstr ""
 
+#: templates/manage/_estimate.html:8
 msgid "Assumptions"
 msgstr ""
 
+#: templates/manage/_source_form.html:2
 msgid "Platform ID"
 msgstr ""
 
+#: templates/manage/_source_form.html:3 templates/manage/sources.html:6
+#: templates/manage/sources.html:16 templates/manage/taxonomy.html:6
+#: templates/manage/taxonomy.html:18
 msgid "Name"
 msgstr ""
 
+#: templates/manage/_source_form.html:4 templates/manage/sources.html:7
+#: templates/manage/sources.html:17
 msgid "Connector"
 msgstr ""
 
+#: templates/manage/_source_form.html:4
 msgid "Manual paste only"
 msgstr ""
 
+#: templates/manage/_source_form.html:5
 msgid "Allowed hosts (comma-separated)"
 msgstr ""
 
+#: templates/manage/_source_form.html:6
 msgid "API base URL"
 msgstr ""
 
+#: templates/manage/_source_form.html:7
 msgid "Requests per minute"
 msgstr ""
 
+#: templates/manage/_source_form.html:8
 msgid "Default licence"
 msgstr ""
 
+#: templates/manage/_source_form.html:9
 msgid "Default sharing rights"
 msgstr ""
 
+#: templates/manage/_source_form.html:10 templates/manage/sources.html:12
 msgid "Licence note"
 msgstr ""
 
+#: templates/manage/_source_form.html:11 templates/manage/ai.html:22
+#: templates/manage/sources.html:13 templates/manage/sources.html:17
 msgid "Enabled"
 msgstr ""
 
+#: templates/manage/ai.html:3 templates/manage/base.html:20
 msgid "AI settings"
 msgstr ""
 
+#: templates/manage/ai.html:4
 msgid ""
 "Submitted prompt text is processed by the configured provider (OpenAI by "
 "default). Only the text needed for each task is sent."
 msgstr ""
 
+#: templates/manage/ai.html:5
 msgid "Provider keys"
 msgstr ""
 
+#: templates/manage/ai.html:6
 msgid "A key is also provided by the deployment environment."
 msgstr ""
 
+#: templates/manage/ai.html:7 templates/manage/ai.html:15
 msgid "Label"
 msgstr ""
 
+#: templates/manage/ai.html:7
 msgid "Key"
 msgstr ""
 
+#: templates/manage/ai.html:7 templates/manage/content.html:5
+#: templates/manage/content.html:10 templates/manage/jobs.html:7
+#: templates/manage/jobs.html:9 templates/manage/translations.html:6
+#: templates/manage/translations.html:8
 msgid "State"
 msgstr ""
 
+#: templates/manage/ai.html:7
 msgid "Last test"
 msgstr ""
 
+#: templates/manage/ai.html:8
 msgid "enabled"
 msgstr ""
 
+#: templates/manage/ai.html:8
 msgid "disabled"
 msgstr ""
 
+#: templates/manage/ai.html:8
 msgid "selected"
 msgstr ""
 
+#: templates/manage/ai.html:10
 msgid "Test"
 msgstr ""
 
+#: templates/manage/ai.html:11
 msgid "Disable"
 msgstr ""
 
+#: templates/manage/ai.html:11
 msgid "Enable"
 msgstr ""
 
+#: templates/manage/ai.html:12
 msgid "Select"
 msgstr ""
 
+#: templates/manage/ai.html:13
 msgid "new secret"
 msgstr ""
 
+#: templates/manage/ai.html:13
 msgid "New secret"
 msgstr ""
 
+#: templates/manage/ai.html:13
 msgid "Rotate"
 msgstr ""
 
+#: templates/manage/ai.html:16
 msgid "API key (write-only)"
 msgstr ""
 
+#: templates/manage/ai.html:16
 msgid "Save key"
 msgstr ""
 
+#: templates/manage/ai.html:17
 msgid "Model routes"
 msgstr ""
 
+#: templates/manage/ai.html:18
 msgid "Check provider catalog"
 msgstr ""
 
+#: templates/manage/ai.html:19
 msgid "Task"
 msgstr ""
 
+#: templates/manage/ai.html:19 templates/manage/ai.html:21
 msgid "Max output tokens"
 msgstr ""
 
+#: templates/manage/ai.html:22
 msgid "Batch"
 msgstr ""
 
+#: templates/manage/ai.html:26
 msgid "Verified models"
 msgstr ""
 
+#: templates/manage/ai.html:27
 msgid "Prices (USD per million tokens)"
 msgstr ""
 
+#: templates/manage/ai.html:29
 msgid "Input"
 msgstr ""
 
+#: templates/manage/ai.html:29
 msgid "Output"
 msgstr ""
 
+#: templates/manage/ai.html:29
 msgid "Batch factor"
 msgstr ""
 
+#: templates/manage/ai.html:29
 msgid "Add price"
 msgstr ""
 
+#: templates/manage/ai.html:30
 msgid "Budget and limits"
 msgstr ""
 
+#: templates/manage/ai.html:32
 msgid "Monthly budget (USD)"
 msgstr ""
 
+#: templates/manage/ai.html:33
 #, python-format
 msgid "Retry reserve %%"
 msgstr ""
 
+#: templates/manage/ai.html:34
 msgid "Guest fusion trials per session"
 msgstr ""
 
+#: templates/manage/ai.html:35
 msgid "Guest daily site quota"
 msgstr ""
 
+#: templates/manage/ai.html:36
 msgid "Guest requests per IP per hour"
 msgstr ""
 
+#: templates/manage/ai.html:37
 msgid "Default user AI jobs per day"
 msgstr ""
 
+#: templates/manage/ai.html:38 templates/manage/dashboard.html:16
 msgid "Publication policy"
 msgstr ""
 
+#: templates/manage/ai.html:38
 msgid "Author-confirmed"
 msgstr ""
 
+#: templates/manage/ai.html:38
 msgid "Pre-publication moderation"
 msgstr ""
 
+#: templates/manage/ai.html:39
 msgid "Paid AI enabled"
 msgstr ""
 
+#: templates/manage/audit.html:3 templates/manage/base.html:17
+#: templates/manage/export.html:5
 msgid "Audit log"
 msgstr ""
 
+#: templates/manage/audit.html:5
 msgid "When"
 msgstr ""
 
+#: templates/manage/audit.html:5
 msgid "Who"
 msgstr ""
 
+#: templates/manage/audit.html:5
 msgid "What"
 msgstr ""
 
+#: templates/manage/audit.html:5
 msgid "Target"
 msgstr ""
 
+#: templates/manage/audit.html:5
 msgid "Result"
 msgstr ""
 
+#: templates/manage/base.html:2 templates/manage/base.html:6
 msgid "Management"
 msgstr ""
 
+#: templates/manage/base.html:7
 msgid "Overview"
 msgstr ""
 
+#: templates/manage/base.html:8 templates/manage/users.html:3
 msgid "Users"
 msgstr ""
 
+#: templates/manage/base.html:9 templates/manage/content.html:3
 msgid "Public content"
 msgstr ""
 
+#: templates/manage/base.html:10
 msgid "Moderation"
 msgstr ""
 
+#: templates/manage/base.html:11 templates/manage/reports.html:3
 msgid "Reports"
 msgstr ""
 
+#: templates/manage/base.html:12 templates/manage/export.html:5
+#: templates/manage/taxonomy.html:3
 msgid "Taxonomy"
 msgstr ""
 
+#: templates/manage/base.html:13 templates/manage/export.html:5
+#: templates/manage/glossary.html:3
 msgid "Glossary"
 msgstr ""
 
+#: templates/manage/base.html:14
 msgid "Sources"
 msgstr ""
 
+#: templates/manage/base.html:16 templates/manage/jobs.html:3
 msgid "Jobs"
 msgstr ""
 
+#: templates/manage/base.html:18 templates/manage/export.html:3
 msgid "Import / export"
 msgstr ""
 
+#: templates/manage/base.html:21
 msgid "Usage"
 msgstr ""
 
+#: templates/manage/base.html:22
 msgid "Capacity"
 msgstr ""
 
+#: templates/manage/bulk_confirm.html:3
 msgid "Confirm bulk action"
 msgstr ""
 
+#: templates/manage/bulk_confirm.html:4
 msgid "items will be affected."
 msgstr ""
 
+#: templates/manage/bulk_confirm.html:8
 msgid "Confirm"
 msgstr ""
 
+#: templates/manage/bulk_confirm.html:9
 msgid "Affected IDs"
 msgstr ""
 
+#: templates/manage/capacity.html:3
 msgid "Monthly capacity"
 msgstr ""
 
+#: templates/manage/capacity.html:4
 msgid "Estimates only; labelled separately from actual spend (see Usage)."
 msgstr ""
 
+#: templates/manage/capacity.html:8
 msgid "Sample tokens per job"
 msgstr ""
 
+#: templates/manage/capacity.html:12
 msgid "Recalculate"
 msgstr ""
 
+#: templates/manage/content.html:10
 msgid "Owner"
 msgstr ""
 
+#: templates/manage/content.html:11
 msgid "trash"
 msgstr ""
 
+#: templates/manage/content.html:13
 msgid ""
 "Action on the selected rows, or on all matching rows if none are selected:"
 msgstr ""
 
+#: templates/manage/content.html:15
 msgid "Republish"
 msgstr ""
 
+#: templates/manage/content.html:17
 msgid "Restore from trash"
 msgstr ""
 
+#: templates/manage/dashboard.html:3
 msgid "Management overview"
 msgstr ""
 
+#: templates/manage/dashboard.html:5
 msgid "Awaiting moderation"
 msgstr ""
 
+#: templates/manage/dashboard.html:6
 msgid "Open reports"
 msgstr ""
 
+#: templates/manage/dashboard.html:7
 msgid "Failed jobs"
 msgstr ""
 
+#: templates/manage/dashboard.html:8
 msgid "Open jobs"
 msgstr ""
 
+#: templates/manage/dashboard.html:9
 msgid "Translations needing review"
 msgstr ""
 
+#: templates/manage/dashboard.html:10
 msgid "Taxonomy suggestions to review"
 msgstr ""
 
+#: templates/manage/dashboard.html:13
 msgid "AI budget"
 msgstr ""
 
+#: templates/manage/dashboard.html:14 templates/manage/usage.html:5
 msgid "Limit"
 msgstr ""
 
+#: templates/manage/dashboard.html:14 templates/manage/usage.html:5
+#: templates/manage/usage.html:7
 msgid "Settled"
 msgstr ""
 
+#: templates/manage/dashboard.html:14 templates/manage/usage.html:5
+#: templates/manage/usage.html:7
 msgid "Reserved"
 msgstr ""
 
+#: templates/manage/dashboard.html:14
 msgid "Available"
 msgstr ""
 
+#: templates/manage/export.html:4
 msgid ""
 "Exports contain public records only. Private prompt and clipboard bodies are "
 "never exported."
 msgstr ""
 
+#: templates/manage/export.html:5
 msgid "Public items"
 msgstr ""
 
+#: templates/manage/export.html:6
 msgid "Import taxonomy or glossary JSON"
 msgstr ""
 
+#: templates/manage/glossary.html:5 templates/manage/glossary.html:9
+#: templates/manage/taxonomy.html:28
 msgid "Term"
 msgstr ""
 
+#: templates/manage/glossary.html:6
 msgid "Industry"
 msgstr ""
 
+#: templates/manage/glossary.html:6
 msgid "Never translate"
 msgstr ""
 
+#: templates/manage/glossary.html:8
 msgid "Save entry"
 msgstr ""
 
+#: templates/manage/glossary.html:9
 msgid "Protected"
 msgstr ""
 
+#: templates/manage/jobs.html:6 templates/manage/jobs.html:9
 msgid "Kind"
 msgstr ""
 
+#: templates/manage/jobs.html:9 templates/manage/translations.html:8
 msgid "Item"
 msgstr ""
 
+#: templates/manage/jobs.html:9
 msgid "Attempts"
 msgstr ""
 
+#: templates/manage/jobs.html:9
 msgid "Error"
 msgstr ""
 
+#: templates/manage/moderation.html:3
 msgid "Publication review"
 msgstr ""
 
+#: templates/manage/moderation.html:8 templates/manage/review_taxonomy.html:7
+#: templates/manage/translations.html:11
 msgid "Approve"
 msgstr ""
 
+#: templates/manage/moderation.html:8
 msgid "Reject"
 msgstr ""
 
+#: templates/manage/moderation.html:9
 msgid "Nothing awaiting review."
 msgstr ""
 
+#: templates/manage/reports.html:6
 msgid "Withdraw item"
 msgstr ""
 
+#: templates/manage/reports.html:6
 msgid "Resolve"
 msgstr ""
 
+#: templates/manage/reports.html:6 templates/manage/review_taxonomy.html:7
 msgid "Dismiss"
 msgstr ""
 
+#: templates/manage/reports.html:7
 msgid "No reports."
 msgstr ""
 
+#: templates/manage/review_taxonomy.html:3
 msgid "Suggested taxonomy terms"
 msgstr ""
 
+#: templates/manage/review_taxonomy.html:4
 msgid ""
 "Only the proposed term is shown; private prompt text is not visible here."
 msgstr ""
 
+#: templates/manage/review_taxonomy.html:8
 msgid "Nothing to review."
 msgstr ""
 
+#: templates/manage/sources.html:3
 msgid "Import sources"
 msgstr ""
 
+#: templates/manage/sources.html:6 templates/manage/sources.html:16
 msgid "Platform"
 msgstr ""
 
+#: templates/manage/sources.html:8
 msgid "Allowed hosts"
 msgstr ""
 
+#: templates/manage/sources.html:9
 msgid "Default license"
 msgstr ""
 
+#: templates/manage/sources.html:10
 msgid "Redistribution"
 msgstr ""
 
+#: templates/manage/sources.html:11
 msgid "Requests/min"
 msgstr ""
 
+#: templates/manage/sources.html:15
 msgid "Add source"
 msgstr ""
 
+#: templates/manage/taxonomy.html:4
 msgid "Review AI-suggested terms"
 msgstr ""
 
+#: templates/manage/taxonomy.html:6 templates/manage/taxonomy.html:13
 msgid "Parent"
 msgstr ""
 
+#: templates/manage/taxonomy.html:6 templates/manage/taxonomy.html:9
+#: templates/manage/taxonomy.html:13
 msgid "Order"
 msgstr ""
 
+#: templates/manage/taxonomy.html:9
 msgid "New parent ID"
 msgstr ""
 
+#: templates/manage/taxonomy.html:9
 msgid "parent id"
 msgstr ""
 
+#: templates/manage/taxonomy.html:11
 msgid "Add category"
 msgstr ""
 
+#: templates/manage/taxonomy.html:15
 msgid "Merge categories"
 msgstr ""
 
+#: templates/manage/taxonomy.html:16 templates/manage/taxonomy.html:24
 msgid "From"
 msgstr ""
 
+#: templates/manage/taxonomy.html:16 templates/manage/taxonomy.html:24
 msgid "Into"
 msgstr ""
 
+#: templates/manage/taxonomy.html:16 templates/manage/taxonomy.html:24
 msgid "Merge"
 msgstr ""
 
+#: templates/manage/taxonomy.html:18 templates/manage/user_detail.html:5
 msgid "Items"
 msgstr ""
 
+#: templates/manage/taxonomy.html:18
 msgid "Curated page"
 msgstr ""
 
+#: templates/manage/taxonomy.html:19
 msgid "Curated — remove"
 msgstr ""
 
+#: templates/manage/taxonomy.html:19
 msgid "Make curated"
 msgstr ""
 
+#: templates/manage/taxonomy.html:21
 msgid "Add tag"
 msgstr ""
 
+#: templates/manage/taxonomy.html:22
 msgid "Curated"
 msgstr ""
 
+#: templates/manage/taxonomy.html:23
 msgid "Merge tags"
 msgstr ""
 
+#: templates/manage/taxonomy.html:25
 msgid "Aliases"
 msgstr ""
 
+#: templates/manage/taxonomy.html:28
 msgid "Expansion"
 msgstr ""
 
+#: templates/manage/taxonomy.html:28
 msgid "Target kind"
 msgstr ""
 
+#: templates/manage/taxonomy.html:28
 msgid "Target ID"
 msgstr ""
 
+#: templates/manage/taxonomy.html:28
 msgid "Add alias"
 msgstr ""
 
+#: templates/manage/translations.html:13
 msgid "Retry all failed (this filter)"
 msgstr ""
 
+#: templates/manage/usage.html:3
 msgid "AI usage"
 msgstr ""
 
+#: templates/manage/usage.html:4
 msgid "Period"
 msgstr ""
 
+#: templates/manage/usage.html:4
 msgid "Show"
 msgstr ""
 
+#: templates/manage/usage.html:5
 msgid "Actual spend"
 msgstr ""
 
+#: templates/manage/usage.html:5
 msgid "Remaining"
 msgstr ""
 
+#: templates/manage/usage.html:6
 msgid "Pending jobs"
 msgstr ""
 
+#: templates/manage/usage.html:6
 msgid "Retried jobs"
 msgstr ""
 
+#: templates/manage/usage.html:7
 msgid "By"
 msgstr ""
 
+#: templates/manage/usage.html:7
 msgid "Input tokens"
 msgstr ""
 
+#: templates/manage/usage.html:7
 msgid "Output tokens"
 msgstr ""
 
+#: templates/manage/usage.html:7
 msgid "Retries"
 msgstr ""
 
+#: templates/manage/usage.html:9
 msgid "By user"
 msgstr ""
 
+#: templates/manage/usage.html:10
 msgid "Ambiguous reservations"
 msgstr ""
 
+#: templates/manage/usage.html:11
 msgid "Release"
 msgstr ""
 
+#: templates/manage/usage.html:12
 msgid "Estimated throughput"
 msgstr ""
 
+#: templates/manage/usage.html:12
 msgid "estimate, not actual spend"
 msgstr ""
 
+#: templates/manage/user_detail.html:4 templates/manage/user_detail.html:8
+#: templates/manage/users.html:5
 msgid "Role"
 msgstr ""
 
+#: templates/manage/user_detail.html:4 templates/manage/users.html:6
 msgid "Active"
 msgstr ""
 
+#: templates/manage/user_detail.html:4 templates/manage/users.html:6
 msgid "Suspended"
 msgstr ""
 
+#: templates/manage/user_detail.html:5
 msgid "Public"
 msgstr ""
 
+#: templates/manage/user_detail.html:5
 msgid "AI spend"
 msgstr ""
 
+#: templates/manage/user_detail.html:9
 msgid "Change role"
 msgstr ""
 
+#: templates/manage/user_detail.html:12
 msgid "Suspend account"
 msgstr ""
 
+#: templates/manage/user_detail.html:13
 msgid "Reactivate account"
 msgstr ""
 
+#: templates/manage/user_detail.html:15
 msgid "Daily AI jobs"
 msgstr ""
 
+#: templates/manage/user_detail.html:16
 msgid "Monthly AI USD"
 msgstr ""
 
+#: templates/manage/user_detail.html:17
 msgid "Save quota"
 msgstr ""
 
+#: templates/manage/user_detail.html:18
 msgid "Recent changes"
 msgstr ""
 
+#: templates/manage/users.html:4
 msgid "Search users"
 msgstr ""
 
+#: templates/manage/users.html:5
 msgid "Username"
 msgstr ""
 
+#: templates/manage/users.html:5
 msgid "Joined"
 msgstr ""

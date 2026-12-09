@@ -242,7 +242,7 @@
   document.addEventListener("click", (ev) => {
     const b = ev.target.closest("[data-insert]");
     if (!b) return;
-    const target = document.getElementById(b.dataset.insertInto || "prompt-body");
+    const target = document.getElementById(b.dataset.insertInto || "prompt-body") || document.getElementById("own-text");
     const src = document.getElementById(b.dataset.insert);
     if (!target || !src) return;
     const text = sourceText(src);

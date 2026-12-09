@@ -63,6 +63,12 @@ msgstr "Prompt gabungan diterima. Anda masih dapat mengubah, menyalin, atau meny
 msgid "Fragment upgraded to the newer revision."
 msgstr "Fragmen ditingkatkan ke revisi yang lebih baru."
 
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "Fuser ini berisi fragmen yang tidak publik sehingga tidak dapat dibagikan."
+
+msgid "Shared fuser copied to your composer."
+msgstr "Fuser bersama disalin ke Komposer Anda."
+
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr "Draf gabungan ditandai. Perbaiki, atau konfirmasi tetap simpan."
 
@@ -348,6 +354,9 @@ msgstr "Disisipkan di kursor"
 msgid "Skip to content"
 msgstr "Lewati ke konten"
 
+msgid "Prompts you can copy, save and combine."
+msgstr "Prompt yang dapat disalin, disimpan, dan digabungkan."
+
 msgid "Main"
 msgstr "Utama"
 
@@ -377,9 +386,6 @@ msgstr "Ganti"
 
 msgid "Sign out"
 msgstr "Keluar"
-
-msgid "Prompts you can copy, save and combine."
-msgstr "Prompt yang dapat disalin, disimpan, dan digabungkan."
 
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "Fitur AI hanya mengirim teks yang diperlukan untuk tugas ke penyedia yang dikonfigurasi (default OpenAI). Menjelajah, mencari, favorit, menyalin, dan membaca terjemahan tidak pernah memanggil model."
@@ -450,6 +456,27 @@ msgstr "Teks pribadi yang sering Anda tempel: teks biasa, kode, atau baris dipis
 msgid "Remove filter"
 msgstr "Hapus filter"
 
+msgid "Favorited"
+msgstr "Difavoritkan"
+
+msgid "Favorite"
+msgstr "Favoritkan"
+
+msgid "Nothing found."
+msgstr "Tidak ada yang ditemukan."
+
+msgid "From the library"
+msgstr "Dari pustaka"
+
+msgid "Add"
+msgstr "Tambah"
+
+msgid "Share"
+msgstr "Bagikan"
+
+msgid "Stop sharing"
+msgstr "Hentikan berbagi"
+
 msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
 msgstr "Komposisi Anda kosong. Gunakan “Tambah ke Komposer” pada prompt atau fragmen mana pun."
 
@@ -479,9 +506,6 @@ msgstr "Perbarui"
 
 msgid "Add your own text"
 msgstr "Tambahkan teks Anda sendiri"
-
-msgid "Add"
-msgstr "Tambah"
 
 msgid "Newer revision available"
 msgstr "Tersedia revisi yang lebih baru"
@@ -606,6 +630,42 @@ msgstr "Mulai komposisi baru"
 msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
 msgstr "Kumpulkan fragmen lintas kategori, urutkan, tambahkan teks Anda, lalu salin asli berurutan atau gabungkan dengan AI menjadi satu prompt yang koheren."
 
+msgid "Fuser"
+msgstr "Fuser"
+
+msgid "Untitled fuser"
+msgstr "Fuser tanpa judul"
+
+msgid "New fuser"
+msgstr "Fuser baru"
+
+msgid "My fusers"
+msgstr "Fuser saya"
+
+msgid "Sign in to keep several fusers."
+msgstr "Masuk untuk menyimpan beberapa fuser."
+
+msgid "Quick find"
+msgstr "Cari cepat"
+
+msgid "Search terms"
+msgstr "Kata pencarian"
+
+msgid "%(n)s parts"
+msgstr "%(n)s bagian"
+
+msgid "Updated"
+msgstr "Diperbarui"
+
+msgid "Open"
+msgstr "Buka"
+
+msgid "Shared fuser"
+msgstr "Fuser bersama"
+
+msgid "Copy to my composer"
+msgstr "Salin ke Komposer saya"
+
 msgid "by"
 msgstr "oleh"
 
@@ -671,12 +731,6 @@ msgstr "Impor"
 
 msgid "No results."
 msgstr "Tidak ada hasil."
-
-msgid "Favorited"
-msgstr "Difavoritkan"
-
-msgid "Favorite"
-msgstr "Favoritkan"
 
 msgid "Added to favorites"
 msgstr "Ditambahkan ke favorit"
@@ -1032,9 +1086,6 @@ msgstr "Permintaan disimpan lebih dulu, lalu diambil di latar belakang."
 msgid "Search %(n)s"
 msgstr "Cari %(n)s"
 
-msgid "Search terms"
-msgstr "Kata pencarian"
-
 msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
 msgstr "Tempel hanya materi yang berhak Anda proses. Catat sumber dan lisensi; hak berbagi yang tidak diketahui membuatnya tetap pribadi."
 
@@ -1139,9 +1190,6 @@ msgstr "Tinjauan"
 
 msgid "Model"
 msgstr "Model"
-
-msgid "Updated"
-msgstr "Diperbarui"
 
 msgid "Correct and lock"
 msgstr "Koreksi dan kunci"

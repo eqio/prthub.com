@@ -439,3 +439,19 @@ Recent changes
 Search users
 Username
 Joined
+This fuser contains fragments that are not public, so it cannot be shared.
+Shared fuser copied to your composer.
+Nothing found.
+From the library
+Share
+Stop sharing
+Fuser
+Untitled fuser
+New fuser
+My fusers
+Sign in to keep several fusers.
+Quick find
+%(n)s parts
+Open
+Shared fuser
+Copy to my composer

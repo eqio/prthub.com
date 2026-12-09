@@ -63,6 +63,12 @@ msgstr "Samengevoegde prompt geaccepteerd. Je kunt hem nog bewerken, kopiëren o
 msgid "Fragment upgraded to the newer revision."
 msgstr "Fragment bijgewerkt naar de nieuwere revisie."
 
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "Deze fuser bevat niet-openbare fragmenten en kan daarom niet worden gedeeld."
+
+msgid "Shared fuser copied to your composer."
+msgstr "De gedeelde fuser is naar je Composer gekopieerd."
+
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr "De samengevoegde versie is gemarkeerd. Corrigeer haar of bevestig toch opslaan."
 
@@ -348,6 +354,9 @@ msgstr "Ingevoegd bij cursor"
 msgid "Skip to content"
 msgstr "Naar inhoud springen"
 
+msgid "Prompts you can copy, save and combine."
+msgstr "Prompts om te kopiëren, op te slaan en te combineren."
+
 msgid "Main"
 msgstr "Hoofdmenu"
 
@@ -377,9 +386,6 @@ msgstr "Wisselen"
 
 msgid "Sign out"
 msgstr "Uitloggen"
-
-msgid "Prompts you can copy, save and combine."
-msgstr "Prompts om te kopiëren, op te slaan en te combineren."
 
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "AI-functies sturen alleen de voor de taak benodigde tekst naar de geconfigureerde aanbieder (standaard OpenAI). Bladeren, zoeken, favorieten, kopiëren en vertalingen lezen roepen nooit een model aan."
@@ -450,6 +456,27 @@ msgstr "Privétekst die je vaak plakt: platte tekst, code of door tabs gescheide
 msgid "Remove filter"
 msgstr "Filter verwijderen"
 
+msgid "Favorited"
+msgstr "Gefavoriet"
+
+msgid "Favorite"
+msgstr "Favoriet"
+
+msgid "Nothing found."
+msgstr "Niets gevonden."
+
+msgid "From the library"
+msgstr "Uit de bibliotheek"
+
+msgid "Add"
+msgstr "Toevoegen"
+
+msgid "Share"
+msgstr "Delen"
+
+msgid "Stop sharing"
+msgstr "Delen stoppen"
+
 msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
 msgstr "Je compositie is leeg. Gebruik 'Toevoegen aan Composer' bij een prompt of fragment."
 
@@ -479,9 +506,6 @@ msgstr "Bijwerken"
 
 msgid "Add your own text"
 msgstr "Eigen tekst toevoegen"
-
-msgid "Add"
-msgstr "Toevoegen"
 
 msgid "Newer revision available"
 msgstr "Nieuwere revisie beschikbaar"
@@ -606,6 +630,42 @@ msgstr "Nieuwe compositie starten"
 msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
 msgstr "Verzamel fragmenten uit alle categorieën, orden ze, voeg eigen tekst toe en kopieer dan het geordende origineel of voeg het met AI samen tot één samenhangende prompt."
 
+msgid "Fuser"
+msgstr "Fuser"
+
+msgid "Untitled fuser"
+msgstr "Naamloze fuser"
+
+msgid "New fuser"
+msgstr "Nieuwe fuser"
+
+msgid "My fusers"
+msgstr "Mijn fusers"
+
+msgid "Sign in to keep several fusers."
+msgstr "Log in om meerdere fusers te bewaren."
+
+msgid "Quick find"
+msgstr "Snel zoeken"
+
+msgid "Search terms"
+msgstr "Zoektermen"
+
+msgid "%(n)s parts"
+msgstr "%(n)s delen"
+
+msgid "Updated"
+msgstr "Bijgewerkt"
+
+msgid "Open"
+msgstr "Openen"
+
+msgid "Shared fuser"
+msgstr "Gedeelde fuser"
+
+msgid "Copy to my composer"
+msgstr "Naar mijn Composer kopiëren"
+
 msgid "by"
 msgstr "door"
 
@@ -671,12 +731,6 @@ msgstr "Importeren"
 
 msgid "No results."
 msgstr "Geen resultaten."
-
-msgid "Favorited"
-msgstr "Gefavoriet"
-
-msgid "Favorite"
-msgstr "Favoriet"
 
 msgid "Added to favorites"
 msgstr "Toegevoegd aan favorieten"
@@ -1032,9 +1086,6 @@ msgstr "Het verzoek wordt eerst opgeslagen en daarna op de achtergrond opgehaald
 msgid "Search %(n)s"
 msgstr "Zoek %(n)s"
 
-msgid "Search terms"
-msgstr "Zoektermen"
-
 msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
 msgstr "Plak alleen materiaal dat je mag verwerken. Leg bron en licentie vast; onbekende deelrechten houden het privé."
 
@@ -1139,9 +1190,6 @@ msgstr "Beoordeling"
 
 msgid "Model"
 msgstr "Model"
-
-msgid "Updated"
-msgstr "Bijgewerkt"
 
 msgid "Correct and lock"
 msgstr "Corrigeren en vergrendelen"

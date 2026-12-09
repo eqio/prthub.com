@@ -63,6 +63,12 @@ msgstr "Birleştirilmiş istem kabul edildi. Hâlâ düzenleyebilir, kopyalayabi
 msgid "Fragment upgraded to the newer revision."
 msgstr "Parça daha yeni revizyona yükseltildi."
 
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "Bu birleştirici herkese açık olmayan parçalar içeriyor, bu yüzden paylaşılamaz."
+
+msgid "Shared fuser copied to your composer."
+msgstr "Paylaşılan birleştirici birleştiricinize kopyalandı."
+
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr "Birleştirilmiş taslak işaretlendi. Düzeltin veya yine de kaydetmeyi onaylayın."
 
@@ -348,6 +354,9 @@ msgstr "İmlece eklendi"
 msgid "Skip to content"
 msgstr "İçeriğe geç"
 
+msgid "Prompts you can copy, save and combine."
+msgstr "Kopyalayabileceğiniz, kaydedebileceğiniz ve birleştirebileceğiniz istemler."
+
 msgid "Main"
 msgstr "Ana menü"
 
@@ -377,9 +386,6 @@ msgstr "Değiştir"
 
 msgid "Sign out"
 msgstr "Çıkış yap"
-
-msgid "Prompts you can copy, save and combine."
-msgstr "Kopyalayabileceğiniz, kaydedebileceğiniz ve birleştirebileceğiniz istemler."
 
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "Yapay zekâ özellikleri yapılandırılmış sağlayıcıya (varsayılan OpenAI) yalnızca görev için gereken metni gönderir. Gezinme, arama, favoriler, kopyalama ve çevirileri okuma hiçbir zaman model çağırmaz."
@@ -450,6 +456,27 @@ msgstr "Sık yapıştırdığınız özel metin: düz metin, kod veya sekmeyle a
 msgid "Remove filter"
 msgstr "Filtreyi kaldır"
 
+msgid "Favorited"
+msgstr "Favorilerde"
+
+msgid "Favorite"
+msgstr "Favorilere ekle"
+
+msgid "Nothing found."
+msgstr "Hiçbir şey bulunamadı."
+
+msgid "From the library"
+msgstr "Kütüphaneden"
+
+msgid "Add"
+msgstr "Ekle"
+
+msgid "Share"
+msgstr "Paylaş"
+
+msgid "Stop sharing"
+msgstr "Paylaşımı durdur"
+
 msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
 msgstr "Birleşiminiz boş. Herhangi bir istem veya parçada \"Birleştiriciye ekle\"yi kullanın."
 
@@ -479,9 +506,6 @@ msgstr "Güncelle"
 
 msgid "Add your own text"
 msgstr "Kendi metninizi ekleyin"
-
-msgid "Add"
-msgstr "Ekle"
 
 msgid "Newer revision available"
 msgstr "Daha yeni revizyon mevcut"
@@ -606,6 +630,42 @@ msgstr "Yeni birleşim başlat"
 msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
 msgstr "Kategoriler arasından parçalar toplayın, sıralayın, kendi metninizi ekleyin; sonra sıralı orijinali kopyalayın veya yapay zekâ ile tutarlı tek bir istemde birleştirin."
 
+msgid "Fuser"
+msgstr "Birleştirici"
+
+msgid "Untitled fuser"
+msgstr "Adsız birleştirici"
+
+msgid "New fuser"
+msgstr "Yeni birleştirici"
+
+msgid "My fusers"
+msgstr "Birleştiricilerim"
+
+msgid "Sign in to keep several fusers."
+msgstr "Birden çok birleştiriciyi saklamak için giriş yapın."
+
+msgid "Quick find"
+msgstr "Hızlı bul"
+
+msgid "Search terms"
+msgstr "Arama terimleri"
+
+msgid "%(n)s parts"
+msgstr "%(n)s parça"
+
+msgid "Updated"
+msgstr "Güncellendi"
+
+msgid "Open"
+msgstr "Aç"
+
+msgid "Shared fuser"
+msgstr "Paylaşılan birleştirici"
+
+msgid "Copy to my composer"
+msgstr "Birleştiricime kopyala"
+
 msgid "by"
 msgstr "yazar"
 
@@ -671,12 +731,6 @@ msgstr "İçe aktar"
 
 msgid "No results."
 msgstr "Sonuç yok."
-
-msgid "Favorited"
-msgstr "Favorilerde"
-
-msgid "Favorite"
-msgstr "Favorilere ekle"
 
 msgid "Added to favorites"
 msgstr "Favorilere eklendi"
@@ -1032,9 +1086,6 @@ msgstr "İstek önce kaydedilir, sonra arka planda getirilir."
 msgid "Search %(n)s"
 msgstr "%(n)s ara"
 
-msgid "Search terms"
-msgstr "Arama terimleri"
-
 msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
 msgstr "Yalnızca işleme hakkınız olan materyali yapıştırın. Kaynağı ve lisansı kaydedin; bilinmeyen paylaşım hakları onu özel tutar."
 
@@ -1139,9 +1190,6 @@ msgstr "İnceleme"
 
 msgid "Model"
 msgstr "Model"
-
-msgid "Updated"
-msgstr "Güncellendi"
 
 msgid "Correct and lock"
 msgstr "Düzelt ve kilitle"

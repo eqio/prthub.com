@@ -63,6 +63,12 @@ msgstr "Zusammengeführter Prompt übernommen. Sie können ihn weiter bearbeiten
 msgid "Fragment upgraded to the newer revision."
 msgstr "Fragment auf die neuere Revision aktualisiert."
 
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "Dieser Fuser enthält nicht öffentliche Fragmente und kann daher nicht geteilt werden."
+
+msgid "Shared fuser copied to your composer."
+msgstr "Der geteilte Fuser wurde in Ihren Composer kopiert."
+
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr "Der zusammengeführte Entwurf ist markiert. Korrigieren Sie ihn oder bestätigen Sie das Speichern trotzdem."
 
@@ -348,6 +354,9 @@ msgstr "An der Cursorposition eingefügt"
 msgid "Skip to content"
 msgstr "Zum Inhalt springen"
 
+msgid "Prompts you can copy, save and combine."
+msgstr "Prompts zum Kopieren, Speichern und Kombinieren."
+
 msgid "Main"
 msgstr "Hauptmenü"
 
@@ -377,9 +386,6 @@ msgstr "Wechseln"
 
 msgid "Sign out"
 msgstr "Abmelden"
-
-msgid "Prompts you can copy, save and combine."
-msgstr "Prompts zum Kopieren, Speichern und Kombinieren."
 
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "KI-Funktionen senden nur den für die Aufgabe nötigen Text an den konfigurierten Anbieter (standardmäßig OpenAI). Stöbern, Suchen, Favoriten, Kopieren und das Lesen von Übersetzungen rufen nie ein Modell auf."
@@ -450,6 +456,27 @@ msgstr "Privater Text, den Sie oft einfügen – Klartext, Code oder tabulatorge
 msgid "Remove filter"
 msgstr "Filter entfernen"
 
+msgid "Favorited"
+msgstr "Favorisiert"
+
+msgid "Favorite"
+msgstr "Favorisieren"
+
+msgid "Nothing found."
+msgstr "Nichts gefunden."
+
+msgid "From the library"
+msgstr "Aus der Bibliothek"
+
+msgid "Add"
+msgstr "Hinzufügen"
+
+msgid "Share"
+msgstr "Teilen"
+
+msgid "Stop sharing"
+msgstr "Teilen beenden"
+
 msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
 msgstr "Ihre Komposition ist leer. Nutzen Sie „Zum Composer hinzufügen“ bei einem Prompt oder Fragment."
 
@@ -479,9 +506,6 @@ msgstr "Aktualisieren"
 
 msgid "Add your own text"
 msgstr "Eigenen Text hinzufügen"
-
-msgid "Add"
-msgstr "Hinzufügen"
 
 msgid "Newer revision available"
 msgstr "Neuere Revision verfügbar"
@@ -606,6 +630,42 @@ msgstr "Neue Komposition beginnen"
 msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
 msgstr "Sammeln Sie Fragmente aus allen Kategorien, ordnen Sie sie, ergänzen Sie eigenen Text und kopieren Sie dann das geordnete Original oder führen Sie es per KI zu einem stimmigen Prompt zusammen."
 
+msgid "Fuser"
+msgstr "Fuser"
+
+msgid "Untitled fuser"
+msgstr "Unbenannter Fuser"
+
+msgid "New fuser"
+msgstr "Neuer Fuser"
+
+msgid "My fusers"
+msgstr "Meine Fuser"
+
+msgid "Sign in to keep several fusers."
+msgstr "Melden Sie sich an, um mehrere Fuser zu behalten."
+
+msgid "Quick find"
+msgstr "Schnellsuche"
+
+msgid "Search terms"
+msgstr "Suchbegriffe"
+
+msgid "%(n)s parts"
+msgstr "%(n)s Teile"
+
+msgid "Updated"
+msgstr "Aktualisiert"
+
+msgid "Open"
+msgstr "Öffnen"
+
+msgid "Shared fuser"
+msgstr "Geteilter Fuser"
+
+msgid "Copy to my composer"
+msgstr "In meinen Composer kopieren"
+
 msgid "by"
 msgstr "von"
 
@@ -671,12 +731,6 @@ msgstr "Importieren"
 
 msgid "No results."
 msgstr "Keine Ergebnisse."
-
-msgid "Favorited"
-msgstr "Favorisiert"
-
-msgid "Favorite"
-msgstr "Favorisieren"
 
 msgid "Added to favorites"
 msgstr "Zu Favoriten hinzugefügt"
@@ -1032,9 +1086,6 @@ msgstr "Die Anfrage wird zuerst gespeichert und dann im Hintergrund abgerufen."
 msgid "Search %(n)s"
 msgstr "%(n)s durchsuchen"
 
-msgid "Search terms"
-msgstr "Suchbegriffe"
-
 msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
 msgstr "Fügen Sie nur Material ein, das Sie verarbeiten dürfen. Erfassen Sie Quelle und Lizenz; unklare Weitergaberechte halten es privat."
 
@@ -1139,9 +1190,6 @@ msgstr "Prüfung"
 
 msgid "Model"
 msgstr "Modell"
-
-msgid "Updated"
-msgstr "Aktualisiert"
 
 msgid "Correct and lock"
 msgstr "Korrigieren und sperren"

@@ -1,0 +1,20 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "My fusers" %} · PRTHub{% endblock %}
+{% block content %}
+<h1>{% translate "My fusers" %}</h1>
+<div class="actions"><form method="post" action="{% url 'composer:new' %}">{% csrf_token %}<button class="btn primary" type="submit">＋ {% translate "New fuser" %}</button></form></div>
+<ul class="fuser-list">
+{% for d in my_drafts %}
+  <li class="panel {% if current and current.pk == d.pk %}current{% endif %}">
+    <div class="fuser-main"><strong>{{ d.title|default:_("Untitled fuser") }}</strong>
+      <small class="muted">{% blocktranslate with n=d.n_parts %}{{ n }} parts{% endblocktranslate %} · {% translate "Updated" %} {{ d.updated_at|date:"Y-m-d H:i" }}</small></div>
+    <div class="actions">
+      <form method="post" action="{% url 'composer:switch_to' d.pk %}">{% csrf_token %}<button class="btn small primary" type="submit">{% translate "Open" %}</button></form>
+      {% include "composer/_fav.html" with d=d %}
+      {% include "composer/_share.html" with d=d %}
+      <form method="post" action="{% url 'composer:delete' d.pk %}">{% csrf_token %}<button class="btn small danger" type="submit">{% translate "Delete" %}</button></form>
+    </div>
+  </li>
+{% empty %}<li class="empty">{% translate "Your composition is empty. Use “Add to Composer” on any prompt or fragment." %}</li>{% endfor %}
+</ul>
+{% endblock %}

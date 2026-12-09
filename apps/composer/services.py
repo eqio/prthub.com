@@ -345,3 +345,102 @@ def revision_or_404(pk):
     if r is None:
         raise Http404
     return r
+
+
+# --- several fusers per user: list, create, switch, favorite, share ---------------------------------
+
+def list_drafts(user):
+    """The signed-in user's fusers: favorites first, then most recently updated."""
+    from django.db.models import Count
+    return (ComposerDraft.objects.filter(owner=user).annotate(n_parts=Count("parts"))
+            .order_by("-favorite", "-updated_at"))
+
+
+def new_draft(request):
+    if not request.session.session_key:
+        request.session.save()
+    draft = ComposerDraft.objects.create(owner=request.user if request.user.is_authenticated else None,
+                                         session_key=request.session.session_key or "")
+    request.session[SESSION_KEY] = draft.pk
+    return draft
+
+
+def own_draft_or_404(request, draft_id):
+    if not request.user.is_authenticated:
+        raise Http404
+    draft = ComposerDraft.objects.filter(pk=draft_id, owner=request.user).first()
+    if draft is None:
+        raise Http404
+    return draft
+
+
+def share_blockers(draft):
+    """Fragments that are not public — a shared link must never expose private text."""
+    bad = []
+    for p in draft.parts.filter(kind=ComposerPart.FRAGMENT).select_related("revision__item"):
+        it = p.revision.item
+        if not (Item.objects.public().filter(pk=it.pk).exists()):
+            bad.append(p)
+    return bad
+
+
+def set_shared(draft, on):
+    import secrets
+    if not on:
+        draft.share_token = ""
+    else:
+        if share_blockers(draft):
+            raise FusionRefused("not_public")
+        draft.share_token = draft.share_token or secrets.token_urlsafe(18)
+    draft.save(update_fields=["share_token"])
+    return draft
+
+
+def clone_shared(request, token):
+    src = ComposerDraft.objects.filter(share_token=token).exclude(share_token="").first()
+    if src is None:
+        raise Http404
+    with transaction.atomic():
+        draft = new_draft(request)
+        draft.title = src.title
+        draft.goal = src.goal
+        draft.variables = src.variables
+        draft.save()
+        for p in src.parts.all():
+            if p.kind == ComposerPart.FRAGMENT and not Item.objects.public().filter(pk=p.revision.item_id).exists():
+                continue
+            ComposerPart.objects.create(draft=draft, position=p.position, kind=p.kind, revision=p.revision,
+                                        text=p.text, keep_verbatim=p.keep_verbatim)
+    return draft
+
+
+def quick_find(user, q, locale, limit=8):
+    """Terms/fragments/prompts (public + the user's own) and clipboard entries matching `q`, no model calls."""
+    from apps.library.services import ready_item_ids, rendition
+    from apps.search.query import search, search_clipboard
+    q = (q or "").strip()[:120]
+    if not q:
+        return [], []
+    hits = list(search(user, q, scope="public", locale=locale)[0])
+    if user.is_authenticated:
+        seen = {h.item_id for h in hits}
+        hits += [h for h in search(user, q, scope="private", locale=locale)[0] if h.item_id not in seen]
+    ids = [h.item_id for h in hits]
+    own = set(Item.objects.filter(pk__in=ids, owner=user).values_list("pk", flat=True)) if user.is_authenticated else set()
+    ok = ready_item_ids([i for i in ids if i not in own], locale) | own
+    items = {i.pk: i for i in Item.objects.filter(pk__in=[i for i in ids if i in ok])
+             .select_related("current_revision", "published_revision")}
+    out = []
+    for h in hits:
+        it = items.get(h.item_id)
+        if it is None:
+            continue
+        rev = display_revision(user, it)
+        if rev is None:
+            continue
+        r = rendition(rev, locale)
+        out.append({"item": it, "title": r["title"], "body": r["body"], "kind": it.kind})
+        if len(out) >= limit:
+            break
+    clips = search_clipboard(user, q)[:limit] if user.is_authenticated else []
+    return out, clips
