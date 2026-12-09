@@ -36,6 +36,15 @@ msgstr "ईमेल सत्यापित हो गया। अब इस�
 msgid "This verification link is invalid or has expired."
 msgstr "यह सत्यापन लिंक अमान्य है या समाप्त हो चुका है।"
 
+msgid "Password"
+msgstr "पासवर्ड"
+
+msgid "Wrong username or password."
+msgstr "उपयोगकर्ता नाम या पासवर्ड गलत है।"
+
+msgid "Something went wrong. Please try again."
+msgstr "कुछ गलत हो गया। कृपया फिर से प्रयास करें।"
+
 msgid "The entry is empty."
 msgstr "प्रविष्टि खाली है।"
 

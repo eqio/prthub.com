@@ -36,6 +36,15 @@ msgstr "تم التحقق من البريد. يمكنك الآن استخدام�
 msgid "This verification link is invalid or has expired."
 msgstr "رابط التحقق غير صالح أو منتهي الصلاحية."
 
+msgid "Password"
+msgstr "كلمة المرور"
+
+msgid "Wrong username or password."
+msgstr "اسم المستخدم أو كلمة المرور غير صحيحة."
+
+msgid "Something went wrong. Please try again."
+msgstr "حدث خطأ ما. يُرجى المحاولة مرة أخرى."
+
 msgid "The entry is empty."
 msgstr "الإدخال فارغ."
 

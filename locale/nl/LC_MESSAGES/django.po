@@ -36,6 +36,15 @@ msgstr "E-mail geverifieerd. Je kunt hem nu gebruiken voor wachtwoordherstel."
 msgid "This verification link is invalid or has expired."
 msgstr "Deze verificatielink is ongeldig of verlopen."
 
+msgid "Password"
+msgstr "Wachtwoord"
+
+msgid "Wrong username or password."
+msgstr "Onjuiste gebruikersnaam of wachtwoord."
+
+msgid "Something went wrong. Please try again."
+msgstr "Er ging iets mis. Probeer het opnieuw."
+
 msgid "The entry is empty."
 msgstr "De invoer is leeg."
 

@@ -1,0 +1,23 @@
+# /etc/systemd/system/prthub-next.service — Next.js web app (web/), built in /srv/prthub/app/web.
+[Unit]
+Description=PRTHub web app (Next.js)
+After=network.target prthub-web.service
+
+[Service]
+Type=simple
+User=prthub
+Group=prthub
+WorkingDirectory=/srv/prthub/app/web
+Environment=NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 API_ORIGIN=http://127.0.0.1:8001 API_HOST=www.prthub.com
+ExecStart=/opt/node-v24.21.0-linux-x64/bin/node node_modules/next/dist/bin/next start -p 3100 -H 127.0.0.1
+Restart=on-failure
+RestartSec=5
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/srv/prthub/app/web/.next/cache
+
+[Install]
+WantedBy=multi-user.target

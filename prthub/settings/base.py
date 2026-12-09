@@ -43,6 +43,7 @@ INSTALLED_APPS = [
     "apps.jobs",
     "apps.publishing",
     "apps.manage",
+    "apps.api",
 ]
 
 MIDDLEWARE = [

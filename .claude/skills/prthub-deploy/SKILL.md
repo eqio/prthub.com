@@ -23,3 +23,12 @@ sudo systemctl restart prthub-web prthub-worker
 Verify: `systemctl is-active prthub-web prthub-worker`; `curl -s -o /dev/null -w '%{http_code}' https://www.prthub.com/en/` is 200;
 check a changed page's markup. Report what was actually observed. Roll back with `git reset --hard <prev>` in
 `/srv/prthub/app` then restart (migrations are not auto-reverted).
+
+## Web app (Next.js) — first enable needs its own explicit go-ahead
+Not live yet. Templates: `deploy/prthub-next.service` (Next on 127.0.0.1:3100) and `deploy/nginx-prthub-next.conf`
+(include inside the 443 server block before `location /`; only rebuilt routes go to Next, removing the include rolls back).
+Build on the server as `prthub` after the pull: `cd /srv/prthub/app/web && npm ci && npm run build && npm run audit:assets`
+(prod build uses the default `API_ORIGIN=http://127.0.0.1:8001`), then `pip install -r requirements.txt` for django-ninja,
+`sudo systemctl restart prthub-web prthub-next`, `sudo nginx -t && sudo systemctl reload nginx`.
+Verify `/en/`, `/ar/`, `/en/search?q=rs-485`, a `/en/p/<id>/` page and `/en/composer/` (still Django) over HTTPS.
+

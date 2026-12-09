@@ -36,6 +36,15 @@ msgstr "E-Mail bestätigt. Sie kann nun zur Passwortwiederherstellung genutzt we
 msgid "This verification link is invalid or has expired."
 msgstr "Dieser Bestätigungslink ist ungültig oder abgelaufen."
 
+msgid "Password"
+msgstr "Passwort"
+
+msgid "Wrong username or password."
+msgstr "Benutzername oder Passwort ist falsch."
+
+msgid "Something went wrong. Please try again."
+msgstr "Etwas ist schiefgelaufen. Bitte versuche es erneut."
+
 msgid "The entry is empty."
 msgstr "Der Eintrag ist leer."
 

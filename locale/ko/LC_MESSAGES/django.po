@@ -36,6 +36,15 @@ msgstr "이메일이 인증되었습니다. 이제 비밀번호 복구에 사용
 msgid "This verification link is invalid or has expired."
 msgstr "이 인증 링크가 올바르지 않거나 만료되었습니다."
 
+msgid "Password"
+msgstr "비밀번호"
+
+msgid "Wrong username or password."
+msgstr "사용자 이름 또는 비밀번호가 올바르지 않습니다."
+
+msgid "Something went wrong. Please try again."
+msgstr "문제가 발생했습니다. 다시 시도해 주세요."
+
 msgid "The entry is empty."
 msgstr "항목이 비어 있습니다."
 

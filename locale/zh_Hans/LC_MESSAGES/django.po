@@ -36,6 +36,15 @@ msgstr "邮箱已验证，现在可用于找回密码。"
 msgid "This verification link is invalid or has expired."
 msgstr "此验证链接无效或已过期。"
 
+msgid "Password"
+msgstr "密码"
+
+msgid "Wrong username or password."
+msgstr "用户名或密码错误。"
+
+msgid "Something went wrong. Please try again."
+msgstr "出了点问题，请重试。"
+
 msgid "The entry is empty."
 msgstr "条目为空。"
 

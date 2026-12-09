@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="PRTHub">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17a08f"/><stop offset="1" stop-color="#0b524c"/></linearGradient></defs>
+  <rect width="64" height="64" rx="15" fill="url(#g)"/>
+  <rect x="17" y="14" width="26" height="32" rx="5" fill="none" stroke="#fff" stroke-width="3.5" opacity=".55"/>
+  <rect x="22" y="19" width="26" height="32" rx="5" fill="#fff"/>
+  <path d="M30 29h10M30 35h10M30 41h6" stroke="#0b524c" stroke-width="3.2" stroke-linecap="round"/>
+</svg>

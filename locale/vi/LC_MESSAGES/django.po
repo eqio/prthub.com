@@ -36,6 +36,15 @@ msgstr "Đã xác minh email. Bạn có thể dùng nó để khôi phục mật
 msgid "This verification link is invalid or has expired."
 msgstr "Liên kết xác minh không hợp lệ hoặc đã hết hạn."
 
+msgid "Password"
+msgstr "Mật khẩu"
+
+msgid "Wrong username or password."
+msgstr "Sai tên người dùng hoặc mật khẩu."
+
+msgid "Something went wrong. Please try again."
+msgstr "Đã xảy ra lỗi. Vui lòng thử lại."
+
 msgid "The entry is empty."
 msgstr "Mục nhập trống."
 

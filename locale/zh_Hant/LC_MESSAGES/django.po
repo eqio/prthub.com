@@ -36,6 +36,15 @@ msgstr "電子郵件已驗證，現在可用於找回密碼。"
 msgid "This verification link is invalid or has expired."
 msgstr "此驗證連結無效或已過期。"
 
+msgid "Password"
+msgstr "密碼"
+
+msgid "Wrong username or password."
+msgstr "使用者名稱或密碼錯誤。"
+
+msgid "Something went wrong. Please try again."
+msgstr "出了點問題，請再試一次。"
+
 msgid "The entry is empty."
 msgstr "項目為空。"
 

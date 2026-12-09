@@ -36,6 +36,15 @@ msgstr "E-mail verificata. Ora puoi usarla per il recupero della password."
 msgid "This verification link is invalid or has expired."
 msgstr "Questo link di verifica non è valido o è scaduto."
 
+msgid "Password"
+msgstr "Password"
+
+msgid "Wrong username or password."
+msgstr "Nome utente o password errati."
+
+msgid "Something went wrong. Please try again."
+msgstr "Qualcosa è andato storto. Riprova."
+
 msgid "The entry is empty."
 msgstr "La voce è vuota."
 

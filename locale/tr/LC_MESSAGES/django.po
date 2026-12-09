@@ -36,6 +36,15 @@ msgstr "E-posta doğrulandı. Artık şifre kurtarma için kullanılabilir."
 msgid "This verification link is invalid or has expired."
 msgstr "Bu doğrulama bağlantısı geçersiz veya süresi dolmuş."
 
+msgid "Password"
+msgstr "Parola"
+
+msgid "Wrong username or password."
+msgstr "Kullanıcı adı veya parola hatalı."
+
+msgid "Something went wrong. Please try again."
+msgstr "Bir şeyler ters gitti. Lütfen tekrar deneyin."
+
 msgid "The entry is empty."
 msgstr "Girdi boş."
 

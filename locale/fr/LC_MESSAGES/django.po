@@ -36,6 +36,15 @@ msgstr "E-mail vérifié. Vous pouvez désormais l'utiliser pour récupérer vot
 msgid "This verification link is invalid or has expired."
 msgstr "Ce lien de vérification est invalide ou a expiré."
 
+msgid "Password"
+msgstr "Mot de passe"
+
+msgid "Wrong username or password."
+msgstr "Nom d'utilisateur ou mot de passe incorrect."
+
+msgid "Something went wrong. Please try again."
+msgstr "Une erreur s'est produite. Veuillez réessayer."
+
 msgid "The entry is empty."
 msgstr "L'entrée est vide."
 

@@ -36,6 +36,15 @@ msgstr "Email terverifikasi. Kini dapat dipakai untuk pemulihan kata sandi."
 msgid "This verification link is invalid or has expired."
 msgstr "Tautan verifikasi ini tidak valid atau telah kedaluwarsa."
 
+msgid "Password"
+msgstr "Kata sandi"
+
+msgid "Wrong username or password."
+msgstr "Nama pengguna atau kata sandi salah."
+
+msgid "Something went wrong. Please try again."
+msgstr "Terjadi kesalahan. Silakan coba lagi."
+
 msgid "The entry is empty."
 msgstr "Entri kosong."
 

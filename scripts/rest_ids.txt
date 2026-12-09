@@ -455,3 +455,6 @@ Quick find
 Open
 Shared fuser
 Copy to my composer
+Password
+Wrong username or password.
+Something went wrong. Please try again.

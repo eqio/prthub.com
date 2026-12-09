@@ -36,6 +36,15 @@ msgstr "Correo verificado. Ya puedes usarlo para recuperar la contraseña."
 msgid "This verification link is invalid or has expired."
 msgstr "Este enlace de verificación no es válido o ha caducado."
 
+msgid "Password"
+msgstr "Contraseña"
+
+msgid "Wrong username or password."
+msgstr "Nombre de usuario o contraseña incorrectos."
+
+msgid "Something went wrong. Please try again."
+msgstr "Algo salió mal. Inténtalo de nuevo."
+
 msgid "The entry is empty."
 msgstr "La entrada está vacía."
 

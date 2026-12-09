@@ -2,6 +2,7 @@ from django.conf.urls.i18n import i18n_patterns
 from django.urls import include, path
 from django.views.i18n import set_language
 
+from apps.api.api import api
 from apps.core import seo_views
 from apps.jobs import views as job_views
 from apps.library import views as library_views
@@ -12,6 +13,7 @@ urlpatterns = [
     path("robots.txt", seo_views.robots_txt),
     path("sitemap.xml", seo_views.sitemap_index),
     path("sitemaps/<str:locale>.xml", seo_views.sitemap_locale, name="sitemap_locale"),
+    path("api/v1/", api.urls),
     path("i18n/setlang/", set_language, name="set_language"),
 ]
 

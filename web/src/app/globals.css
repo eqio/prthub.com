@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+/* Design tokens: one place for colour, radius, shadow and type. Logical properties keep RTL correct. */
+@theme {
+  --font-sans: "Inter Variable", system-ui, -apple-system, "Segoe UI", "Noto Sans", "PingFang SC", "Hiragino Sans",
+    "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans Thai", "Noto Sans Arabic", "Noto Sans Devanagari", sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, "Noto Sans Mono CJK SC", monospace;
+  --color-ink: #0f1720;
+  --color-ink-2: #334150;
+  --color-muted: #64707d;
+  --color-line: #e3e8ee;
+  --color-surface: #ffffff;
+  --color-canvas: #f6f8f9;
+  --color-brand: #0f766e;
+  --color-brand-600: #0d6b64;
+  --color-brand-700: #0b524c;
+  --color-brand-50: #ecf7f5;
+  --color-brand-100: #d5efeb;
+  --color-accent: #d97706;
+  --color-danger: #b42318;
+  --color-ok: #15803d;
+  --radius-xl: 14px;
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 5%), 0 1px 3px rgb(16 24 40 / 4%);
+  --shadow-lift: 0 10px 30px -10px rgb(16 24 40 / 18%);
+}
+
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-canvas text-ink font-sans antialiased; font-size: 15.5px; line-height: 1.6; }
+  :focus-visible { outline: 3px solid #2563eb; outline-offset: 2px; border-radius: 6px; }
+  ::selection { background: var(--color-brand-100); }
+}
+
+@layer components {
+  .container-page { @apply mx-auto w-full max-w-6xl px-4 sm:px-6; }
+  .prompt-text { @apply whitespace-pre-wrap break-words rounded-xl border border-line bg-[#fbfcfd] p-4 font-mono text-[13.5px] leading-relaxed text-ink-2; tab-size: 4; }
+  mark { @apply rounded-sm bg-amber-200/70 px-0.5 text-inherit; }
+}
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }

@@ -36,6 +36,15 @@ msgstr "ยืนยันอีเมลแล้ว ตอนนี้ใช�
 msgid "This verification link is invalid or has expired."
 msgstr "ลิงก์ยืนยันไม่ถูกต้องหรือหมดอายุแล้ว"
 
+msgid "Password"
+msgstr "รหัสผ่าน"
+
+msgid "Wrong username or password."
+msgstr "ชื่อผู้ใช้หรือรหัสผ่านไม่ถูกต้อง"
+
+msgid "Something went wrong. Please try again."
+msgstr "เกิดข้อผิดพลาด โปรดลองอีกครั้ง"
+
 msgid "The entry is empty."
 msgstr "รายการว่างเปล่า"
 

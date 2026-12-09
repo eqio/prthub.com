@@ -36,6 +36,15 @@ msgstr "メールを確認しました。パスワード再設定に使用でき
 msgid "This verification link is invalid or has expired."
 msgstr "この確認リンクは無効か、期限切れです。"
 
+msgid "Password"
+msgstr "パスワード"
+
+msgid "Wrong username or password."
+msgstr "ユーザー名またはパスワードが正しくありません。"
+
+msgid "Something went wrong. Please try again."
+msgstr "問題が発生しました。もう一度お試しください。"
+
 msgid "The entry is empty."
 msgstr "エントリが空です。"
 

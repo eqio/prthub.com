@@ -36,6 +36,15 @@ msgstr "Почта подтверждена. Теперь её можно исп
 msgid "This verification link is invalid or has expired."
 msgstr "Ссылка для подтверждения недействительна или устарела."
 
+msgid "Password"
+msgstr "Пароль"
+
+msgid "Wrong username or password."
+msgstr "Неверное имя пользователя или пароль."
+
+msgid "Something went wrong. Please try again."
+msgstr "Что-то пошло не так. Попробуйте ещё раз."
+
 msgid "The entry is empty."
 msgstr "Запись пуста."
 
