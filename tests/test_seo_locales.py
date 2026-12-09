@@ -126,3 +126,12 @@ def test_public_prompts_import_has_provenance_and_is_idempotent(db):
     assert src.count() == n and all(s.license == "cc0-1.0" and s.attribution for s in src)
     call_command("seed_public_prompts")
     assert Item.objects.count() == n
+
+
+def test_variable_suggestion_template_renders_braces():
+    from types import SimpleNamespace as NS
+    from django.template.loader import render_to_string
+    s = NS(pk=1, kind="variable", state="proposed", needs_review=False, value={"name": "audience", "description": "who"},
+           span_start=0, span_end=0, passage="", result_item_id=None)
+    html = render_to_string("library/_suggestions_panel.html", {"item": NS(pk="x"), "job": None, "sugg": [s], "names": {}})
+    assert "{{audience}}" in html

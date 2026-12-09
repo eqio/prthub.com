@@ -10,7 +10,7 @@
     {% if s.needs_review %}<span class="state pending">{% translate "operator review" %}</span>{% endif %}
     {% if s.kind == "category" or s.kind == "tag" or s.kind == "task_type" %}<span>{{ names|get_item:s.value.id|default:s.value.id }}</span>
     {% elif s.kind == "fragment" %}<p>{{ s.value.title }}</p><p class="help">{% translate "Source passage" %} ({{ s.span_start }}–{{ s.span_end }}):</p><div class="passage">{{ s.passage }}</div>
-    {% elif s.kind == "variable" %}<code>{{ "{{" }}{{ s.value.name }}{{ "}}" }}</code> {{ s.value.description }}
+    {% elif s.kind == "variable" %}<code>{% templatetag openvariable %}{{ s.value.name }}{% templatetag closevariable %}</code> {{ s.value.description }}
     {% elif s.kind == "protected_term" %}{% for t in s.value.terms %}<code>{{ t }}</code> {% endfor %}
     {% elif s.kind == "language" %}{{ s.value.language|lang_label }}
     {% elif s.kind == "new_tag" or s.kind == "new_category" %}{{ s.value.name }}

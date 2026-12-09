@@ -12,7 +12,7 @@
   <h2>{% translate "Public template" %} <small>(r{{ p.revision.number }}, {{ p.public_fields.language }})</small></h2>
   <pre class="prompt">
 {{ p.public_fields.template }}</pre>
-  {% if p.public_fields.variables %}<p>{% translate "Variables" %}: {% for v in p.public_fields.variables %}<code>{{ "{{" }}{{ v }}{{ "}}" }}</code> {% endfor %}</p>{% endif %}
+  {% if p.public_fields.variables %}<p>{% translate "Variables" %}: {% for v in p.public_fields.variables %}<code>{% templatetag openvariable %}{{ v }}{% templatetag closevariable %}</code> {% endfor %}</p>{% endif %}
 </section>
 <aside class="panel">
   <h2>{% translate "Public fields" %}</h2>
