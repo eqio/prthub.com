@@ -83,6 +83,9 @@ def browse(request, fixed_category=None, fixed_tag=None, template="library/home.
     elif q:
         hits, elapsed = search(user, q, scope=scope if scope != "category" or category else "public",
                                category_id=category.pk if category else None, tag_ids=tag_ids, locale=locale)
+        if scope != "private":  # only the selected language is shown; no cross-language fallback in listings
+            ok = services.ready_item_ids({h.item_id for h in hits}, locale)
+            hits = [h for h in hits if h.item_id in ok]
         page = Paginator(hits, PAGE_SIZE).get_page(page_no)
         ids = [h.item_id for h in page.object_list]
         objs = {i.pk: i for i in Item.objects.filter(pk__in=ids).select_related("current_revision",
@@ -97,7 +100,7 @@ def browse(request, fixed_category=None, fixed_tag=None, template="library/home.
         elif scope == "favorites":
             qs = Item.objects.visible_to(user).filter(pk__in=Favorite.objects.filter(user=user).values("item_id"))
         else:
-            qs = Item.objects.public()
+            qs = Item.objects.public().filter(services.in_locale_q(locale))
         if category:
             qs = qs.filter(pk__in=ItemCategory.objects.filter(category_id__in=category.descendant_ids())
                            .values("item_id"))

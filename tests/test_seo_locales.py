@@ -98,3 +98,19 @@ def test_every_msgid_translated_in_all_locales():
     from django.core.management import call_command
     from io import StringIO
     call_command("check_locales", "--min-overall", "100", stdout=StringIO())
+
+
+@pytest.mark.parametrize("code", ["en", "de", "zh-hans"])
+def test_listings_show_only_selected_language(seeded, as_user, code):
+    c = as_user()
+    for url in (f"/{code}/", f"/{code}/?q=prompt"):
+        html = c.get(url).content.decode()
+        # every card's rendition is in the selected language (no original-language fallback in listings)
+        shown = set(re.findall(r'class="lang"[^>]*>([^<·]+)', html))
+        assert all(launch.LOCALE_NAMES[code] in s for s in shown), (url, shown)
+
+
+def test_language_select_autosubmits(seeded, as_user):
+    html = as_user().get("/en/").content.decode()
+    assert "data-autosubmit" in html and "logo-mark" in html
+    assert "Prompts you can copy, save and combine." in html

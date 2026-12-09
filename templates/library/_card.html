@@ -1,5 +1,5 @@
 {% load i18n prthub_tags %}<article class="card" id="card-{{ it.pk }}">
-  <h3><a class="card-link" href="{% url 'library:detail' it.pk %}{% if it.r.fallback is False and it.r.lang != CURRENT_LOCALE %}?lang={{ it.r.lang }}{% endif %}">{{ it.r.title|highlight:q }}</a></h3>
+  <h3><a class="card-link" hx-boost="true" hx-target="#main" hx-select="#main" hx-swap="outerHTML show:window:top" href="{% url 'library:detail' it.pk %}{% if it.r.fallback is False and it.r.lang != CURRENT_LOCALE %}?lang={{ it.r.lang }}{% endif %}">{{ it.r.title|highlight:q }}</a></h3>
   <div class="meta">
     <span class="tag">{% if it.kind == "fragment" %}{% translate "Fragment" %}{% elif it.kind == "composition" %}{% translate "Composition" %}{% else %}{% translate "Complete prompt" %}{% endif %}</span>
     {% if it.category_name %}<span>{{ it.category_name }}</span>{% endif %}

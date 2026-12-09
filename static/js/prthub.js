@@ -275,6 +275,41 @@
     tabs[i].focus();
   });
 
+  /* ---------- language switch: submit as soon as a language is chosen ---------- */
+  document.addEventListener("change", (ev) => {
+    const sel = ev.target.closest("select[data-autosubmit]");
+    if (sel && sel.form) { sel.disabled = false; sel.form.submit(); }
+  });
+
+  /* ---------- PJAX progress bar + focus management for boosted navigation ---------- */
+  let barTimer = null;
+  document.addEventListener("htmx:beforeRequest", (ev) => {
+    if (!ev.detail.boosted) return;
+    window.clearTimeout(barTimer);
+    barTimer = window.setTimeout(() => document.body.classList.add("navigating"), 120);
+  });
+  const endNav = () => { window.clearTimeout(barTimer); document.body.classList.remove("navigating"); };
+  document.addEventListener("htmx:afterRequest", (ev) => { if (ev.detail.boosted) endNav(); });
+  document.addEventListener("htmx:responseError", endNav);
+  document.addEventListener("htmx:sendError", endNav);
+  document.addEventListener("htmx:afterSettle", (ev) => {
+    if (!ev.detail.boosted) return;
+    const main = $("#main");
+    if (main) main.focus({ preventScroll: true });
+    restoreTree();
+    initVars(document);
+    announce(document.title);
+  });
+  /* warm the next page when the pointer rests on a boosted link */
+  const warmed = new Set();
+  document.addEventListener("pointerover", (ev) => {
+    const a = ev.target.closest && ev.target.closest("a[href^='/']");
+    if (!a || !a.closest("[hx-boost]") || warmed.has(a.href) || a.origin !== location.origin) return;
+    warmed.add(a.href);
+    const l = document.createElement("link");
+    l.rel = "prefetch"; l.href = a.href; document.head.appendChild(l);
+  }, { passive: true });
+
   function init() {
     restoreTree();
     restoreScroll();

@@ -6,7 +6,7 @@
 {% for loc in ready_ui_locales %}<link rel="alternate" hreflang="{{ LOCALE_TAGS|get_item:loc }}" href="{{ request.scheme }}://{{ request.get_host }}{% locale_url 'library:detail' loc item.pk %}">
 {% endfor %}{% endblock %}
 {% block content %}
-<nav class="breadcrumbs" aria-label="{% translate 'Breadcrumb' %}"><ol>
+<nav class="breadcrumbs" hx-boost="true" hx-target="#main" hx-select="#main" hx-swap="outerHTML show:window:top" aria-label="{% translate 'Breadcrumb' %}"><ol>
   <li><a href="{% url 'library:home' %}">{% translate "Library" %}</a></li>
   {% for c in category_path %}<li><a href="{% url 'library:category' c.pk %}">{{ c.name }}</a></li>{% endfor %}
   <li><span aria-current="page">{{ r.title|truncatechars:60 }}</span></li>

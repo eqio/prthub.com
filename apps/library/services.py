@@ -55,6 +55,19 @@ def available_languages(revision):
     return langs
 
 
+def in_locale_q(locale, prefix="published_revision"):
+    """Items whose live revision is written or ready-translated in `locale` (no cross-language fallback)."""
+    from django.db.models import Q
+    from .models import Translation
+    ready = Translation.objects.filter(locale=locale, state__in=(Translation.READY, Translation.REVIEWED))
+    return Q(**{f"{prefix}__language": locale}) | Q(**{f"{prefix}_id__in": ready.values("revision_id")})
+
+
+def ready_item_ids(item_ids, locale):
+    from .models import Item
+    return set(Item.objects.filter(pk__in=list(item_ids)).filter(in_locale_q(locale)).values_list("pk", flat=True))
+
+
 def rendition(revision, locale):
     """Exactly what the preview shows and copy copies: (lang, title, summary, body, status, is_fallback)."""
     if locale == revision.language:

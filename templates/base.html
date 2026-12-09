@@ -6,8 +6,10 @@
 <title>{% block title %}PRTHub{% endblock %}</title>
 <meta name="description" content="{% block description %}{% translate "Find industry-specific AI prompts, copy them instantly, save fragments and combine them into complete prompts." %}{% endblock %}">
 {% block seo %}{% if noindex %}<meta name="robots" content="noindex, follow">{% endif %}{% endblock %}
+<meta name="theme-color" content="#0f6e66">
+<link rel="icon" href="{% static 'img/logo-mark.svg' %}" type="image/svg+xml">
 <meta name="csrf-token" content="{{ csrf_token }}">
-<meta name="htmx-config" content='{"historyCacheSize": 0, "refreshOnHistoryMiss": true, "includeIndicatorStyles": false, "selfRequestsOnly": true, "allowScriptTags": false}'>
+<meta name="htmx-config" content='{"historyCacheSize": 0, "refreshOnHistoryMiss": true, "includeIndicatorStyles": false, "selfRequestsOnly": true, "allowScriptTags": false, "globalViewTransitions": true}'>
 <link rel="stylesheet" href="{% static 'css/prthub.css' %}">
 <script src="{% static 'vendor/htmx.min.js' %}" defer></script>
 <script src="{% static 'js/prthub.js' %}" defer></script>
@@ -16,8 +18,11 @@
 <a class="skip" href="#main">{% translate "Skip to content" %}</a>
 <header class="site-header">
   <div class="inner">
-    <a class="logo" href="{% url 'library:home' %}">PRT<span>Hub</span></a>
-    <nav class="nav" aria-label="{% translate 'Main' %}">
+    <a class="logo" href="{% url 'library:home' %}" hx-boost="true" hx-target="#main" hx-select="#main" hx-swap="outerHTML show:window:top" aria-label="PRTHub — {% translate 'Prompts you can copy, save and combine.' %}">
+      <img class="logo-mark" src="{% static 'img/logo-mark.svg' %}" width="36" height="36" alt="">
+      <span class="logo-text"><span class="logo-name">PRT<span>Hub</span></span><span class="logo-tag">{% translate "Prompts you can copy, save and combine." %}</span></span>
+    </a>
+    <nav class="nav" aria-label="{% translate 'Main' %}" hx-boost="true" hx-target="#main" hx-select="#main" hx-swap="outerHTML show:window:top">
       {% url 'library:home' as u_home %}{% url 'library:mine' as u_mine %}{% url 'favorites:index' as u_fav %}
       {% url 'composer:index' as u_comp %}{% url 'clipboard:index' as u_clip %}{% url 'editor:new' as u_new %}
       <a href="{{ u_home }}" {% if request.path == u_home %}aria-current="page"{% endif %}>{% translate "Library" %}</a>
@@ -32,10 +37,10 @@
       <form class="langform" action="{% url 'set_language' %}" method="post">{% csrf_token %}
         <input type="hidden" name="next" value="{{ request.get_full_path }}">
         <label class="visually-hidden" for="lang-select">{% translate "Interface language" %}</label>
-        <select id="lang-select" name="language">
+        <select id="lang-select" name="language" data-autosubmit>
           {% for code, name in LAUNCH_LOCALES %}<option value="{{ code }}" lang="{{ LOCALE_TAGS|get_item:code }}" {% if code == CURRENT_LOCALE %}selected{% endif %}>{{ name }}</option>{% endfor %}
         </select>
-        <button class="btn small" type="submit">{% translate "Switch" %}</button>
+        <noscript><button class="btn small" type="submit">{% translate "Switch" %}</button></noscript>
       </form>
       {% if user.is_authenticated %}
         <a href="{% url 'accounts:preferences' %}">{{ user.username }}</a>
@@ -47,6 +52,7 @@
     </div>
   </div>
 </header>
+<div id="topbar" aria-hidden="true"></div>
 <main id="main" tabindex="-1">
   {% if messages %}<ul class="messages" role="status">{% for m in messages %}<li class="{{ m.tags }}">{{ m }}</li>{% endfor %}</ul>{% endif %}
   {% block content %}{% endblock %}
