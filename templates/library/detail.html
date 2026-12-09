@@ -1,0 +1,62 @@
+{% extends "base.html" %}{% load i18n prthub_tags %}
+{% block title %}{{ r.title }} · PRTHub{% endblock %}
+{% block description %}{{ r.summary|default:r.body|truncatechars:155 }}{% endblock %}
+{% block seo %}{% if noindex %}<meta name="robots" content="noindex, follow">{% endif %}
+{% if canonical_locale %}<link rel="canonical" href="{{ request.scheme }}://{{ request.get_host }}{% locale_url 'library:detail' canonical_locale item.pk %}">{% endif %}
+{% for loc in ready_ui_locales %}<link rel="alternate" hreflang="{{ LOCALE_TAGS|get_item:loc }}" href="{{ request.scheme }}://{{ request.get_host }}{% locale_url 'library:detail' loc item.pk %}">
+{% endfor %}{% endblock %}
+{% block content %}
+<nav class="breadcrumbs" aria-label="{% translate 'Breadcrumb' %}"><ol>
+  <li><a href="{% url 'library:home' %}">{% translate "Library" %}</a></li>
+  {% for c in category_path %}<li><a href="{% url 'library:category' c.pk %}">{{ c.name }}</a></li>{% endfor %}
+  <li><span aria-current="page">{{ r.title|truncatechars:60 }}</span></li>
+</ol></nav>
+<div class="detail">
+  <article class="panel">
+    <h1 lang="{{ r.lang }}">{{ r.title }}</h1>
+    <div class="meta">
+      <span class="tag">{% if item.kind == "fragment" %}{% translate "Fragment" %}{% elif item.kind == "composition" %}{% translate "Composition" %}{% else %}{% translate "Complete prompt" %}{% endif %}</span>
+      <span class="lang">{{ r.lang|lang_label }}{% if r.status == "original" %} · {% translate "original" %}{% elif r.status == "human_reviewed" %} · {% translate "human-reviewed" %}{% else %} · {% translate "translation" %}{% endif %}</span>
+      {% if is_owner %}<span class="state {{ item.state }}">{% if item.state == "published" %}{% translate "Published" %}{% elif item.state == "withdrawn" %}{% translate "Withdrawn" %}{% else %}{% translate "Private" %}{% endif %}</span>{% endif %}
+      {% for tid, tname in item.tag_list %}<a class="tag" href="{% url 'library:tag' tid %}">#{{ tname }}</a>{% endfor %}
+    </div>
+    {% if r.summary %}<p lang="{{ r.lang }}">{{ r.summary }}</p>{% endif %}
+    {% include "library/_rendition.html" %}
+    <div class="actions">
+      {% include "library/_fav_button.html" with it=item is_favorite=item.is_favorite %}
+      <form method="post" action="{% url 'composer:add' item.pk %}">{% csrf_token %}<button class="btn" type="submit">＋ {% translate "Add to Composer" %}</button></form>
+      {% if user.is_authenticated and not is_owner and item.allow_copies %}<form method="post" action="{% url 'library:save_copy' item.pk %}">{% csrf_token %}<button class="btn" type="submit">{% translate "Save a copy" %}</button></form>{% endif %}
+      {% if user.is_authenticated %}<form method="post" action="{% url 'clipboard:quick_save' %}">{% csrf_token %}<input type="hidden" name="body" value="{{ r.body }}"><input type="hidden" name="title" value="{{ r.title }}"><input type="hidden" name="next" value="{{ request.get_full_path }}"><button class="btn" type="submit">{% translate "Save to My Clipboard" %}</button></form>{% endif %}
+      <a class="btn" href="{% url 'library:raw' item.pk %}?lang={{ r.lang }}">{% translate "Plain text" %}</a>
+      {% if is_owner %}<a class="btn" href="{% url 'editor:edit' item.pk %}">{% translate "Edit" %}</a>{% if item.kind == "composition" %}<a class="btn" href="{% url 'composer:open' item.pk %}">{% translate "Open in Composer" %}</a>{% endif %}{% endif %}
+    </div>
+  </article>
+  <aside>
+    <section class="panel">
+      <h2>{% translate "Languages" %}</h2>
+      <ul>{% for code, name, st in langs %}<li><a href="?lang={{ code }}" {% if code == r.lang %}aria-current="true"{% endif %}>{{ name }}</a> <small>{% if st == "original" %}{% translate "original" %}{% elif st == "human_reviewed" %}{% translate "human-reviewed" %}{% else %}{% translate "ready" %}{% endif %}</small></li>{% endfor %}</ul>
+      {% if is_owner %}<p><a href="{% url 'editor:translations' item.pk %}">{% translate "Translation status" %}</a></p>{% endif %}
+    </section>
+    <section class="panel">
+      <h2>{% translate "About" %}</h2>
+      <dl class="facts">
+        <dt>{% translate "Author" %}</dt><dd>{{ item.owner.username }}</dd>
+        <dt>{% translate "License" %}</dt><dd>{{ item.get_license_display }}</dd>
+        {% if item.attribution %}<dt>{% translate "Attribution" %}</dt><dd>{{ item.attribution }}</dd>{% endif %}
+        {% if source %}<dt>{% translate "Source" %}</dt><dd>{{ source.platform }}{% if source.canonical_url %} · <a href="{{ source.canonical_url }}" rel="nofollow noopener">{% translate "original" %}</a>{% endif %}{% if source.author %} · {{ source.author }}{% endif %}</dd>{% endif %}
+        {% if copied_from %}<dt>{% translate "Copied from" %}</dt><dd><a href="{% url 'library:detail' copied_from.item_id %}">{{ copied_from.title }}</a> (r{{ copied_from.number }})</dd>{% endif %}
+        <dt>{% translate "Revision" %}</dt><dd>r{{ rev.number }}</dd>
+        <dt>{% translate "Categories" %}</dt><dd>{% for cid, cname in categories %}<a href="{% url 'library:category' cid %}">{{ cname }}</a>{% if not forloop.last %}, {% endif %}{% empty %}—{% endfor %}</dd>
+      </dl>
+    </section>
+    {% if dependencies %}<section class="panel"><h2>{% translate "Built from" %}</h2><ol>{% for d in dependencies %}<li><a href="{% url 'library:detail' d.depends_on.item_id %}">{{ d.depends_on.title }}</a> <small>r{{ d.depends_on.number }}</small></li>{% endfor %}</ol></section>{% endif %}
+    {% if not is_owner %}<section class="panel"><h2>{% translate "Report" %}</h2>
+      <form method="post" action="{% url 'library:report' item.pk %}">{% csrf_token %}
+        <label for="reason">{% translate "Reason" %}</label>
+        <select id="reason" name="reason"><option value="copyright">{% translate "Copyright / license" %}</option><option value="spam">{% translate "Spam" %}</option><option value="harmful">{% translate "Harmful content" %}</option><option value="wrong">{% translate "Wrong or broken" %}</option><option value="other">{% translate "Other" %}</option></select>
+        <label for="rdetail">{% translate "Details" %}</label><textarea id="rdetail" name="detail" rows="2"></textarea>
+        <button class="btn small" type="submit">{% translate "Send report" %}</button>
+      </form></section>{% endif %}
+  </aside>
+</div>
+{% endblock %}

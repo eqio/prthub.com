@@ -1,0 +1,1720 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: th\n"
+
+msgid "Email (optional, for password recovery)"
+msgstr "อีเมล (ไม่บังคับ ใช้กู้คืนรหัสผ่าน)"
+
+msgid "Interface language"
+msgstr "ภาษาของอินเทอร์เฟซ"
+
+msgid "Preferred authoring language"
+msgstr "ภาษาที่ใช้เขียนที่ต้องการ"
+
+msgid "Content viewing and copying language"
+msgstr "ภาษาสำหรับดูและคัดลอกเนื้อหา"
+
+msgid "Same as interface"
+msgstr "เหมือนภาษาของอินเทอร์เฟซ"
+
+msgid "Welcome to PRTHub. Your account is ready."
+msgstr "ยินดีต้อนรับสู่ PRTHub บัญชีของคุณพร้อมใช้งานแล้ว"
+
+msgid "We sent a verification link to your email address."
+msgstr "เราส่งลิงก์ยืนยันไปยังอีเมลของคุณแล้ว"
+
+msgid "Preferences saved."
+msgstr "บันทึกการตั้งค่าแล้ว"
+
+msgid "Verify your PRTHub email"
+msgstr "ยืนยันอีเมล PRTHub ของคุณ"
+
+msgid "Email verified. You can now use it for password recovery."
+msgstr "ยืนยันอีเมลแล้ว ตอนนี้ใช้กู้คืนรหัสผ่านได้"
+
+msgid "This verification link is invalid or has expired."
+msgstr "ลิงก์ยืนยันไม่ถูกต้องหรือหมดอายุแล้ว"
+
+msgid "The entry is empty."
+msgstr "รายการว่างเปล่า"
+
+msgid "Saved to My Clipboard."
+msgstr "บันทึกลงคลิปบอร์ดของฉันแล้ว"
+
+msgid "Deleted."
+msgstr "ลบแล้ว"
+
+msgid "Converted to a private fragment. Your clipboard entry is unchanged."
+msgstr "แปลงเป็นส่วนย่อยส่วนตัวแล้ว รายการในคลิปบอร์ดไม่เปลี่ยนแปลง"
+
+msgid "Added to Composer"
+msgstr "เพิ่มในตัวประกอบแล้ว"
+
+msgid "Same request as before: showing the existing result."
+msgstr "คำขอเดิม: แสดงผลลัพธ์ที่มีอยู่"
+
+msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
+msgstr "ตรวจสอบรายการที่ถูกทำเครื่องหมายก่อนบันทึก: ข้อความที่ป้องกันหายไปหรือข้อความที่ล็อกถูกเปลี่ยน"
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "ยอมรับพรอมต์ที่ผสานแล้ว คุณยังแก้ไข คัดลอก หรือบันทึกได้"
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "อัปเกรดส่วนย่อยเป็นรุ่นที่ใหม่กว่าแล้ว"
+
+msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
+msgstr "ฉบับร่างที่ผสานถูกทำเครื่องหมาย โปรดแก้ไขหรือยืนยันการบันทึก"
+
+msgid "Composition saved privately."
+msgstr "บันทึกการประกอบเป็นส่วนตัวแล้ว"
+
+msgid "Folder created."
+msgstr "สร้างโฟลเดอร์แล้ว"
+
+msgid "Enter a folder name."
+msgstr "กรอกชื่อโฟลเดอร์"
+
+msgid "Folder deleted. Its favorites remain in your default list."
+msgstr "ลบโฟลเดอร์แล้ว รายการโปรดยังอยู่ในรายการเริ่มต้นของคุณ"
+
+msgid "Favorite moved."
+msgstr "ย้ายรายการโปรดแล้ว"
+
+msgid "Saved privately. The original text is stored exactly as entered."
+msgstr "บันทึกเป็นส่วนตัวแล้ว ข้อความต้นฉบับถูกเก็บตามที่ป้อนทุกประการ"
+
+msgid "Enter a valid URL."
+msgstr "กรอก URL ที่ถูกต้อง"
+
+msgid "This URL is not a supported source. Use “Paste from another platform” and record the source and licence."
+msgstr "URL นี้ไม่ใช่แหล่งที่รองรับ ใช้ “วางจากแพลตฟอร์มอื่น” และบันทึกแหล่งที่มาและใบอนุญาต"
+
+msgid "The source could not be reached. Try again later."
+msgstr "ไม่สามารถเข้าถึงแหล่งที่มา โปรดลองใหม่ภายหลัง"
+
+msgid "Composition"
+msgstr "การประกอบ"
+
+msgid "Saved as a new private revision. Any published version is unchanged."
+msgstr "บันทึกเป็นรุ่นส่วนตัวใหม่ รุ่นที่เผยแพร่ไม่เปลี่ยนแปลง"
+
+msgid "This item cannot be published yet. Resolve the issues listed below."
+msgstr "ยังไม่สามารถเผยแพร่รายการนี้ได้ โปรดแก้ไขปัญหาด้านล่าง"
+
+msgid "Submitted for review. It becomes public after an operator approves it."
+msgstr "ส่งเพื่อตรวจสอบแล้ว จะเป็นสาธารณะเมื่อผู้ดูแลอนุมัติ"
+
+msgid "Published. Translations into all site languages have been queued."
+msgstr "เผยแพร่แล้ว คิวการแปลเป็นทุกภาษาของเว็บไซต์ถูกสร้างแล้ว"
+
+msgid "The item is private again. Public links no longer show it."
+msgstr "รายการกลับเป็นส่วนตัวแล้ว ลิงก์สาธารณะจะไม่แสดงอีก"
+
+msgid "Publication withdrawn. Public access stopped immediately."
+msgstr "ถอนการเผยแพร่แล้ว การเข้าถึงสาธารณะหยุดทันที"
+
+msgid "Moved to trash. You can restore it from My Library."
+msgstr "ย้ายไปถังขยะแล้ว คุณกู้คืนได้จากคลังของฉัน"
+
+msgid "Restored."
+msgstr "กู้คืนแล้ว"
+
+msgid "Translation saved and marked human-reviewed."
+msgstr "บันทึกคำแปลและทำเครื่องหมายว่าตรวจโดยมนุษย์แล้ว"
+
+msgid "Type"
+msgstr "ประเภท"
+
+msgid "Complete prompt"
+msgstr "พรอมต์ฉบับเต็ม"
+
+msgid "Fragment"
+msgstr "ส่วนย่อย"
+
+msgid "Title"
+msgstr "ชื่อเรื่อง"
+
+msgid "Summary"
+msgstr "สรุป"
+
+msgid "Prompt text"
+msgstr "ข้อความพรอมต์"
+
+msgid "Source language"
+msgstr "ภาษาต้นฉบับ"
+
+msgid "Detect automatically"
+msgstr "ตรวจจับอัตโนมัติ"
+
+msgid "Primary category"
+msgstr "หมวดหมู่หลัก"
+
+msgid "Additional categories"
+msgstr "หมวดหมู่เพิ่มเติม"
+
+msgid "Tags"
+msgstr "แท็ก"
+
+msgid "License"
+msgstr "ใบอนุญาต"
+
+msgid "Sharing rights"
+msgstr "สิทธิ์ในการแบ่งปัน"
+
+msgid "I may share this publicly"
+msgstr "ฉันมีสิทธิ์แบ่งปันต่อสาธารณะ"
+
+msgid "Unknown"
+msgstr "ไม่ทราบ"
+
+msgid "Not allowed"
+msgstr "ไม่อนุญาต"
+
+msgid "Attribution"
+msgstr "การระบุแหล่งที่มา"
+
+msgid "Allow others to save copies"
+msgstr "อนุญาตให้ผู้อื่นบันทึกสำเนา"
+
+msgid "Variables (one per line: name | description)"
+msgstr "ตัวแปร (หนึ่งรายการต่อบรรทัด: ชื่อ | คำอธิบาย)"
+
+msgid "Keep-verbatim passages (separate with a line containing ---)"
+msgstr "ข้อความที่คงตามต้นฉบับ (คั่นด้วยบรรทัดที่มี ---)"
+
+msgid "Source platform"
+msgstr "แพลตฟอร์มต้นทาง"
+
+msgid "Source URL"
+msgstr "URL ต้นทาง"
+
+msgid "Original author"
+msgstr "ผู้เขียนต้นฉบับ"
+
+msgid "The author does not permit copies of this item."
+msgstr "ผู้เขียนไม่อนุญาตให้ทำสำเนารายการนี้"
+
+msgid "Saved a private copy. The original and its author are unchanged."
+msgstr "บันทึกสำเนาส่วนตัวแล้ว ต้นฉบับและผู้เขียนไม่เปลี่ยนแปลง"
+
+msgid "Thank you. An operator will review this report."
+msgstr "ขอบคุณ ผู้ดูแลจะตรวจสอบรายงานนี้"
+
+msgid "Only site administrators can change roles."
+msgstr "เฉพาะผู้ดูแลเว็บไซต์เท่านั้นที่เปลี่ยนบทบาทได้"
+
+msgid "You cannot suspend yourself."
+msgstr "คุณไม่สามารถระงับบัญชีของตัวเองได้"
+
+msgid "Saved."
+msgstr "บันทึกแล้ว"
+
+msgid "Choose a new, unique category ID."
+msgstr "เลือก ID หมวดหมู่ใหม่ที่ไม่ซ้ำ"
+
+msgid "Choose a new, unique tag ID."
+msgstr "เลือก ID แท็กใหม่ที่ไม่ซ้ำ"
+
+msgid "Enter the alias term."
+msgstr "กรอกคำนามแฝง"
+
+msgid "Glossary updated (version %(v)s)."
+msgstr "อัปเดตอภิธานศัพท์แล้ว (เวอร์ชัน %(v)s)"
+
+msgid "%(n)s of %(m)s items changed."
+msgstr "เปลี่ยนแปลง %(n)s จาก %(m)s รายการ"
+
+msgid "The file is not valid JSON."
+msgstr "ไฟล์ไม่ใช่ JSON ที่ถูกต้อง"
+
+msgid "Unsupported import scope."
+msgstr "ขอบเขตการนำเข้าไม่รองรับ"
+
+msgid "Imported %(n)s records."
+msgstr "นำเข้า %(n)s รายการแล้ว"
+
+msgid "Key saved: %(m)s"
+msgstr "บันทึกคีย์แล้ว: %(m)s"
+
+msgid "Key not saved: %(e)s"
+msgstr "ไม่ได้บันทึกคีย์: %(e)s"
+
+msgid "Rotated. Active key: %(m)s"
+msgstr "หมุนเวียนแล้ว คีย์ที่ใช้งาน: %(m)s"
+
+msgid "Model %(m)s is not verified for this account. Run the catalog check."
+msgstr "โมเดล %(m)s ยังไม่ได้ยืนยันสำหรับบัญชีนี้ โปรดรันการตรวจสอบแคตตาล็อก"
+
+msgid "Enter valid prices."
+msgstr "กรอกราคาที่ถูกต้อง"
+
+msgid "Enter a valid amount."
+msgstr "กรอกจำนวนเงินที่ถูกต้อง"
+
+msgid "Key works: %(n)s models visible."
+msgstr "คีย์ใช้งานได้: มองเห็น %(n)s โมเดล"
+
+msgid "Key test failed: %(e)s"
+msgstr "ทดสอบคีย์ไม่สำเร็จ: %(e)s"
+
+msgid "Catalog check failed: %(e)s"
+msgstr "ตรวจสอบแคตตาล็อกไม่สำเร็จ: %(e)s"
+
+msgid "Catalog checked: %(n)s models visible to this account."
+msgstr "ตรวจสอบแคตตาล็อกแล้ว: บัญชีนี้มองเห็น %(n)s โมเดล"
+
+msgid "Access denied"
+msgstr "ปฏิเสธการเข้าถึง"
+
+msgid "You do not have permission for this action."
+msgstr "คุณไม่มีสิทธิ์ดำเนินการนี้"
+
+msgid "Not found"
+msgstr "ไม่พบ"
+
+msgid "This page does not exist or is not available to you."
+msgstr "ไม่พบหน้านี้หรือคุณไม่มีสิทธิ์เข้าถึง"
+
+msgid "Back to the library"
+msgstr "กลับไปที่คลัง"
+
+msgid "Sign in"
+msgstr "เข้าสู่ระบบ"
+
+msgid "Too many failed attempts. Please wait 15 minutes and try again."
+msgstr "ล้มเหลวหลายครั้งเกินไป โปรดรอ 15 นาทีแล้วลองใหม่"
+
+msgid "Forgot your password?"
+msgstr "ลืมรหัสผ่าน?"
+
+msgid "Register"
+msgstr "สมัครสมาชิก"
+
+msgid "Reset password"
+msgstr "รีเซ็ตรหัสผ่าน"
+
+msgid "Recovery links are sent only to verified email addresses."
+msgstr "ลิงก์กู้คืนจะส่งไปยังอีเมลที่ยืนยันแล้วเท่านั้น"
+
+msgid "Send link"
+msgstr "ส่งลิงก์"
+
+msgid "Choose a new password"
+msgstr "เลือกรหัสผ่านใหม่"
+
+msgid "Save"
+msgstr "บันทึก"
+
+msgid "Check your email"
+msgstr "ตรวจสอบอีเมลของคุณ"
+
+msgid "If a verified account uses that address, a reset link is on its way."
+msgstr "หากมีบัญชีที่ยืนยันแล้วใช้ที่อยู่นั้น ลิงก์รีเซ็ตกำลังถูกส่งไป"
+
+msgid "Reset your PRTHub password:"
+msgstr "รีเซ็ตรหัสผ่าน PRTHub ของคุณ:"
+
+msgid "Preferences"
+msgstr "การตั้งค่า"
+
+msgid "Email verified"
+msgstr "ยืนยันอีเมลแล้ว"
+
+msgid "Email not verified yet — check your inbox."
+msgstr "ยังไม่ได้ยืนยันอีเมล โปรดตรวจสอบกล่องจดหมาย"
+
+msgid "Create your account"
+msgstr "สร้างบัญชีของคุณ"
+
+msgid "A username and password are enough. Email is optional and only used for password recovery after you verify it."
+msgstr "ใช้เพียงชื่อผู้ใช้และรหัสผ่าน อีเมลไม่บังคับและใช้กู้คืนรหัสผ่านเท่านั้นหลังยืนยันแล้ว"
+
+msgid "Already registered?"
+msgstr "ลงทะเบียนแล้ว?"
+
+msgid "Find industry-specific AI prompts, copy them instantly, save fragments and combine them into complete prompts."
+msgstr "ค้นหาพรอมต์ AI เฉพาะอุตสาหกรรม คัดลอกทันที บันทึกส่วนย่อย และรวมเป็นพรอมต์ฉบับสมบูรณ์"
+
+msgid "Copied"
+msgstr "คัดลอกแล้ว"
+
+msgid "Copy failed"
+msgstr "คัดลอกไม่สำเร็จ"
+
+msgid "Inserted at cursor"
+msgstr "แทรกที่ตำแหน่งเคอร์เซอร์แล้ว"
+
+msgid "Skip to content"
+msgstr "ข้ามไปยังเนื้อหา"
+
+msgid "Main"
+msgstr "หลัก"
+
+msgid "Library"
+msgstr "คลัง"
+
+msgid "My Library"
+msgstr "คลังของฉัน"
+
+msgid "Favorites"
+msgstr "รายการโปรด"
+
+msgid "Composer"
+msgstr "ตัวประกอบ"
+
+msgid "My Clipboard"
+msgstr "คลิปบอร์ดของฉัน"
+
+msgid "New or Import"
+msgstr "สร้างหรือนำเข้า"
+
+msgid "Manage"
+msgstr "จัดการ"
+
+msgid "Switch"
+msgstr "สลับ"
+
+msgid "Sign out"
+msgstr "ออกจากระบบ"
+
+msgid "Prompts you can copy, save and combine."
+msgstr "พรอมต์ที่คัดลอก บันทึก และรวมได้"
+
+msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
+msgstr "ฟีเจอร์ AI ส่งเฉพาะข้อความที่จำเป็นต่องานไปยังผู้ให้บริการที่ตั้งค่าไว้ (ค่าเริ่มต้น OpenAI) การเรียกดู ค้นหา รายการโปรด คัดลอก และอ่านคำแปลไม่เรียกใช้โมเดลเลย"
+
+msgid "converted to fragment"
+msgstr "แปลงเป็นส่วนย่อยแล้ว"
+
+msgid "Copy"
+msgstr "คัดลอก"
+
+msgid "Unpin"
+msgstr "เลิกปักหมุด"
+
+msgid "Pin"
+msgstr "ปักหมุด"
+
+msgid "Edit"
+msgstr "แก้ไข"
+
+msgid "Convert to Prompt Fragment"
+msgstr "แปลงเป็นส่วนย่อยพรอมต์"
+
+msgid "Delete"
+msgstr "ลบ"
+
+msgid "Your clipboard is empty or nothing matches."
+msgstr "คลิปบอร์ดว่างหรือไม่พบรายการที่ตรงกัน"
+
+msgid "Search clipboard"
+msgstr "ค้นหาในคลิปบอร์ด"
+
+msgid "Insert puts the entry at the cursor in the prompt text."
+msgstr "“แทรก” จะวางรายการที่ตำแหน่งเคอร์เซอร์ในข้อความพรอมต์"
+
+msgid "Insert"
+msgstr "แทรก"
+
+msgid "No entries."
+msgstr "ไม่มีรายการ"
+
+msgid "New entry"
+msgstr "รายการใหม่"
+
+msgid "Edit clipboard entry"
+msgstr "แก้ไขรายการคลิปบอร์ด"
+
+msgid "New clipboard entry"
+msgstr "รายการคลิปบอร์ดใหม่"
+
+msgid "Title (optional — the first line is used)"
+msgstr "ชื่อเรื่อง (ไม่บังคับ — ใช้บรรทัดแรก)"
+
+msgid "Text"
+msgstr "ข้อความ"
+
+msgid "Whitespace, tabs, indentation and line breaks are kept exactly."
+msgstr "ช่องว่าง แท็บ การเยื้อง และการขึ้นบรรทัดใหม่ถูกเก็บไว้ตามเดิมทุกประการ"
+
+msgid "Tags (comma-separated)"
+msgstr "แท็ก (คั่นด้วยจุลภาค)"
+
+msgid "Cancel"
+msgstr "ยกเลิก"
+
+msgid "Private text you paste often — plain text, code or tab-separated rows. Available on every device you sign in to. Ordinary entries never use AI."
+msgstr "ข้อความส่วนตัวที่คุณวางบ่อย: ข้อความล้วน โค้ด หรือแถวที่คั่นด้วยแท็บ ใช้ได้ทุกอุปกรณ์ที่ลงชื่อเข้าใช้ รายการทั่วไปไม่ใช้ AI เลย"
+
+msgid "Remove filter"
+msgstr "นำตัวกรองออก"
+
+msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
+msgstr "การประกอบของคุณว่างเปล่า ใช้ “เพิ่มในตัวประกอบ” กับพรอมต์หรือส่วนย่อยใดก็ได้"
+
+msgid "Browse the library"
+msgstr "เรียกดูคลัง"
+
+msgid "Ordered fragments"
+msgstr "ส่วนย่อยตามลำดับ"
+
+msgid "Own text"
+msgstr "ข้อความของคุณเอง"
+
+msgid "Move up"
+msgstr "เลื่อนขึ้น"
+
+msgid "Move down"
+msgstr "เลื่อนลง"
+
+msgid "Keep verbatim"
+msgstr "คงข้อความตามต้นฉบับ"
+
+msgid "Remove"
+msgstr "เอาออก"
+
+msgid "Update"
+msgstr "อัปเดต"
+
+msgid "Add your own text"
+msgstr "เพิ่มข้อความของคุณเอง"
+
+msgid "Add"
+msgstr "เพิ่ม"
+
+msgid "Newer revision available"
+msgstr "มีรุ่นที่ใหม่กว่า"
+
+msgid "Upgrade this composition"
+msgstr "อัปเกรดการประกอบนี้"
+
+msgid "Ordered original"
+msgstr "ต้นฉบับตามลำดับ"
+
+msgid "Always available — no AI needed."
+msgstr "ใช้ได้เสมอ ไม่ต้องใช้ AI"
+
+msgid "Preview with your values"
+msgstr "ดูตัวอย่างด้วยค่าของคุณ"
+
+msgid "Copy ordered original"
+msgstr "คัดลอกต้นฉบับตามลำดับ"
+
+msgid "Conflicting requirements"
+msgstr "ข้อกำหนดขัดแย้งกัน"
+
+msgid "Output format conflict"
+msgstr "รูปแบบเอาต์พุตขัดแย้งกัน"
+
+msgid "Apply my choice and fuse"
+msgstr "ใช้ตัวเลือกของฉันและผสาน"
+
+msgid "Fuse with AI"
+msgstr "ผสานด้วย AI"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "กำลังผสาน… ต้นฉบับตามลำดับยังใช้ได้ด้านบน"
+
+msgid "Fusion did not complete:"
+msgstr "การผสานไม่สำเร็จ:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "คัดลอกหรือแก้ไขต้นฉบับตามลำดับแทน"
+
+msgid "All protected text and locked passages are present."
+msgstr "ข้อความที่ป้องกันและข้อความที่ล็อกอยู่ครบ"
+
+msgid "Check before confirming:"
+msgstr "ตรวจสอบก่อนยืนยัน:"
+
+msgid "locked passage missing"
+msgstr "ข้อความที่ล็อกหายไป"
+
+msgid "Your conflict decisions were applied."
+msgstr "ใช้การตัดสินใจเรื่องความขัดแย้งของคุณแล้ว"
+
+msgid "Fused draft (editable)"
+msgstr "ฉบับร่างที่ผสาน (แก้ไขได้)"
+
+msgid "Fused draft"
+msgstr "ฉบับร่างที่ผสาน"
+
+msgid "Accept edits"
+msgstr "ยอมรับการแก้ไข"
+
+msgid "Copy fused prompt"
+msgstr "คัดลอกพรอมต์ที่ผสาน"
+
+msgid "Source fragments"
+msgstr "ส่วนย่อยต้นทาง"
+
+msgid "Fuse again (same request)"
+msgstr "ผสานอีกครั้ง (คำขอเดิม)"
+
+msgid "Regenerate (new request)"
+msgstr "สร้างใหม่ (คำขอใหม่)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "ยังไม่ได้ตั้งค่า AI แต่ยังคัดลอกต้นฉบับตามลำดับได้"
+
+msgid "Goal and variables"
+msgstr "เป้าหมายและตัวแปร"
+
+msgid "Task goal (optional)"
+msgstr "เป้าหมายของงาน (ไม่บังคับ)"
+
+msgid "Named variables"
+msgstr "ตัวแปรที่มีชื่อ"
+
+msgid "Variable name"
+msgstr "ชื่อตัวแปร"
+
+msgid "Description"
+msgstr "คำอธิบาย"
+
+msgid "New variable name"
+msgstr "ชื่อตัวแปรใหม่"
+
+msgid "Save goal and variables"
+msgstr "บันทึกเป้าหมายและตัวแปร"
+
+msgid "Your values (this device only)"
+msgstr "ค่าของคุณ (เฉพาะอุปกรณ์นี้)"
+
+msgid "Values such as customer names stay in this browser. They are used only for preview and copy, never saved or published."
+msgstr "ค่าต่าง ๆ เช่นชื่อลูกค้าอยู่ในเบราว์เซอร์นี้เท่านั้น ใช้เพื่อดูตัวอย่างและคัดลอก ไม่เคยถูกบันทึกหรือเผยแพร่"
+
+msgid "Clear values"
+msgstr "ล้างค่า"
+
+msgid "Accepted fused prompt"
+msgstr "พรอมต์ที่ผสานที่ยอมรับแล้ว"
+
+msgid "Save even though the draft is flagged"
+msgstr "บันทึกแม้ฉบับร่างถูกทำเครื่องหมาย"
+
+msgid "Save composition privately"
+msgstr "บันทึกการประกอบเป็นส่วนตัว"
+
+msgid "Sign in to save. Your selection is kept."
+msgstr "เข้าสู่ระบบเพื่อบันทึก การเลือกของคุณจะยังอยู่"
+
+msgid "Start a new composition"
+msgstr "เริ่มการประกอบใหม่"
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "รวบรวมส่วนย่อยจากหลายหมวดหมู่ เรียงลำดับ เพิ่มข้อความของคุณ แล้วคัดลอกต้นฉบับตามลำดับ หรือผสานด้วย AI เป็นพรอมต์เดียวที่สอดคล้องกัน"
+
+msgid "by"
+msgstr "โดย"
+
+msgid "Add to Composer"
+msgstr "เพิ่มในตัวประกอบ"
+
+msgid "Folder"
+msgstr "โฟลเดอร์"
+
+msgid "No folder"
+msgstr "ไม่มีโฟลเดอร์"
+
+msgid "Move"
+msgstr "ย้าย"
+
+msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
+msgstr "ยังไม่มีรายการโปรด ใช้ ☆ เพิ่มในรายการโปรดบนการ์ดหรือหน้ารายละเอียดใดก็ได้"
+
+msgid "%(n)s favorite is no longer available (withdrawn or made private)."
+msgstr "รายการโปรด %(n)s รายการไม่พร้อมใช้งานอีกต่อไป (ถูกถอนหรือเปลี่ยนเป็นส่วนตัว)"
+
+msgid "Folders"
+msgstr "โฟลเดอร์"
+
+msgid "All favorites (default list)"
+msgstr "รายการโปรดทั้งหมด (รายการเริ่มต้น)"
+
+msgid "New folder"
+msgstr "โฟลเดอร์ใหม่"
+
+msgid "Create"
+msgstr "สร้าง"
+
+msgid "Rename folder"
+msgstr "เปลี่ยนชื่อโฟลเดอร์"
+
+msgid "Rename"
+msgstr "เปลี่ยนชื่อ"
+
+msgid "Delete folder"
+msgstr "ลบโฟลเดอร์"
+
+msgid "Language shown"
+msgstr "ภาษาที่แสดง"
+
+msgid "original"
+msgstr "ต้นฉบับ"
+
+msgid "Published"
+msgstr "เผยแพร่แล้ว"
+
+msgid "Withdrawn"
+msgstr "ถอนแล้ว"
+
+msgid "Private"
+msgstr "ส่วนตัว"
+
+msgid "Quick preview"
+msgstr "ดูตัวอย่างด่วน"
+
+msgid "Import"
+msgstr "นำเข้า"
+
+msgid "No results."
+msgstr "ไม่พบผลลัพธ์"
+
+msgid "Favorited"
+msgstr "อยู่ในรายการโปรด"
+
+msgid "Favorite"
+msgstr "เพิ่มในรายการโปรด"
+
+msgid "Added to favorites"
+msgstr "เพิ่มในรายการโปรดแล้ว"
+
+msgid "Removed from favorites"
+msgstr "นำออกจากรายการโปรดแล้ว"
+
+msgid "Optional — the first line is used if empty."
+msgstr "ไม่บังคับ — หากว่างจะใช้บรรทัดแรก"
+
+msgid "Status"
+msgstr "สถานะ"
+
+msgid "Already in your library with identical content. The existing revision was reused; nothing was charged."
+msgstr "มีอยู่ในคลังของคุณแล้วด้วยเนื้อหาเดียวกัน ใช้รุ่นเดิมซ้ำ ไม่มีการเรียกเก็บเงิน"
+
+msgid "Open the imported prompt"
+msgstr "เปิดพรอมต์ที่นำเข้า"
+
+msgid "Open full page"
+msgstr "เปิดหน้าเต็ม"
+
+msgid "Showing the original (%(lang)s). The %(req)s version is not ready yet."
+msgstr "กำลังแสดงต้นฉบับ (%(lang)s) ฉบับ %(req)s ยังไม่พร้อม"
+
+msgid "This translation is flagged for review."
+msgstr "คำแปลนี้ถูกทำเครื่องหมายเพื่อตรวจสอบ"
+
+msgid "Fill variables (kept on this device only)"
+msgstr "กรอกตัวแปร (เก็บไว้เฉพาะอุปกรณ์นี้)"
+
+msgid "Copy with values"
+msgstr "คัดลอกพร้อมค่า"
+
+msgid "Copy template"
+msgstr "คัดลอกแม่แบบ"
+
+msgid "Active filters"
+msgstr "ตัวกรองที่ใช้อยู่"
+
+msgid "Category"
+msgstr "หมวดหมู่"
+
+msgid "%(n)s result"
+msgstr "%(n)s ผลลัพธ์"
+
+msgid "No clipboard entries match."
+msgstr "ไม่พบรายการคลิปบอร์ดที่ตรงกัน"
+
+msgid "Nothing matches yet. Try fewer words, another spelling or a parent category."
+msgstr "ยังไม่พบรายการที่ตรงกัน ลองใช้คำน้อยลง สะกดต่างออกไป หรือเลือกหมวดหมู่แม่"
+
+msgid "No prompts here yet."
+msgstr "ยังไม่มีพรอมต์ที่นี่"
+
+msgid "Pages"
+msgstr "หน้า"
+
+msgid "Previous"
+msgstr "ก่อนหน้า"
+
+msgid "Page %(a)s of %(b)s"
+msgstr "หน้า %(a)s จาก %(b)s"
+
+msgid "Next"
+msgstr "ถัดไป"
+
+msgid "AI suggestions"
+msgstr "ข้อเสนอแนะจาก AI"
+
+msgid "No AI organisation was requested for this revision."
+msgstr "ไม่ได้ขอให้ AI จัดระเบียบสำหรับรุ่นนี้"
+
+msgid "Organising in the background… you can keep editing and copying."
+msgstr "กำลังจัดระเบียบเบื้องหลัง… คุณยังแก้ไขและคัดลอกต่อได้"
+
+msgid "AI organisation is unavailable for this revision:"
+msgstr "ไม่สามารถใช้ AI จัดระเบียบสำหรับรุ่นนี้:"
+
+msgid "Your original is saved and can be copied, categorised and tagged manually."
+msgstr "บันทึกต้นฉบับแล้ว คัดลอก จัดหมวดหมู่ และใส่แท็กด้วยตนเองได้"
+
+msgid "operator review"
+msgstr "ผู้ดูแลตรวจสอบ"
+
+msgid "Source passage"
+msgstr "ข้อความต้นทาง"
+
+msgid "Edit suggestion"
+msgstr "แก้ไขข้อเสนอแนะ"
+
+msgid "Accept edited"
+msgstr "ยอมรับฉบับที่แก้ไข"
+
+msgid "Accept"
+msgstr "ยอมรับ"
+
+msgid "Discard"
+msgstr "ละทิ้ง"
+
+msgid "Open the new fragment"
+msgstr "เปิดส่วนย่อยใหม่"
+
+msgid "prompts"
+msgstr "พรอมต์"
+
+msgid "Copy-ready AI prompts and reusable fragments for %(c)s."
+msgstr "พรอมต์ AI พร้อมคัดลอกและส่วนย่อยที่ใช้ซ้ำได้สำหรับ %(c)s"
+
+msgid "Breadcrumb"
+msgstr "เส้นทางนำทาง"
+
+msgid "human-reviewed"
+msgstr "ตรวจโดยมนุษย์แล้ว"
+
+msgid "translation"
+msgstr "คำแปล"
+
+msgid "Save a copy"
+msgstr "บันทึกสำเนา"
+
+msgid "Save to My Clipboard"
+msgstr "บันทึกลงคลิปบอร์ดของฉัน"
+
+msgid "Plain text"
+msgstr "ข้อความล้วน"
+
+msgid "Open in Composer"
+msgstr "เปิดในตัวประกอบ"
+
+msgid "Languages"
+msgstr "ภาษา"
+
+msgid "ready"
+msgstr "พร้อม"
+
+msgid "Translation status"
+msgstr "สถานะการแปล"
+
+msgid "About"
+msgstr "เกี่ยวกับ"
+
+msgid "Author"
+msgstr "ผู้เขียน"
+
+msgid "Source"
+msgstr "แหล่งที่มา"
+
+msgid "Copied from"
+msgstr "คัดลอกจาก"
+
+msgid "Revision"
+msgstr "รุ่น"
+
+msgid "Categories"
+msgstr "หมวดหมู่"
+
+msgid "Built from"
+msgstr "สร้างจาก"
+
+msgid "Report"
+msgstr "รายงาน"
+
+msgid "Reason"
+msgstr "เหตุผล"
+
+msgid "Copyright / license"
+msgstr "ลิขสิทธิ์ / ใบอนุญาต"
+
+msgid "Spam"
+msgstr "สแปม"
+
+msgid "Harmful content"
+msgstr "เนื้อหาที่เป็นอันตราย"
+
+msgid "Wrong or broken"
+msgstr "ผิดพลาดหรือเสียหาย"
+
+msgid "Other"
+msgstr "อื่น ๆ"
+
+msgid "Details"
+msgstr "รายละเอียด"
+
+msgid "Send report"
+msgstr "ส่งรายงาน"
+
+msgid "This draft differs from the published version, which stays unchanged until you publish again."
+msgstr "ฉบับร่างนี้ต่างจากฉบับที่เผยแพร่ ซึ่งจะไม่เปลี่ยนจนกว่าคุณจะเผยแพร่อีกครั้ง"
+
+msgid "View"
+msgstr "ดู"
+
+msgid "Revisions"
+msgstr "ประวัติรุ่น"
+
+msgid "Translations"
+msgstr "การแปล"
+
+msgid "Publish this revision"
+msgstr "เผยแพร่รุ่นนี้"
+
+msgid "Publish…"
+msgstr "เผยแพร่…"
+
+msgid "Withdraw"
+msgstr "ถอนการเผยแพร่"
+
+msgid "Make private"
+msgstr "ตั้งเป็นส่วนตัว"
+
+msgid "Move to trash"
+msgstr "ย้ายไปถังขยะ"
+
+msgid "Save new revision"
+msgstr "บันทึกเป็นรุ่นใหม่"
+
+msgid "Selection → clipboard form"
+msgstr "ส่วนที่เลือก → แบบฟอร์มคลิปบอร์ด"
+
+msgid "Loading AI suggestions…"
+msgstr "กำลังโหลดข้อเสนอแนะจาก AI…"
+
+msgid "Loading clipboard…"
+msgstr "กำลังโหลดคลิปบอร์ด…"
+
+msgid "Background work"
+msgstr "งานเบื้องหลัง"
+
+msgid "None"
+msgstr "ไม่มี"
+
+msgid "PRTHub — industry prompts to copy, save and combine"
+msgstr "PRTHub — พรอมต์เฉพาะอุตสาหกรรมที่คัดลอก บันทึก และรวมได้"
+
+msgid "Prompt library"
+msgstr "คลังพรอมต์"
+
+msgid "Industry categories"
+msgstr "หมวดหมู่อุตสาหกรรม"
+
+msgid "Industries"
+msgstr "อุตสาหกรรม"
+
+msgid "Close"
+msgstr "ปิด"
+
+msgid "All industries"
+msgstr "ทุกอุตสาหกรรม"
+
+msgid "Popular tags"
+msgstr "แท็กยอดนิยม"
+
+msgid "Search prompts"
+msgstr "ค้นหาพรอมต์"
+
+msgid "e.g. RS-485, 运放, schematic review"
+msgstr "เช่น RS-485, ออปแอมป์, การตรวจแผนผังวงจร"
+
+msgid "Suggestions"
+msgstr "คำแนะนำ"
+
+msgid "Scope"
+msgstr "ขอบเขต"
+
+msgid "All public"
+msgstr "สาธารณะทั้งหมด"
+
+msgid "Current category"
+msgstr "หมวดหมู่ปัจจุบัน"
+
+msgid "My favorites"
+msgstr "รายการโปรดของฉัน"
+
+msgid "My private prompts"
+msgstr "พรอมต์ส่วนตัวของฉัน"
+
+msgid "My clipboard"
+msgstr "คลิปบอร์ดของฉัน"
+
+msgid "Sort"
+msgstr "เรียงลำดับ"
+
+msgid "Relevance"
+msgstr "ความเกี่ยวข้อง"
+
+msgid "Newest"
+msgstr "ใหม่ล่าสุด"
+
+msgid "Most favorited"
+msgstr "โปรดมากที่สุด"
+
+msgid "Search"
+msgstr "ค้นหา"
+
+msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
+msgstr "ตัวระบุที่ตรงเป๊ะ นามแฝง คำบางส่วน และคำสะกดผิดล้วนค้นเจอ การค้นหาไม่ใช้ AI เลย"
+
+msgid "All types"
+msgstr "ทุกประเภท"
+
+msgid "Complete prompts"
+msgstr "พรอมต์ฉบับเต็ม"
+
+msgid "Fragments"
+msgstr "ส่วนย่อย"
+
+msgid "Compositions"
+msgstr "การประกอบ"
+
+msgid "Any status"
+msgstr "ทุกสถานะ"
+
+msgid "Trash"
+msgstr "ถังขยะ"
+
+msgid "Filter"
+msgstr "กรอง"
+
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "ค้นหาพรอมต์ส่วนตัวของคุณจากคลังด้วยขอบเขต “พรอมต์ส่วนตัวของฉัน”"
+
+msgid "translations pending"
+msgstr "คำแปลที่รอดำเนินการ"
+
+msgid "draft differs from published"
+msgstr "ฉบับร่างต่างจากฉบับที่เผยแพร่"
+
+msgid "Restore"
+msgstr "กู้คืน"
+
+msgid "Nothing here yet. Write a prompt, save a fragment or import one."
+msgstr "ยังไม่มีอะไร เขียนพรอมต์ บันทึกส่วนย่อย หรือนำเข้า"
+
+msgid "Write a prompt or fragment"
+msgstr "เขียนพรอมต์หรือส่วนย่อย"
+
+msgid "Paste from another platform"
+msgstr "วางจากแพลตฟอร์มอื่น"
+
+msgid "Import from a supported source"
+msgstr "นำเข้าจากแหล่งที่รองรับ"
+
+msgid "Import by URL"
+msgstr "นำเข้าด้วย URL"
+
+msgid "Supported sources:"
+msgstr "แหล่งที่รองรับ:"
+
+msgid "The request is saved first and fetched in the background."
+msgstr "บันทึกคำขอก่อน แล้วดึงข้อมูลเบื้องหลัง"
+
+msgid "Search %(n)s"
+msgstr "ค้นหา %(n)s"
+
+msgid "Search terms"
+msgstr "คำค้นหา"
+
+msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
+msgstr "วางเฉพาะเนื้อหาที่คุณมีสิทธิ์ประมวลผล บันทึกแหล่งที่มาและใบอนุญาต หากสิทธิ์แบ่งปันไม่ชัดเจนจะคงเป็นส่วนตัว"
+
+msgid "Save privately"
+msgstr "บันทึกเป็นส่วนตัว"
+
+msgid "The original is saved immediately; AI organisation runs in the background."
+msgstr "บันทึกต้นฉบับทันที ส่วน AI จัดระเบียบทำงานเบื้องหลัง"
+
+msgid "Publish"
+msgstr "เผยแพร่"
+
+msgid "This is exactly what becomes public. Per-use variable values are never published; placeholders stay as they are."
+msgstr "นี่คือสิ่งที่จะเป็นสาธารณะทุกประการ ค่าตัวแปรที่ใช้แต่ละครั้งจะไม่ถูกเผยแพร่ ตัวแทนที่ยังคงอยู่ตามเดิม"
+
+msgid "Resolve before publishing"
+msgstr "แก้ไขก่อนเผยแพร่"
+
+msgid "Sharing rights are unclear or not allowed for this licence. Choose a shareable licence and confirm you may share it."
+msgstr "สิทธิ์การแบ่งปันไม่ชัดเจนหรือใบอนุญาตนี้ไม่อนุญาต เลือกใบอนุญาตที่แบ่งปันได้และยืนยันว่าคุณมีสิทธิ์แบ่งปัน"
+
+msgid "This licence requires an attribution notice."
+msgstr "ใบอนุญาตนี้ต้องมีการระบุแหล่งที่มา"
+
+msgid "This composition uses fragments that are not public. Remove them, or publish a shareable version you own and select it."
+msgstr "การประกอบนี้ใช้ส่วนย่อยที่ไม่เป็นสาธารณะ ลบออก หรือเผยแพร่ฉบับที่แบ่งปันได้ซึ่งคุณเป็นเจ้าของแล้วเลือกใช้"
+
+msgid "Public template"
+msgstr "แม่แบบสาธารณะ"
+
+msgid "Variables"
+msgstr "ตัวแปร"
+
+msgid "Public fields"
+msgstr "ฟิลด์สาธารณะ"
+
+msgid "Referenced revisions"
+msgstr "รุ่นที่อ้างอิง"
+
+msgid "public"
+msgstr "สาธารณะ"
+
+msgid "your private fragment"
+msgstr "ส่วนย่อยส่วนตัวของคุณ"
+
+msgid "withdrawn"
+msgstr "ถอนแล้ว"
+
+msgid "not public"
+msgstr "ไม่เป็นสาธารณะ"
+
+msgid "Publish that fragment"
+msgstr "เผยแพร่ส่วนย่อยนั้น"
+
+msgid "Pre-publication moderation is on: an operator reviews this before it becomes public."
+msgstr "เปิดการตรวจก่อนเผยแพร่: ผู้ดูแลจะตรวจสอบก่อนเป็นสาธารณะ"
+
+msgid "Confirm and publish"
+msgstr "ยืนยันและเผยแพร่"
+
+msgid "Back to editor"
+msgstr "กลับไปที่ตัวแก้ไข"
+
+msgid "Origin"
+msgstr "ที่มา"
+
+msgid "Created"
+msgstr "สร้างเมื่อ"
+
+msgid "published"
+msgstr "เผยแพร่แล้ว"
+
+msgid "current"
+msgstr "ปัจจุบัน"
+
+msgid "Compare"
+msgstr "เปรียบเทียบ"
+
+msgid "Prompts tagged %(t)s."
+msgstr "พรอมต์ที่ติดแท็ก %(t)s"
+
+msgid "Correct translation"
+msgstr "แก้ไขคำแปล"
+
+msgid "Translation"
+msgstr "คำแปล"
+
+msgid "Lock this human correction (retries and late results will not overwrite it)"
+msgstr "ล็อกการแก้ไขโดยมนุษย์นี้ (การลองใหม่และผลลัพธ์ที่มาช้าจะไม่เขียนทับ)"
+
+msgid "Save as human-reviewed"
+msgstr "บันทึกว่าตรวจโดยมนุษย์แล้ว"
+
+msgid "Original language"
+msgstr "ภาษาต้นฉบับ"
+
+msgid "Language"
+msgstr "ภาษา"
+
+msgid "Review"
+msgstr "ตรวจสอบ"
+
+msgid "Model"
+msgstr "โมเดล"
+
+msgid "Updated"
+msgstr "อัปเดตเมื่อ"
+
+msgid "Correct and lock"
+msgstr "แก้ไขและล็อก"
+
+msgid "Retry"
+msgstr "ลองใหม่"
+
+msgid "No translations scheduled for this revision."
+msgstr "ไม่มีการแปลที่กำหนดไว้สำหรับรุ่นนี้"
+
+msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
+msgstr "การประเมินรอดำเนินการ: ยังไม่มีตัวอย่างต้นทุนที่ใช้ได้ กรอกจำนวนโทเค็นตัวอย่างในหน้าความจุหรือรันงานสักสองสามงาน"
+
+msgid "Estimated available funds"
+msgstr "เงินที่ประเมินว่าใช้ได้"
+
+msgid "Private-only items"
+msgstr "เฉพาะรายการส่วนตัว"
+
+msgid "Public-only items"
+msgstr "เฉพาะรายการสาธารณะ"
+
+msgid "Weighted mix"
+msgstr "ส่วนผสมถ่วงน้ำหนัก"
+
+msgid "Per item"
+msgstr "ต่อรายการ"
+
+msgid "Hosting costs are separate."
+msgstr "ค่าโฮสติ้งแยกต่างหาก"
+
+msgid "Assumptions"
+msgstr "สมมติฐาน"
+
+msgid "Platform ID"
+msgstr "รหัสแพลตฟอร์ม"
+
+msgid "Name"
+msgstr "ชื่อ"
+
+msgid "Connector"
+msgstr "ตัวเชื่อมต่อ"
+
+msgid "Manual paste only"
+msgstr "วางด้วยตนเองเท่านั้น"
+
+msgid "Allowed hosts (comma-separated)"
+msgstr "โฮสต์ที่อนุญาต (คั่นด้วยจุลภาค)"
+
+msgid "API base URL"
+msgstr "URL ฐานของ API"
+
+msgid "Requests per minute"
+msgstr "คำขอต่อนาที"
+
+msgid "Default licence"
+msgstr "ใบอนุญาตเริ่มต้น"
+
+msgid "Default sharing rights"
+msgstr "สิทธิ์การแบ่งปันเริ่มต้น"
+
+msgid "Licence note"
+msgstr "หมายเหตุใบอนุญาต"
+
+msgid "Enabled"
+msgstr "เปิดใช้งาน"
+
+msgid "AI settings"
+msgstr "การตั้งค่า AI"
+
+msgid "Submitted prompt text is processed by the configured provider (OpenAI by default). Only the text needed for each task is sent."
+msgstr "ข้อความพรอมต์ที่ส่งจะถูกประมวลผลโดยผู้ให้บริการที่ตั้งค่าไว้ (ค่าเริ่มต้น OpenAI) ส่งเฉพาะข้อความที่จำเป็นต่อแต่ละงาน"
+
+msgid "Provider keys"
+msgstr "คีย์ผู้ให้บริการ"
+
+msgid "A key is also provided by the deployment environment."
+msgstr "สภาพแวดล้อมการปรับใช้ก็ให้คีย์ด้วย"
+
+msgid "Label"
+msgstr "ป้ายชื่อ"
+
+msgid "Key"
+msgstr "คีย์"
+
+msgid "State"
+msgstr "สถานะ"
+
+msgid "Last test"
+msgstr "ทดสอบล่าสุด"
+
+msgid "enabled"
+msgstr "เปิดใช้งาน"
+
+msgid "disabled"
+msgstr "ปิดใช้งาน"
+
+msgid "selected"
+msgstr "เลือกแล้ว"
+
+msgid "Test"
+msgstr "ทดสอบ"
+
+msgid "Disable"
+msgstr "ปิดใช้งาน"
+
+msgid "Enable"
+msgstr "เปิดใช้งาน"
+
+msgid "Select"
+msgstr "เลือก"
+
+msgid "new secret"
+msgstr "ความลับใหม่"
+
+msgid "New secret"
+msgstr "ความลับใหม่"
+
+msgid "Rotate"
+msgstr "หมุนเวียน"
+
+msgid "API key (write-only)"
+msgstr "คีย์ API (เขียนอย่างเดียว)"
+
+msgid "Save key"
+msgstr "บันทึกคีย์"
+
+msgid "Model routes"
+msgstr "เส้นทางโมเดล"
+
+msgid "Check provider catalog"
+msgstr "ตรวจสอบแคตตาล็อกผู้ให้บริการ"
+
+msgid "Task"
+msgstr "งาน"
+
+msgid "Max output tokens"
+msgstr "โทเค็นเอาต์พุตสูงสุด"
+
+msgid "Batch"
+msgstr "แบตช์"
+
+msgid "Verified models"
+msgstr "โมเดลที่ยืนยันแล้ว"
+
+msgid "Prices (USD per million tokens)"
+msgstr "ราคา (USD ต่อล้านโทเค็น)"
+
+msgid "Input"
+msgstr "อินพุต"
+
+msgid "Output"
+msgstr "เอาต์พุต"
+
+msgid "Batch factor"
+msgstr "ตัวคูณแบตช์"
+
+msgid "Add price"
+msgstr "เพิ่มราคา"
+
+msgid "Budget and limits"
+msgstr "งบประมาณและขีดจำกัด"
+
+msgid "Monthly budget (USD)"
+msgstr "งบประมาณรายเดือน (USD)"
+
+msgid "Retry reserve %%"
+msgstr "สำรองสำหรับลองใหม่ %%"
+
+msgid "Guest fusion trials per session"
+msgstr "จำนวนครั้งทดลองผสานของผู้เยี่ยมชมต่อเซสชัน"
+
+msgid "Guest daily site quota"
+msgstr "โควตารายวันของผู้เยี่ยมชมทั้งเว็บไซต์"
+
+msgid "Guest requests per IP per hour"
+msgstr "คำขอของผู้เยี่ยมชมต่อ IP ต่อชั่วโมง"
+
+msgid "Default user AI jobs per day"
+msgstr "งาน AI เริ่มต้นต่อผู้ใช้ต่อวัน"
+
+msgid "Publication policy"
+msgstr "นโยบายการเผยแพร่"
+
+msgid "Author-confirmed"
+msgstr "ผู้เขียนยืนยัน"
+
+msgid "Pre-publication moderation"
+msgstr "การตรวจก่อนเผยแพร่"
+
+msgid "Paid AI enabled"
+msgstr "เปิดใช้ AI แบบเสียเงิน"
+
+msgid "Audit log"
+msgstr "บันทึกการตรวจสอบ"
+
+msgid "When"
+msgstr "เมื่อไหร่"
+
+msgid "Who"
+msgstr "ใคร"
+
+msgid "What"
+msgstr "อะไร"
+
+msgid "Target"
+msgstr "เป้าหมาย"
+
+msgid "Result"
+msgstr "ผลลัพธ์"
+
+msgid "Management"
+msgstr "การจัดการ"
+
+msgid "Overview"
+msgstr "ภาพรวม"
+
+msgid "Users"
+msgstr "ผู้ใช้"
+
+msgid "Public content"
+msgstr "เนื้อหาสาธารณะ"
+
+msgid "Moderation"
+msgstr "การตรวจสอบเนื้อหา"
+
+msgid "Reports"
+msgstr "รายงาน"
+
+msgid "Taxonomy"
+msgstr "อนุกรมวิธาน"
+
+msgid "Glossary"
+msgstr "อภิธานศัพท์"
+
+msgid "Sources"
+msgstr "แหล่งที่มา"
+
+msgid "Jobs"
+msgstr "งาน"
+
+msgid "Import / export"
+msgstr "นำเข้า / ส่งออก"
+
+msgid "Usage"
+msgstr "การใช้งาน"
+
+msgid "Capacity"
+msgstr "ความจุ"
+
+msgid "Confirm bulk action"
+msgstr "ยืนยันการดำเนินการแบบกลุ่ม"
+
+msgid "items will be affected."
+msgstr "รายการจะได้รับผลกระทบ"
+
+msgid "Confirm"
+msgstr "ยืนยัน"
+
+msgid "Affected IDs"
+msgstr "ID ที่ได้รับผลกระทบ"
+
+msgid "Monthly capacity"
+msgstr "ความจุรายเดือน"
+
+msgid "Estimates only; labelled separately from actual spend (see Usage)."
+msgstr "เป็นเพียงการประเมิน แยกจากค่าใช้จ่ายจริง (ดูการใช้งาน)"
+
+msgid "Sample tokens per job"
+msgstr "โทเค็นตัวอย่างต่องาน"
+
+msgid "Recalculate"
+msgstr "คำนวณใหม่"
+
+msgid "Owner"
+msgstr "เจ้าของ"
+
+msgid "trash"
+msgstr "ถังขยะ"
+
+msgid "Action on the selected rows, or on all matching rows if none are selected:"
+msgstr "ดำเนินการกับแถวที่เลือก หรือกับทุกแถวที่ตรงกันหากไม่ได้เลือก:"
+
+msgid "Republish"
+msgstr "เผยแพร่ใหม่"
+
+msgid "Restore from trash"
+msgstr "กู้คืนจากถังขยะ"
+
+msgid "Management overview"
+msgstr "ภาพรวมการจัดการ"
+
+msgid "Awaiting moderation"
+msgstr "รอการตรวจสอบเนื้อหา"
+
+msgid "Open reports"
+msgstr "รายงานที่เปิดอยู่"
+
+msgid "Failed jobs"
+msgstr "งานที่ล้มเหลว"
+
+msgid "Open jobs"
+msgstr "งานที่เปิดอยู่"
+
+msgid "Translations needing review"
+msgstr "คำแปลที่ต้องตรวจสอบ"
+
+msgid "Taxonomy suggestions to review"
+msgstr "ข้อเสนอแนะอนุกรมวิธานที่ต้องตรวจ"
+
+msgid "AI budget"
+msgstr "งบประมาณ AI"
+
+msgid "Limit"
+msgstr "ขีดจำกัด"
+
+msgid "Settled"
+msgstr "ชำระแล้ว"
+
+msgid "Reserved"
+msgstr "สำรองไว้"
+
+msgid "Available"
+msgstr "คงเหลือ"
+
+msgid "Exports contain public records only. Private prompt and clipboard bodies are never exported."
+msgstr "การส่งออกมีเฉพาะระเบียนสาธารณะ เนื้อหาพรอมต์ส่วนตัวและคลิปบอร์ดจะไม่ถูกส่งออกเลย"
+
+msgid "Public items"
+msgstr "รายการสาธารณะ"
+
+msgid "Import taxonomy or glossary JSON"
+msgstr "นำเข้า JSON อนุกรมวิธานหรืออภิธานศัพท์"
+
+msgid "Term"
+msgstr "ศัพท์"
+
+msgid "Industry"
+msgstr "อุตสาหกรรม"
+
+msgid "Never translate"
+msgstr "ไม่แปล"
+
+msgid "Save entry"
+msgstr "บันทึกรายการ"
+
+msgid "Protected"
+msgstr "ป้องกันแล้ว"
+
+msgid "Kind"
+msgstr "ประเภท"
+
+msgid "Item"
+msgstr "รายการ"
+
+msgid "Attempts"
+msgstr "จำนวนครั้งที่ลอง"
+
+msgid "Error"
+msgstr "ข้อผิดพลาด"
+
+msgid "Publication review"
+msgstr "การตรวจสอบก่อนเผยแพร่"
+
+msgid "Approve"
+msgstr "อนุมัติ"
+
+msgid "Reject"
+msgstr "ปฏิเสธ"
+
+msgid "Nothing awaiting review."
+msgstr "ไม่มีรายการรอตรวจสอบ"
+
+msgid "Withdraw item"
+msgstr "ถอนรายการ"
+
+msgid "Resolve"
+msgstr "แก้ไขแล้ว"
+
+msgid "Dismiss"
+msgstr "ปิดทิ้ง"
+
+msgid "No reports."
+msgstr "ไม่มีรายงาน"
+
+msgid "Suggested taxonomy terms"
+msgstr "ศัพท์อนุกรมวิธานที่เสนอ"
+
+msgid "Only the proposed term is shown; private prompt text is not visible here."
+msgstr "แสดงเฉพาะศัพท์ที่เสนอ ไม่แสดงข้อความพรอมต์ส่วนตัว"
+
+msgid "Nothing to review."
+msgstr "ไม่มีอะไรให้ตรวจสอบ"
+
+msgid "Import sources"
+msgstr "แหล่งนำเข้า"
+
+msgid "Platform"
+msgstr "แพลตฟอร์ม"
+
+msgid "Allowed hosts"
+msgstr "โฮสต์ที่อนุญาต"
+
+msgid "Default license"
+msgstr "ใบอนุญาตเริ่มต้น"
+
+msgid "Redistribution"
+msgstr "การเผยแพร่ต่อ"
+
+msgid "Requests/min"
+msgstr "คำขอ/นาที"
+
+msgid "Add source"
+msgstr "เพิ่มแหล่งที่มา"
+
+msgid "Review AI-suggested terms"
+msgstr "ตรวจสอบศัพท์ที่ AI เสนอ"
+
+msgid "Parent"
+msgstr "ระดับบน"
+
+msgid "Order"
+msgstr "ลำดับ"
+
+msgid "New parent ID"
+msgstr "ID ระดับบนใหม่"
+
+msgid "parent id"
+msgstr "ID ระดับบน"
+
+msgid "Add category"
+msgstr "เพิ่มหมวดหมู่"
+
+msgid "Merge categories"
+msgstr "รวมหมวดหมู่"
+
+msgid "From"
+msgstr "จาก"
+
+msgid "Into"
+msgstr "ไปยัง"
+
+msgid "Merge"
+msgstr "รวม"
+
+msgid "Items"
+msgstr "รายการ"
+
+msgid "Curated page"
+msgstr "หน้าคัดสรร"
+
+msgid "Curated — remove"
+msgstr "คัดสรร — นำออก"
+
+msgid "Make curated"
+msgstr "ตั้งเป็นคัดสรร"
+
+msgid "Add tag"
+msgstr "เพิ่มแท็ก"
+
+msgid "Curated"
+msgstr "คัดสรร"
+
+msgid "Merge tags"
+msgstr "รวมแท็ก"
+
+msgid "Aliases"
+msgstr "นามแฝง"
+
+msgid "Expansion"
+msgstr "รูปแบบขยาย"
+
+msgid "Target kind"
+msgstr "ประเภทเป้าหมาย"
+
+msgid "Target ID"
+msgstr "ID เป้าหมาย"
+
+msgid "Add alias"
+msgstr "เพิ่มนามแฝง"
+
+msgid "Retry all failed (this filter)"
+msgstr "ลองใหม่ทั้งหมดที่ล้มเหลว (ตัวกรองนี้)"
+
+msgid "AI usage"
+msgstr "การใช้งาน AI"
+
+msgid "Period"
+msgstr "ช่วงเวลา"
+
+msgid "Show"
+msgstr "แสดง"
+
+msgid "Actual spend"
+msgstr "ค่าใช้จ่ายจริง"
+
+msgid "Remaining"
+msgstr "คงเหลือ"
+
+msgid "Pending jobs"
+msgstr "งานที่รอดำเนินการ"
+
+msgid "Retried jobs"
+msgstr "งานที่ลองใหม่"
+
+msgid "By"
+msgstr "แยกตาม"
+
+msgid "Input tokens"
+msgstr "โทเค็นอินพุต"
+
+msgid "Output tokens"
+msgstr "โทเค็นเอาต์พุต"
+
+msgid "Retries"
+msgstr "การลองใหม่"
+
+msgid "By user"
+msgstr "ตามผู้ใช้"
+
+msgid "Ambiguous reservations"
+msgstr "การสำรองที่ไม่ชัดเจน"
+
+msgid "Release"
+msgstr "ปล่อย"
+
+msgid "Estimated throughput"
+msgstr "ปริมาณงานโดยประมาณ"
+
+msgid "estimate, not actual spend"
+msgstr "ค่าประเมิน ไม่ใช่ค่าใช้จ่ายจริง"
+
+msgid "Role"
+msgstr "บทบาท"
+
+msgid "Active"
+msgstr "ใช้งานอยู่"
+
+msgid "Suspended"
+msgstr "ถูกระงับ"
+
+msgid "Public"
+msgstr "สาธารณะ"
+
+msgid "AI spend"
+msgstr "ค่าใช้จ่าย AI"
+
+msgid "Change role"
+msgstr "เปลี่ยนบทบาท"
+
+msgid "Suspend account"
+msgstr "ระงับบัญชี"
+
+msgid "Reactivate account"
+msgstr "เปิดใช้บัญชีอีกครั้ง"
+
+msgid "Daily AI jobs"
+msgstr "งาน AI รายวัน"
+
+msgid "Monthly AI USD"
+msgstr "USD สำหรับ AI รายเดือน"
+
+msgid "Save quota"
+msgstr "บันทึกโควตา"
+
+msgid "Recent changes"
+msgstr "การเปลี่ยนแปลงล่าสุด"
+
+msgid "Search users"
+msgstr "ค้นหาผู้ใช้"
+
+msgid "Username"
+msgstr "ชื่อผู้ใช้"
+
+msgid "Joined"
+msgstr "เข้าร่วมเมื่อ"

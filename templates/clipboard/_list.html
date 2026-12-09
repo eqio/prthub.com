@@ -1,0 +1,1 @@
+{% load i18n %}<div id="clip-list" aria-live="polite">{% for e in entries %}{% include "clipboard/_entry.html" %}{% empty %}<p class="empty">{% translate "Your clipboard is empty or nothing matches." %}</p>{% endfor %}</div>

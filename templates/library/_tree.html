@@ -1,0 +1,14 @@
+{% load i18n %}<ul>
+{% for node in nodes %}
+  <li>
+  {% if node.kids %}
+    <details id="node-{{ node.pk }}" {% if category and node.pk in category.path %}open{% endif %}>
+      <summary><a href="{% url 'library:category' node.pk %}" data-cat="{{ node.pk }}" {% if category and category.pk == node.pk %}aria-current="true"{% endif %}>{{ node.display }}</a></summary>
+      {% include "library/_tree.html" with nodes=node.kids %}
+    </details>
+  {% else %}
+    <a class="leaf" href="{% url 'library:category' node.pk %}" data-cat="{{ node.pk }}" {% if category and category.pk == node.pk %}aria-current="true"{% endif %}>{{ node.display }}</a>
+  {% endif %}
+  </li>
+{% endfor %}
+</ul>

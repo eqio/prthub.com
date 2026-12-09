@@ -1,0 +1,7 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "Import / export" %}</h1>
+<p>{% translate "Exports contain public records only. Private prompt and clipboard bodies are never exported." %}</p>
+<ul><li><a href="?scope=public_items">{% translate "Public items" %}</a></li><li><a href="?scope=taxonomy">{% translate "Taxonomy" %}</a></li><li><a href="?scope=glossary">{% translate "Glossary" %}</a></li><li><a href="?scope=audit">{% translate "Audit log" %}</a></li></ul>
+<form method="post" action="{% url 'manage:import' %}" enctype="multipart/form-data">{% csrf_token %}<label>{% translate "Import taxonomy or glossary JSON" %} <input type="file" name="file" accept="application/json" required></label> <button class="btn">{% translate "Import" %}</button></form>
+{% endblock %}

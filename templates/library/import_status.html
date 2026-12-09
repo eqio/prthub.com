@@ -1,0 +1,2 @@
+{% extends "base.html" %}{% load i18n %}
+{% block content %}<h1>{% translate "Import" %}</h1><p class="muted">{{ req.url }}</p>{% include "library/_import_status.html" %}{% endblock %}

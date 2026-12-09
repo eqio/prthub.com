@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "Not found" %} · PRTHub{% endblock %}
+{% block seo %}<meta name="robots" content="noindex">{% endblock %}
+{% block content %}<div class="panel narrow"><h1>{% translate "Not found" %}</h1><p>{% translate "This page does not exist or is not available to you." %}</p><p><a href="{% url 'library:home' %}">{% translate "Back to the library" %}</a></p></div>{% endblock %}

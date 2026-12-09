@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+staticfiles/
+media/
+.pytest_cache/
+test-results/
+backups/
+docs/evidence/tmp/

@@ -1,0 +1,1720 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: nl\n"
+
+msgid "Email (optional, for password recovery)"
+msgstr "E-mail (optioneel, voor wachtwoordherstel)"
+
+msgid "Interface language"
+msgstr "Interfacetaal"
+
+msgid "Preferred authoring language"
+msgstr "Voorkeurstaal voor schrijven"
+
+msgid "Content viewing and copying language"
+msgstr "Taal voor weergeven en kopiëren van inhoud"
+
+msgid "Same as interface"
+msgstr "Zelfde als interface"
+
+msgid "Welcome to PRTHub. Your account is ready."
+msgstr "Welkom bij PRTHub. Je account is klaar."
+
+msgid "We sent a verification link to your email address."
+msgstr "We hebben een verificatielink naar je e-mailadres gestuurd."
+
+msgid "Preferences saved."
+msgstr "Voorkeuren opgeslagen."
+
+msgid "Verify your PRTHub email"
+msgstr "Verifieer je PRTHub-e-mail"
+
+msgid "Email verified. You can now use it for password recovery."
+msgstr "E-mail geverifieerd. Je kunt hem nu gebruiken voor wachtwoordherstel."
+
+msgid "This verification link is invalid or has expired."
+msgstr "Deze verificatielink is ongeldig of verlopen."
+
+msgid "The entry is empty."
+msgstr "De invoer is leeg."
+
+msgid "Saved to My Clipboard."
+msgstr "Opgeslagen in Mijn klembord."
+
+msgid "Deleted."
+msgstr "Verwijderd."
+
+msgid "Converted to a private fragment. Your clipboard entry is unchanged."
+msgstr "Omgezet naar privéfragment. Je klembordinvoer blijft ongewijzigd."
+
+msgid "Added to Composer"
+msgstr "Toegevoegd aan Composer"
+
+msgid "Same request as before: showing the existing result."
+msgstr "Zelfde verzoek als eerder: het bestaande resultaat wordt getoond."
+
+msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
+msgstr "Controleer de gemarkeerde punten voor het opslaan: beschermde tekst ontbreekt of een vergrendelde passage is gewijzigd."
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "Samengevoegde prompt geaccepteerd. Je kunt hem nog bewerken, kopiëren of opslaan."
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "Fragment bijgewerkt naar de nieuwere revisie."
+
+msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
+msgstr "De samengevoegde versie is gemarkeerd. Corrigeer haar of bevestig toch opslaan."
+
+msgid "Composition saved privately."
+msgstr "Compositie privé opgeslagen."
+
+msgid "Folder created."
+msgstr "Map aangemaakt."
+
+msgid "Enter a folder name."
+msgstr "Voer een mapnaam in."
+
+msgid "Folder deleted. Its favorites remain in your default list."
+msgstr "Map verwijderd. De favorieten blijven in je standaardlijst."
+
+msgid "Favorite moved."
+msgstr "Favoriet verplaatst."
+
+msgid "Saved privately. The original text is stored exactly as entered."
+msgstr "Privé opgeslagen. De originele tekst wordt exact zo bewaard als ingevoerd."
+
+msgid "Enter a valid URL."
+msgstr "Voer een geldige URL in."
+
+msgid "This URL is not a supported source. Use “Paste from another platform” and record the source and licence."
+msgstr "Deze URL is geen ondersteunde bron. Gebruik 'Plakken vanaf een ander platform' en leg bron en licentie vast."
+
+msgid "The source could not be reached. Try again later."
+msgstr "De bron was niet bereikbaar. Probeer het later opnieuw."
+
+msgid "Composition"
+msgstr "Compositie"
+
+msgid "Saved as a new private revision. Any published version is unchanged."
+msgstr "Opgeslagen als nieuwe privérevisie. Een gepubliceerde versie blijft ongewijzigd."
+
+msgid "This item cannot be published yet. Resolve the issues listed below."
+msgstr "Dit item kan nog niet worden gepubliceerd. Los de onderstaande problemen op."
+
+msgid "Submitted for review. It becomes public after an operator approves it."
+msgstr "Ingediend voor beoordeling. Het wordt openbaar nadat een operator het goedkeurt."
+
+msgid "Published. Translations into all site languages have been queued."
+msgstr "Gepubliceerd. Vertalingen naar alle sitetalen staan in de wachtrij."
+
+msgid "The item is private again. Public links no longer show it."
+msgstr "Het item is weer privé. Openbare links tonen het niet meer."
+
+msgid "Publication withdrawn. Public access stopped immediately."
+msgstr "Publicatie ingetrokken. Openbare toegang is direct gestopt."
+
+msgid "Moved to trash. You can restore it from My Library."
+msgstr "Naar de prullenbak verplaatst. Je kunt het herstellen via Mijn bibliotheek."
+
+msgid "Restored."
+msgstr "Hersteld."
+
+msgid "Translation saved and marked human-reviewed."
+msgstr "Vertaling opgeslagen en gemarkeerd als door mens beoordeeld."
+
+msgid "Type"
+msgstr "Type"
+
+msgid "Complete prompt"
+msgstr "Volledige prompt"
+
+msgid "Fragment"
+msgstr "Fragment"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Summary"
+msgstr "Samenvatting"
+
+msgid "Prompt text"
+msgstr "Prompttekst"
+
+msgid "Source language"
+msgstr "Brontaal"
+
+msgid "Detect automatically"
+msgstr "Automatisch detecteren"
+
+msgid "Primary category"
+msgstr "Hoofdcategorie"
+
+msgid "Additional categories"
+msgstr "Extra categorieën"
+
+msgid "Tags"
+msgstr "Tags"
+
+msgid "License"
+msgstr "Licentie"
+
+msgid "Sharing rights"
+msgstr "Deelrechten"
+
+msgid "I may share this publicly"
+msgstr "Ik mag dit openbaar delen"
+
+msgid "Unknown"
+msgstr "Onbekend"
+
+msgid "Not allowed"
+msgstr "Niet toegestaan"
+
+msgid "Attribution"
+msgstr "Naamsvermelding"
+
+msgid "Allow others to save copies"
+msgstr "Anderen toestaan kopieën op te slaan"
+
+msgid "Variables (one per line: name | description)"
+msgstr "Variabelen (één per regel: naam | beschrijving)"
+
+msgid "Keep-verbatim passages (separate with a line containing ---)"
+msgstr "Letterlijk te behouden passages (scheiden met een regel met ---)"
+
+msgid "Source platform"
+msgstr "Bronplatform"
+
+msgid "Source URL"
+msgstr "Bron-URL"
+
+msgid "Original author"
+msgstr "Oorspronkelijke auteur"
+
+msgid "The author does not permit copies of this item."
+msgstr "De auteur staat geen kopieën van dit item toe."
+
+msgid "Saved a private copy. The original and its author are unchanged."
+msgstr "Privékopie opgeslagen. Het origineel en de auteur blijven ongewijzigd."
+
+msgid "Thank you. An operator will review this report."
+msgstr "Bedankt. Een operator beoordeelt deze melding."
+
+msgid "Only site administrators can change roles."
+msgstr "Alleen sitebeheerders kunnen rollen wijzigen."
+
+msgid "You cannot suspend yourself."
+msgstr "Je kunt jezelf niet blokkeren."
+
+msgid "Saved."
+msgstr "Opgeslagen."
+
+msgid "Choose a new, unique category ID."
+msgstr "Kies een nieuwe, unieke categorie-ID."
+
+msgid "Choose a new, unique tag ID."
+msgstr "Kies een nieuwe, unieke tag-ID."
+
+msgid "Enter the alias term."
+msgstr "Voer de aliasterm in."
+
+msgid "Glossary updated (version %(v)s)."
+msgstr "Woordenlijst bijgewerkt (versie %(v)s)."
+
+msgid "%(n)s of %(m)s items changed."
+msgstr "%(n)s van %(m)s items gewijzigd."
+
+msgid "The file is not valid JSON."
+msgstr "Het bestand is geen geldige JSON."
+
+msgid "Unsupported import scope."
+msgstr "Niet-ondersteund importbereik."
+
+msgid "Imported %(n)s records."
+msgstr "%(n)s records geïmporteerd."
+
+msgid "Key saved: %(m)s"
+msgstr "Sleutel opgeslagen: %(m)s"
+
+msgid "Key not saved: %(e)s"
+msgstr "Sleutel niet opgeslagen: %(e)s"
+
+msgid "Rotated. Active key: %(m)s"
+msgstr "Geroteerd. Actieve sleutel: %(m)s"
+
+msgid "Model %(m)s is not verified for this account. Run the catalog check."
+msgstr "Model %(m)s is niet geverifieerd voor dit account. Voer de cataloguscontrole uit."
+
+msgid "Enter valid prices."
+msgstr "Voer geldige prijzen in."
+
+msgid "Enter a valid amount."
+msgstr "Voer een geldig bedrag in."
+
+msgid "Key works: %(n)s models visible."
+msgstr "Sleutel werkt: %(n)s modellen zichtbaar."
+
+msgid "Key test failed: %(e)s"
+msgstr "Sleuteltest mislukt: %(e)s"
+
+msgid "Catalog check failed: %(e)s"
+msgstr "Cataloguscontrole mislukt: %(e)s"
+
+msgid "Catalog checked: %(n)s models visible to this account."
+msgstr "Catalogus gecontroleerd: %(n)s modellen zichtbaar voor dit account."
+
+msgid "Access denied"
+msgstr "Toegang geweigerd"
+
+msgid "You do not have permission for this action."
+msgstr "Je hebt geen toestemming voor deze actie."
+
+msgid "Not found"
+msgstr "Niet gevonden"
+
+msgid "This page does not exist or is not available to you."
+msgstr "Deze pagina bestaat niet of is niet beschikbaar voor jou."
+
+msgid "Back to the library"
+msgstr "Terug naar de bibliotheek"
+
+msgid "Sign in"
+msgstr "Inloggen"
+
+msgid "Too many failed attempts. Please wait 15 minutes and try again."
+msgstr "Te veel mislukte pogingen. Wacht 15 minuten en probeer opnieuw."
+
+msgid "Forgot your password?"
+msgstr "Wachtwoord vergeten?"
+
+msgid "Register"
+msgstr "Registreren"
+
+msgid "Reset password"
+msgstr "Wachtwoord resetten"
+
+msgid "Recovery links are sent only to verified email addresses."
+msgstr "Herstellinks worden alleen naar geverifieerde e-mailadressen gestuurd."
+
+msgid "Send link"
+msgstr "Link versturen"
+
+msgid "Choose a new password"
+msgstr "Kies een nieuw wachtwoord"
+
+msgid "Save"
+msgstr "Opslaan"
+
+msgid "Check your email"
+msgstr "Controleer je e-mail"
+
+msgid "If a verified account uses that address, a reset link is on its way."
+msgstr "Als een geverifieerd account dat adres gebruikt, is er een resetlink onderweg."
+
+msgid "Reset your PRTHub password:"
+msgstr "Reset je PRTHub-wachtwoord:"
+
+msgid "Preferences"
+msgstr "Voorkeuren"
+
+msgid "Email verified"
+msgstr "E-mail geverifieerd"
+
+msgid "Email not verified yet — check your inbox."
+msgstr "E-mail nog niet geverifieerd — controleer je inbox."
+
+msgid "Create your account"
+msgstr "Maak je account aan"
+
+msgid "A username and password are enough. Email is optional and only used for password recovery after you verify it."
+msgstr "Een gebruikersnaam en wachtwoord volstaan. E-mail is optioneel en wordt na verificatie alleen gebruikt voor wachtwoordherstel."
+
+msgid "Already registered?"
+msgstr "Al geregistreerd?"
+
+msgid "Find industry-specific AI prompts, copy them instantly, save fragments and combine them into complete prompts."
+msgstr "Vind branchespecifieke AI-prompts, kopieer ze direct, bewaar fragmenten en combineer ze tot volledige prompts."
+
+msgid "Copied"
+msgstr "Gekopieerd"
+
+msgid "Copy failed"
+msgstr "Kopiëren mislukt"
+
+msgid "Inserted at cursor"
+msgstr "Ingevoegd bij cursor"
+
+msgid "Skip to content"
+msgstr "Naar inhoud springen"
+
+msgid "Main"
+msgstr "Hoofdmenu"
+
+msgid "Library"
+msgstr "Bibliotheek"
+
+msgid "My Library"
+msgstr "Mijn bibliotheek"
+
+msgid "Favorites"
+msgstr "Favorieten"
+
+msgid "Composer"
+msgstr "Composer"
+
+msgid "My Clipboard"
+msgstr "Mijn klembord"
+
+msgid "New or Import"
+msgstr "Nieuw of importeren"
+
+msgid "Manage"
+msgstr "Beheer"
+
+msgid "Switch"
+msgstr "Wisselen"
+
+msgid "Sign out"
+msgstr "Uitloggen"
+
+msgid "Prompts you can copy, save and combine."
+msgstr "Prompts om te kopiëren, op te slaan en te combineren."
+
+msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
+msgstr "AI-functies sturen alleen de voor de taak benodigde tekst naar de geconfigureerde aanbieder (standaard OpenAI). Bladeren, zoeken, favorieten, kopiëren en vertalingen lezen roepen nooit een model aan."
+
+msgid "converted to fragment"
+msgstr "omgezet naar fragment"
+
+msgid "Copy"
+msgstr "Kopiëren"
+
+msgid "Unpin"
+msgstr "Losmaken"
+
+msgid "Pin"
+msgstr "Vastmaken"
+
+msgid "Edit"
+msgstr "Bewerken"
+
+msgid "Convert to Prompt Fragment"
+msgstr "Omzetten naar promptfragment"
+
+msgid "Delete"
+msgstr "Verwijderen"
+
+msgid "Your clipboard is empty or nothing matches."
+msgstr "Je klembord is leeg of niets komt overeen."
+
+msgid "Search clipboard"
+msgstr "Klembord doorzoeken"
+
+msgid "Insert puts the entry at the cursor in the prompt text."
+msgstr "'Invoegen' plaatst het item bij de cursor in de prompttekst."
+
+msgid "Insert"
+msgstr "Invoegen"
+
+msgid "No entries."
+msgstr "Geen items."
+
+msgid "New entry"
+msgstr "Nieuw item"
+
+msgid "Edit clipboard entry"
+msgstr "Klembordinvoer bewerken"
+
+msgid "New clipboard entry"
+msgstr "Nieuw klembordinvoer"
+
+msgid "Title (optional — the first line is used)"
+msgstr "Titel (optioneel — de eerste regel wordt gebruikt)"
+
+msgid "Text"
+msgstr "Tekst"
+
+msgid "Whitespace, tabs, indentation and line breaks are kept exactly."
+msgstr "Spaties, tabs, inspringing en regeleinden blijven exact behouden."
+
+msgid "Tags (comma-separated)"
+msgstr "Tags (kommagescheiden)"
+
+msgid "Cancel"
+msgstr "Annuleren"
+
+msgid "Private text you paste often — plain text, code or tab-separated rows. Available on every device you sign in to. Ordinary entries never use AI."
+msgstr "Privétekst die je vaak plakt: platte tekst, code of door tabs gescheiden rijen. Beschikbaar op elk apparaat waarop je inlogt. Gewone items gebruiken nooit AI."
+
+msgid "Remove filter"
+msgstr "Filter verwijderen"
+
+msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
+msgstr "Je compositie is leeg. Gebruik 'Toevoegen aan Composer' bij een prompt of fragment."
+
+msgid "Browse the library"
+msgstr "Bibliotheek bekijken"
+
+msgid "Ordered fragments"
+msgstr "Geordende fragmenten"
+
+msgid "Own text"
+msgstr "Eigen tekst"
+
+msgid "Move up"
+msgstr "Omhoog"
+
+msgid "Move down"
+msgstr "Omlaag"
+
+msgid "Keep verbatim"
+msgstr "Letterlijk behouden"
+
+msgid "Remove"
+msgstr "Verwijderen"
+
+msgid "Update"
+msgstr "Bijwerken"
+
+msgid "Add your own text"
+msgstr "Eigen tekst toevoegen"
+
+msgid "Add"
+msgstr "Toevoegen"
+
+msgid "Newer revision available"
+msgstr "Nieuwere revisie beschikbaar"
+
+msgid "Upgrade this composition"
+msgstr "Deze compositie upgraden"
+
+msgid "Ordered original"
+msgstr "Geordend origineel"
+
+msgid "Always available — no AI needed."
+msgstr "Altijd beschikbaar, geen AI nodig."
+
+msgid "Preview with your values"
+msgstr "Voorbeeld met je waarden"
+
+msgid "Copy ordered original"
+msgstr "Geordend origineel kopiëren"
+
+msgid "Conflicting requirements"
+msgstr "Tegenstrijdige eisen"
+
+msgid "Output format conflict"
+msgstr "Conflict in uitvoerformaat"
+
+msgid "Apply my choice and fuse"
+msgstr "Mijn keuze toepassen en samenvoegen"
+
+msgid "Fuse with AI"
+msgstr "Samenvoegen met AI"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "Samenvoegen… het geordende origineel blijft hierboven beschikbaar."
+
+msgid "Fusion did not complete:"
+msgstr "Samenvoegen is niet voltooid:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "Kopieer of bewerk in plaats daarvan het geordende origineel."
+
+msgid "All protected text and locked passages are present."
+msgstr "Alle beschermde tekst en vergrendelde passages zijn aanwezig."
+
+msgid "Check before confirming:"
+msgstr "Controleer vóór bevestigen:"
+
+msgid "locked passage missing"
+msgstr "vergrendelde passage ontbreekt"
+
+msgid "Your conflict decisions were applied."
+msgstr "Je beslissingen over conflicten zijn toegepast."
+
+msgid "Fused draft (editable)"
+msgstr "Samengevoegde versie (bewerkbaar)"
+
+msgid "Fused draft"
+msgstr "Samengevoegde versie"
+
+msgid "Accept edits"
+msgstr "Wijzigingen accepteren"
+
+msgid "Copy fused prompt"
+msgstr "Samengevoegde prompt kopiëren"
+
+msgid "Source fragments"
+msgstr "Bronfragmenten"
+
+msgid "Fuse again (same request)"
+msgstr "Opnieuw samenvoegen (zelfde verzoek)"
+
+msgid "Regenerate (new request)"
+msgstr "Opnieuw genereren (nieuw verzoek)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "AI is niet geconfigureerd; het geordende origineel kopiëren werkt nog steeds."
+
+msgid "Goal and variables"
+msgstr "Doel en variabelen"
+
+msgid "Task goal (optional)"
+msgstr "Taakdoel (optioneel)"
+
+msgid "Named variables"
+msgstr "Benoemde variabelen"
+
+msgid "Variable name"
+msgstr "Variabelenaam"
+
+msgid "Description"
+msgstr "Beschrijving"
+
+msgid "New variable name"
+msgstr "Nieuwe variabelenaam"
+
+msgid "Save goal and variables"
+msgstr "Doel en variabelen opslaan"
+
+msgid "Your values (this device only)"
+msgstr "Je waarden (alleen op dit apparaat)"
+
+msgid "Values such as customer names stay in this browser. They are used only for preview and copy, never saved or published."
+msgstr "Waarden zoals klantnamen blijven in deze browser. Ze worden alleen gebruikt voor voorbeeld en kopiëren, nooit opgeslagen of gepubliceerd."
+
+msgid "Clear values"
+msgstr "Waarden wissen"
+
+msgid "Accepted fused prompt"
+msgstr "Geaccepteerde samengevoegde prompt"
+
+msgid "Save even though the draft is flagged"
+msgstr "Opslaan ook al is de versie gemarkeerd"
+
+msgid "Save composition privately"
+msgstr "Compositie privé opslaan"
+
+msgid "Sign in to save. Your selection is kept."
+msgstr "Log in om op te slaan. Je selectie blijft behouden."
+
+msgid "Start a new composition"
+msgstr "Nieuwe compositie starten"
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "Verzamel fragmenten uit alle categorieën, orden ze, voeg eigen tekst toe en kopieer dan het geordende origineel of voeg het met AI samen tot één samenhangende prompt."
+
+msgid "by"
+msgstr "door"
+
+msgid "Add to Composer"
+msgstr "Toevoegen aan Composer"
+
+msgid "Folder"
+msgstr "Map"
+
+msgid "No folder"
+msgstr "Geen map"
+
+msgid "Move"
+msgstr "Verplaatsen"
+
+msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
+msgstr "Nog geen favorieten. Gebruik ☆ Favoriet op een kaart of detailpagina."
+
+msgid "%(n)s favorite is no longer available (withdrawn or made private)."
+msgstr "%(n)s favoriet is niet meer beschikbaar (ingetrokken of privé gemaakt)."
+
+msgid "Folders"
+msgstr "Mappen"
+
+msgid "All favorites (default list)"
+msgstr "Alle favorieten (standaardlijst)"
+
+msgid "New folder"
+msgstr "Nieuwe map"
+
+msgid "Create"
+msgstr "Aanmaken"
+
+msgid "Rename folder"
+msgstr "Map hernoemen"
+
+msgid "Rename"
+msgstr "Hernoemen"
+
+msgid "Delete folder"
+msgstr "Map verwijderen"
+
+msgid "Language shown"
+msgstr "Getoonde taal"
+
+msgid "original"
+msgstr "origineel"
+
+msgid "Published"
+msgstr "Gepubliceerd"
+
+msgid "Withdrawn"
+msgstr "Ingetrokken"
+
+msgid "Private"
+msgstr "Privé"
+
+msgid "Quick preview"
+msgstr "Snelle voorvertoning"
+
+msgid "Import"
+msgstr "Importeren"
+
+msgid "No results."
+msgstr "Geen resultaten."
+
+msgid "Favorited"
+msgstr "Gefavoriet"
+
+msgid "Favorite"
+msgstr "Favoriet"
+
+msgid "Added to favorites"
+msgstr "Toegevoegd aan favorieten"
+
+msgid "Removed from favorites"
+msgstr "Verwijderd uit favorieten"
+
+msgid "Optional — the first line is used if empty."
+msgstr "Optioneel — leeg gebruikt de eerste regel."
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Already in your library with identical content. The existing revision was reused; nothing was charged."
+msgstr "Staat al in je bibliotheek met identieke inhoud. De bestaande revisie is hergebruikt; er is niets in rekening gebracht."
+
+msgid "Open the imported prompt"
+msgstr "Geïmporteerde prompt openen"
+
+msgid "Open full page"
+msgstr "Volledige pagina openen"
+
+msgid "Showing the original (%(lang)s). The %(req)s version is not ready yet."
+msgstr "Het origineel (%(lang)s) wordt getoond. De versie in %(req)s is nog niet klaar."
+
+msgid "This translation is flagged for review."
+msgstr "Deze vertaling is gemarkeerd voor beoordeling."
+
+msgid "Fill variables (kept on this device only)"
+msgstr "Variabelen invullen (alleen op dit apparaat)"
+
+msgid "Copy with values"
+msgstr "Kopiëren met waarden"
+
+msgid "Copy template"
+msgstr "Sjabloon kopiëren"
+
+msgid "Active filters"
+msgstr "Actieve filters"
+
+msgid "Category"
+msgstr "Categorie"
+
+msgid "%(n)s result"
+msgstr "%(n)s resultaat"
+
+msgid "No clipboard entries match."
+msgstr "Geen klembordinvoer komt overeen."
+
+msgid "Nothing matches yet. Try fewer words, another spelling or a parent category."
+msgstr "Nog niets gevonden. Probeer minder woorden, een andere spelling of een bovenliggende categorie."
+
+msgid "No prompts here yet."
+msgstr "Hier zijn nog geen prompts."
+
+msgid "Pages"
+msgstr "Pagina's"
+
+msgid "Previous"
+msgstr "Vorige"
+
+msgid "Page %(a)s of %(b)s"
+msgstr "Pagina %(a)s van %(b)s"
+
+msgid "Next"
+msgstr "Volgende"
+
+msgid "AI suggestions"
+msgstr "AI-suggesties"
+
+msgid "No AI organisation was requested for this revision."
+msgstr "Voor deze revisie is geen AI-ordening aangevraagd."
+
+msgid "Organising in the background… you can keep editing and copying."
+msgstr "Op de achtergrond ordenen… je kunt blijven bewerken en kopiëren."
+
+msgid "AI organisation is unavailable for this revision:"
+msgstr "AI-ordening is niet beschikbaar voor deze revisie:"
+
+msgid "Your original is saved and can be copied, categorised and tagged manually."
+msgstr "Je origineel is opgeslagen en kan worden gekopieerd, handmatig gecategoriseerd en getagd."
+
+msgid "operator review"
+msgstr "beoordeling door operator"
+
+msgid "Source passage"
+msgstr "Brontekst"
+
+msgid "Edit suggestion"
+msgstr "Suggestie bewerken"
+
+msgid "Accept edited"
+msgstr "Bewerkte versie accepteren"
+
+msgid "Accept"
+msgstr "Accepteren"
+
+msgid "Discard"
+msgstr "Verwerpen"
+
+msgid "Open the new fragment"
+msgstr "Nieuw fragment openen"
+
+msgid "prompts"
+msgstr "prompts"
+
+msgid "Copy-ready AI prompts and reusable fragments for %(c)s."
+msgstr "Kopieerklare AI-prompts en herbruikbare fragmenten voor %(c)s."
+
+msgid "Breadcrumb"
+msgstr "Kruimelpad"
+
+msgid "human-reviewed"
+msgstr "door mens beoordeeld"
+
+msgid "translation"
+msgstr "vertaling"
+
+msgid "Save a copy"
+msgstr "Kopie opslaan"
+
+msgid "Save to My Clipboard"
+msgstr "Opslaan in Mijn klembord"
+
+msgid "Plain text"
+msgstr "Platte tekst"
+
+msgid "Open in Composer"
+msgstr "Openen in Composer"
+
+msgid "Languages"
+msgstr "Talen"
+
+msgid "ready"
+msgstr "gereed"
+
+msgid "Translation status"
+msgstr "Vertaalstatus"
+
+msgid "About"
+msgstr "Over"
+
+msgid "Author"
+msgstr "Auteur"
+
+msgid "Source"
+msgstr "Bron"
+
+msgid "Copied from"
+msgstr "Gekopieerd van"
+
+msgid "Revision"
+msgstr "Revisie"
+
+msgid "Categories"
+msgstr "Categorieën"
+
+msgid "Built from"
+msgstr "Opgebouwd uit"
+
+msgid "Report"
+msgstr "Melden"
+
+msgid "Reason"
+msgstr "Reden"
+
+msgid "Copyright / license"
+msgstr "Auteursrecht / licentie"
+
+msgid "Spam"
+msgstr "Spam"
+
+msgid "Harmful content"
+msgstr "Schadelijke inhoud"
+
+msgid "Wrong or broken"
+msgstr "Onjuist of kapot"
+
+msgid "Other"
+msgstr "Overig"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Send report"
+msgstr "Melding versturen"
+
+msgid "This draft differs from the published version, which stays unchanged until you publish again."
+msgstr "Deze versie wijkt af van de gepubliceerde versie, die ongewijzigd blijft tot je opnieuw publiceert."
+
+msgid "View"
+msgstr "Bekijken"
+
+msgid "Revisions"
+msgstr "Revisies"
+
+msgid "Translations"
+msgstr "Vertalingen"
+
+msgid "Publish this revision"
+msgstr "Deze revisie publiceren"
+
+msgid "Publish…"
+msgstr "Publiceren…"
+
+msgid "Withdraw"
+msgstr "Intrekken"
+
+msgid "Make private"
+msgstr "Privé maken"
+
+msgid "Move to trash"
+msgstr "Naar prullenbak"
+
+msgid "Save new revision"
+msgstr "Opslaan als nieuwe revisie"
+
+msgid "Selection → clipboard form"
+msgstr "Selectie → klembordformulier"
+
+msgid "Loading AI suggestions…"
+msgstr "AI-suggesties laden…"
+
+msgid "Loading clipboard…"
+msgstr "Klembord laden…"
+
+msgid "Background work"
+msgstr "Achtergrondwerk"
+
+msgid "None"
+msgstr "Geen"
+
+msgid "PRTHub — industry prompts to copy, save and combine"
+msgstr "PRTHub — branchespecifieke prompts om te kopiëren, op te slaan en te combineren"
+
+msgid "Prompt library"
+msgstr "Promptbibliotheek"
+
+msgid "Industry categories"
+msgstr "Branchecategorieën"
+
+msgid "Industries"
+msgstr "Branches"
+
+msgid "Close"
+msgstr "Sluiten"
+
+msgid "All industries"
+msgstr "Alle branches"
+
+msgid "Popular tags"
+msgstr "Populaire tags"
+
+msgid "Search prompts"
+msgstr "Prompts zoeken"
+
+msgid "e.g. RS-485, 运放, schematic review"
+msgstr "bijv. RS-485, operationele versterker, schemacontrole"
+
+msgid "Suggestions"
+msgstr "Suggesties"
+
+msgid "Scope"
+msgstr "Bereik"
+
+msgid "All public"
+msgstr "Alle openbare"
+
+msgid "Current category"
+msgstr "Huidige categorie"
+
+msgid "My favorites"
+msgstr "Mijn favorieten"
+
+msgid "My private prompts"
+msgstr "Mijn privéprompts"
+
+msgid "My clipboard"
+msgstr "Mijn klembord"
+
+msgid "Sort"
+msgstr "Sorteren"
+
+msgid "Relevance"
+msgstr "Relevantie"
+
+msgid "Newest"
+msgstr "Nieuwste"
+
+msgid "Most favorited"
+msgstr "Meest gefavoriet"
+
+msgid "Search"
+msgstr "Zoeken"
+
+msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
+msgstr "Exacte identificaties, aliassen, woorddelen en typefouten werken allemaal. Zoeken gebruikt nooit AI."
+
+msgid "All types"
+msgstr "Alle typen"
+
+msgid "Complete prompts"
+msgstr "Volledige prompts"
+
+msgid "Fragments"
+msgstr "Fragmenten"
+
+msgid "Compositions"
+msgstr "Composities"
+
+msgid "Any status"
+msgstr "Elke status"
+
+msgid "Trash"
+msgstr "Prullenbak"
+
+msgid "Filter"
+msgstr "Filteren"
+
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "Zoek je privéprompts in de bibliotheek met het bereik 'Mijn privéprompts'."
+
+msgid "translations pending"
+msgstr "vertalingen in behandeling"
+
+msgid "draft differs from published"
+msgstr "versie wijkt af van gepubliceerde"
+
+msgid "Restore"
+msgstr "Herstellen"
+
+msgid "Nothing here yet. Write a prompt, save a fragment or import one."
+msgstr "Nog niets hier. Schrijf een prompt, bewaar een fragment of importeer er een."
+
+msgid "Write a prompt or fragment"
+msgstr "Prompt of fragment schrijven"
+
+msgid "Paste from another platform"
+msgstr "Plakken vanaf een ander platform"
+
+msgid "Import from a supported source"
+msgstr "Importeren uit een ondersteunde bron"
+
+msgid "Import by URL"
+msgstr "Importeren via URL"
+
+msgid "Supported sources:"
+msgstr "Ondersteunde bronnen:"
+
+msgid "The request is saved first and fetched in the background."
+msgstr "Het verzoek wordt eerst opgeslagen en daarna op de achtergrond opgehaald."
+
+msgid "Search %(n)s"
+msgstr "Zoek %(n)s"
+
+msgid "Search terms"
+msgstr "Zoektermen"
+
+msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
+msgstr "Plak alleen materiaal dat je mag verwerken. Leg bron en licentie vast; onbekende deelrechten houden het privé."
+
+msgid "Save privately"
+msgstr "Privé opslaan"
+
+msgid "The original is saved immediately; AI organisation runs in the background."
+msgstr "Het origineel wordt direct opgeslagen; de AI-ordening draait op de achtergrond."
+
+msgid "Publish"
+msgstr "Publiceren"
+
+msgid "This is exactly what becomes public. Per-use variable values are never published; placeholders stay as they are."
+msgstr "Dit wordt precies openbaar. Waarden per gebruik worden nooit gepubliceerd; plaatshouders blijven staan."
+
+msgid "Resolve before publishing"
+msgstr "Oplossen vóór publicatie"
+
+msgid "Sharing rights are unclear or not allowed for this licence. Choose a shareable licence and confirm you may share it."
+msgstr "Deelrechten zijn onduidelijk of niet toegestaan voor deze licentie. Kies een deelbare licentie en bevestig dat je mag delen."
+
+msgid "This licence requires an attribution notice."
+msgstr "Deze licentie vereist een naamsvermelding."
+
+msgid "This composition uses fragments that are not public. Remove them, or publish a shareable version you own and select it."
+msgstr "Deze compositie gebruikt niet-openbare fragmenten. Verwijder ze of publiceer een deelbare versie die je bezit en selecteer die."
+
+msgid "Public template"
+msgstr "Openbare sjabloon"
+
+msgid "Variables"
+msgstr "Variabelen"
+
+msgid "Public fields"
+msgstr "Openbare velden"
+
+msgid "Referenced revisions"
+msgstr "Gerefereerde revisies"
+
+msgid "public"
+msgstr "openbaar"
+
+msgid "your private fragment"
+msgstr "je privéfragment"
+
+msgid "withdrawn"
+msgstr "ingetrokken"
+
+msgid "not public"
+msgstr "niet openbaar"
+
+msgid "Publish that fragment"
+msgstr "Dat fragment publiceren"
+
+msgid "Pre-publication moderation is on: an operator reviews this before it becomes public."
+msgstr "Voorafgaande moderatie staat aan: een operator beoordeelt dit voordat het openbaar wordt."
+
+msgid "Confirm and publish"
+msgstr "Bevestigen en publiceren"
+
+msgid "Back to editor"
+msgstr "Terug naar editor"
+
+msgid "Origin"
+msgstr "Herkomst"
+
+msgid "Created"
+msgstr "Aangemaakt"
+
+msgid "published"
+msgstr "gepubliceerd"
+
+msgid "current"
+msgstr "huidig"
+
+msgid "Compare"
+msgstr "Vergelijken"
+
+msgid "Prompts tagged %(t)s."
+msgstr "Prompts met tag %(t)s."
+
+msgid "Correct translation"
+msgstr "Vertaling corrigeren"
+
+msgid "Translation"
+msgstr "Vertaling"
+
+msgid "Lock this human correction (retries and late results will not overwrite it)"
+msgstr "Deze menselijke correctie vergrendelen (nieuwe pogingen en late resultaten overschrijven haar niet)"
+
+msgid "Save as human-reviewed"
+msgstr "Opslaan als door mens beoordeeld"
+
+msgid "Original language"
+msgstr "Oorspronkelijke taal"
+
+msgid "Language"
+msgstr "Taal"
+
+msgid "Review"
+msgstr "Beoordeling"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Updated"
+msgstr "Bijgewerkt"
+
+msgid "Correct and lock"
+msgstr "Corrigeren en vergrendelen"
+
+msgid "Retry"
+msgstr "Opnieuw proberen"
+
+msgid "No translations scheduled for this revision."
+msgstr "Voor deze revisie zijn geen vertalingen gepland."
+
+msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
+msgstr "Schatting in afwachting: nog geen bruikbaar kostenvoorbeeld. Voer voorbeeldtokens in op de capaciteitspagina of draai enkele taken."
+
+msgid "Estimated available funds"
+msgstr "Geschatte beschikbare middelen"
+
+msgid "Private-only items"
+msgstr "Alleen privé-items"
+
+msgid "Public-only items"
+msgstr "Alleen openbare items"
+
+msgid "Weighted mix"
+msgstr "Gewogen mix"
+
+msgid "Per item"
+msgstr "Per item"
+
+msgid "Hosting costs are separate."
+msgstr "Hostingkosten zijn apart."
+
+msgid "Assumptions"
+msgstr "Aannames"
+
+msgid "Platform ID"
+msgstr "Platform-ID"
+
+msgid "Name"
+msgstr "Naam"
+
+msgid "Connector"
+msgstr "Connector"
+
+msgid "Manual paste only"
+msgstr "Alleen handmatig plakken"
+
+msgid "Allowed hosts (comma-separated)"
+msgstr "Toegestane hosts (kommagescheiden)"
+
+msgid "API base URL"
+msgstr "Basis-URL van de API"
+
+msgid "Requests per minute"
+msgstr "Verzoeken per minuut"
+
+msgid "Default licence"
+msgstr "Standaardlicentie"
+
+msgid "Default sharing rights"
+msgstr "Standaard deelrechten"
+
+msgid "Licence note"
+msgstr "Licentienotitie"
+
+msgid "Enabled"
+msgstr "Ingeschakeld"
+
+msgid "AI settings"
+msgstr "AI-instellingen"
+
+msgid "Submitted prompt text is processed by the configured provider (OpenAI by default). Only the text needed for each task is sent."
+msgstr "Ingediende prompttekst wordt verwerkt door de geconfigureerde aanbieder (standaard OpenAI). Per taak wordt alleen de benodigde tekst verzonden."
+
+msgid "Provider keys"
+msgstr "Aanbiedersleutels"
+
+msgid "A key is also provided by the deployment environment."
+msgstr "Een sleutel wordt ook door de implementatieomgeving geleverd."
+
+msgid "Label"
+msgstr "Label"
+
+msgid "Key"
+msgstr "Sleutel"
+
+msgid "State"
+msgstr "Status"
+
+msgid "Last test"
+msgstr "Laatste test"
+
+msgid "enabled"
+msgstr "ingeschakeld"
+
+msgid "disabled"
+msgstr "uitgeschakeld"
+
+msgid "selected"
+msgstr "geselecteerd"
+
+msgid "Test"
+msgstr "Testen"
+
+msgid "Disable"
+msgstr "Uitschakelen"
+
+msgid "Enable"
+msgstr "Inschakelen"
+
+msgid "Select"
+msgstr "Selecteren"
+
+msgid "new secret"
+msgstr "nieuw geheim"
+
+msgid "New secret"
+msgstr "Nieuw geheim"
+
+msgid "Rotate"
+msgstr "Roteren"
+
+msgid "API key (write-only)"
+msgstr "API-sleutel (alleen schrijven)"
+
+msgid "Save key"
+msgstr "Sleutel opslaan"
+
+msgid "Model routes"
+msgstr "Modelroutes"
+
+msgid "Check provider catalog"
+msgstr "Aanbiedercatalogus controleren"
+
+msgid "Task"
+msgstr "Taak"
+
+msgid "Max output tokens"
+msgstr "Max. uitvoertokens"
+
+msgid "Batch"
+msgstr "Batch"
+
+msgid "Verified models"
+msgstr "Geverifieerde modellen"
+
+msgid "Prices (USD per million tokens)"
+msgstr "Prijzen (USD per miljoen tokens)"
+
+msgid "Input"
+msgstr "Invoer"
+
+msgid "Output"
+msgstr "Uitvoer"
+
+msgid "Batch factor"
+msgstr "Batchfactor"
+
+msgid "Add price"
+msgstr "Prijs toevoegen"
+
+msgid "Budget and limits"
+msgstr "Budget en limieten"
+
+msgid "Monthly budget (USD)"
+msgstr "Maandbudget (USD)"
+
+msgid "Retry reserve %%"
+msgstr "Reserve voor nieuwe pogingen %%"
+
+msgid "Guest fusion trials per session"
+msgstr "Gastproeven samenvoegen per sessie"
+
+msgid "Guest daily site quota"
+msgstr "Dagelijks sitebreed gastenquotum"
+
+msgid "Guest requests per IP per hour"
+msgstr "Gastverzoeken per IP per uur"
+
+msgid "Default user AI jobs per day"
+msgstr "Standaard AI-taken per gebruiker per dag"
+
+msgid "Publication policy"
+msgstr "Publicatiebeleid"
+
+msgid "Author-confirmed"
+msgstr "Door auteur bevestigd"
+
+msgid "Pre-publication moderation"
+msgstr "Moderatie voor publicatie"
+
+msgid "Paid AI enabled"
+msgstr "Betaalde AI ingeschakeld"
+
+msgid "Audit log"
+msgstr "Auditlog"
+
+msgid "When"
+msgstr "Wanneer"
+
+msgid "Who"
+msgstr "Wie"
+
+msgid "What"
+msgstr "Wat"
+
+msgid "Target"
+msgstr "Doel"
+
+msgid "Result"
+msgstr "Resultaat"
+
+msgid "Management"
+msgstr "Beheer"
+
+msgid "Overview"
+msgstr "Overzicht"
+
+msgid "Users"
+msgstr "Gebruikers"
+
+msgid "Public content"
+msgstr "Openbare inhoud"
+
+msgid "Moderation"
+msgstr "Moderatie"
+
+msgid "Reports"
+msgstr "Meldingen"
+
+msgid "Taxonomy"
+msgstr "Taxonomie"
+
+msgid "Glossary"
+msgstr "Woordenlijst"
+
+msgid "Sources"
+msgstr "Bronnen"
+
+msgid "Jobs"
+msgstr "Taken"
+
+msgid "Import / export"
+msgstr "Import / export"
+
+msgid "Usage"
+msgstr "Gebruik"
+
+msgid "Capacity"
+msgstr "Capaciteit"
+
+msgid "Confirm bulk action"
+msgstr "Bulkactie bevestigen"
+
+msgid "items will be affected."
+msgstr "items worden beïnvloed."
+
+msgid "Confirm"
+msgstr "Bevestigen"
+
+msgid "Affected IDs"
+msgstr "Betrokken ID's"
+
+msgid "Monthly capacity"
+msgstr "Maandelijkse capaciteit"
+
+msgid "Estimates only; labelled separately from actual spend (see Usage)."
+msgstr "Alleen schattingen; apart weergegeven van de werkelijke uitgaven (zie Gebruik)."
+
+msgid "Sample tokens per job"
+msgstr "Voorbeeldtokens per taak"
+
+msgid "Recalculate"
+msgstr "Herberekenen"
+
+msgid "Owner"
+msgstr "Eigenaar"
+
+msgid "trash"
+msgstr "prullenbak"
+
+msgid "Action on the selected rows, or on all matching rows if none are selected:"
+msgstr "Actie op de geselecteerde rijen, of op alle overeenkomende rijen als er geen zijn geselecteerd:"
+
+msgid "Republish"
+msgstr "Opnieuw publiceren"
+
+msgid "Restore from trash"
+msgstr "Herstellen uit prullenbak"
+
+msgid "Management overview"
+msgstr "Beheeroverzicht"
+
+msgid "Awaiting moderation"
+msgstr "Wacht op moderatie"
+
+msgid "Open reports"
+msgstr "Open meldingen"
+
+msgid "Failed jobs"
+msgstr "Mislukte taken"
+
+msgid "Open jobs"
+msgstr "Openstaande taken"
+
+msgid "Translations needing review"
+msgstr "Te beoordelen vertalingen"
+
+msgid "Taxonomy suggestions to review"
+msgstr "Te beoordelen taxonomiesuggesties"
+
+msgid "AI budget"
+msgstr "AI-budget"
+
+msgid "Limit"
+msgstr "Limiet"
+
+msgid "Settled"
+msgstr "Afgerekend"
+
+msgid "Reserved"
+msgstr "Gereserveerd"
+
+msgid "Available"
+msgstr "Beschikbaar"
+
+msgid "Exports contain public records only. Private prompt and clipboard bodies are never exported."
+msgstr "Exports bevatten alleen openbare records. Privéprompts en klembordinhoud worden nooit geëxporteerd."
+
+msgid "Public items"
+msgstr "Openbare items"
+
+msgid "Import taxonomy or glossary JSON"
+msgstr "Taxonomie- of woordenlijst-JSON importeren"
+
+msgid "Term"
+msgstr "Term"
+
+msgid "Industry"
+msgstr "Branche"
+
+msgid "Never translate"
+msgstr "Niet vertalen"
+
+msgid "Save entry"
+msgstr "Item opslaan"
+
+msgid "Protected"
+msgstr "Beschermd"
+
+msgid "Kind"
+msgstr "Soort"
+
+msgid "Item"
+msgstr "Item"
+
+msgid "Attempts"
+msgstr "Pogingen"
+
+msgid "Error"
+msgstr "Fout"
+
+msgid "Publication review"
+msgstr "Publicatiebeoordeling"
+
+msgid "Approve"
+msgstr "Goedkeuren"
+
+msgid "Reject"
+msgstr "Afwijzen"
+
+msgid "Nothing awaiting review."
+msgstr "Niets in afwachting van beoordeling."
+
+msgid "Withdraw item"
+msgstr "Item intrekken"
+
+msgid "Resolve"
+msgstr "Oplossen"
+
+msgid "Dismiss"
+msgstr "Negeren"
+
+msgid "No reports."
+msgstr "Geen meldingen."
+
+msgid "Suggested taxonomy terms"
+msgstr "Voorgestelde taxonomietermen"
+
+msgid "Only the proposed term is shown; private prompt text is not visible here."
+msgstr "Alleen de voorgestelde term wordt getoond; privéprompttekst is hier niet zichtbaar."
+
+msgid "Nothing to review."
+msgstr "Niets te beoordelen."
+
+msgid "Import sources"
+msgstr "Importbronnen"
+
+msgid "Platform"
+msgstr "Platform"
+
+msgid "Allowed hosts"
+msgstr "Toegestane hosts"
+
+msgid "Default license"
+msgstr "Standaardlicentie"
+
+msgid "Redistribution"
+msgstr "Herdistributie"
+
+msgid "Requests/min"
+msgstr "Verzoeken/min"
+
+msgid "Add source"
+msgstr "Bron toevoegen"
+
+msgid "Review AI-suggested terms"
+msgstr "AI-voorgestelde termen beoordelen"
+
+msgid "Parent"
+msgstr "Bovenliggend"
+
+msgid "Order"
+msgstr "Volgorde"
+
+msgid "New parent ID"
+msgstr "Nieuw bovenliggend ID"
+
+msgid "parent id"
+msgstr "Bovenliggend ID"
+
+msgid "Add category"
+msgstr "Categorie toevoegen"
+
+msgid "Merge categories"
+msgstr "Categorieën samenvoegen"
+
+msgid "From"
+msgstr "Van"
+
+msgid "Into"
+msgstr "In"
+
+msgid "Merge"
+msgstr "Samenvoegen"
+
+msgid "Items"
+msgstr "Items"
+
+msgid "Curated page"
+msgstr "Samengestelde pagina"
+
+msgid "Curated — remove"
+msgstr "Samengesteld — verwijderen"
+
+msgid "Make curated"
+msgstr "Samenstellen"
+
+msgid "Add tag"
+msgstr "Tag toevoegen"
+
+msgid "Curated"
+msgstr "Samengesteld"
+
+msgid "Merge tags"
+msgstr "Tags samenvoegen"
+
+msgid "Aliases"
+msgstr "Aliassen"
+
+msgid "Expansion"
+msgstr "Uitbreiding"
+
+msgid "Target kind"
+msgstr "Doeltype"
+
+msgid "Target ID"
+msgstr "Doel-ID"
+
+msgid "Add alias"
+msgstr "Alias toevoegen"
+
+msgid "Retry all failed (this filter)"
+msgstr "Alle mislukte opnieuw proberen (dit filter)"
+
+msgid "AI usage"
+msgstr "AI-gebruik"
+
+msgid "Period"
+msgstr "Periode"
+
+msgid "Show"
+msgstr "Tonen"
+
+msgid "Actual spend"
+msgstr "Werkelijke uitgaven"
+
+msgid "Remaining"
+msgstr "Resterend"
+
+msgid "Pending jobs"
+msgstr "Wachtende taken"
+
+msgid "Retried jobs"
+msgstr "Opnieuw geprobeerde taken"
+
+msgid "By"
+msgstr "Per"
+
+msgid "Input tokens"
+msgstr "Invoertokens"
+
+msgid "Output tokens"
+msgstr "Uitvoertokens"
+
+msgid "Retries"
+msgstr "Nieuwe pogingen"
+
+msgid "By user"
+msgstr "Per gebruiker"
+
+msgid "Ambiguous reservations"
+msgstr "Dubbelzinnige reserveringen"
+
+msgid "Release"
+msgstr "Vrijgeven"
+
+msgid "Estimated throughput"
+msgstr "Geschatte doorvoer"
+
+msgid "estimate, not actual spend"
+msgstr "schatting, geen werkelijke uitgaven"
+
+msgid "Role"
+msgstr "Rol"
+
+msgid "Active"
+msgstr "Actief"
+
+msgid "Suspended"
+msgstr "Geschorst"
+
+msgid "Public"
+msgstr "Openbaar"
+
+msgid "AI spend"
+msgstr "AI-uitgaven"
+
+msgid "Change role"
+msgstr "Rol wijzigen"
+
+msgid "Suspend account"
+msgstr "Account schorsen"
+
+msgid "Reactivate account"
+msgstr "Account heractiveren"
+
+msgid "Daily AI jobs"
+msgstr "Dagelijkse AI-taken"
+
+msgid "Monthly AI USD"
+msgstr "Maandelijkse AI-USD"
+
+msgid "Save quota"
+msgstr "Quotum opslaan"
+
+msgid "Recent changes"
+msgstr "Recente wijzigingen"
+
+msgid "Search users"
+msgstr "Gebruikers zoeken"
+
+msgid "Username"
+msgstr "Gebruikersnaam"
+
+msgid "Joined"
+msgstr "Lid sinds"

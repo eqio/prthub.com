@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "Composer" %} · PRTHub{% endblock %}
+{% block content %}
+<h1>{% translate "Composer" %}</h1>
+<p class="help">{% translate "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt." %}</p>
+<div id="workspace">{% include "composer/_workspace.html" %}</div>
+{% endblock %}

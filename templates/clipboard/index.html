@@ -1,0 +1,15 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "My Clipboard" %} · PRTHub{% endblock %}
+{% block content %}
+<h1>{% translate "My Clipboard" %}</h1>
+<p class="help">{% translate "Private text you paste often — plain text, code or tab-separated rows. Available on every device you sign in to. Ordinary entries never use AI." %}</p>
+<div class="actions">
+  <form role="search" method="get" hx-get="{% url 'clipboard:index' %}" hx-target="#clip-list" hx-trigger="submit, input changed delay:300ms from:#clip-q" hx-swap="outerHTML">
+    <label class="visually-hidden" for="clip-q">{% translate "Search clipboard" %}</label>
+    <input id="clip-q" type="search" name="q" value="{{ q }}" placeholder="{% translate 'Search clipboard' %}">
+  </form>
+  <a class="btn primary" href="{% url 'clipboard:new' %}">＋ {% translate "New entry" %}</a>
+  {% if tag %}<span class="chip">#{{ tag }} <a href="{% url 'clipboard:index' %}" aria-label="{% translate 'Remove filter' %}">×</a></span>{% endif %}
+</div>
+{% include "clipboard/_list.html" %}
+{% endblock %}

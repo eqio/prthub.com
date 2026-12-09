@@ -1,0 +1,441 @@
+Email (optional, for password recovery)
+Preferred authoring language
+Content viewing and copying language
+Same as interface
+Welcome to PRTHub. Your account is ready.
+We sent a verification link to your email address.
+Verify your PRTHub email
+Email verified. You can now use it for password recovery.
+This verification link is invalid or has expired.
+Converted to a private fragment. Your clipboard entry is unchanged.
+Same request as before: showing the existing result.
+Check the flagged items before saving: some protected text is missing or a locked passage changed.
+Fused prompt accepted. You can still edit, copy or save it.
+Fragment upgraded to the newer revision.
+The fused draft is flagged. Fix it, or confirm saving anyway.
+Composition saved privately.
+Folder created.
+Enter a folder name.
+Folder deleted. Its favorites remain in your default list.
+Favorite moved.
+This URL is not a supported source. Use “Paste from another platform” and record the source and licence.
+The source could not be reached. Try again later.
+Saved as a new private revision. Any published version is unchanged.
+This item cannot be published yet. Resolve the issues listed below.
+Submitted for review. It becomes public after an operator approves it.
+Published. Translations into all site languages have been queued.
+The item is private again. Public links no longer show it.
+Moved to trash. You can restore it from My Library.
+Restored.
+Translation saved and marked human-reviewed.
+Type
+Source language
+Detect automatically
+Primary category
+Additional categories
+I may share this publicly
+Unknown
+Not allowed
+Allow others to save copies
+Variables (one per line: name | description)
+Keep-verbatim passages (separate with a line containing ---)
+Source platform
+Source URL
+Original author
+The author does not permit copies of this item.
+Saved a private copy. The original and its author are unchanged.
+Thank you. An operator will review this report.
+Only site administrators can change roles.
+You cannot suspend yourself.
+Choose a new, unique category ID.
+Choose a new, unique tag ID.
+Enter the alias term.
+Glossary updated (version %(v)s).
+%(n)s of %(m)s items changed.
+The file is not valid JSON.
+Unsupported import scope.
+Imported %(n)s records.
+Key saved: %(m)s
+Key not saved: %(e)s
+Rotated. Active key: %(m)s
+Model %(m)s is not verified for this account. Run the catalog check.
+Enter valid prices.
+Enter a valid amount.
+Key works: %(n)s models visible.
+Key test failed: %(e)s
+Catalog check failed: %(e)s
+Catalog checked: %(n)s models visible to this account.
+You do not have permission for this action.
+This page does not exist or is not available to you.
+Reset password
+Recovery links are sent only to verified email addresses.
+Send link
+Choose a new password
+Check your email
+If a verified account uses that address, a reset link is on its way.
+Reset your PRTHub password:
+Email verified
+Email not verified yet — check your inbox.
+A username and password are enough. Email is optional and only used for password recovery after you verify it.
+Already registered?
+Find industry-specific AI prompts, copy them instantly, save fragments and combine them into complete prompts.
+Prompts you can copy, save and combine.
+AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model.
+converted to fragment
+Search clipboard
+Insert puts the entry at the cursor in the prompt text.
+No entries.
+New entry
+Edit clipboard entry
+New clipboard entry
+Title (optional — the first line is used)
+Text
+Whitespace, tabs, indentation and line breaks are kept exactly.
+Tags (comma-separated)
+Private text you paste often — plain text, code or tab-separated rows. Available on every device you sign in to. Ordinary entries never use AI.
+Your composition is empty. Use “Add to Composer” on any prompt or fragment.
+Browse the library
+Ordered fragments
+Own text
+Update
+Add your own text
+Newer revision available
+Upgrade this composition
+Preview with your values
+Output format conflict
+Fusing… the ordered original stays available above.
+Fusion did not complete:
+Copy or edit the ordered original instead.
+All protected text and locked passages are present.
+Check before confirming:
+locked passage missing
+Your conflict decisions were applied.
+Fused draft (editable)
+Fused draft
+Accept edits
+Copy fused prompt
+Source fragments
+Fuse again (same request)
+Regenerate (new request)
+Goal and variables
+Task goal (optional)
+Named variables
+Variable name
+Description
+New variable name
+Save goal and variables
+Your values (this device only)
+Values such as customer names stay in this browser. They are used only for preview and copy, never saved or published.
+Clear values
+Accepted fused prompt
+Save even though the draft is flagged
+Start a new composition
+Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt.
+by
+Folder
+No folder
+Move
+No favorites yet. Use ☆ Favorite on any card or detail page.
+%(n)s favorite is no longer available (withdrawn or made private).
+All favorites (default list)
+Create
+Rename folder
+Rename
+Delete folder
+Optional — the first line is used if empty.
+Already in your library with identical content. The existing revision was reused; nothing was charged.
+Open the imported prompt
+Showing the original (%(lang)s). The %(req)s version is not ready yet.
+This translation is flagged for review.
+Fill variables (kept on this device only)
+Copy with values
+Copy template
+%(n)s result
+No clipboard entries match.
+Nothing matches yet. Try fewer words, another spelling or a parent category.
+No prompts here yet.
+Pages
+No AI organisation was requested for this revision.
+Organising in the background… you can keep editing and copying.
+AI organisation is unavailable for this revision:
+Your original is saved and can be copied, categorised and tagged manually.
+operator review
+Source passage
+Edit suggestion
+Accept edited
+Open the new fragment
+prompts
+Copy-ready AI prompts and reusable fragments for %(c)s.
+translation
+Plain text
+Open in Composer
+Languages
+About
+Source
+Copied from
+Revision
+Categories
+Built from
+Reason
+Copyright / license
+Spam
+Harmful content
+Wrong or broken
+Other
+Details
+Send report
+This draft differs from the published version, which stays unchanged until you publish again.
+View
+Revisions
+Publish this revision
+Publish…
+Move to trash
+Save new revision
+Selection → clipboard form
+Loading AI suggestions…
+Loading clipboard…
+Background work
+None
+PRTHub — industry prompts to copy, save and combine
+e.g. RS-485, 运放, schematic review
+Exact identifiers, aliases, partial words and typos all work. Searching never uses AI.
+All types
+Complete prompts
+Fragments
+Compositions
+Any status
+Trash
+Search your private prompts from the Library with the scope “My private prompts”.
+translations pending
+draft differs from published
+Restore
+Nothing here yet. Write a prompt, save a fragment or import one.
+Write a prompt or fragment
+Paste from another platform
+Import from a supported source
+Import by URL
+Supported sources:
+The request is saved first and fetched in the background.
+Search %(n)s
+Search terms
+Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private.
+Save privately
+The original is saved immediately; AI organisation runs in the background.
+This is exactly what becomes public. Per-use variable values are never published; placeholders stay as they are.
+Sharing rights are unclear or not allowed for this licence. Choose a shareable licence and confirm you may share it.
+This licence requires an attribution notice.
+This composition uses fragments that are not public. Remove them, or publish a shareable version you own and select it.
+public
+your private fragment
+withdrawn
+not public
+Publish that fragment
+Pre-publication moderation is on: an operator reviews this before it becomes public.
+Back to editor
+Origin
+Created
+published
+current
+Compare
+Prompts tagged %(t)s.
+Correct translation
+Translation
+Lock this human correction (retries and late results will not overwrite it)
+Save as human-reviewed
+Original language
+Language
+Review
+Model
+Updated
+Correct and lock
+Retry
+No translations scheduled for this revision.
+Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs.
+Estimated available funds
+Private-only items
+Public-only items
+Weighted mix
+Per item
+Hosting costs are separate.
+Assumptions
+Platform ID
+Name
+Connector
+Manual paste only
+Allowed hosts (comma-separated)
+API base URL
+Requests per minute
+Default licence
+Default sharing rights
+Licence note
+Enabled
+AI settings
+Submitted prompt text is processed by the configured provider (OpenAI by default). Only the text needed for each task is sent.
+Provider keys
+A key is also provided by the deployment environment.
+Label
+Key
+State
+Last test
+enabled
+disabled
+selected
+Test
+Disable
+Enable
+Select
+new secret
+New secret
+Rotate
+API key (write-only)
+Save key
+Model routes
+Check provider catalog
+Task
+Max output tokens
+Batch
+Verified models
+Prices (USD per million tokens)
+Input
+Output
+Batch factor
+Add price
+Budget and limits
+Monthly budget (USD)
+Retry reserve %%
+Guest fusion trials per session
+Guest daily site quota
+Guest requests per IP per hour
+Default user AI jobs per day
+Publication policy
+Author-confirmed
+Pre-publication moderation
+Paid AI enabled
+Audit log
+When
+Who
+What
+Target
+Result
+Management
+Overview
+Users
+Public content
+Moderation
+Reports
+Taxonomy
+Glossary
+Sources
+Jobs
+Import / export
+Usage
+Capacity
+Confirm bulk action
+items will be affected.
+Confirm
+Affected IDs
+Monthly capacity
+Estimates only; labelled separately from actual spend (see Usage).
+Sample tokens per job
+Recalculate
+Owner
+trash
+Action on the selected rows, or on all matching rows if none are selected:
+Republish
+Restore from trash
+Management overview
+Awaiting moderation
+Open reports
+Failed jobs
+Open jobs
+Translations needing review
+Taxonomy suggestions to review
+AI budget
+Limit
+Settled
+Reserved
+Available
+Exports contain public records only. Private prompt and clipboard bodies are never exported.
+Public items
+Import taxonomy or glossary JSON
+Term
+Industry
+Never translate
+Save entry
+Protected
+Kind
+Item
+Attempts
+Error
+Publication review
+Approve
+Reject
+Nothing awaiting review.
+Withdraw item
+Resolve
+Dismiss
+No reports.
+Suggested taxonomy terms
+Only the proposed term is shown; private prompt text is not visible here.
+Nothing to review.
+Import sources
+Platform
+Allowed hosts
+Default license
+Redistribution
+Requests/min
+Add source
+Review AI-suggested terms
+Parent
+Order
+New parent ID
+parent id
+Add category
+Merge categories
+From
+Into
+Merge
+Items
+Curated page
+Curated — remove
+Make curated
+Add tag
+Curated
+Merge tags
+Aliases
+Expansion
+Target kind
+Target ID
+Add alias
+Retry all failed (this filter)
+AI usage
+Period
+Show
+Actual spend
+Remaining
+Pending jobs
+Retried jobs
+By
+Input tokens
+Output tokens
+Retries
+By user
+Ambiguous reservations
+Release
+Estimated throughput
+estimate, not actual spend
+Role
+Active
+Suspended
+Public
+AI spend
+Change role
+Suspend account
+Reactivate account
+Daily AI jobs
+Monthly AI USD
+Save quota
+Recent changes
+Search users
+Username
+Joined

@@ -1,0 +1,1720 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: de\n"
+
+msgid "Email (optional, for password recovery)"
+msgstr "E-Mail (optional, für die Passwortwiederherstellung)"
+
+msgid "Interface language"
+msgstr "Oberflächensprache"
+
+msgid "Preferred authoring language"
+msgstr "Bevorzugte Autorensprache"
+
+msgid "Content viewing and copying language"
+msgstr "Sprache für Anzeige und Kopieren von Inhalten"
+
+msgid "Same as interface"
+msgstr "Wie Oberfläche"
+
+msgid "Welcome to PRTHub. Your account is ready."
+msgstr "Willkommen bei PRTHub. Ihr Konto ist bereit."
+
+msgid "We sent a verification link to your email address."
+msgstr "Wir haben einen Bestätigungslink an Ihre E-Mail-Adresse gesendet."
+
+msgid "Preferences saved."
+msgstr "Einstellungen gespeichert."
+
+msgid "Verify your PRTHub email"
+msgstr "Bestätigen Sie Ihre PRTHub-E-Mail"
+
+msgid "Email verified. You can now use it for password recovery."
+msgstr "E-Mail bestätigt. Sie kann nun zur Passwortwiederherstellung genutzt werden."
+
+msgid "This verification link is invalid or has expired."
+msgstr "Dieser Bestätigungslink ist ungültig oder abgelaufen."
+
+msgid "The entry is empty."
+msgstr "Der Eintrag ist leer."
+
+msgid "Saved to My Clipboard."
+msgstr "In Meiner Zwischenablage gespeichert."
+
+msgid "Deleted."
+msgstr "Gelöscht."
+
+msgid "Converted to a private fragment. Your clipboard entry is unchanged."
+msgstr "In privates Fragment umgewandelt. Ihr Zwischenablage-Eintrag bleibt unverändert."
+
+msgid "Added to Composer"
+msgstr "Zum Composer hinzugefügt"
+
+msgid "Same request as before: showing the existing result."
+msgstr "Gleiche Anfrage wie zuvor: Das vorhandene Ergebnis wird angezeigt."
+
+msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
+msgstr "Prüfen Sie vor dem Speichern die markierten Punkte: Geschützter Text fehlt oder eine gesperrte Passage wurde geändert."
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "Zusammengeführter Prompt übernommen. Sie können ihn weiter bearbeiten, kopieren oder speichern."
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "Fragment auf die neuere Revision aktualisiert."
+
+msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
+msgstr "Der zusammengeführte Entwurf ist markiert. Korrigieren Sie ihn oder bestätigen Sie das Speichern trotzdem."
+
+msgid "Composition saved privately."
+msgstr "Komposition privat gespeichert."
+
+msgid "Folder created."
+msgstr "Ordner erstellt."
+
+msgid "Enter a folder name."
+msgstr "Geben Sie einen Ordnernamen ein."
+
+msgid "Folder deleted. Its favorites remain in your default list."
+msgstr "Ordner gelöscht. Die Favoriten bleiben in Ihrer Standardliste."
+
+msgid "Favorite moved."
+msgstr "Favorit verschoben."
+
+msgid "Saved privately. The original text is stored exactly as entered."
+msgstr "Privat gespeichert. Der Originaltext wird exakt wie eingegeben gespeichert."
+
+msgid "Enter a valid URL."
+msgstr "Geben Sie eine gültige URL ein."
+
+msgid "This URL is not a supported source. Use “Paste from another platform” and record the source and licence."
+msgstr "Diese URL ist keine unterstützte Quelle. Nutzen Sie „Von anderer Plattform einfügen“ und erfassen Sie Quelle und Lizenz."
+
+msgid "The source could not be reached. Try again later."
+msgstr "Die Quelle war nicht erreichbar. Versuchen Sie es später erneut."
+
+msgid "Composition"
+msgstr "Komposition"
+
+msgid "Saved as a new private revision. Any published version is unchanged."
+msgstr "Als neue private Revision gespeichert. Eine veröffentlichte Version bleibt unverändert."
+
+msgid "This item cannot be published yet. Resolve the issues listed below."
+msgstr "Dieser Eintrag kann noch nicht veröffentlicht werden. Beheben Sie die unten genannten Punkte."
+
+msgid "Submitted for review. It becomes public after an operator approves it."
+msgstr "Zur Prüfung eingereicht. Nach Freigabe durch einen Operator wird es öffentlich."
+
+msgid "Published. Translations into all site languages have been queued."
+msgstr "Veröffentlicht. Übersetzungen in alle Website-Sprachen wurden eingeplant."
+
+msgid "The item is private again. Public links no longer show it."
+msgstr "Der Eintrag ist wieder privat. Öffentliche Links zeigen ihn nicht mehr."
+
+msgid "Publication withdrawn. Public access stopped immediately."
+msgstr "Veröffentlichung zurückgezogen. Der öffentliche Zugriff wurde sofort beendet."
+
+msgid "Moved to trash. You can restore it from My Library."
+msgstr "In den Papierkorb verschoben. Sie können es in Meine Bibliothek wiederherstellen."
+
+msgid "Restored."
+msgstr "Wiederhergestellt."
+
+msgid "Translation saved and marked human-reviewed."
+msgstr "Übersetzung gespeichert und als manuell geprüft markiert."
+
+msgid "Type"
+msgstr "Typ"
+
+msgid "Complete prompt"
+msgstr "Vollständiger Prompt"
+
+msgid "Fragment"
+msgstr "Fragment"
+
+msgid "Title"
+msgstr "Titel"
+
+msgid "Summary"
+msgstr "Zusammenfassung"
+
+msgid "Prompt text"
+msgstr "Prompt-Text"
+
+msgid "Source language"
+msgstr "Ausgangssprache"
+
+msgid "Detect automatically"
+msgstr "Automatisch erkennen"
+
+msgid "Primary category"
+msgstr "Hauptkategorie"
+
+msgid "Additional categories"
+msgstr "Weitere Kategorien"
+
+msgid "Tags"
+msgstr "Tags"
+
+msgid "License"
+msgstr "Lizenz"
+
+msgid "Sharing rights"
+msgstr "Weitergaberechte"
+
+msgid "I may share this publicly"
+msgstr "Ich darf dies öffentlich teilen"
+
+msgid "Unknown"
+msgstr "Unbekannt"
+
+msgid "Not allowed"
+msgstr "Nicht erlaubt"
+
+msgid "Attribution"
+msgstr "Namensnennung"
+
+msgid "Allow others to save copies"
+msgstr "Anderen erlauben, Kopien zu speichern"
+
+msgid "Variables (one per line: name | description)"
+msgstr "Variablen (eine pro Zeile: Name | Beschreibung)"
+
+msgid "Keep-verbatim passages (separate with a line containing ---)"
+msgstr "Wörtlich beizubehaltende Passagen (durch eine Zeile mit --- trennen)"
+
+msgid "Source platform"
+msgstr "Quellplattform"
+
+msgid "Source URL"
+msgstr "Quell-URL"
+
+msgid "Original author"
+msgstr "Ursprünglicher Autor"
+
+msgid "The author does not permit copies of this item."
+msgstr "Der Autor erlaubt keine Kopien dieses Eintrags."
+
+msgid "Saved a private copy. The original and its author are unchanged."
+msgstr "Private Kopie gespeichert. Original und Autor bleiben unverändert."
+
+msgid "Thank you. An operator will review this report."
+msgstr "Danke. Ein Operator prüft diese Meldung."
+
+msgid "Only site administrators can change roles."
+msgstr "Nur Website-Administratoren können Rollen ändern."
+
+msgid "You cannot suspend yourself."
+msgstr "Sie können sich nicht selbst sperren."
+
+msgid "Saved."
+msgstr "Gespeichert."
+
+msgid "Choose a new, unique category ID."
+msgstr "Wählen Sie eine neue, eindeutige Kategorie-ID."
+
+msgid "Choose a new, unique tag ID."
+msgstr "Wählen Sie eine neue, eindeutige Tag-ID."
+
+msgid "Enter the alias term."
+msgstr "Geben Sie den Alias-Begriff ein."
+
+msgid "Glossary updated (version %(v)s)."
+msgstr "Glossar aktualisiert (Version %(v)s)."
+
+msgid "%(n)s of %(m)s items changed."
+msgstr "%(n)s von %(m)s Einträgen geändert."
+
+msgid "The file is not valid JSON."
+msgstr "Die Datei ist kein gültiges JSON."
+
+msgid "Unsupported import scope."
+msgstr "Nicht unterstützter Importbereich."
+
+msgid "Imported %(n)s records."
+msgstr "%(n)s Datensätze importiert."
+
+msgid "Key saved: %(m)s"
+msgstr "Schlüssel gespeichert: %(m)s"
+
+msgid "Key not saved: %(e)s"
+msgstr "Schlüssel nicht gespeichert: %(e)s"
+
+msgid "Rotated. Active key: %(m)s"
+msgstr "Rotiert. Aktiver Schlüssel: %(m)s"
+
+msgid "Model %(m)s is not verified for this account. Run the catalog check."
+msgstr "Das Modell %(m)s ist für dieses Konto nicht verifiziert. Führen Sie die Katalogprüfung aus."
+
+msgid "Enter valid prices."
+msgstr "Geben Sie gültige Preise ein."
+
+msgid "Enter a valid amount."
+msgstr "Geben Sie einen gültigen Betrag ein."
+
+msgid "Key works: %(n)s models visible."
+msgstr "Schlüssel funktioniert: %(n)s Modelle sichtbar."
+
+msgid "Key test failed: %(e)s"
+msgstr "Schlüsseltest fehlgeschlagen: %(e)s"
+
+msgid "Catalog check failed: %(e)s"
+msgstr "Katalogprüfung fehlgeschlagen: %(e)s"
+
+msgid "Catalog checked: %(n)s models visible to this account."
+msgstr "Katalog geprüft: %(n)s Modelle für dieses Konto sichtbar."
+
+msgid "Access denied"
+msgstr "Zugriff verweigert"
+
+msgid "You do not have permission for this action."
+msgstr "Sie haben keine Berechtigung für diese Aktion."
+
+msgid "Not found"
+msgstr "Nicht gefunden"
+
+msgid "This page does not exist or is not available to you."
+msgstr "Diese Seite existiert nicht oder ist für Sie nicht verfügbar."
+
+msgid "Back to the library"
+msgstr "Zurück zur Bibliothek"
+
+msgid "Sign in"
+msgstr "Anmelden"
+
+msgid "Too many failed attempts. Please wait 15 minutes and try again."
+msgstr "Zu viele Fehlversuche. Bitte 15 Minuten warten und erneut versuchen."
+
+msgid "Forgot your password?"
+msgstr "Passwort vergessen?"
+
+msgid "Register"
+msgstr "Registrieren"
+
+msgid "Reset password"
+msgstr "Passwort zurücksetzen"
+
+msgid "Recovery links are sent only to verified email addresses."
+msgstr "Wiederherstellungslinks werden nur an bestätigte E-Mail-Adressen gesendet."
+
+msgid "Send link"
+msgstr "Link senden"
+
+msgid "Choose a new password"
+msgstr "Neues Passwort wählen"
+
+msgid "Save"
+msgstr "Speichern"
+
+msgid "Check your email"
+msgstr "Prüfen Sie Ihr Postfach"
+
+msgid "If a verified account uses that address, a reset link is on its way."
+msgstr "Falls ein bestätigtes Konto diese Adresse nutzt, ist ein Link unterwegs."
+
+msgid "Reset your PRTHub password:"
+msgstr "Setzen Sie Ihr PRTHub-Passwort zurück:"
+
+msgid "Preferences"
+msgstr "Einstellungen"
+
+msgid "Email verified"
+msgstr "E-Mail bestätigt"
+
+msgid "Email not verified yet — check your inbox."
+msgstr "E-Mail noch nicht bestätigt – prüfen Sie Ihr Postfach."
+
+msgid "Create your account"
+msgstr "Konto erstellen"
+
+msgid "A username and password are enough. Email is optional and only used for password recovery after you verify it."
+msgstr "Benutzername und Passwort genügen. Die E-Mail ist optional und wird nach der Bestätigung nur zur Passwortwiederherstellung genutzt."
+
+msgid "Already registered?"
+msgstr "Schon registriert?"
+
+msgid "Find industry-specific AI prompts, copy them instantly, save fragments and combine them into complete prompts."
+msgstr "Finden Sie branchenspezifische KI-Prompts, kopieren Sie sie sofort, speichern Sie Fragmente und kombinieren Sie sie zu vollständigen Prompts."
+
+msgid "Copied"
+msgstr "Kopiert"
+
+msgid "Copy failed"
+msgstr "Kopieren fehlgeschlagen"
+
+msgid "Inserted at cursor"
+msgstr "An der Cursorposition eingefügt"
+
+msgid "Skip to content"
+msgstr "Zum Inhalt springen"
+
+msgid "Main"
+msgstr "Hauptmenü"
+
+msgid "Library"
+msgstr "Bibliothek"
+
+msgid "My Library"
+msgstr "Meine Bibliothek"
+
+msgid "Favorites"
+msgstr "Favoriten"
+
+msgid "Composer"
+msgstr "Composer"
+
+msgid "My Clipboard"
+msgstr "Meine Zwischenablage"
+
+msgid "New or Import"
+msgstr "Neu oder Import"
+
+msgid "Manage"
+msgstr "Verwaltung"
+
+msgid "Switch"
+msgstr "Wechseln"
+
+msgid "Sign out"
+msgstr "Abmelden"
+
+msgid "Prompts you can copy, save and combine."
+msgstr "Prompts zum Kopieren, Speichern und Kombinieren."
+
+msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
+msgstr "KI-Funktionen senden nur den für die Aufgabe nötigen Text an den konfigurierten Anbieter (standardmäßig OpenAI). Stöbern, Suchen, Favoriten, Kopieren und das Lesen von Übersetzungen rufen nie ein Modell auf."
+
+msgid "converted to fragment"
+msgstr "in Fragment umgewandelt"
+
+msgid "Copy"
+msgstr "Kopieren"
+
+msgid "Unpin"
+msgstr "Lösen"
+
+msgid "Pin"
+msgstr "Anheften"
+
+msgid "Edit"
+msgstr "Bearbeiten"
+
+msgid "Convert to Prompt Fragment"
+msgstr "In Prompt-Fragment umwandeln"
+
+msgid "Delete"
+msgstr "Löschen"
+
+msgid "Your clipboard is empty or nothing matches."
+msgstr "Ihre Zwischenablage ist leer oder nichts passt."
+
+msgid "Search clipboard"
+msgstr "Zwischenablage durchsuchen"
+
+msgid "Insert puts the entry at the cursor in the prompt text."
+msgstr "„Einfügen“ setzt den Eintrag an die Cursorposition im Prompt-Text."
+
+msgid "Insert"
+msgstr "Einfügen"
+
+msgid "No entries."
+msgstr "Keine Einträge."
+
+msgid "New entry"
+msgstr "Neuer Eintrag"
+
+msgid "Edit clipboard entry"
+msgstr "Zwischenablage-Eintrag bearbeiten"
+
+msgid "New clipboard entry"
+msgstr "Neuer Zwischenablage-Eintrag"
+
+msgid "Title (optional — the first line is used)"
+msgstr "Titel (optional – die erste Zeile wird verwendet)"
+
+msgid "Text"
+msgstr "Text"
+
+msgid "Whitespace, tabs, indentation and line breaks are kept exactly."
+msgstr "Leerzeichen, Tabs, Einrückungen und Zeilenumbrüche bleiben exakt erhalten."
+
+msgid "Tags (comma-separated)"
+msgstr "Tags (durch Komma getrennt)"
+
+msgid "Cancel"
+msgstr "Abbrechen"
+
+msgid "Private text you paste often — plain text, code or tab-separated rows. Available on every device you sign in to. Ordinary entries never use AI."
+msgstr "Privater Text, den Sie oft einfügen – Klartext, Code oder tabulatorgetrennte Zeilen. Auf allen Geräten verfügbar, auf denen Sie angemeldet sind. Normale Einträge nutzen nie KI."
+
+msgid "Remove filter"
+msgstr "Filter entfernen"
+
+msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
+msgstr "Ihre Komposition ist leer. Nutzen Sie „Zum Composer hinzufügen“ bei einem Prompt oder Fragment."
+
+msgid "Browse the library"
+msgstr "Bibliothek durchsuchen"
+
+msgid "Ordered fragments"
+msgstr "Geordnete Fragmente"
+
+msgid "Own text"
+msgstr "Eigener Text"
+
+msgid "Move up"
+msgstr "Nach oben"
+
+msgid "Move down"
+msgstr "Nach unten"
+
+msgid "Keep verbatim"
+msgstr "Wörtlich beibehalten"
+
+msgid "Remove"
+msgstr "Entfernen"
+
+msgid "Update"
+msgstr "Aktualisieren"
+
+msgid "Add your own text"
+msgstr "Eigenen Text hinzufügen"
+
+msgid "Add"
+msgstr "Hinzufügen"
+
+msgid "Newer revision available"
+msgstr "Neuere Revision verfügbar"
+
+msgid "Upgrade this composition"
+msgstr "Diese Komposition aktualisieren"
+
+msgid "Ordered original"
+msgstr "Geordnetes Original"
+
+msgid "Always available — no AI needed."
+msgstr "Immer verfügbar – keine KI nötig."
+
+msgid "Preview with your values"
+msgstr "Vorschau mit Ihren Werten"
+
+msgid "Copy ordered original"
+msgstr "Geordnetes Original kopieren"
+
+msgid "Conflicting requirements"
+msgstr "Widersprüchliche Anforderungen"
+
+msgid "Output format conflict"
+msgstr "Konflikt beim Ausgabeformat"
+
+msgid "Apply my choice and fuse"
+msgstr "Meine Wahl anwenden und zusammenführen"
+
+msgid "Fuse with AI"
+msgstr "Mit KI zusammenführen"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "Wird zusammengeführt … das geordnete Original bleibt oben verfügbar."
+
+msgid "Fusion did not complete:"
+msgstr "Die Zusammenführung wurde nicht abgeschlossen:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "Kopieren oder bearbeiten Sie stattdessen das geordnete Original."
+
+msgid "All protected text and locked passages are present."
+msgstr "Alle geschützten Texte und gesperrten Passagen sind vorhanden."
+
+msgid "Check before confirming:"
+msgstr "Vor der Bestätigung prüfen:"
+
+msgid "locked passage missing"
+msgstr "Gesperrte Passage fehlt"
+
+msgid "Your conflict decisions were applied."
+msgstr "Ihre Konfliktentscheidungen wurden angewendet."
+
+msgid "Fused draft (editable)"
+msgstr "Zusammengeführter Entwurf (bearbeitbar)"
+
+msgid "Fused draft"
+msgstr "Zusammengeführter Entwurf"
+
+msgid "Accept edits"
+msgstr "Änderungen übernehmen"
+
+msgid "Copy fused prompt"
+msgstr "Zusammengeführten Prompt kopieren"
+
+msgid "Source fragments"
+msgstr "Quellfragmente"
+
+msgid "Fuse again (same request)"
+msgstr "Erneut zusammenführen (gleiche Anfrage)"
+
+msgid "Regenerate (new request)"
+msgstr "Neu generieren (neue Anfrage)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "KI ist nicht konfiguriert; das geordnete Original lässt sich weiterhin kopieren."
+
+msgid "Goal and variables"
+msgstr "Ziel und Variablen"
+
+msgid "Task goal (optional)"
+msgstr "Aufgabenziel (optional)"
+
+msgid "Named variables"
+msgstr "Benannte Variablen"
+
+msgid "Variable name"
+msgstr "Variablenname"
+
+msgid "Description"
+msgstr "Beschreibung"
+
+msgid "New variable name"
+msgstr "Neuer Variablenname"
+
+msgid "Save goal and variables"
+msgstr "Ziel und Variablen speichern"
+
+msgid "Your values (this device only)"
+msgstr "Ihre Werte (nur auf diesem Gerät)"
+
+msgid "Values such as customer names stay in this browser. They are used only for preview and copy, never saved or published."
+msgstr "Werte wie Kundennamen bleiben in diesem Browser. Sie dienen nur der Vorschau und dem Kopieren und werden nie gespeichert oder veröffentlicht."
+
+msgid "Clear values"
+msgstr "Werte löschen"
+
+msgid "Accepted fused prompt"
+msgstr "Übernommener zusammengeführter Prompt"
+
+msgid "Save even though the draft is flagged"
+msgstr "Trotz Markierung des Entwurfs speichern"
+
+msgid "Save composition privately"
+msgstr "Komposition privat speichern"
+
+msgid "Sign in to save. Your selection is kept."
+msgstr "Zum Speichern anmelden. Ihre Auswahl bleibt erhalten."
+
+msgid "Start a new composition"
+msgstr "Neue Komposition beginnen"
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "Sammeln Sie Fragmente aus allen Kategorien, ordnen Sie sie, ergänzen Sie eigenen Text und kopieren Sie dann das geordnete Original oder führen Sie es per KI zu einem stimmigen Prompt zusammen."
+
+msgid "by"
+msgstr "von"
+
+msgid "Add to Composer"
+msgstr "Zum Composer hinzufügen"
+
+msgid "Folder"
+msgstr "Ordner"
+
+msgid "No folder"
+msgstr "Kein Ordner"
+
+msgid "Move"
+msgstr "Verschieben"
+
+msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
+msgstr "Noch keine Favoriten. Nutzen Sie ☆ Favorisieren auf einer Karte oder Detailseite."
+
+msgid "%(n)s favorite is no longer available (withdrawn or made private)."
+msgstr "%(n)s Favorit ist nicht mehr verfügbar (zurückgezogen oder privat gemacht)."
+
+msgid "Folders"
+msgstr "Ordner"
+
+msgid "All favorites (default list)"
+msgstr "Alle Favoriten (Standardliste)"
+
+msgid "New folder"
+msgstr "Neuer Ordner"
+
+msgid "Create"
+msgstr "Erstellen"
+
+msgid "Rename folder"
+msgstr "Ordner umbenennen"
+
+msgid "Rename"
+msgstr "Umbenennen"
+
+msgid "Delete folder"
+msgstr "Ordner löschen"
+
+msgid "Language shown"
+msgstr "Angezeigte Sprache"
+
+msgid "original"
+msgstr "Original"
+
+msgid "Published"
+msgstr "Veröffentlicht"
+
+msgid "Withdrawn"
+msgstr "Zurückgezogen"
+
+msgid "Private"
+msgstr "Privat"
+
+msgid "Quick preview"
+msgstr "Schnellvorschau"
+
+msgid "Import"
+msgstr "Importieren"
+
+msgid "No results."
+msgstr "Keine Ergebnisse."
+
+msgid "Favorited"
+msgstr "Favorisiert"
+
+msgid "Favorite"
+msgstr "Favorisieren"
+
+msgid "Added to favorites"
+msgstr "Zu Favoriten hinzugefügt"
+
+msgid "Removed from favorites"
+msgstr "Aus Favoriten entfernt"
+
+msgid "Optional — the first line is used if empty."
+msgstr "Optional – ohne Eingabe wird die erste Zeile verwendet."
+
+msgid "Status"
+msgstr "Status"
+
+msgid "Already in your library with identical content. The existing revision was reused; nothing was charged."
+msgstr "Identischer Inhalt ist bereits in Ihrer Bibliothek. Die vorhandene Revision wurde wiederverwendet; es fielen keine Kosten an."
+
+msgid "Open the imported prompt"
+msgstr "Importierten Prompt öffnen"
+
+msgid "Open full page"
+msgstr "Vollständige Seite öffnen"
+
+msgid "Showing the original (%(lang)s). The %(req)s version is not ready yet."
+msgstr "Das Original (%(lang)s) wird angezeigt. Die Version in %(req)s ist noch nicht bereit."
+
+msgid "This translation is flagged for review."
+msgstr "Diese Übersetzung ist zur Prüfung markiert."
+
+msgid "Fill variables (kept on this device only)"
+msgstr "Variablen ausfüllen (nur auf diesem Gerät)"
+
+msgid "Copy with values"
+msgstr "Mit Werten kopieren"
+
+msgid "Copy template"
+msgstr "Vorlage kopieren"
+
+msgid "Active filters"
+msgstr "Aktive Filter"
+
+msgid "Category"
+msgstr "Kategorie"
+
+msgid "%(n)s result"
+msgstr "%(n)s Ergebnis"
+
+msgid "No clipboard entries match."
+msgstr "Keine passenden Zwischenablage-Einträge."
+
+msgid "Nothing matches yet. Try fewer words, another spelling or a parent category."
+msgstr "Noch keine Treffer. Versuchen Sie weniger Wörter, eine andere Schreibweise oder eine übergeordnete Kategorie."
+
+msgid "No prompts here yet."
+msgstr "Noch keine Prompts hier."
+
+msgid "Pages"
+msgstr "Seiten"
+
+msgid "Previous"
+msgstr "Zurück"
+
+msgid "Page %(a)s of %(b)s"
+msgstr "Seite %(a)s von %(b)s"
+
+msgid "Next"
+msgstr "Weiter"
+
+msgid "AI suggestions"
+msgstr "KI-Vorschläge"
+
+msgid "No AI organisation was requested for this revision."
+msgstr "Für diese Revision wurde keine KI-Aufbereitung angefordert."
+
+msgid "Organising in the background… you can keep editing and copying."
+msgstr "Wird im Hintergrund aufbereitet … Sie können weiter bearbeiten und kopieren."
+
+msgid "AI organisation is unavailable for this revision:"
+msgstr "KI-Aufbereitung ist für diese Revision nicht verfügbar:"
+
+msgid "Your original is saved and can be copied, categorised and tagged manually."
+msgstr "Ihr Original ist gespeichert und kann kopiert sowie manuell kategorisiert und getaggt werden."
+
+msgid "operator review"
+msgstr "Operator-Prüfung"
+
+msgid "Source passage"
+msgstr "Quellpassage"
+
+msgid "Edit suggestion"
+msgstr "Vorschlag bearbeiten"
+
+msgid "Accept edited"
+msgstr "Bearbeitete Fassung akzeptieren"
+
+msgid "Accept"
+msgstr "Akzeptieren"
+
+msgid "Discard"
+msgstr "Verwerfen"
+
+msgid "Open the new fragment"
+msgstr "Neues Fragment öffnen"
+
+msgid "prompts"
+msgstr "Prompts"
+
+msgid "Copy-ready AI prompts and reusable fragments for %(c)s."
+msgstr "Kopierfertige KI-Prompts und wiederverwendbare Fragmente für %(c)s."
+
+msgid "Breadcrumb"
+msgstr "Brotkrümelnavigation"
+
+msgid "human-reviewed"
+msgstr "manuell geprüft"
+
+msgid "translation"
+msgstr "Übersetzung"
+
+msgid "Save a copy"
+msgstr "Kopie speichern"
+
+msgid "Save to My Clipboard"
+msgstr "In Meiner Zwischenablage speichern"
+
+msgid "Plain text"
+msgstr "Klartext"
+
+msgid "Open in Composer"
+msgstr "Im Composer öffnen"
+
+msgid "Languages"
+msgstr "Sprachen"
+
+msgid "ready"
+msgstr "bereit"
+
+msgid "Translation status"
+msgstr "Übersetzungsstatus"
+
+msgid "About"
+msgstr "Über"
+
+msgid "Author"
+msgstr "Autor"
+
+msgid "Source"
+msgstr "Quelle"
+
+msgid "Copied from"
+msgstr "Kopiert von"
+
+msgid "Revision"
+msgstr "Revision"
+
+msgid "Categories"
+msgstr "Kategorien"
+
+msgid "Built from"
+msgstr "Zusammengesetzt aus"
+
+msgid "Report"
+msgstr "Melden"
+
+msgid "Reason"
+msgstr "Grund"
+
+msgid "Copyright / license"
+msgstr "Urheberrecht / Lizenz"
+
+msgid "Spam"
+msgstr "Spam"
+
+msgid "Harmful content"
+msgstr "Schädliche Inhalte"
+
+msgid "Wrong or broken"
+msgstr "Falsch oder defekt"
+
+msgid "Other"
+msgstr "Sonstiges"
+
+msgid "Details"
+msgstr "Details"
+
+msgid "Send report"
+msgstr "Meldung senden"
+
+msgid "This draft differs from the published version, which stays unchanged until you publish again."
+msgstr "Dieser Entwurf weicht von der veröffentlichten Version ab; sie bleibt unverändert, bis Sie erneut veröffentlichen."
+
+msgid "View"
+msgstr "Ansehen"
+
+msgid "Revisions"
+msgstr "Revisionen"
+
+msgid "Translations"
+msgstr "Übersetzungen"
+
+msgid "Publish this revision"
+msgstr "Diese Revision veröffentlichen"
+
+msgid "Publish…"
+msgstr "Veröffentlichen …"
+
+msgid "Withdraw"
+msgstr "Zurückziehen"
+
+msgid "Make private"
+msgstr "Privat machen"
+
+msgid "Move to trash"
+msgstr "In den Papierkorb"
+
+msgid "Save new revision"
+msgstr "Als neue Revision speichern"
+
+msgid "Selection → clipboard form"
+msgstr "Auswahl → Zwischenablage-Formular"
+
+msgid "Loading AI suggestions…"
+msgstr "KI-Vorschläge werden geladen …"
+
+msgid "Loading clipboard…"
+msgstr "Zwischenablage wird geladen …"
+
+msgid "Background work"
+msgstr "Hintergrundarbeit"
+
+msgid "None"
+msgstr "Keine"
+
+msgid "PRTHub — industry prompts to copy, save and combine"
+msgstr "PRTHub – Branchen-Prompts zum Kopieren, Speichern und Kombinieren"
+
+msgid "Prompt library"
+msgstr "Prompt-Bibliothek"
+
+msgid "Industry categories"
+msgstr "Branchenkategorien"
+
+msgid "Industries"
+msgstr "Branchen"
+
+msgid "Close"
+msgstr "Schließen"
+
+msgid "All industries"
+msgstr "Alle Branchen"
+
+msgid "Popular tags"
+msgstr "Beliebte Tags"
+
+msgid "Search prompts"
+msgstr "Prompts durchsuchen"
+
+msgid "e.g. RS-485, 运放, schematic review"
+msgstr "z. B. RS-485, Operationsverstärker, Schaltplanprüfung"
+
+msgid "Suggestions"
+msgstr "Vorschläge"
+
+msgid "Scope"
+msgstr "Bereich"
+
+msgid "All public"
+msgstr "Alle öffentlichen"
+
+msgid "Current category"
+msgstr "Aktuelle Kategorie"
+
+msgid "My favorites"
+msgstr "Meine Favoriten"
+
+msgid "My private prompts"
+msgstr "Meine privaten Prompts"
+
+msgid "My clipboard"
+msgstr "Meine Zwischenablage"
+
+msgid "Sort"
+msgstr "Sortieren"
+
+msgid "Relevance"
+msgstr "Relevanz"
+
+msgid "Newest"
+msgstr "Neueste"
+
+msgid "Most favorited"
+msgstr "Meistfavorisiert"
+
+msgid "Search"
+msgstr "Suchen"
+
+msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
+msgstr "Exakte Kennungen, Aliase, Wortteile und Tippfehler werden gefunden. Die Suche nutzt nie KI."
+
+msgid "All types"
+msgstr "Alle Typen"
+
+msgid "Complete prompts"
+msgstr "Vollständige Prompts"
+
+msgid "Fragments"
+msgstr "Fragmente"
+
+msgid "Compositions"
+msgstr "Kompositionen"
+
+msgid "Any status"
+msgstr "Beliebiger Status"
+
+msgid "Trash"
+msgstr "Papierkorb"
+
+msgid "Filter"
+msgstr "Filtern"
+
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "Durchsuchen Sie Ihre privaten Prompts in der Bibliothek mit dem Bereich „Meine privaten Prompts“."
+
+msgid "translations pending"
+msgstr "Übersetzungen ausstehend"
+
+msgid "draft differs from published"
+msgstr "Entwurf weicht von Veröffentlichung ab"
+
+msgid "Restore"
+msgstr "Wiederherstellen"
+
+msgid "Nothing here yet. Write a prompt, save a fragment or import one."
+msgstr "Noch nichts da. Schreiben Sie einen Prompt, speichern Sie ein Fragment oder importieren Sie eines."
+
+msgid "Write a prompt or fragment"
+msgstr "Prompt oder Fragment schreiben"
+
+msgid "Paste from another platform"
+msgstr "Von anderer Plattform einfügen"
+
+msgid "Import from a supported source"
+msgstr "Aus unterstützter Quelle importieren"
+
+msgid "Import by URL"
+msgstr "Per URL importieren"
+
+msgid "Supported sources:"
+msgstr "Unterstützte Quellen:"
+
+msgid "The request is saved first and fetched in the background."
+msgstr "Die Anfrage wird zuerst gespeichert und dann im Hintergrund abgerufen."
+
+msgid "Search %(n)s"
+msgstr "%(n)s durchsuchen"
+
+msgid "Search terms"
+msgstr "Suchbegriffe"
+
+msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
+msgstr "Fügen Sie nur Material ein, das Sie verarbeiten dürfen. Erfassen Sie Quelle und Lizenz; unklare Weitergaberechte halten es privat."
+
+msgid "Save privately"
+msgstr "Privat speichern"
+
+msgid "The original is saved immediately; AI organisation runs in the background."
+msgstr "Das Original wird sofort gespeichert; die KI-Aufbereitung läuft im Hintergrund."
+
+msgid "Publish"
+msgstr "Veröffentlichen"
+
+msgid "This is exactly what becomes public. Per-use variable values are never published; placeholders stay as they are."
+msgstr "Genau das wird öffentlich. Variablenwerte für den Einzelfall werden nie veröffentlicht; Platzhalter bleiben erhalten."
+
+msgid "Resolve before publishing"
+msgstr "Vor der Veröffentlichung klären"
+
+msgid "Sharing rights are unclear or not allowed for this licence. Choose a shareable licence and confirm you may share it."
+msgstr "Weitergaberechte sind unklar oder für diese Lizenz nicht erlaubt. Wählen Sie eine teilbare Lizenz und bestätigen Sie Ihre Berechtigung."
+
+msgid "This licence requires an attribution notice."
+msgstr "Diese Lizenz erfordert einen Namensnennungshinweis."
+
+msgid "This composition uses fragments that are not public. Remove them, or publish a shareable version you own and select it."
+msgstr "Diese Komposition nutzt nicht öffentliche Fragmente. Entfernen Sie sie oder veröffentlichen Sie eine teilbare Version, die Sie besitzen, und wählen Sie sie aus."
+
+msgid "Public template"
+msgstr "Öffentliche Vorlage"
+
+msgid "Variables"
+msgstr "Variablen"
+
+msgid "Public fields"
+msgstr "Öffentliche Felder"
+
+msgid "Referenced revisions"
+msgstr "Referenzierte Revisionen"
+
+msgid "public"
+msgstr "öffentlich"
+
+msgid "your private fragment"
+msgstr "Ihr privates Fragment"
+
+msgid "withdrawn"
+msgstr "zurückgezogen"
+
+msgid "not public"
+msgstr "nicht öffentlich"
+
+msgid "Publish that fragment"
+msgstr "Dieses Fragment veröffentlichen"
+
+msgid "Pre-publication moderation is on: an operator reviews this before it becomes public."
+msgstr "Vorab-Moderation ist aktiv: Ein Operator prüft den Eintrag, bevor er öffentlich wird."
+
+msgid "Confirm and publish"
+msgstr "Bestätigen und veröffentlichen"
+
+msgid "Back to editor"
+msgstr "Zurück zum Editor"
+
+msgid "Origin"
+msgstr "Herkunft"
+
+msgid "Created"
+msgstr "Erstellt"
+
+msgid "published"
+msgstr "veröffentlicht"
+
+msgid "current"
+msgstr "aktuell"
+
+msgid "Compare"
+msgstr "Vergleichen"
+
+msgid "Prompts tagged %(t)s."
+msgstr "Prompts mit dem Tag %(t)s."
+
+msgid "Correct translation"
+msgstr "Übersetzung korrigieren"
+
+msgid "Translation"
+msgstr "Übersetzung"
+
+msgid "Lock this human correction (retries and late results will not overwrite it)"
+msgstr "Diese manuelle Korrektur sperren (Wiederholungen und verspätete Ergebnisse überschreiben sie nicht)"
+
+msgid "Save as human-reviewed"
+msgstr "Als manuell geprüft speichern"
+
+msgid "Original language"
+msgstr "Originalsprache"
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "Review"
+msgstr "Prüfung"
+
+msgid "Model"
+msgstr "Modell"
+
+msgid "Updated"
+msgstr "Aktualisiert"
+
+msgid "Correct and lock"
+msgstr "Korrigieren und sperren"
+
+msgid "Retry"
+msgstr "Wiederholen"
+
+msgid "No translations scheduled for this revision."
+msgstr "Für diese Revision sind keine Übersetzungen geplant."
+
+msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
+msgstr "Schätzung ausstehend: noch keine brauchbare Kostenprobe. Geben Sie auf der Kapazitätsseite Beispiel-Token ein oder führen Sie einige Jobs aus."
+
+msgid "Estimated available funds"
+msgstr "Geschätzte verfügbare Mittel"
+
+msgid "Private-only items"
+msgstr "Nur private Einträge"
+
+msgid "Public-only items"
+msgstr "Nur öffentliche Einträge"
+
+msgid "Weighted mix"
+msgstr "Gewichtete Mischung"
+
+msgid "Per item"
+msgstr "Pro Eintrag"
+
+msgid "Hosting costs are separate."
+msgstr "Hosting-Kosten sind separat."
+
+msgid "Assumptions"
+msgstr "Annahmen"
+
+msgid "Platform ID"
+msgstr "Plattform-ID"
+
+msgid "Name"
+msgstr "Name"
+
+msgid "Connector"
+msgstr "Konnektor"
+
+msgid "Manual paste only"
+msgstr "Nur manuelles Einfügen"
+
+msgid "Allowed hosts (comma-separated)"
+msgstr "Erlaubte Hosts (durch Komma getrennt)"
+
+msgid "API base URL"
+msgstr "API-Basis-URL"
+
+msgid "Requests per minute"
+msgstr "Anfragen pro Minute"
+
+msgid "Default licence"
+msgstr "Standardlizenz"
+
+msgid "Default sharing rights"
+msgstr "Standard-Weitergaberechte"
+
+msgid "Licence note"
+msgstr "Lizenzhinweis"
+
+msgid "Enabled"
+msgstr "Aktiviert"
+
+msgid "AI settings"
+msgstr "KI-Einstellungen"
+
+msgid "Submitted prompt text is processed by the configured provider (OpenAI by default). Only the text needed for each task is sent."
+msgstr "Eingereichter Prompt-Text wird vom konfigurierten Anbieter (standardmäßig OpenAI) verarbeitet. Pro Aufgabe wird nur der nötige Text gesendet."
+
+msgid "Provider keys"
+msgstr "Anbieter-Schlüssel"
+
+msgid "A key is also provided by the deployment environment."
+msgstr "Ein Schlüssel wird zusätzlich von der Deployment-Umgebung bereitgestellt."
+
+msgid "Label"
+msgstr "Bezeichnung"
+
+msgid "Key"
+msgstr "Schlüssel"
+
+msgid "State"
+msgstr "Zustand"
+
+msgid "Last test"
+msgstr "Letzter Test"
+
+msgid "enabled"
+msgstr "aktiviert"
+
+msgid "disabled"
+msgstr "deaktiviert"
+
+msgid "selected"
+msgstr "ausgewählt"
+
+msgid "Test"
+msgstr "Testen"
+
+msgid "Disable"
+msgstr "Deaktivieren"
+
+msgid "Enable"
+msgstr "Aktivieren"
+
+msgid "Select"
+msgstr "Auswählen"
+
+msgid "new secret"
+msgstr "neues Geheimnis"
+
+msgid "New secret"
+msgstr "Neues Geheimnis"
+
+msgid "Rotate"
+msgstr "Rotieren"
+
+msgid "API key (write-only)"
+msgstr "API-Schlüssel (nur schreibend)"
+
+msgid "Save key"
+msgstr "Schlüssel speichern"
+
+msgid "Model routes"
+msgstr "Modellrouten"
+
+msgid "Check provider catalog"
+msgstr "Anbieterkatalog prüfen"
+
+msgid "Task"
+msgstr "Aufgabe"
+
+msgid "Max output tokens"
+msgstr "Max. Ausgabe-Token"
+
+msgid "Batch"
+msgstr "Batch"
+
+msgid "Verified models"
+msgstr "Verifizierte Modelle"
+
+msgid "Prices (USD per million tokens)"
+msgstr "Preise (USD pro Million Token)"
+
+msgid "Input"
+msgstr "Eingabe"
+
+msgid "Output"
+msgstr "Ausgabe"
+
+msgid "Batch factor"
+msgstr "Batch-Faktor"
+
+msgid "Add price"
+msgstr "Preis hinzufügen"
+
+msgid "Budget and limits"
+msgstr "Budget und Limits"
+
+msgid "Monthly budget (USD)"
+msgstr "Monatsbudget (USD)"
+
+msgid "Retry reserve %%"
+msgstr "Wiederholungsreserve %%"
+
+msgid "Guest fusion trials per session"
+msgstr "Gast-Fusionstests pro Sitzung"
+
+msgid "Guest daily site quota"
+msgstr "Tägliches Gast-Kontingent (gesamte Website)"
+
+msgid "Guest requests per IP per hour"
+msgstr "Gast-Anfragen pro IP und Stunde"
+
+msgid "Default user AI jobs per day"
+msgstr "Standard-KI-Jobs pro Nutzer und Tag"
+
+msgid "Publication policy"
+msgstr "Veröffentlichungsrichtlinie"
+
+msgid "Author-confirmed"
+msgstr "Autorenbestätigung"
+
+msgid "Pre-publication moderation"
+msgstr "Vorab-Moderation"
+
+msgid "Paid AI enabled"
+msgstr "Kostenpflichtige KI aktiviert"
+
+msgid "Audit log"
+msgstr "Audit-Protokoll"
+
+msgid "When"
+msgstr "Zeitpunkt"
+
+msgid "Who"
+msgstr "Wer"
+
+msgid "What"
+msgstr "Was"
+
+msgid "Target"
+msgstr "Ziel"
+
+msgid "Result"
+msgstr "Ergebnis"
+
+msgid "Management"
+msgstr "Verwaltung"
+
+msgid "Overview"
+msgstr "Übersicht"
+
+msgid "Users"
+msgstr "Nutzer"
+
+msgid "Public content"
+msgstr "Öffentliche Inhalte"
+
+msgid "Moderation"
+msgstr "Moderation"
+
+msgid "Reports"
+msgstr "Meldungen"
+
+msgid "Taxonomy"
+msgstr "Taxonomie"
+
+msgid "Glossary"
+msgstr "Glossar"
+
+msgid "Sources"
+msgstr "Quellen"
+
+msgid "Jobs"
+msgstr "Jobs"
+
+msgid "Import / export"
+msgstr "Import / Export"
+
+msgid "Usage"
+msgstr "Nutzung"
+
+msgid "Capacity"
+msgstr "Kapazität"
+
+msgid "Confirm bulk action"
+msgstr "Massenaktion bestätigen"
+
+msgid "items will be affected."
+msgstr "Einträge sind betroffen."
+
+msgid "Confirm"
+msgstr "Bestätigen"
+
+msgid "Affected IDs"
+msgstr "Betroffene IDs"
+
+msgid "Monthly capacity"
+msgstr "Monatliche Kapazität"
+
+msgid "Estimates only; labelled separately from actual spend (see Usage)."
+msgstr "Nur Schätzungen; getrennt von den tatsächlichen Ausgaben ausgewiesen (siehe Nutzung)."
+
+msgid "Sample tokens per job"
+msgstr "Beispiel-Token pro Job"
+
+msgid "Recalculate"
+msgstr "Neu berechnen"
+
+msgid "Owner"
+msgstr "Eigentümer"
+
+msgid "trash"
+msgstr "Papierkorb"
+
+msgid "Action on the selected rows, or on all matching rows if none are selected:"
+msgstr "Aktion für die ausgewählten Zeilen oder, falls keine gewählt sind, für alle passenden Zeilen:"
+
+msgid "Republish"
+msgstr "Erneut veröffentlichen"
+
+msgid "Restore from trash"
+msgstr "Aus dem Papierkorb wiederherstellen"
+
+msgid "Management overview"
+msgstr "Verwaltungsübersicht"
+
+msgid "Awaiting moderation"
+msgstr "Wartet auf Moderation"
+
+msgid "Open reports"
+msgstr "Offene Meldungen"
+
+msgid "Failed jobs"
+msgstr "Fehlgeschlagene Jobs"
+
+msgid "Open jobs"
+msgstr "Offene Jobs"
+
+msgid "Translations needing review"
+msgstr "Zu prüfende Übersetzungen"
+
+msgid "Taxonomy suggestions to review"
+msgstr "Zu prüfende Taxonomievorschläge"
+
+msgid "AI budget"
+msgstr "KI-Budget"
+
+msgid "Limit"
+msgstr "Limit"
+
+msgid "Settled"
+msgstr "Abgerechnet"
+
+msgid "Reserved"
+msgstr "Reserviert"
+
+msgid "Available"
+msgstr "Verfügbar"
+
+msgid "Exports contain public records only. Private prompt and clipboard bodies are never exported."
+msgstr "Exporte enthalten nur öffentliche Datensätze. Private Prompt- und Zwischenablage-Inhalte werden nie exportiert."
+
+msgid "Public items"
+msgstr "Öffentliche Einträge"
+
+msgid "Import taxonomy or glossary JSON"
+msgstr "Taxonomie- oder Glossar-JSON importieren"
+
+msgid "Term"
+msgstr "Begriff"
+
+msgid "Industry"
+msgstr "Branche"
+
+msgid "Never translate"
+msgstr "Nicht übersetzen"
+
+msgid "Save entry"
+msgstr "Eintrag speichern"
+
+msgid "Protected"
+msgstr "Geschützt"
+
+msgid "Kind"
+msgstr "Art"
+
+msgid "Item"
+msgstr "Eintrag"
+
+msgid "Attempts"
+msgstr "Versuche"
+
+msgid "Error"
+msgstr "Fehler"
+
+msgid "Publication review"
+msgstr "Veröffentlichungsprüfung"
+
+msgid "Approve"
+msgstr "Genehmigen"
+
+msgid "Reject"
+msgstr "Ablehnen"
+
+msgid "Nothing awaiting review."
+msgstr "Nichts zur Prüfung offen."
+
+msgid "Withdraw item"
+msgstr "Eintrag zurückziehen"
+
+msgid "Resolve"
+msgstr "Erledigen"
+
+msgid "Dismiss"
+msgstr "Verwerfen"
+
+msgid "No reports."
+msgstr "Keine Meldungen."
+
+msgid "Suggested taxonomy terms"
+msgstr "Vorgeschlagene Taxonomiebegriffe"
+
+msgid "Only the proposed term is shown; private prompt text is not visible here."
+msgstr "Hier wird nur der vorgeschlagene Begriff angezeigt; privater Prompt-Text ist nicht sichtbar."
+
+msgid "Nothing to review."
+msgstr "Nichts zu prüfen."
+
+msgid "Import sources"
+msgstr "Importquellen"
+
+msgid "Platform"
+msgstr "Plattform"
+
+msgid "Allowed hosts"
+msgstr "Erlaubte Hosts"
+
+msgid "Default license"
+msgstr "Standardlizenz"
+
+msgid "Redistribution"
+msgstr "Weitergabe"
+
+msgid "Requests/min"
+msgstr "Anfragen/Min."
+
+msgid "Add source"
+msgstr "Quelle hinzufügen"
+
+msgid "Review AI-suggested terms"
+msgstr "KI-vorgeschlagene Begriffe prüfen"
+
+msgid "Parent"
+msgstr "Übergeordnet"
+
+msgid "Order"
+msgstr "Reihenfolge"
+
+msgid "New parent ID"
+msgstr "Neue übergeordnete ID"
+
+msgid "parent id"
+msgstr "Übergeordnete ID"
+
+msgid "Add category"
+msgstr "Kategorie hinzufügen"
+
+msgid "Merge categories"
+msgstr "Kategorien zusammenführen"
+
+msgid "From"
+msgstr "Von"
+
+msgid "Into"
+msgstr "In"
+
+msgid "Merge"
+msgstr "Zusammenführen"
+
+msgid "Items"
+msgstr "Einträge"
+
+msgid "Curated page"
+msgstr "Kuratierte Seite"
+
+msgid "Curated — remove"
+msgstr "Kuratiert – entfernen"
+
+msgid "Make curated"
+msgstr "Als kuratiert markieren"
+
+msgid "Add tag"
+msgstr "Tag hinzufügen"
+
+msgid "Curated"
+msgstr "Kuratiert"
+
+msgid "Merge tags"
+msgstr "Tags zusammenführen"
+
+msgid "Aliases"
+msgstr "Aliase"
+
+msgid "Expansion"
+msgstr "Erweiterung"
+
+msgid "Target kind"
+msgstr "Zieltyp"
+
+msgid "Target ID"
+msgstr "Ziel-ID"
+
+msgid "Add alias"
+msgstr "Alias hinzufügen"
+
+msgid "Retry all failed (this filter)"
+msgstr "Alle fehlgeschlagenen wiederholen (dieser Filter)"
+
+msgid "AI usage"
+msgstr "KI-Nutzung"
+
+msgid "Period"
+msgstr "Zeitraum"
+
+msgid "Show"
+msgstr "Anzeigen"
+
+msgid "Actual spend"
+msgstr "Tatsächliche Ausgaben"
+
+msgid "Remaining"
+msgstr "Verbleibend"
+
+msgid "Pending jobs"
+msgstr "Ausstehende Jobs"
+
+msgid "Retried jobs"
+msgstr "Wiederholte Jobs"
+
+msgid "By"
+msgstr "Nach"
+
+msgid "Input tokens"
+msgstr "Eingabe-Token"
+
+msgid "Output tokens"
+msgstr "Ausgabe-Token"
+
+msgid "Retries"
+msgstr "Wiederholungen"
+
+msgid "By user"
+msgstr "Nach Nutzer"
+
+msgid "Ambiguous reservations"
+msgstr "Unklare Reservierungen"
+
+msgid "Release"
+msgstr "Freigeben"
+
+msgid "Estimated throughput"
+msgstr "Geschätzter Durchsatz"
+
+msgid "estimate, not actual spend"
+msgstr "Schätzung, keine tatsächlichen Ausgaben"
+
+msgid "Role"
+msgstr "Rolle"
+
+msgid "Active"
+msgstr "Aktiv"
+
+msgid "Suspended"
+msgstr "Gesperrt"
+
+msgid "Public"
+msgstr "Öffentlich"
+
+msgid "AI spend"
+msgstr "KI-Ausgaben"
+
+msgid "Change role"
+msgstr "Rolle ändern"
+
+msgid "Suspend account"
+msgstr "Konto sperren"
+
+msgid "Reactivate account"
+msgstr "Konto reaktivieren"
+
+msgid "Daily AI jobs"
+msgstr "Tägliche KI-Jobs"
+
+msgid "Monthly AI USD"
+msgstr "Monatliche KI-USD"
+
+msgid "Save quota"
+msgstr "Kontingent speichern"
+
+msgid "Recent changes"
+msgstr "Letzte Änderungen"
+
+msgid "Search users"
+msgstr "Nutzer suchen"
+
+msgid "Username"
+msgstr "Benutzername"
+
+msgid "Joined"
+msgstr "Beigetreten"

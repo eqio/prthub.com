@@ -1,0 +1,5 @@
+{% extends "library/home.html" %}{% load i18n %}
+{% block page_title %}#{{ fixed_tag.name }} — {% translate "prompts" %} · PRTHub{% endblock %}
+{% block description %}{% blocktranslate with t=fixed_tag.name %}Prompts tagged {{ t }}.{% endblocktranslate %}{% endblock %}
+{% block intro %}<nav class="breadcrumbs" aria-label="{% translate 'Breadcrumb' %}"><ol><li><a href="{% url 'library:home' %}">{% translate "Library" %}</a></li><li><span aria-current="page">#{{ fixed_tag.name }}</span></li></ol></nav>
+<h1>#{{ fixed_tag.name }}</h1>{% endblock %}

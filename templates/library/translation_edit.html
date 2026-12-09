@@ -1,0 +1,16 @@
+{% extends "base.html" %}{% load i18n %}
+{% block content %}
+<h1>{% translate "Correct translation" %} — {{ tr.locale }}</h1>
+<div class="compare">
+  <section class="panel"><h2>{% translate "Source" %} ({{ tr.revision.language }}, r{{ tr.revision.number }})</h2><pre class="prompt">
+{{ tr.revision.body }}</pre></section>
+  <form class="panel" method="post">{% csrf_token %}
+    <label for="id_title">{% translate "Title" %}</label>{{ form.title }}
+    <label for="id_summary">{% translate "Summary" %}</label>{{ form.summary }}
+    <label for="id_body">{% translate "Translation" %}</label>{{ form.body }}
+    <label>{{ form.lock }} {% translate "Lock this human correction (retries and late results will not overwrite it)" %}</label>
+    {% if tr.review_flags %}<p class="flag">{{ tr.review_flags|join:", " }}</p>{% endif %}
+    <button class="btn primary" type="submit">{% translate "Save as human-reviewed" %}</button>
+  </form>
+</div>
+{% endblock %}

@@ -1,0 +1,2 @@
+{% load i18n %}{% if form.non_field_errors %}<div class="errorlist" role="alert">{{ form.non_field_errors }}</div>{% endif %}
+{% for f in form %}<div>{{ f.label_tag }}{{ f }}{% if f.help_text %}<small class="help">{{ f.help_text|safe }}</small>{% endif %}{{ f.errors }}</div>{% endfor %}

@@ -1,0 +1,27 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "Management" %} · PRTHub{% endblock %}
+{% block seo %}<meta name="robots" content="noindex, nofollow">{% endblock %}
+{% block content %}
+<div class="container manage">
+<nav class="subnav" aria-label="{% translate 'Management' %}">
+  <a href="{% url 'manage:dashboard' %}">{% translate "Overview" %}</a>
+  <a href="{% url 'manage:users' %}">{% translate "Users" %}</a>
+  <a href="{% url 'manage:content' %}">{% translate "Public content" %}</a>
+  <a href="{% url 'manage:moderation' %}">{% translate "Moderation" %}</a>
+  <a href="{% url 'manage:reports' %}">{% translate "Reports" %}</a>
+  <a href="{% url 'manage:taxonomy' %}">{% translate "Taxonomy" %}</a>
+  <a href="{% url 'manage:glossary' %}">{% translate "Glossary" %}</a>
+  <a href="{% url 'manage:sources' %}">{% translate "Sources" %}</a>
+  <a href="{% url 'manage:translations' %}">{% translate "Translations" %}</a>
+  <a href="{% url 'manage:jobs' %}">{% translate "Jobs" %}</a>
+  <a href="{% url 'manage:audit' %}">{% translate "Audit log" %}</a>
+  <a href="{% url 'manage:export' %}">{% translate "Import / export" %}</a>
+  {% if user.role == "admin" or user.is_superuser %}
+  <a href="{% url 'manage:ai' %}">{% translate "AI settings" %}</a>
+  <a href="{% url 'manage:usage' %}">{% translate "Usage" %}</a>
+  <a href="{% url 'manage:capacity' %}">{% translate "Capacity" %}</a>
+  {% endif %}
+</nav>
+{% block manage %}{% endblock %}
+</div>
+{% endblock %}

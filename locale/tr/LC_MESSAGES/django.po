@@ -1,0 +1,1720 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: tr\n"
+
+msgid "Email (optional, for password recovery)"
+msgstr "E-posta (isteğe bağlı, şifre kurtarma için)"
+
+msgid "Interface language"
+msgstr "Arayüz dili"
+
+msgid "Preferred authoring language"
+msgstr "Tercih edilen yazım dili"
+
+msgid "Content viewing and copying language"
+msgstr "İçerik görüntüleme ve kopyalama dili"
+
+msgid "Same as interface"
+msgstr "Arayüzle aynı"
+
+msgid "Welcome to PRTHub. Your account is ready."
+msgstr "PRTHub'a hoş geldiniz. Hesabınız hazır."
+
+msgid "We sent a verification link to your email address."
+msgstr "E-posta adresinize bir doğrulama bağlantısı gönderdik."
+
+msgid "Preferences saved."
+msgstr "Tercihler kaydedildi."
+
+msgid "Verify your PRTHub email"
+msgstr "PRTHub e-postanızı doğrulayın"
+
+msgid "Email verified. You can now use it for password recovery."
+msgstr "E-posta doğrulandı. Artık şifre kurtarma için kullanılabilir."
+
+msgid "This verification link is invalid or has expired."
+msgstr "Bu doğrulama bağlantısı geçersiz veya süresi dolmuş."
+
+msgid "The entry is empty."
+msgstr "Girdi boş."
+
+msgid "Saved to My Clipboard."
+msgstr "Panoma kaydedildi."
+
+msgid "Deleted."
+msgstr "Silindi."
+
+msgid "Converted to a private fragment. Your clipboard entry is unchanged."
+msgstr "Özel parçaya dönüştürüldü. Pano girdiniz değişmedi."
+
+msgid "Added to Composer"
+msgstr "Birleştiriciye eklendi"
+
+msgid "Same request as before: showing the existing result."
+msgstr "Önceki istekle aynı: mevcut sonuç gösteriliyor."
+
+msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
+msgstr "Kaydetmeden önce işaretli öğeleri kontrol edin: korumalı metin eksik veya kilitli bir bölüm değişmiş."
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "Birleştirilmiş istem kabul edildi. Hâlâ düzenleyebilir, kopyalayabilir veya kaydedebilirsiniz."
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "Parça daha yeni revizyona yükseltildi."
+
+msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
+msgstr "Birleştirilmiş taslak işaretlendi. Düzeltin veya yine de kaydetmeyi onaylayın."
+
+msgid "Composition saved privately."
+msgstr "Birleşim özel olarak kaydedildi."
+
+msgid "Folder created."
+msgstr "Klasör oluşturuldu."
+
+msgid "Enter a folder name."
+msgstr "Bir klasör adı girin."
+
+msgid "Folder deleted. Its favorites remain in your default list."
+msgstr "Klasör silindi. Favorileri varsayılan listenizde kalır."
+
+msgid "Favorite moved."
+msgstr "Favori taşındı."
+
+msgid "Saved privately. The original text is stored exactly as entered."
+msgstr "Özel olarak kaydedildi. Orijinal metin girildiği gibi saklanır."
+
+msgid "Enter a valid URL."
+msgstr "Geçerli bir URL girin."
+
+msgid "This URL is not a supported source. Use “Paste from another platform” and record the source and licence."
+msgstr "Bu URL desteklenen bir kaynak değil. \"Başka platformdan yapıştır\"ı kullanın ve kaynağı ile lisansı kaydedin."
+
+msgid "The source could not be reached. Try again later."
+msgstr "Kaynağa ulaşılamadı. Daha sonra tekrar deneyin."
+
+msgid "Composition"
+msgstr "Birleşim"
+
+msgid "Saved as a new private revision. Any published version is unchanged."
+msgstr "Yeni özel revizyon olarak kaydedildi. Yayındaki sürüm değişmedi."
+
+msgid "This item cannot be published yet. Resolve the issues listed below."
+msgstr "Bu öğe henüz yayınlanamaz. Aşağıdaki sorunları giderin."
+
+msgid "Submitted for review. It becomes public after an operator approves it."
+msgstr "İncelemeye gönderildi. Bir operatör onayladıktan sonra herkese açık olur."
+
+msgid "Published. Translations into all site languages have been queued."
+msgstr "Yayınlandı. Tüm site dillerine çeviriler sıraya alındı."
+
+msgid "The item is private again. Public links no longer show it."
+msgstr "Öğe yeniden özel. Herkese açık bağlantılar artık göstermiyor."
+
+msgid "Publication withdrawn. Public access stopped immediately."
+msgstr "Yayın geri çekildi. Herkese açık erişim hemen durduruldu."
+
+msgid "Moved to trash. You can restore it from My Library."
+msgstr "Çöp kutusuna taşındı. Kütüphanem'den geri yükleyebilirsiniz."
+
+msgid "Restored."
+msgstr "Geri yüklendi."
+
+msgid "Translation saved and marked human-reviewed."
+msgstr "Çeviri kaydedildi ve insan incelemesi yapıldı olarak işaretlendi."
+
+msgid "Type"
+msgstr "Tür"
+
+msgid "Complete prompt"
+msgstr "Tam istem"
+
+msgid "Fragment"
+msgstr "Parça"
+
+msgid "Title"
+msgstr "Başlık"
+
+msgid "Summary"
+msgstr "Özet"
+
+msgid "Prompt text"
+msgstr "İstem metni"
+
+msgid "Source language"
+msgstr "Kaynak dil"
+
+msgid "Detect automatically"
+msgstr "Otomatik algıla"
+
+msgid "Primary category"
+msgstr "Ana kategori"
+
+msgid "Additional categories"
+msgstr "Ek kategoriler"
+
+msgid "Tags"
+msgstr "Etiketler"
+
+msgid "License"
+msgstr "Lisans"
+
+msgid "Sharing rights"
+msgstr "Paylaşım hakları"
+
+msgid "I may share this publicly"
+msgstr "Bunu herkese açık paylaşma hakkım var"
+
+msgid "Unknown"
+msgstr "Bilinmiyor"
+
+msgid "Not allowed"
+msgstr "İzin verilmiyor"
+
+msgid "Attribution"
+msgstr "Atıf"
+
+msgid "Allow others to save copies"
+msgstr "Başkalarının kopya kaydetmesine izin ver"
+
+msgid "Variables (one per line: name | description)"
+msgstr "Değişkenler (satır başına bir: ad | açıklama)"
+
+msgid "Keep-verbatim passages (separate with a line containing ---)"
+msgstr "Aynen korunacak bölümler (--- içeren bir satırla ayırın)"
+
+msgid "Source platform"
+msgstr "Kaynak platform"
+
+msgid "Source URL"
+msgstr "Kaynak URL"
+
+msgid "Original author"
+msgstr "Özgün yazar"
+
+msgid "The author does not permit copies of this item."
+msgstr "Yazar bu öğenin kopyalanmasına izin vermiyor."
+
+msgid "Saved a private copy. The original and its author are unchanged."
+msgstr "Özel kopya kaydedildi. Orijinal ve yazarı değişmedi."
+
+msgid "Thank you. An operator will review this report."
+msgstr "Teşekkürler. Bir operatör bu bildirimi inceleyecek."
+
+msgid "Only site administrators can change roles."
+msgstr "Rolleri yalnızca site yöneticileri değiştirebilir."
+
+msgid "You cannot suspend yourself."
+msgstr "Kendinizi askıya alamazsınız."
+
+msgid "Saved."
+msgstr "Kaydedildi."
+
+msgid "Choose a new, unique category ID."
+msgstr "Yeni, benzersiz bir kategori kimliği seçin."
+
+msgid "Choose a new, unique tag ID."
+msgstr "Yeni, benzersiz bir etiket kimliği seçin."
+
+msgid "Enter the alias term."
+msgstr "Takma ad terimini girin."
+
+msgid "Glossary updated (version %(v)s)."
+msgstr "Sözlük güncellendi (sürüm %(v)s)."
+
+msgid "%(n)s of %(m)s items changed."
+msgstr "%(m)s öğeden %(n)s tanesi değiştirildi."
+
+msgid "The file is not valid JSON."
+msgstr "Dosya geçerli bir JSON değil."
+
+msgid "Unsupported import scope."
+msgstr "Desteklenmeyen içe aktarma kapsamı."
+
+msgid "Imported %(n)s records."
+msgstr "%(n)s kayıt içe aktarıldı."
+
+msgid "Key saved: %(m)s"
+msgstr "Anahtar kaydedildi: %(m)s"
+
+msgid "Key not saved: %(e)s"
+msgstr "Anahtar kaydedilemedi: %(e)s"
+
+msgid "Rotated. Active key: %(m)s"
+msgstr "Döndürüldü. Etkin anahtar: %(m)s"
+
+msgid "Model %(m)s is not verified for this account. Run the catalog check."
+msgstr "%(m)s modeli bu hesap için doğrulanmadı. Katalog kontrolünü çalıştırın."
+
+msgid "Enter valid prices."
+msgstr "Geçerli fiyatlar girin."
+
+msgid "Enter a valid amount."
+msgstr "Geçerli bir tutar girin."
+
+msgid "Key works: %(n)s models visible."
+msgstr "Anahtar çalışıyor: %(n)s model görünüyor."
+
+msgid "Key test failed: %(e)s"
+msgstr "Anahtar testi başarısız: %(e)s"
+
+msgid "Catalog check failed: %(e)s"
+msgstr "Katalog kontrolü başarısız: %(e)s"
+
+msgid "Catalog checked: %(n)s models visible to this account."
+msgstr "Katalog kontrol edildi: bu hesapta %(n)s model görünüyor."
+
+msgid "Access denied"
+msgstr "Erişim reddedildi"
+
+msgid "You do not have permission for this action."
+msgstr "Bu işlem için izniniz yok."
+
+msgid "Not found"
+msgstr "Bulunamadı"
+
+msgid "This page does not exist or is not available to you."
+msgstr "Bu sayfa yok veya size açık değil."
+
+msgid "Back to the library"
+msgstr "Kütüphaneye dön"
+
+msgid "Sign in"
+msgstr "Giriş yap"
+
+msgid "Too many failed attempts. Please wait 15 minutes and try again."
+msgstr "Çok fazla başarısız deneme. 15 dakika bekleyip tekrar deneyin."
+
+msgid "Forgot your password?"
+msgstr "Şifrenizi mi unuttunuz?"
+
+msgid "Register"
+msgstr "Kaydol"
+
+msgid "Reset password"
+msgstr "Şifreyi sıfırla"
+
+msgid "Recovery links are sent only to verified email addresses."
+msgstr "Kurtarma bağlantıları yalnızca doğrulanmış e-posta adreslerine gönderilir."
+
+msgid "Send link"
+msgstr "Bağlantı gönder"
+
+msgid "Choose a new password"
+msgstr "Yeni şifre seçin"
+
+msgid "Save"
+msgstr "Kaydet"
+
+msgid "Check your email"
+msgstr "E-postanızı kontrol edin"
+
+msgid "If a verified account uses that address, a reset link is on its way."
+msgstr "Bu adresi kullanan doğrulanmış bir hesap varsa sıfırlama bağlantısı yolda."
+
+msgid "Reset your PRTHub password:"
+msgstr "PRTHub şifrenizi sıfırlayın:"
+
+msgid "Preferences"
+msgstr "Tercihler"
+
+msgid "Email verified"
+msgstr "E-posta doğrulandı"
+
+msgid "Email not verified yet — check your inbox."
+msgstr "E-posta henüz doğrulanmadı — gelen kutunuzu kontrol edin."
+
+msgid "Create your account"
+msgstr "Hesabınızı oluşturun"
+
+msgid "A username and password are enough. Email is optional and only used for password recovery after you verify it."
+msgstr "Kullanıcı adı ve şifre yeterlidir. E-posta isteğe bağlıdır ve doğrulandıktan sonra yalnızca şifre kurtarma için kullanılır."
+
+msgid "Already registered?"
+msgstr "Zaten kayıtlı mısınız?"
+
+msgid "Find industry-specific AI prompts, copy them instantly, save fragments and combine them into complete prompts."
+msgstr "Sektöre özel yapay zekâ istemlerini bulun, anında kopyalayın, parçaları kaydedin ve eksiksiz istemlerde birleştirin."
+
+msgid "Copied"
+msgstr "Kopyalandı"
+
+msgid "Copy failed"
+msgstr "Kopyalama başarısız"
+
+msgid "Inserted at cursor"
+msgstr "İmlece eklendi"
+
+msgid "Skip to content"
+msgstr "İçeriğe geç"
+
+msgid "Main"
+msgstr "Ana menü"
+
+msgid "Library"
+msgstr "Kütüphane"
+
+msgid "My Library"
+msgstr "Kütüphanem"
+
+msgid "Favorites"
+msgstr "Favoriler"
+
+msgid "Composer"
+msgstr "Birleştirici"
+
+msgid "My Clipboard"
+msgstr "Panom"
+
+msgid "New or Import"
+msgstr "Yeni veya içe aktar"
+
+msgid "Manage"
+msgstr "Yönet"
+
+msgid "Switch"
+msgstr "Değiştir"
+
+msgid "Sign out"
+msgstr "Çıkış yap"
+
+msgid "Prompts you can copy, save and combine."
+msgstr "Kopyalayabileceğiniz, kaydedebileceğiniz ve birleştirebileceğiniz istemler."
+
+msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
+msgstr "Yapay zekâ özellikleri yapılandırılmış sağlayıcıya (varsayılan OpenAI) yalnızca görev için gereken metni gönderir. Gezinme, arama, favoriler, kopyalama ve çevirileri okuma hiçbir zaman model çağırmaz."
+
+msgid "converted to fragment"
+msgstr "parçaya dönüştürüldü"
+
+msgid "Copy"
+msgstr "Kopyala"
+
+msgid "Unpin"
+msgstr "Sabitlemeyi kaldır"
+
+msgid "Pin"
+msgstr "Sabitle"
+
+msgid "Edit"
+msgstr "Düzenle"
+
+msgid "Convert to Prompt Fragment"
+msgstr "İstem parçasına dönüştür"
+
+msgid "Delete"
+msgstr "Sil"
+
+msgid "Your clipboard is empty or nothing matches."
+msgstr "Panonuz boş veya eşleşen yok."
+
+msgid "Search clipboard"
+msgstr "Panoda ara"
+
+msgid "Insert puts the entry at the cursor in the prompt text."
+msgstr "\"Ekle\", girdiyi istem metnindeki imlece yerleştirir."
+
+msgid "Insert"
+msgstr "Ekle"
+
+msgid "No entries."
+msgstr "Girdi yok."
+
+msgid "New entry"
+msgstr "Yeni girdi"
+
+msgid "Edit clipboard entry"
+msgstr "Pano girdisini düzenle"
+
+msgid "New clipboard entry"
+msgstr "Yeni pano girdisi"
+
+msgid "Title (optional — the first line is used)"
+msgstr "Başlık (isteğe bağlı — ilk satır kullanılır)"
+
+msgid "Text"
+msgstr "Metin"
+
+msgid "Whitespace, tabs, indentation and line breaks are kept exactly."
+msgstr "Boşluklar, sekmeler, girintiler ve satır sonları aynen korunur."
+
+msgid "Tags (comma-separated)"
+msgstr "Etiketler (virgülle ayrılmış)"
+
+msgid "Cancel"
+msgstr "İptal"
+
+msgid "Private text you paste often — plain text, code or tab-separated rows. Available on every device you sign in to. Ordinary entries never use AI."
+msgstr "Sık yapıştırdığınız özel metin: düz metin, kod veya sekmeyle ayrılmış satırlar. Giriş yaptığınız tüm cihazlarda kullanılabilir. Sıradan girdiler hiçbir zaman yapay zekâ kullanmaz."
+
+msgid "Remove filter"
+msgstr "Filtreyi kaldır"
+
+msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
+msgstr "Birleşiminiz boş. Herhangi bir istem veya parçada \"Birleştiriciye ekle\"yi kullanın."
+
+msgid "Browse the library"
+msgstr "Kütüphaneye göz at"
+
+msgid "Ordered fragments"
+msgstr "Sıralı parçalar"
+
+msgid "Own text"
+msgstr "Kendi metniniz"
+
+msgid "Move up"
+msgstr "Yukarı taşı"
+
+msgid "Move down"
+msgstr "Aşağı taşı"
+
+msgid "Keep verbatim"
+msgstr "Aynen koru"
+
+msgid "Remove"
+msgstr "Kaldır"
+
+msgid "Update"
+msgstr "Güncelle"
+
+msgid "Add your own text"
+msgstr "Kendi metninizi ekleyin"
+
+msgid "Add"
+msgstr "Ekle"
+
+msgid "Newer revision available"
+msgstr "Daha yeni revizyon mevcut"
+
+msgid "Upgrade this composition"
+msgstr "Bu birleşimi yükselt"
+
+msgid "Ordered original"
+msgstr "Sıralı orijinal"
+
+msgid "Always available — no AI needed."
+msgstr "Her zaman kullanılabilir, yapay zekâ gerekmez."
+
+msgid "Preview with your values"
+msgstr "Değerlerinizle önizleme"
+
+msgid "Copy ordered original"
+msgstr "Sıralı orijinali kopyala"
+
+msgid "Conflicting requirements"
+msgstr "Çelişen gereksinimler"
+
+msgid "Output format conflict"
+msgstr "Çıktı biçimi çakışması"
+
+msgid "Apply my choice and fuse"
+msgstr "Seçimimi uygula ve birleştir"
+
+msgid "Fuse with AI"
+msgstr "Yapay zekâ ile birleştir"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "Birleştiriliyor… sıralı orijinal yukarıda kullanılabilir durumda."
+
+msgid "Fusion did not complete:"
+msgstr "Birleştirme tamamlanamadı:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "Bunun yerine sıralı orijinali kopyalayın veya düzenleyin."
+
+msgid "All protected text and locked passages are present."
+msgstr "Tüm korumalı metin ve kilitli bölümler mevcut."
+
+msgid "Check before confirming:"
+msgstr "Onaylamadan önce kontrol edin:"
+
+msgid "locked passage missing"
+msgstr "kilitli bölüm eksik"
+
+msgid "Your conflict decisions were applied."
+msgstr "Çakışma kararlarınız uygulandı."
+
+msgid "Fused draft (editable)"
+msgstr "Birleştirilmiş taslak (düzenlenebilir)"
+
+msgid "Fused draft"
+msgstr "Birleştirilmiş taslak"
+
+msgid "Accept edits"
+msgstr "Düzenlemeleri kabul et"
+
+msgid "Copy fused prompt"
+msgstr "Birleştirilmiş istemi kopyala"
+
+msgid "Source fragments"
+msgstr "Kaynak parçalar"
+
+msgid "Fuse again (same request)"
+msgstr "Yeniden birleştir (aynı istek)"
+
+msgid "Regenerate (new request)"
+msgstr "Yeniden oluştur (yeni istek)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "Yapay zekâ yapılandırılmamış; sıralı orijinali kopyalamak yine de çalışır."
+
+msgid "Goal and variables"
+msgstr "Hedef ve değişkenler"
+
+msgid "Task goal (optional)"
+msgstr "Görev hedefi (isteğe bağlı)"
+
+msgid "Named variables"
+msgstr "Adlandırılmış değişkenler"
+
+msgid "Variable name"
+msgstr "Değişken adı"
+
+msgid "Description"
+msgstr "Açıklama"
+
+msgid "New variable name"
+msgstr "Yeni değişken adı"
+
+msgid "Save goal and variables"
+msgstr "Hedef ve değişkenleri kaydet"
+
+msgid "Your values (this device only)"
+msgstr "Değerleriniz (yalnızca bu cihazda)"
+
+msgid "Values such as customer names stay in this browser. They are used only for preview and copy, never saved or published."
+msgstr "Müşteri adı gibi değerler bu tarayıcıda kalır. Yalnızca önizleme ve kopyalama için kullanılır, asla kaydedilmez veya yayınlanmaz."
+
+msgid "Clear values"
+msgstr "Değerleri temizle"
+
+msgid "Accepted fused prompt"
+msgstr "Kabul edilen birleştirilmiş istem"
+
+msgid "Save even though the draft is flagged"
+msgstr "Taslak işaretli olsa da kaydet"
+
+msgid "Save composition privately"
+msgstr "Birleşimi özel olarak kaydet"
+
+msgid "Sign in to save. Your selection is kept."
+msgstr "Kaydetmek için giriş yapın. Seçiminiz korunur."
+
+msgid "Start a new composition"
+msgstr "Yeni birleşim başlat"
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "Kategoriler arasından parçalar toplayın, sıralayın, kendi metninizi ekleyin; sonra sıralı orijinali kopyalayın veya yapay zekâ ile tutarlı tek bir istemde birleştirin."
+
+msgid "by"
+msgstr "yazar"
+
+msgid "Add to Composer"
+msgstr "Birleştiriciye ekle"
+
+msgid "Folder"
+msgstr "Klasör"
+
+msgid "No folder"
+msgstr "Klasör yok"
+
+msgid "Move"
+msgstr "Taşı"
+
+msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
+msgstr "Henüz favori yok. Herhangi bir kart veya ayrıntı sayfasında ☆ Favorilere ekle'yi kullanın."
+
+msgid "%(n)s favorite is no longer available (withdrawn or made private)."
+msgstr "%(n)s favori artık kullanılamıyor (geri çekildi veya özel yapıldı)."
+
+msgid "Folders"
+msgstr "Klasörler"
+
+msgid "All favorites (default list)"
+msgstr "Tüm favoriler (varsayılan liste)"
+
+msgid "New folder"
+msgstr "Yeni klasör"
+
+msgid "Create"
+msgstr "Oluştur"
+
+msgid "Rename folder"
+msgstr "Klasörü yeniden adlandır"
+
+msgid "Rename"
+msgstr "Yeniden adlandır"
+
+msgid "Delete folder"
+msgstr "Klasörü sil"
+
+msgid "Language shown"
+msgstr "Gösterilen dil"
+
+msgid "original"
+msgstr "orijinal"
+
+msgid "Published"
+msgstr "Yayında"
+
+msgid "Withdrawn"
+msgstr "Geri çekildi"
+
+msgid "Private"
+msgstr "Özel"
+
+msgid "Quick preview"
+msgstr "Hızlı önizleme"
+
+msgid "Import"
+msgstr "İçe aktar"
+
+msgid "No results."
+msgstr "Sonuç yok."
+
+msgid "Favorited"
+msgstr "Favorilerde"
+
+msgid "Favorite"
+msgstr "Favorilere ekle"
+
+msgid "Added to favorites"
+msgstr "Favorilere eklendi"
+
+msgid "Removed from favorites"
+msgstr "Favorilerden kaldırıldı"
+
+msgid "Optional — the first line is used if empty."
+msgstr "İsteğe bağlı — boşsa ilk satır kullanılır."
+
+msgid "Status"
+msgstr "Durum"
+
+msgid "Already in your library with identical content. The existing revision was reused; nothing was charged."
+msgstr "Aynı içerikle kütüphanenizde zaten var. Mevcut revizyon yeniden kullanıldı; ücret alınmadı."
+
+msgid "Open the imported prompt"
+msgstr "İçe aktarılan istemi aç"
+
+msgid "Open full page"
+msgstr "Tam sayfayı aç"
+
+msgid "Showing the original (%(lang)s). The %(req)s version is not ready yet."
+msgstr "Orijinal (%(lang)s) gösteriliyor. %(req)s sürümü henüz hazır değil."
+
+msgid "This translation is flagged for review."
+msgstr "Bu çeviri inceleme için işaretlendi."
+
+msgid "Fill variables (kept on this device only)"
+msgstr "Değişkenleri doldur (yalnızca bu cihazda tutulur)"
+
+msgid "Copy with values"
+msgstr "Değerlerle kopyala"
+
+msgid "Copy template"
+msgstr "Şablonu kopyala"
+
+msgid "Active filters"
+msgstr "Etkin filtreler"
+
+msgid "Category"
+msgstr "Kategori"
+
+msgid "%(n)s result"
+msgstr "%(n)s sonuç"
+
+msgid "No clipboard entries match."
+msgstr "Eşleşen pano girdisi yok."
+
+msgid "Nothing matches yet. Try fewer words, another spelling or a parent category."
+msgstr "Henüz eşleşme yok. Daha az sözcük, başka bir yazım veya üst kategori deneyin."
+
+msgid "No prompts here yet."
+msgstr "Burada henüz istem yok."
+
+msgid "Pages"
+msgstr "Sayfalar"
+
+msgid "Previous"
+msgstr "Önceki"
+
+msgid "Page %(a)s of %(b)s"
+msgstr "Sayfa %(a)s / %(b)s"
+
+msgid "Next"
+msgstr "Sonraki"
+
+msgid "AI suggestions"
+msgstr "Yapay zekâ önerileri"
+
+msgid "No AI organisation was requested for this revision."
+msgstr "Bu revizyon için yapay zekâ düzenlemesi istenmedi."
+
+msgid "Organising in the background… you can keep editing and copying."
+msgstr "Arka planda düzenleniyor… düzenlemeye ve kopyalamaya devam edebilirsiniz."
+
+msgid "AI organisation is unavailable for this revision:"
+msgstr "Bu revizyon için yapay zekâ düzenlemesi kullanılamıyor:"
+
+msgid "Your original is saved and can be copied, categorised and tagged manually."
+msgstr "Orijinaliniz kaydedildi; kopyalanabilir, elle kategorilenip etiketlenebilir."
+
+msgid "operator review"
+msgstr "operatör incelemesi"
+
+msgid "Source passage"
+msgstr "Kaynak bölüm"
+
+msgid "Edit suggestion"
+msgstr "Öneriyi düzenle"
+
+msgid "Accept edited"
+msgstr "Düzenlenmiş sürümü kabul et"
+
+msgid "Accept"
+msgstr "Kabul et"
+
+msgid "Discard"
+msgstr "Yoksay"
+
+msgid "Open the new fragment"
+msgstr "Yeni parçayı aç"
+
+msgid "prompts"
+msgstr "istemler"
+
+msgid "Copy-ready AI prompts and reusable fragments for %(c)s."
+msgstr "%(c)s için kopyalamaya hazır yapay zekâ istemleri ve yeniden kullanılabilir parçalar."
+
+msgid "Breadcrumb"
+msgstr "Gezinti yolu"
+
+msgid "human-reviewed"
+msgstr "insan incelemesi yapıldı"
+
+msgid "translation"
+msgstr "çeviri"
+
+msgid "Save a copy"
+msgstr "Kopyasını kaydet"
+
+msgid "Save to My Clipboard"
+msgstr "Panoma kaydet"
+
+msgid "Plain text"
+msgstr "Düz metin"
+
+msgid "Open in Composer"
+msgstr "Birleştiricide aç"
+
+msgid "Languages"
+msgstr "Diller"
+
+msgid "ready"
+msgstr "hazır"
+
+msgid "Translation status"
+msgstr "Çeviri durumu"
+
+msgid "About"
+msgstr "Hakkında"
+
+msgid "Author"
+msgstr "Yazar"
+
+msgid "Source"
+msgstr "Kaynak"
+
+msgid "Copied from"
+msgstr "Kopyalandığı yer"
+
+msgid "Revision"
+msgstr "Revizyon"
+
+msgid "Categories"
+msgstr "Kategoriler"
+
+msgid "Built from"
+msgstr "Şunlardan oluşturuldu"
+
+msgid "Report"
+msgstr "Bildir"
+
+msgid "Reason"
+msgstr "Neden"
+
+msgid "Copyright / license"
+msgstr "Telif hakkı / lisans"
+
+msgid "Spam"
+msgstr "Spam"
+
+msgid "Harmful content"
+msgstr "Zararlı içerik"
+
+msgid "Wrong or broken"
+msgstr "Hatalı veya bozuk"
+
+msgid "Other"
+msgstr "Diğer"
+
+msgid "Details"
+msgstr "Ayrıntılar"
+
+msgid "Send report"
+msgstr "Bildirimi gönder"
+
+msgid "This draft differs from the published version, which stays unchanged until you publish again."
+msgstr "Bu taslak yayındaki sürümden farklı; yeniden yayınlayana kadar yayındaki sürüm değişmez."
+
+msgid "View"
+msgstr "Görüntüle"
+
+msgid "Revisions"
+msgstr "Revizyonlar"
+
+msgid "Translations"
+msgstr "Çeviriler"
+
+msgid "Publish this revision"
+msgstr "Bu revizyonu yayınla"
+
+msgid "Publish…"
+msgstr "Yayınla…"
+
+msgid "Withdraw"
+msgstr "Geri çek"
+
+msgid "Make private"
+msgstr "Özel yap"
+
+msgid "Move to trash"
+msgstr "Çöp kutusuna taşı"
+
+msgid "Save new revision"
+msgstr "Yeni revizyon olarak kaydet"
+
+msgid "Selection → clipboard form"
+msgstr "Seçim → pano formu"
+
+msgid "Loading AI suggestions…"
+msgstr "Yapay zekâ önerileri yükleniyor…"
+
+msgid "Loading clipboard…"
+msgstr "Pano yükleniyor…"
+
+msgid "Background work"
+msgstr "Arka plan işleri"
+
+msgid "None"
+msgstr "Yok"
+
+msgid "PRTHub — industry prompts to copy, save and combine"
+msgstr "PRTHub — kopyalanabilir, kaydedilebilir, birleştirilebilir sektör istemleri"
+
+msgid "Prompt library"
+msgstr "İstem kütüphanesi"
+
+msgid "Industry categories"
+msgstr "Sektör kategorileri"
+
+msgid "Industries"
+msgstr "Sektörler"
+
+msgid "Close"
+msgstr "Kapat"
+
+msgid "All industries"
+msgstr "Tüm sektörler"
+
+msgid "Popular tags"
+msgstr "Popüler etiketler"
+
+msgid "Search prompts"
+msgstr "İstemlerde ara"
+
+msgid "e.g. RS-485, 运放, schematic review"
+msgstr "örn. RS-485, işlemsel yükselteç, şema incelemesi"
+
+msgid "Suggestions"
+msgstr "Öneriler"
+
+msgid "Scope"
+msgstr "Kapsam"
+
+msgid "All public"
+msgstr "Tüm herkese açık"
+
+msgid "Current category"
+msgstr "Geçerli kategori"
+
+msgid "My favorites"
+msgstr "Favorilerim"
+
+msgid "My private prompts"
+msgstr "Özel istemlerim"
+
+msgid "My clipboard"
+msgstr "Panom"
+
+msgid "Sort"
+msgstr "Sırala"
+
+msgid "Relevance"
+msgstr "İlgi"
+
+msgid "Newest"
+msgstr "En yeni"
+
+msgid "Most favorited"
+msgstr "En çok favorilenen"
+
+msgid "Search"
+msgstr "Ara"
+
+msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
+msgstr "Tam tanımlayıcılar, takma adlar, kısmi sözcükler ve yazım hataları çalışır. Arama hiçbir zaman yapay zekâ kullanmaz."
+
+msgid "All types"
+msgstr "Tüm türler"
+
+msgid "Complete prompts"
+msgstr "Tam istemler"
+
+msgid "Fragments"
+msgstr "Parçalar"
+
+msgid "Compositions"
+msgstr "Birleşimler"
+
+msgid "Any status"
+msgstr "Herhangi bir durum"
+
+msgid "Trash"
+msgstr "Çöp kutusu"
+
+msgid "Filter"
+msgstr "Filtrele"
+
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "Özel istemlerinizi Kütüphane'de \"Özel istemlerim\" kapsamıyla arayın."
+
+msgid "translations pending"
+msgstr "çeviriler bekliyor"
+
+msgid "draft differs from published"
+msgstr "taslak yayındakinden farklı"
+
+msgid "Restore"
+msgstr "Geri yükle"
+
+msgid "Nothing here yet. Write a prompt, save a fragment or import one."
+msgstr "Henüz hiçbir şey yok. Bir istem yazın, bir parça kaydedin veya içe aktarın."
+
+msgid "Write a prompt or fragment"
+msgstr "İstem veya parça yaz"
+
+msgid "Paste from another platform"
+msgstr "Başka platformdan yapıştır"
+
+msgid "Import from a supported source"
+msgstr "Desteklenen bir kaynaktan içe aktar"
+
+msgid "Import by URL"
+msgstr "URL ile içe aktar"
+
+msgid "Supported sources:"
+msgstr "Desteklenen kaynaklar:"
+
+msgid "The request is saved first and fetched in the background."
+msgstr "İstek önce kaydedilir, sonra arka planda getirilir."
+
+msgid "Search %(n)s"
+msgstr "%(n)s ara"
+
+msgid "Search terms"
+msgstr "Arama terimleri"
+
+msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
+msgstr "Yalnızca işleme hakkınız olan materyali yapıştırın. Kaynağı ve lisansı kaydedin; bilinmeyen paylaşım hakları onu özel tutar."
+
+msgid "Save privately"
+msgstr "Özel olarak kaydet"
+
+msgid "The original is saved immediately; AI organisation runs in the background."
+msgstr "Orijinal hemen kaydedilir; yapay zekâ düzenlemesi arka planda çalışır."
+
+msgid "Publish"
+msgstr "Yayınla"
+
+msgid "This is exactly what becomes public. Per-use variable values are never published; placeholders stay as they are."
+msgstr "Herkese açılacak içerik tam olarak budur. Kullanıma özel değişken değerleri asla yayınlanmaz; yer tutucular olduğu gibi kalır."
+
+msgid "Resolve before publishing"
+msgstr "Yayınlamadan önce çözün"
+
+msgid "Sharing rights are unclear or not allowed for this licence. Choose a shareable licence and confirm you may share it."
+msgstr "Paylaşım hakları belirsiz veya bu lisansta izin verilmiyor. Paylaşılabilir bir lisans seçin ve paylaşma hakkınız olduğunu onaylayın."
+
+msgid "This licence requires an attribution notice."
+msgstr "Bu lisans bir atıf bildirimi gerektirir."
+
+msgid "This composition uses fragments that are not public. Remove them, or publish a shareable version you own and select it."
+msgstr "Bu birleşim herkese açık olmayan parçalar kullanıyor. Bunları kaldırın veya sahibi olduğunuz paylaşılabilir bir sürümü yayınlayıp seçin."
+
+msgid "Public template"
+msgstr "Herkese açık şablon"
+
+msgid "Variables"
+msgstr "Değişkenler"
+
+msgid "Public fields"
+msgstr "Herkese açık alanlar"
+
+msgid "Referenced revisions"
+msgstr "Başvurulan revizyonlar"
+
+msgid "public"
+msgstr "herkese açık"
+
+msgid "your private fragment"
+msgstr "özel parçanız"
+
+msgid "withdrawn"
+msgstr "geri çekildi"
+
+msgid "not public"
+msgstr "herkese açık değil"
+
+msgid "Publish that fragment"
+msgstr "Bu parçayı yayınla"
+
+msgid "Pre-publication moderation is on: an operator reviews this before it becomes public."
+msgstr "Yayın öncesi moderasyon açık: herkese açılmadan önce bir operatör inceler."
+
+msgid "Confirm and publish"
+msgstr "Onayla ve yayınla"
+
+msgid "Back to editor"
+msgstr "Düzenleyiciye dön"
+
+msgid "Origin"
+msgstr "Köken"
+
+msgid "Created"
+msgstr "Oluşturuldu"
+
+msgid "published"
+msgstr "yayında"
+
+msgid "current"
+msgstr "geçerli"
+
+msgid "Compare"
+msgstr "Karşılaştır"
+
+msgid "Prompts tagged %(t)s."
+msgstr "%(t)s etiketli istemler."
+
+msgid "Correct translation"
+msgstr "Çeviriyi düzelt"
+
+msgid "Translation"
+msgstr "Çeviri"
+
+msgid "Lock this human correction (retries and late results will not overwrite it)"
+msgstr "Bu insan düzeltmesini kilitle (yeniden denemeler ve geç gelen sonuçlar üzerine yazmaz)"
+
+msgid "Save as human-reviewed"
+msgstr "İnsan incelemesi yapıldı olarak kaydet"
+
+msgid "Original language"
+msgstr "Özgün dil"
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Review"
+msgstr "İnceleme"
+
+msgid "Model"
+msgstr "Model"
+
+msgid "Updated"
+msgstr "Güncellendi"
+
+msgid "Correct and lock"
+msgstr "Düzelt ve kilitle"
+
+msgid "Retry"
+msgstr "Yeniden dene"
+
+msgid "No translations scheduled for this revision."
+msgstr "Bu revizyon için planlanmış çeviri yok."
+
+msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
+msgstr "Tahmin bekliyor: kullanılabilir maliyet örneği yok. Kapasite sayfasında örnek token sayıları girin veya birkaç iş çalıştırın."
+
+msgid "Estimated available funds"
+msgstr "Tahmini kullanılabilir fon"
+
+msgid "Private-only items"
+msgstr "Yalnızca özel öğeler"
+
+msgid "Public-only items"
+msgstr "Yalnızca herkese açık öğeler"
+
+msgid "Weighted mix"
+msgstr "Ağırlıklı karışım"
+
+msgid "Per item"
+msgstr "Öğe başına"
+
+msgid "Hosting costs are separate."
+msgstr "Barındırma maliyetleri ayrıdır."
+
+msgid "Assumptions"
+msgstr "Varsayımlar"
+
+msgid "Platform ID"
+msgstr "Platform kimliği"
+
+msgid "Name"
+msgstr "Ad"
+
+msgid "Connector"
+msgstr "Bağlayıcı"
+
+msgid "Manual paste only"
+msgstr "Yalnızca elle yapıştırma"
+
+msgid "Allowed hosts (comma-separated)"
+msgstr "İzin verilen ana makineler (virgülle ayrılmış)"
+
+msgid "API base URL"
+msgstr "API temel URL'si"
+
+msgid "Requests per minute"
+msgstr "Dakikadaki istek sayısı"
+
+msgid "Default licence"
+msgstr "Varsayılan lisans"
+
+msgid "Default sharing rights"
+msgstr "Varsayılan paylaşım hakları"
+
+msgid "Licence note"
+msgstr "Lisans notu"
+
+msgid "Enabled"
+msgstr "Etkin"
+
+msgid "AI settings"
+msgstr "Yapay zekâ ayarları"
+
+msgid "Submitted prompt text is processed by the configured provider (OpenAI by default). Only the text needed for each task is sent."
+msgstr "Gönderilen istem metni yapılandırılmış sağlayıcı (varsayılan OpenAI) tarafından işlenir. Her görev için yalnızca gereken metin gönderilir."
+
+msgid "Provider keys"
+msgstr "Sağlayıcı anahtarları"
+
+msgid "A key is also provided by the deployment environment."
+msgstr "Dağıtım ortamı da bir anahtar sağlıyor."
+
+msgid "Label"
+msgstr "Etiket"
+
+msgid "Key"
+msgstr "Anahtar"
+
+msgid "State"
+msgstr "Durum"
+
+msgid "Last test"
+msgstr "Son test"
+
+msgid "enabled"
+msgstr "etkin"
+
+msgid "disabled"
+msgstr "devre dışı"
+
+msgid "selected"
+msgstr "seçili"
+
+msgid "Test"
+msgstr "Test et"
+
+msgid "Disable"
+msgstr "Devre dışı bırak"
+
+msgid "Enable"
+msgstr "Etkinleştir"
+
+msgid "Select"
+msgstr "Seç"
+
+msgid "new secret"
+msgstr "yeni gizli değer"
+
+msgid "New secret"
+msgstr "Yeni gizli değer"
+
+msgid "Rotate"
+msgstr "Döndür"
+
+msgid "API key (write-only)"
+msgstr "API anahtarı (yalnızca yazma)"
+
+msgid "Save key"
+msgstr "Anahtarı kaydet"
+
+msgid "Model routes"
+msgstr "Model yönlendirmeleri"
+
+msgid "Check provider catalog"
+msgstr "Sağlayıcı kataloğunu kontrol et"
+
+msgid "Task"
+msgstr "Görev"
+
+msgid "Max output tokens"
+msgstr "Maks. çıktı token sayısı"
+
+msgid "Batch"
+msgstr "Toplu"
+
+msgid "Verified models"
+msgstr "Doğrulanmış modeller"
+
+msgid "Prices (USD per million tokens)"
+msgstr "Fiyatlar (milyon token başına USD)"
+
+msgid "Input"
+msgstr "Girdi"
+
+msgid "Output"
+msgstr "Çıktı"
+
+msgid "Batch factor"
+msgstr "Toplu faktörü"
+
+msgid "Add price"
+msgstr "Fiyat ekle"
+
+msgid "Budget and limits"
+msgstr "Bütçe ve limitler"
+
+msgid "Monthly budget (USD)"
+msgstr "Aylık bütçe (USD)"
+
+msgid "Retry reserve %%"
+msgstr "Yeniden deneme rezervi %%"
+
+msgid "Guest fusion trials per session"
+msgstr "Oturum başına ziyaretçi birleştirme denemesi"
+
+msgid "Guest daily site quota"
+msgstr "Ziyaretçiler için günlük site geneli kota"
+
+msgid "Guest requests per IP per hour"
+msgstr "IP başına saatlik ziyaretçi isteği"
+
+msgid "Default user AI jobs per day"
+msgstr "Kullanıcı başına günlük varsayılan yapay zekâ işi"
+
+msgid "Publication policy"
+msgstr "Yayın politikası"
+
+msgid "Author-confirmed"
+msgstr "Yazar onaylı"
+
+msgid "Pre-publication moderation"
+msgstr "Yayın öncesi moderasyon"
+
+msgid "Paid AI enabled"
+msgstr "Ücretli yapay zekâ etkin"
+
+msgid "Audit log"
+msgstr "Denetim günlüğü"
+
+msgid "When"
+msgstr "Ne zaman"
+
+msgid "Who"
+msgstr "Kim"
+
+msgid "What"
+msgstr "Ne"
+
+msgid "Target"
+msgstr "Hedef"
+
+msgid "Result"
+msgstr "Sonuç"
+
+msgid "Management"
+msgstr "Yönetim"
+
+msgid "Overview"
+msgstr "Genel bakış"
+
+msgid "Users"
+msgstr "Kullanıcılar"
+
+msgid "Public content"
+msgstr "Herkese açık içerik"
+
+msgid "Moderation"
+msgstr "Moderasyon"
+
+msgid "Reports"
+msgstr "Bildirimler"
+
+msgid "Taxonomy"
+msgstr "Taksonomi"
+
+msgid "Glossary"
+msgstr "Sözlük"
+
+msgid "Sources"
+msgstr "Kaynaklar"
+
+msgid "Jobs"
+msgstr "İşler"
+
+msgid "Import / export"
+msgstr "İçe / dışa aktar"
+
+msgid "Usage"
+msgstr "Kullanım"
+
+msgid "Capacity"
+msgstr "Kapasite"
+
+msgid "Confirm bulk action"
+msgstr "Toplu işlemi onayla"
+
+msgid "items will be affected."
+msgstr "öğe etkilenecek."
+
+msgid "Confirm"
+msgstr "Onayla"
+
+msgid "Affected IDs"
+msgstr "Etkilenen kimlikler"
+
+msgid "Monthly capacity"
+msgstr "Aylık kapasite"
+
+msgid "Estimates only; labelled separately from actual spend (see Usage)."
+msgstr "Yalnızca tahmin; gerçek harcamadan ayrı gösterilir (bkz. Kullanım)."
+
+msgid "Sample tokens per job"
+msgstr "İş başına örnek token"
+
+msgid "Recalculate"
+msgstr "Yeniden hesapla"
+
+msgid "Owner"
+msgstr "Sahip"
+
+msgid "trash"
+msgstr "çöp kutusu"
+
+msgid "Action on the selected rows, or on all matching rows if none are selected:"
+msgstr "Seçili satırlara, seçim yoksa eşleşen tüm satırlara uygulanacak işlem:"
+
+msgid "Republish"
+msgstr "Yeniden yayınla"
+
+msgid "Restore from trash"
+msgstr "Çöp kutusundan geri yükle"
+
+msgid "Management overview"
+msgstr "Yönetim genel bakışı"
+
+msgid "Awaiting moderation"
+msgstr "Moderasyon bekliyor"
+
+msgid "Open reports"
+msgstr "Açık bildirimler"
+
+msgid "Failed jobs"
+msgstr "Başarısız işler"
+
+msgid "Open jobs"
+msgstr "Açık işler"
+
+msgid "Translations needing review"
+msgstr "İnceleme bekleyen çeviriler"
+
+msgid "Taxonomy suggestions to review"
+msgstr "İncelenecek taksonomi önerileri"
+
+msgid "AI budget"
+msgstr "Yapay zekâ bütçesi"
+
+msgid "Limit"
+msgstr "Limit"
+
+msgid "Settled"
+msgstr "Mahsuplaşıldı"
+
+msgid "Reserved"
+msgstr "Rezerve"
+
+msgid "Available"
+msgstr "Kullanılabilir"
+
+msgid "Exports contain public records only. Private prompt and clipboard bodies are never exported."
+msgstr "Dışa aktarımlar yalnızca herkese açık kayıtları içerir. Özel istem ve pano içerikleri asla dışa aktarılmaz."
+
+msgid "Public items"
+msgstr "Herkese açık öğeler"
+
+msgid "Import taxonomy or glossary JSON"
+msgstr "Taksonomi veya sözlük JSON'unu içe aktar"
+
+msgid "Term"
+msgstr "Terim"
+
+msgid "Industry"
+msgstr "Sektör"
+
+msgid "Never translate"
+msgstr "Çevirme"
+
+msgid "Save entry"
+msgstr "Girdiyi kaydet"
+
+msgid "Protected"
+msgstr "Korumalı"
+
+msgid "Kind"
+msgstr "Tür"
+
+msgid "Item"
+msgstr "Öğe"
+
+msgid "Attempts"
+msgstr "Denemeler"
+
+msgid "Error"
+msgstr "Hata"
+
+msgid "Publication review"
+msgstr "Yayın incelemesi"
+
+msgid "Approve"
+msgstr "Onayla"
+
+msgid "Reject"
+msgstr "Reddet"
+
+msgid "Nothing awaiting review."
+msgstr "İnceleme bekleyen bir şey yok."
+
+msgid "Withdraw item"
+msgstr "Öğeyi geri çek"
+
+msgid "Resolve"
+msgstr "Çöz"
+
+msgid "Dismiss"
+msgstr "Yoksay"
+
+msgid "No reports."
+msgstr "Bildirim yok."
+
+msgid "Suggested taxonomy terms"
+msgstr "Önerilen taksonomi terimleri"
+
+msgid "Only the proposed term is shown; private prompt text is not visible here."
+msgstr "Yalnızca önerilen terim gösterilir; özel istem metni burada görünmez."
+
+msgid "Nothing to review."
+msgstr "İncelenecek bir şey yok."
+
+msgid "Import sources"
+msgstr "İçe aktarma kaynakları"
+
+msgid "Platform"
+msgstr "Platform"
+
+msgid "Allowed hosts"
+msgstr "İzin verilen ana makineler"
+
+msgid "Default license"
+msgstr "Varsayılan lisans"
+
+msgid "Redistribution"
+msgstr "Yeniden dağıtım"
+
+msgid "Requests/min"
+msgstr "İstek/dk"
+
+msgid "Add source"
+msgstr "Kaynak ekle"
+
+msgid "Review AI-suggested terms"
+msgstr "Yapay zekâ önerili terimleri incele"
+
+msgid "Parent"
+msgstr "Üst"
+
+msgid "Order"
+msgstr "Sıra"
+
+msgid "New parent ID"
+msgstr "Yeni üst kimlik"
+
+msgid "parent id"
+msgstr "üst kimlik"
+
+msgid "Add category"
+msgstr "Kategori ekle"
+
+msgid "Merge categories"
+msgstr "Kategorileri birleştir"
+
+msgid "From"
+msgstr "Kaynak"
+
+msgid "Into"
+msgstr "Hedef"
+
+msgid "Merge"
+msgstr "Birleştir"
+
+msgid "Items"
+msgstr "Öğeler"
+
+msgid "Curated page"
+msgstr "Küratörlü sayfa"
+
+msgid "Curated — remove"
+msgstr "Küratörlü — kaldır"
+
+msgid "Make curated"
+msgstr "Küratörlü yap"
+
+msgid "Add tag"
+msgstr "Etiket ekle"
+
+msgid "Curated"
+msgstr "Küratörlü"
+
+msgid "Merge tags"
+msgstr "Etiketleri birleştir"
+
+msgid "Aliases"
+msgstr "Takma adlar"
+
+msgid "Expansion"
+msgstr "Genişletme"
+
+msgid "Target kind"
+msgstr "Hedef türü"
+
+msgid "Target ID"
+msgstr "Hedef kimliği"
+
+msgid "Add alias"
+msgstr "Takma ad ekle"
+
+msgid "Retry all failed (this filter)"
+msgstr "Tüm başarısızları yeniden dene (bu filtre)"
+
+msgid "AI usage"
+msgstr "Yapay zekâ kullanımı"
+
+msgid "Period"
+msgstr "Dönem"
+
+msgid "Show"
+msgstr "Göster"
+
+msgid "Actual spend"
+msgstr "Gerçek harcama"
+
+msgid "Remaining"
+msgstr "Kalan"
+
+msgid "Pending jobs"
+msgstr "Bekleyen işler"
+
+msgid "Retried jobs"
+msgstr "Yeniden denenen işler"
+
+msgid "By"
+msgstr "Şuna göre"
+
+msgid "Input tokens"
+msgstr "Girdi token'ları"
+
+msgid "Output tokens"
+msgstr "Çıktı token'ları"
+
+msgid "Retries"
+msgstr "Yeniden denemeler"
+
+msgid "By user"
+msgstr "Kullanıcıya göre"
+
+msgid "Ambiguous reservations"
+msgstr "Belirsiz rezervasyonlar"
+
+msgid "Release"
+msgstr "Serbest bırak"
+
+msgid "Estimated throughput"
+msgstr "Tahmini verim"
+
+msgid "estimate, not actual spend"
+msgstr "tahmin, gerçek harcama değil"
+
+msgid "Role"
+msgstr "Rol"
+
+msgid "Active"
+msgstr "Etkin"
+
+msgid "Suspended"
+msgstr "Askıya alındı"
+
+msgid "Public"
+msgstr "Herkese açık"
+
+msgid "AI spend"
+msgstr "Yapay zekâ harcaması"
+
+msgid "Change role"
+msgstr "Rolü değiştir"
+
+msgid "Suspend account"
+msgstr "Hesabı askıya al"
+
+msgid "Reactivate account"
+msgstr "Hesabı yeniden etkinleştir"
+
+msgid "Daily AI jobs"
+msgstr "Günlük yapay zekâ işleri"
+
+msgid "Monthly AI USD"
+msgstr "Aylık yapay zekâ USD"
+
+msgid "Save quota"
+msgstr "Kotayı kaydet"
+
+msgid "Recent changes"
+msgstr "Son değişiklikler"
+
+msgid "Search users"
+msgstr "Kullanıcı ara"
+
+msgid "Username"
+msgstr "Kullanıcı adı"
+
+msgid "Joined"
+msgstr "Katılma"

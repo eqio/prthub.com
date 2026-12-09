@@ -1,0 +1,15 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "Translations" %}</h1>
+<p>{% for k, n in counts.items %}{{ k }}: {{ n }} · {% endfor %}</p>
+<form method="get"><label>{% translate "Language" %} <select name="locale"><option value="">—</option>{% for c in locales %}<option value="{{ c }}" {% if c == loc %}selected{% endif %}>{{ c }}</option>{% endfor %}</select></label>
+<label>{% translate "State" %} <select name="state"><option value="review" {% if state == "review" %}selected{% endif %}>needs review</option><option value="failed" {% if state == "failed" %}selected{% endif %}>failed</option><option value="pending" {% if state == "pending" %}selected{% endif %}>pending</option><option value="ready" {% if state == "ready" %}selected{% endif %}>ready</option><option value="human_reviewed" {% if state == "human_reviewed" %}selected{% endif %}>human reviewed</option><option value="all" {% if state == "all" %}selected{% endif %}>all</option></select></label>
+<button class="btn">{% translate "Filter" %}</button></form>
+<table><thead><tr><th>{% translate "Item" %}</th><th>{% translate "Language" %}</th><th>{% translate "State" %}</th><th></th></tr></thead><tbody>
+{% for t in page %}<tr><td><a href="{% url 'library:detail' t.revision.item_id %}">{{ t.revision.item_id }}</a></td><td>{{ t.locale }}</td><td>{{ t.state }}{% if t.needs_review %} ⚑{% endif %}{% if t.locked %} 🔒{% endif %}</td>
+<td><a href="{% url 'manage:translation_edit' t.pk %}">{% translate "Edit" %}</a>
+<form method="post" style="display:inline">{% csrf_token %}<input type="hidden" name="id" value="{{ t.pk }}"><button class="btn small" name="action" value="retry">{% translate "Retry" %}</button><button class="btn small" name="action" value="approve">{% translate "Approve" %}</button></form></td></tr>{% endfor %}
+</tbody></table>
+<form method="post">{% csrf_token %}<button class="btn" name="action" value="retry_all_failed">{% translate "Retry all failed (this filter)" %}</button></form>
+{% include "manage/_pager.html" with params=request.GET %}
+{% endblock %}

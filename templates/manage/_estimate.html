@@ -1,0 +1,8 @@
+{% load i18n %}{% if est.pending %}<p>{% translate "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs." %}</p>
+{% else %}<ul class="estimate">
+<li>{% translate "Estimated available funds" %}: ${{ est.available }}</li>
+<li>{% translate "Private-only items" %}: <b>{{ est.items_private_only }}</b></li>
+<li>{% translate "Public-only items" %}: <b>{{ est.items_public_only }}</b></li>
+<li>{% translate "Weighted mix" %}: <b>{{ est.items_mixed }}</b></li></ul>
+<p>{% translate "Per item" %}: private ${{ est.per_item.private }}, public ${{ est.per_item.public }}, fusion ${{ est.per_item.fusion }}. {% translate "Hosting costs are separate." %}</p>{% endif %}
+<p>{% translate "Assumptions" %}: {% for k, v in est.assumptions.items %}{% if k != "sample_tokens" %}{{ k }}={{ v }}; {% endif %}{% endfor %}</p>

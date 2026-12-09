@@ -1,0 +1,9 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "Suggested taxonomy terms" %}</h1>
+<p>{% translate "Only the proposed term is shown; private prompt text is not visible here." %}</p>
+{% for s in rows %}<form method="post" class="card">{% csrf_token %}<input type="hidden" name="id" value="{{ s.pk }}">
+<b>{{ s.kind }}</b>: {{ s.value.name }} <label>ID <input name="new_id"></label>
+<button class="btn" name="action" value="approve">{% translate "Approve" %}</button> <button class="btn" name="action" value="dismiss">{% translate "Dismiss" %}</button></form>
+{% empty %}<p>{% translate "Nothing to review." %}</p>{% endfor %}
+{% endblock %}

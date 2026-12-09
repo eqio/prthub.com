@@ -1,0 +1,31 @@
+{% load i18n prthub_tags %}<div id="sugg-inner" {% if job and job.is_open %}hx-get="{% url 'editor:suggestions' item.pk %}" hx-trigger="every 3s" hx-target="#suggestions"{% endif %}>
+<h2>{% translate "AI suggestions" %}</h2>
+{% if not job %}<p class="muted">{% translate "No AI organisation was requested for this revision." %}</p>
+{% elif job.is_open %}<p class="muted" role="status">{% translate "Organising in the background… you can keep editing and copying." %}</p>
+{% elif job.state == "failed" %}<p class="flag">{% translate "AI organisation is unavailable for this revision:" %} {{ job.error }}</p><p class="help">{% translate "Your original is saved and can be copied, categorised and tagged manually." %}</p>{% endif %}
+{% for s in sugg %}
+  <div class="sugg" id="sugg-{{ s.pk }}">
+    <strong>{{ s.kind }}</strong>
+    {% if s.state != "proposed" %}<span class="state {% if s.state == 'discarded' %}withdrawn{% else %}published{% endif %}">{{ s.state }}</span>{% endif %}
+    {% if s.needs_review %}<span class="state pending">{% translate "operator review" %}</span>{% endif %}
+    {% if s.kind == "category" or s.kind == "tag" or s.kind == "task_type" %}<span>{{ names|get_item:s.value.id|default:s.value.id }}</span>
+    {% elif s.kind == "fragment" %}<p>{{ s.value.title }}</p><p class="help">{% translate "Source passage" %} ({{ s.span_start }}–{{ s.span_end }}):</p><div class="passage">{{ s.passage }}</div>
+    {% elif s.kind == "variable" %}<code>{{ "{{" }}{{ s.value.name }}{{ "}}" }}</code> {{ s.value.description }}
+    {% elif s.kind == "protected_term" %}{% for t in s.value.terms %}<code>{{ t }}</code> {% endfor %}
+    {% elif s.kind == "language" %}{{ s.value.language|lang_label }}
+    {% elif s.kind == "new_tag" or s.kind == "new_category" %}{{ s.value.name }}
+    {% else %}<p>{{ s.value.text }}</p>{% endif %}
+    {% if s.state == "proposed" %}
+    <form class="actions" hx-post="{% url 'editor:suggestion_action' item.pk s.pk %}" hx-target="#suggestions" method="post" action="{% url 'editor:suggestion_action' item.pk s.pk %}">{% csrf_token %}
+      {% if s.kind == "title" or s.kind == "summary" or s.kind == "condition" or s.kind == "fragment" %}
+      <label class="visually-hidden" for="edit-{{ s.pk }}">{% translate "Edit suggestion" %}</label>
+      <textarea id="edit-{{ s.pk }}" name="value" rows="{% if s.kind == 'fragment' %}4{% else %}1{% endif %}">
+{% if s.kind == "fragment" %}{{ s.passage }}{% else %}{{ s.value.text }}{% endif %}</textarea>
+      <button class="btn small" name="action" value="edit" type="submit">{% translate "Accept edited" %}</button>{% endif %}
+      <button class="btn small primary" name="action" value="accept" type="submit">{% translate "Accept" %}</button>
+      <button class="btn small" name="action" value="discard" type="submit">{% translate "Discard" %}</button>
+    </form>{% endif %}
+    {% if s.result_item_id %}<p><a href="{% url 'editor:edit' s.result_item_id %}">{% translate "Open the new fragment" %}</a></p>{% endif %}
+  </div>
+{% endfor %}
+</div>

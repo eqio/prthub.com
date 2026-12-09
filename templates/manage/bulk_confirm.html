@@ -1,0 +1,10 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "Confirm bulk action" %}: {{ action }}</h1>
+<p><b>{{ count }}</b> {% translate "items will be affected." %}</p>
+<form method="post" action="{% url 'manage:bulk' %}?{{ query }}">{% csrf_token %}
+<input type="hidden" name="action" value="{{ action }}"><input type="hidden" name="confirm" value="1">
+{% for i in ids %}<input type="hidden" name="ids" value="{{ i }}">{% endfor %}
+<button class="btn primary">{% translate "Confirm" %}</button> <a class="btn" href="{% url 'manage:content' %}">{% translate "Cancel" %}</a></form>
+<details><summary>{% translate "Affected IDs" %}</summary>{{ affected|join:", " }}</details>
+{% endblock %}

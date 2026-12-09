@@ -1,0 +1,56 @@
+# Local operation: docker compose up --build
+name: prthub
+x-app: &app
+  build:
+    context: .
+    args:
+      PIP_INDEX_URL: ${PIP_INDEX_URL:-https://pypi.org/simple}
+  env_file: .env
+  environment:
+    DATABASE_URL: postgres://prthub:${POSTGRES_PASSWORD:-prthub}@db:5432/prthub
+  depends_on:
+    db:
+      condition: service_healthy
+  restart: unless-stopped
+
+services:
+  db:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: prthub
+      POSTGRES_USER: prthub
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-prthub}
+    ports:
+      - "127.0.0.1:${PRTHUB_DB_PORT:-5433}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U prthub -d prthub"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+
+  migrate:
+    <<: *app
+    command: python manage.py migrate --noinput
+    restart: "no"
+
+  web:
+    <<: *app
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:${PRTHUB_WEB_PORT:-8000}:8000"
+
+  worker:
+    <<: *app
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    # interactive jobs (extraction, fusion, imports) are deferred with a higher priority than backfills
+    command: python manage.py procrastinate worker --queues interactive,backfill --concurrency 4
+
+volumes:
+  pgdata:

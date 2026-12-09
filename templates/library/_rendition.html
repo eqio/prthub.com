@@ -1,0 +1,20 @@
+{% load i18n prthub_tags %}<div class="rendition">
+  {% if r.fallback %}<p class="fallback" role="note">{% blocktranslate with lang=r.lang|lang_label req=r.requested|lang_label %}Showing the original ({{ lang }}). The {{ req }} version is not ready yet.{% endblocktranslate %} <span class="state pending">{{ r.requested_state }}</span></p>{% endif %}
+  {% if r.needs_review %}<p class="fallback">{% translate "This translation is flagged for review." %}</p>{% endif %}
+  <pre class="prompt" id="body-{{ item.pk }}" lang="{{ r.lang }}" tabindex="0">
+{{ r.body }}</pre>
+  {% if variables %}
+  <h3>{% translate "Fill variables (kept on this device only)" %}</h3>
+  <div class="varlist">
+    {% for v in variables %}<div><label for="var-{{ item.pk }}-{{ v.name }}">{{ v.name }}{% if v.description %} <small>— {{ v.description }}</small>{% endif %}</label>
+    <input id="var-{{ item.pk }}-{{ v.name }}" type="text" data-var="{{ v.name }}" data-var-scope="item-{{ item.pk }}" autocomplete="off"></div>{% endfor %}
+  </div>
+  <h3>{% translate "Preview with your values" %}</h3>
+  <pre class="prompt" data-var-preview="item-{{ item.pk }}" data-var-source="body-{{ item.pk }}" id="filled-{{ item.pk }}"></pre>
+  <div class="actions"><button class="btn primary" type="button" data-copy="body-{{ item.pk }}" data-copy-vars="item-{{ item.pk }}"><span class="label">{% translate "Copy with values" %}</span></button>
+  <button class="btn" type="button" data-copy="body-{{ item.pk }}"><span class="label">{% translate "Copy template" %}</span></button>
+  <button class="btn small" type="button" data-clear-vars="item-{{ item.pk }}">{% translate "Clear values" %}</button></div>
+  {% else %}
+  <div class="actions"><button class="btn primary" type="button" data-copy="body-{{ item.pk }}"><span class="label">{% translate "Copy" %}</span></button></div>
+  {% endif %}
+</div>

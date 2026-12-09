@@ -1,0 +1,41 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "AI settings" %}</h1>
+<p>{% translate "Submitted prompt text is processed by the configured provider (OpenAI by default). Only the text needed for each task is sent." %}</p>
+<h2>{% translate "Provider keys" %}</h2>
+{% if env_key %}<p>{% translate "A key is also provided by the deployment environment." %}</p>{% endif %}
+<table><thead><tr><th>{% translate "Label" %}</th><th>{% translate "Key" %}</th><th>{% translate "State" %}</th><th>{% translate "Last test" %}</th><th></th></tr></thead><tbody>
+{% for k in keys %}<tr><td>{{ k.label }}</td><td>{{ k.masked }}</td><td>{% if k.enabled %}{% translate "enabled" %}{% else %}{% translate "disabled" %}{% endif %}{% if k.is_active %} · {% translate "selected" %}{% endif %}</td><td>{{ k.last_test_message }}</td>
+<td><form method="post">{% csrf_token %}<input type="hidden" name="id" value="{{ k.pk }}">
+<button class="btn small" name="action" value="test_key">{% translate "Test" %}</button>
+<button class="btn small" name="action" value="{% if k.enabled %}disable_key{% else %}enable_key{% endif %}">{% if k.enabled %}{% translate "Disable" %}{% else %}{% translate "Enable" %}{% endif %}</button>
+<button class="btn small" name="action" value="select_key">{% translate "Select" %}</button>
+<input type="password" name="secret" autocomplete="off" placeholder="{% translate 'new secret' %}" aria-label="{% translate 'New secret' %}"><button class="btn small" name="action" value="rotate_key">{% translate "Rotate" %}</button></form></td></tr>{% endfor %}
+</tbody></table>
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="add_key"><label>{% translate "Label" %} <input name="label" value="default"></label>
+<label>{% translate "API key (write-only)" %} <input type="password" name="secret" autocomplete="off" required></label> <button class="btn">{% translate "Save key" %}</button></form>
+<h2>{% translate "Model routes" %}</h2>
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="catalog"><button class="btn">{% translate "Check provider catalog" %}</button></form>
+<table><thead><tr><th>{% translate "Task" %}</th><th>{% translate "Model" %}</th><th>{% translate "Max output tokens" %}</th><th></th></tr></thead><tbody>
+{% for r in routes %}<tr><td>{{ r.task }}</td><td colspan="3"><form method="post">{% csrf_token %}<input type="hidden" name="action" value="route"><input type="hidden" name="task" value="{{ r.task }}">
+<input name="model" value="{{ r.model }}" aria-label="{% translate 'Model' %}" list="models"><input name="max_output_tokens" type="number" value="{{ r.max_output_tokens }}" aria-label="{% translate 'Max output tokens' %}">
+<label><input type="checkbox" name="enabled" {% if r.enabled %}checked{% endif %}> {% translate "Enabled" %}</label> <label><input type="checkbox" name="use_batch" {% if r.use_batch %}checked{% endif %}> {% translate "Batch" %}</label>
+<button class="btn small">{% translate "Save" %}</button></form></td></tr>{% endfor %}
+</tbody></table>
+<datalist id="models">{% for m in models %}<option value="{{ m.model }}">{% endfor %}</datalist>
+<h3>{% translate "Verified models" %}</h3><ul>{% for m in models %}<li>{{ m.model }}: {% if m.available %}available{% else %}not available{% endif %}{% if m.supports_structured %}, structured output{% endif %}</li>{% endfor %}</ul>
+<h2>{% translate "Prices (USD per million tokens)" %}</h2>
+<table><tbody>{% for p in prices %}<tr><td>{{ p.model }}</td><td>{{ p.input_per_mtok }}</td><td>{{ p.output_per_mtok }}</td><td>batch ×{{ p.batch_discount }}</td><td>{{ p.effective_from|date:"Y-m-d H:i" }}</td></tr>{% endfor %}</tbody></table>
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="price"><label>{% translate "Model" %} <input name="model" required></label> <label>{% translate "Input" %} <input name="input_per_mtok" required></label> <label>{% translate "Output" %} <input name="output_per_mtok" required></label> <label>{% translate "Batch factor" %} <input name="batch_discount" value="0.5"></label> <button class="btn">{% translate "Add price" %}</button></form>
+<h2>{% translate "Budget and limits" %}</h2>
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="budget">
+<label>{% translate "Monthly budget (USD)" %} <input name="monthly_budget_usd" value="{{ settings.monthly_budget_usd }}"></label>
+<label>{% translate "Retry reserve %" %} <input name="retry_reserve_pct" value="{{ settings.retry_reserve_pct }}"></label>
+<label>{% translate "Guest fusion trials per session" %} <input type="number" name="guest_fusion_allowance" value="{{ settings.guest_fusion_allowance }}"></label>
+<label>{% translate "Guest daily site quota" %} <input type="number" name="guest_daily_quota" value="{{ settings.guest_daily_quota }}"></label>
+<label>{% translate "Guest requests per IP per hour" %} <input type="number" name="guest_rate_per_ip_hour" value="{{ settings.guest_rate_per_ip_hour }}"></label>
+<label>{% translate "Default user AI jobs per day" %} <input type="number" name="user_daily_ai_jobs" value="{{ settings.user_daily_ai_jobs }}"></label>
+<label>{% translate "Publication policy" %} <select name="publication_policy"><option value="author_confirmed" {% if settings.publication_policy == "author_confirmed" %}selected{% endif %}>{% translate "Author-confirmed" %}</option><option value="pre_moderation" {% if settings.publication_policy == "pre_moderation" %}selected{% endif %}>{% translate "Pre-publication moderation" %}</option></select></label>
+<label><input type="checkbox" name="paid_ai_enabled" {% if settings.paid_ai_enabled %}checked{% endif %}> {% translate "Paid AI enabled" %}</label>
+<button class="btn">{% translate "Save" %}</button></form>
+{% endblock %}

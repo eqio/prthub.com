@@ -1,0 +1,44 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "Edit" %}: {{ rev.title }} · PRTHub{% endblock %}
+{% block content %}
+<nav class="breadcrumbs"><ol><li><a href="{% url 'library:mine' %}">{% translate "My Library" %}</a></li><li><a href="{% url 'library:detail' item.pk %}">{{ rev.title|truncatechars:50 }}</a></li><li>{% translate "Edit" %}</li></ol></nav>
+<h1>{{ rev.title }} <small class="muted">r{{ rev.number }} · {{ lang_name }}</small></h1>
+<div class="actions">
+  <span class="state {{ item.state }}">{{ item.get_state_display }}</span>
+  {% if published_differs %}<span class="state pending">{% translate "This draft differs from the published version, which stays unchanged until you publish again." %}</span>{% endif %}
+  <a class="btn small" href="{% url 'library:detail' item.pk %}">{% translate "View" %}</a>
+  <a class="btn small" href="{% url 'editor:revisions' item.pk %}">{% translate "Revisions" %}</a>
+  <a class="btn small" href="{% url 'editor:translations' item.pk %}">{% translate "Translations" %}</a>
+  {% if item.kind == "composition" %}<a class="btn small" href="{% url 'composer:open' item.pk %}">{% translate "Open in Composer" %}</a>{% endif %}
+  <a class="btn small primary" href="{% url 'editor:publish' item.pk %}">{% if item.state == "published" %}{% translate "Publish this revision" %}{% else %}{% translate "Publish…" %}{% endif %}</a>
+  {% if item.state == "published" %}
+    <form method="post" action="{% url 'editor:withdraw' item.pk %}">{% csrf_token %}<button class="btn small danger" type="submit">{% translate "Withdraw" %}</button></form>
+    <form method="post" action="{% url 'editor:withdraw' item.pk %}">{% csrf_token %}<input type="hidden" name="make_private" value="1"><button class="btn small danger" type="submit">{% translate "Make private" %}</button></form>
+  {% endif %}
+  <form method="post" action="{% url 'editor:trash' item.pk %}">{% csrf_token %}<button class="btn small danger" type="submit">{% translate "Move to trash" %}</button></form>
+</div>
+<div class="two-col">
+  <div>
+    <form method="post" class="panel">{% csrf_token %}
+      {% include "library/_form_fields.html" %}
+      <p class="actions"><button class="btn primary" type="submit">{% translate "Save new revision" %}</button>
+        <button class="btn" type="button" data-copy="prompt-body"><span class="label">{% translate "Copy" %}</span></button>
+        <button class="btn" type="button" data-save-selection="prompt-body" data-field="clip-quick-body">{% translate "Selection → clipboard form" %}</button></p>
+    </form>
+    <form class="panel" method="post" action="{% url 'clipboard:quick_save' %}" hx-post="{% url 'clipboard:quick_save' %}" hx-target="#clip-saved">{% csrf_token %}
+      <label for="clip-quick-body">{% translate "Save to My Clipboard" %}</label>
+      <textarea id="clip-quick-body" name="body" rows="2"></textarea>
+      <input type="hidden" name="next" value="{{ request.get_full_path }}">
+      <button class="btn small" type="submit">{% translate "Save to My Clipboard" %}</button> <span id="clip-saved"></span>
+    </form>
+    <section class="panel" id="suggestions" hx-get="{% url 'editor:suggestions' item.pk %}" hx-trigger="load" aria-live="polite"><p class="muted">{% translate "Loading AI suggestions…" %}</p></section>
+  </div>
+  <aside>
+    <div class="side-panel" hx-get="{% url 'clipboard:panel' %}" hx-trigger="load" aria-label="{% translate 'My Clipboard' %}"><p class="muted">{% translate "Loading clipboard…" %}</p></div>
+    <section class="panel">
+      <h2>{% translate "Background work" %}</h2>
+      <ul>{% for j in jobs %}<li>{% include "jobs/_status.html" with job=j %}</li>{% empty %}<li class="muted">{% translate "None" %}</li>{% endfor %}</ul>
+    </section>
+  </aside>
+</div>
+{% endblock %}

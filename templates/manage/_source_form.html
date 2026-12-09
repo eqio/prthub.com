@@ -1,0 +1,12 @@
+{% load i18n %}<form method="post" class="panel form-grid">{% csrf_token %}<input type="hidden" name="id" value="{{ s.pk|default:'' }}">
+<label>{% translate "Platform ID" %}<input type="text" name="platform" value="{{ s.platform|default:'' }}" required></label>
+<label>{% translate "Name" %}<input type="text" name="name" value="{{ s.name|default:'' }}" required></label>
+<label>{% translate "Connector" %}<select name="connector"><option value="manual" {% if s.connector == "manual" %}selected{% endif %}>{% translate "Manual paste only" %}</option><option value="prompts_chat" {% if s.connector == "prompts_chat" %}selected{% endif %}>prompts.chat API</option></select></label>
+<label>{% translate "Allowed hosts (comma-separated)" %}<input type="text" name="allowed_hosts" value="{{ s.allowed_hosts|join:', ' }}"></label>
+<label>{% translate "API base URL" %}<input type="url" name="api_base" value="{{ s.api_base|default:'' }}"></label>
+<label>{% translate "Requests per minute" %}<input type="number" name="rate_per_minute" value="{{ s.rate_per_minute|default:30 }}"></label>
+<label>{% translate "Default licence" %}<select name="default_license">{% for v, l in licenses %}<option value="{{ v }}" {% if s.default_license == v %}selected{% endif %}>{{ l }}</option>{% endfor %}</select></label>
+<label>{% translate "Default sharing rights" %}<select name="default_redistribution"><option value="allowed" {% if s.default_redistribution == "allowed" %}selected{% endif %}>allowed</option><option value="unknown" {% if s.default_redistribution == "unknown" %}selected{% endif %}>unknown</option><option value="denied" {% if s.default_redistribution == "denied" %}selected{% endif %}>denied</option></select></label>
+<label class="wide">{% translate "Licence note" %}<input type="text" name="license_note" value="{{ s.license_note|default:'' }}"></label>
+<label><input type="checkbox" name="enabled" value="1" {% if not s or s.enabled %}checked{% endif %}> {% translate "Enabled" %}</label>
+<p><button class="btn" type="submit">{% translate "Save" %}</button></p></form>

@@ -1,0 +1,1720 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja\n"
+
+msgid "Email (optional, for password recovery)"
+msgstr "メール（任意・パスワード再設定用）"
+
+msgid "Interface language"
+msgstr "表示言語"
+
+msgid "Preferred authoring language"
+msgstr "優先する作成言語"
+
+msgid "Content viewing and copying language"
+msgstr "コンテンツの表示・コピー言語"
+
+msgid "Same as interface"
+msgstr "表示言語と同じ"
+
+msgid "Welcome to PRTHub. Your account is ready."
+msgstr "PRTHub へようこそ。アカウントの準備ができました。"
+
+msgid "We sent a verification link to your email address."
+msgstr "確認用リンクをメールで送信しました。"
+
+msgid "Preferences saved."
+msgstr "設定を保存しました。"
+
+msgid "Verify your PRTHub email"
+msgstr "PRTHub のメールアドレスを確認"
+
+msgid "Email verified. You can now use it for password recovery."
+msgstr "メールを確認しました。パスワード再設定に使用できます。"
+
+msgid "This verification link is invalid or has expired."
+msgstr "この確認リンクは無効か、期限切れです。"
+
+msgid "The entry is empty."
+msgstr "エントリが空です。"
+
+msgid "Saved to My Clipboard."
+msgstr "マイクリップボードに保存しました。"
+
+msgid "Deleted."
+msgstr "削除しました。"
+
+msgid "Converted to a private fragment. Your clipboard entry is unchanged."
+msgstr "非公開フラグメントに変換しました。クリップボードのエントリは変更されていません。"
+
+msgid "Added to Composer"
+msgstr "コンポーザーに追加しました"
+
+msgid "Same request as before: showing the existing result."
+msgstr "前回と同じリクエストです。既存の結果を表示します。"
+
+msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
+msgstr "保存前に警告を確認してください。保護されたテキストが欠けているか、ロックした箇所が変更されています。"
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "統合したプロンプトを承認しました。編集・コピー・保存は引き続き可能です。"
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "フラグメントを新しいリビジョンに更新しました。"
+
+msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
+msgstr "統合した下書きに警告があります。修正するか、そのまま保存を確認してください。"
+
+msgid "Composition saved privately."
+msgstr "コンポジションを非公開で保存しました。"
+
+msgid "Folder created."
+msgstr "フォルダを作成しました。"
+
+msgid "Enter a folder name."
+msgstr "フォルダ名を入力してください。"
+
+msgid "Folder deleted. Its favorites remain in your default list."
+msgstr "フォルダを削除しました。お気に入りは既定のリストに残ります。"
+
+msgid "Favorite moved."
+msgstr "お気に入りを移動しました。"
+
+msgid "Saved privately. The original text is stored exactly as entered."
+msgstr "非公開で保存しました。原文は入力どおりに保存されています。"
+
+msgid "Enter a valid URL."
+msgstr "有効な URL を入力してください。"
+
+msgid "This URL is not a supported source. Use “Paste from another platform” and record the source and licence."
+msgstr "この URL は対応していません。「他のプラットフォームから貼り付け」を使い、出典とライセンスを記録してください。"
+
+msgid "The source could not be reached. Try again later."
+msgstr "取得元に接続できませんでした。後でもう一度お試しください。"
+
+msgid "Composition"
+msgstr "コンポジション"
+
+msgid "Saved as a new private revision. Any published version is unchanged."
+msgstr "新しい非公開リビジョンとして保存しました。公開中のバージョンは変更されません。"
+
+msgid "This item cannot be published yet. Resolve the issues listed below."
+msgstr "この項目はまだ公開できません。下記の問題を解決してください。"
+
+msgid "Submitted for review. It becomes public after an operator approves it."
+msgstr "審査に提出しました。運営担当者が承認すると公開されます。"
+
+msgid "Published. Translations into all site languages have been queued."
+msgstr "公開しました。すべてのサイト言語への翻訳をキューに追加しました。"
+
+msgid "The item is private again. Public links no longer show it."
+msgstr "この項目は再び非公開になりました。公開リンクでは表示されません。"
+
+msgid "Publication withdrawn. Public access stopped immediately."
+msgstr "公開を取り下げました。公開アクセスは直ちに停止されました。"
+
+msgid "Moved to trash. You can restore it from My Library."
+msgstr "ごみ箱に移動しました。マイライブラリから復元できます。"
+
+msgid "Restored."
+msgstr "復元しました。"
+
+msgid "Translation saved and marked human-reviewed."
+msgstr "翻訳を保存し、人手レビュー済みにしました。"
+
+msgid "Type"
+msgstr "種類"
+
+msgid "Complete prompt"
+msgstr "完全なプロンプト"
+
+msgid "Fragment"
+msgstr "フラグメント"
+
+msgid "Title"
+msgstr "タイトル"
+
+msgid "Summary"
+msgstr "概要"
+
+msgid "Prompt text"
+msgstr "プロンプト本文"
+
+msgid "Source language"
+msgstr "元の言語"
+
+msgid "Detect automatically"
+msgstr "自動検出"
+
+msgid "Primary category"
+msgstr "メインカテゴリ"
+
+msgid "Additional categories"
+msgstr "追加カテゴリ"
+
+msgid "Tags"
+msgstr "タグ"
+
+msgid "License"
+msgstr "ライセンス"
+
+msgid "Sharing rights"
+msgstr "共有の権利"
+
+msgid "I may share this publicly"
+msgstr "公開して共有する権利があります"
+
+msgid "Unknown"
+msgstr "不明"
+
+msgid "Not allowed"
+msgstr "許可されていません"
+
+msgid "Attribution"
+msgstr "帰属表示"
+
+msgid "Allow others to save copies"
+msgstr "他のユーザーによるコピーの保存を許可"
+
+msgid "Variables (one per line: name | description)"
+msgstr "変数（1 行に 1 つ：名前 | 説明）"
+
+msgid "Keep-verbatim passages (separate with a line containing ---)"
+msgstr "原文のまま保持する箇所（--- だけの行で区切る）"
+
+msgid "Source platform"
+msgstr "取得元プラットフォーム"
+
+msgid "Source URL"
+msgstr "出典 URL"
+
+msgid "Original author"
+msgstr "原作者"
+
+msgid "The author does not permit copies of this item."
+msgstr "作者はこの項目のコピーを許可していません。"
+
+msgid "Saved a private copy. The original and its author are unchanged."
+msgstr "非公開のコピーを保存しました。元の項目と作者は変更されません。"
+
+msgid "Thank you. An operator will review this report."
+msgstr "ありがとうございます。運営担当者が報告を確認します。"
+
+msgid "Only site administrators can change roles."
+msgstr "ロールを変更できるのはサイト管理者のみです。"
+
+msgid "You cannot suspend yourself."
+msgstr "自分自身を停止することはできません。"
+
+msgid "Saved."
+msgstr "保存しました。"
+
+msgid "Choose a new, unique category ID."
+msgstr "新しい一意のカテゴリ ID を指定してください。"
+
+msgid "Choose a new, unique tag ID."
+msgstr "新しい一意のタグ ID を指定してください。"
+
+msgid "Enter the alias term."
+msgstr "エイリアスの語を入力してください。"
+
+msgid "Glossary updated (version %(v)s)."
+msgstr "用語集を更新しました（バージョン %(v)s）。"
+
+msgid "%(n)s of %(m)s items changed."
+msgstr "%(m)s 件中 %(n)s 件を変更しました。"
+
+msgid "The file is not valid JSON."
+msgstr "ファイルが有効な JSON ではありません。"
+
+msgid "Unsupported import scope."
+msgstr "サポートされていないインポート範囲です。"
+
+msgid "Imported %(n)s records."
+msgstr "%(n)s 件のレコードをインポートしました。"
+
+msgid "Key saved: %(m)s"
+msgstr "キーを保存しました：%(m)s"
+
+msgid "Key not saved: %(e)s"
+msgstr "キーを保存できませんでした：%(e)s"
+
+msgid "Rotated. Active key: %(m)s"
+msgstr "ローテーションしました。有効なキー：%(m)s"
+
+msgid "Model %(m)s is not verified for this account. Run the catalog check."
+msgstr "モデル %(m)s はこのアカウントで未確認です。カタログ確認を実行してください。"
+
+msgid "Enter valid prices."
+msgstr "有効な価格を入力してください。"
+
+msgid "Enter a valid amount."
+msgstr "有効な金額を入力してください。"
+
+msgid "Key works: %(n)s models visible."
+msgstr "キーは有効です：%(n)s 個のモデルが利用可能です。"
+
+msgid "Key test failed: %(e)s"
+msgstr "キーのテストに失敗しました：%(e)s"
+
+msgid "Catalog check failed: %(e)s"
+msgstr "カタログ確認に失敗しました：%(e)s"
+
+msgid "Catalog checked: %(n)s models visible to this account."
+msgstr "カタログを確認しました：このアカウントで %(n)s 個のモデルが利用可能です。"
+
+msgid "Access denied"
+msgstr "アクセスが拒否されました"
+
+msgid "You do not have permission for this action."
+msgstr "この操作を行う権限がありません。"
+
+msgid "Not found"
+msgstr "見つかりません"
+
+msgid "This page does not exist or is not available to you."
+msgstr "このページは存在しないか、アクセスできません。"
+
+msgid "Back to the library"
+msgstr "ライブラリに戻る"
+
+msgid "Sign in"
+msgstr "ログイン"
+
+msgid "Too many failed attempts. Please wait 15 minutes and try again."
+msgstr "失敗が多すぎます。15 分待ってから再試行してください。"
+
+msgid "Forgot your password?"
+msgstr "パスワードをお忘れですか？"
+
+msgid "Register"
+msgstr "新規登録"
+
+msgid "Reset password"
+msgstr "パスワードを再設定"
+
+msgid "Recovery links are sent only to verified email addresses."
+msgstr "再設定リンクは確認済みのメールアドレスにのみ送信されます。"
+
+msgid "Send link"
+msgstr "リンクを送信"
+
+msgid "Choose a new password"
+msgstr "新しいパスワードを設定"
+
+msgid "Save"
+msgstr "保存"
+
+msgid "Check your email"
+msgstr "メールをご確認ください"
+
+msgid "If a verified account uses that address, a reset link is on its way."
+msgstr "そのアドレスを使う確認済みアカウントがあれば、再設定リンクを送信します。"
+
+msgid "Reset your PRTHub password:"
+msgstr "PRTHub のパスワードを再設定："
+
+msgid "Preferences"
+msgstr "設定"
+
+msgid "Email verified"
+msgstr "メール確認済み"
+
+msgid "Email not verified yet — check your inbox."
+msgstr "メールは未確認です。受信トレイをご確認ください。"
+
+msgid "Create your account"
+msgstr "アカウントを作成"
+
+msgid "A username and password are enough. Email is optional and only used for password recovery after you verify it."
+msgstr "ユーザー名とパスワードだけで十分です。メールは任意で、確認後はパスワード再設定にのみ使います。"
+
+msgid "Already registered?"
+msgstr "登録済みですか？"
+
+msgid "Find industry-specific AI prompts, copy them instantly, save fragments and combine them into complete prompts."
+msgstr "業界別の AI プロンプトを探し、すぐにコピー。フラグメントを保存して完全なプロンプトに組み合わせます。"
+
+msgid "Copied"
+msgstr "コピーしました"
+
+msgid "Copy failed"
+msgstr "コピーに失敗しました"
+
+msgid "Inserted at cursor"
+msgstr "カーソル位置に挿入しました"
+
+msgid "Skip to content"
+msgstr "本文へ移動"
+
+msgid "Main"
+msgstr "メイン"
+
+msgid "Library"
+msgstr "ライブラリ"
+
+msgid "My Library"
+msgstr "マイライブラリ"
+
+msgid "Favorites"
+msgstr "お気に入り"
+
+msgid "Composer"
+msgstr "コンポーザー"
+
+msgid "My Clipboard"
+msgstr "マイクリップボード"
+
+msgid "New or Import"
+msgstr "新規作成・インポート"
+
+msgid "Manage"
+msgstr "管理"
+
+msgid "Switch"
+msgstr "切り替え"
+
+msgid "Sign out"
+msgstr "ログアウト"
+
+msgid "Prompts you can copy, save and combine."
+msgstr "コピー・保存・組み合わせができるプロンプト。"
+
+msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
+msgstr "AI 機能は、作業に必要なテキストだけを設定済みのプロバイダ（既定は OpenAI）に送信します。閲覧・検索・お気に入り・コピー・翻訳の閲覧ではモデルを呼び出しません。"
+
+msgid "converted to fragment"
+msgstr "フラグメントに変換済み"
+
+msgid "Copy"
+msgstr "コピー"
+
+msgid "Unpin"
+msgstr "ピン留め解除"
+
+msgid "Pin"
+msgstr "ピン留め"
+
+msgid "Edit"
+msgstr "編集"
+
+msgid "Convert to Prompt Fragment"
+msgstr "プロンプトのフラグメントに変換"
+
+msgid "Delete"
+msgstr "削除"
+
+msgid "Your clipboard is empty or nothing matches."
+msgstr "クリップボードが空か、一致するものがありません。"
+
+msgid "Search clipboard"
+msgstr "クリップボードを検索"
+
+msgid "Insert puts the entry at the cursor in the prompt text."
+msgstr "「挿入」はエントリをプロンプト本文のカーソル位置に入れます。"
+
+msgid "Insert"
+msgstr "挿入"
+
+msgid "No entries."
+msgstr "エントリがありません。"
+
+msgid "New entry"
+msgstr "新しいエントリ"
+
+msgid "Edit clipboard entry"
+msgstr "クリップボードのエントリを編集"
+
+msgid "New clipboard entry"
+msgstr "新しいクリップボードのエントリ"
+
+msgid "Title (optional — the first line is used)"
+msgstr "タイトル（任意・空欄なら 1 行目を使用）"
+
+msgid "Text"
+msgstr "テキスト"
+
+msgid "Whitespace, tabs, indentation and line breaks are kept exactly."
+msgstr "空白、タブ、インデント、改行はそのまま保持されます。"
+
+msgid "Tags (comma-separated)"
+msgstr "タグ（カンマ区切り）"
+
+msgid "Cancel"
+msgstr "キャンセル"
+
+msgid "Private text you paste often — plain text, code or tab-separated rows. Available on every device you sign in to. Ordinary entries never use AI."
+msgstr "よく貼り付ける非公開テキスト（プレーンテキスト、コード、タブ区切りの行）。ログインしたすべての端末で使えます。通常のエントリで AI は使われません。"
+
+msgid "Remove filter"
+msgstr "フィルタを削除"
+
+msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
+msgstr "コンポジションは空です。プロンプトやフラグメントの「コンポーザーに追加」を使ってください。"
+
+msgid "Browse the library"
+msgstr "ライブラリを見る"
+
+msgid "Ordered fragments"
+msgstr "順序どおりのフラグメント"
+
+msgid "Own text"
+msgstr "独自のテキスト"
+
+msgid "Move up"
+msgstr "上へ移動"
+
+msgid "Move down"
+msgstr "下へ移動"
+
+msgid "Keep verbatim"
+msgstr "原文のまま保持"
+
+msgid "Remove"
+msgstr "削除"
+
+msgid "Update"
+msgstr "更新"
+
+msgid "Add your own text"
+msgstr "独自のテキストを追加"
+
+msgid "Add"
+msgstr "追加"
+
+msgid "Newer revision available"
+msgstr "新しいリビジョンがあります"
+
+msgid "Upgrade this composition"
+msgstr "このコンポジションを更新"
+
+msgid "Ordered original"
+msgstr "順序どおりの原文"
+
+msgid "Always available — no AI needed."
+msgstr "常に利用可能です。AI は不要です。"
+
+msgid "Preview with your values"
+msgstr "入力した値でプレビュー"
+
+msgid "Copy ordered original"
+msgstr "順序どおりの原文をコピー"
+
+msgid "Conflicting requirements"
+msgstr "要件の競合"
+
+msgid "Output format conflict"
+msgstr "出力形式の競合"
+
+msgid "Apply my choice and fuse"
+msgstr "選択を適用して統合"
+
+msgid "Fuse with AI"
+msgstr "AI で統合"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "統合中…順序どおりの原文は上で引き続き使えます。"
+
+msgid "Fusion did not complete:"
+msgstr "統合は完了しませんでした："
+
+msgid "Copy or edit the ordered original instead."
+msgstr "代わりに、順序どおりの原文をコピーまたは編集してください。"
+
+msgid "All protected text and locked passages are present."
+msgstr "保護されたテキストとロックした箇所はすべて残っています。"
+
+msgid "Check before confirming:"
+msgstr "確認前にチェックしてください："
+
+msgid "locked passage missing"
+msgstr "ロックした箇所が欠けています"
+
+msgid "Your conflict decisions were applied."
+msgstr "競合に対するあなたの判断を適用しました。"
+
+msgid "Fused draft (editable)"
+msgstr "統合した下書き（編集可）"
+
+msgid "Fused draft"
+msgstr "統合した下書き"
+
+msgid "Accept edits"
+msgstr "編集内容を承認"
+
+msgid "Copy fused prompt"
+msgstr "統合したプロンプトをコピー"
+
+msgid "Source fragments"
+msgstr "元のフラグメント"
+
+msgid "Fuse again (same request)"
+msgstr "もう一度統合（同じリクエスト）"
+
+msgid "Regenerate (new request)"
+msgstr "再生成（新しいリクエスト）"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "AI が未設定です。順序どおりの原文のコピーは引き続き利用できます。"
+
+msgid "Goal and variables"
+msgstr "目標と変数"
+
+msgid "Task goal (optional)"
+msgstr "タスクの目標（任意）"
+
+msgid "Named variables"
+msgstr "名前付き変数"
+
+msgid "Variable name"
+msgstr "変数名"
+
+msgid "Description"
+msgstr "説明"
+
+msgid "New variable name"
+msgstr "新しい変数名"
+
+msgid "Save goal and variables"
+msgstr "目標と変数を保存"
+
+msgid "Your values (this device only)"
+msgstr "あなたの値（この端末のみ）"
+
+msgid "Values such as customer names stay in this browser. They are used only for preview and copy, never saved or published."
+msgstr "顧客名などの値はこのブラウザ内にのみ保持され、プレビューとコピーにだけ使われ、保存も公開もされません。"
+
+msgid "Clear values"
+msgstr "値をクリア"
+
+msgid "Accepted fused prompt"
+msgstr "承認済みの統合プロンプト"
+
+msgid "Save even though the draft is flagged"
+msgstr "警告があっても保存する"
+
+msgid "Save composition privately"
+msgstr "コンポジションを非公開で保存"
+
+msgid "Sign in to save. Your selection is kept."
+msgstr "保存するにはログインしてください。選択内容は保持されます。"
+
+msgid "Start a new composition"
+msgstr "新しいコンポジションを開始"
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "カテゴリをまたいでフラグメントを集めて並べ替え、独自のテキストを加えて、順序どおりの原文をコピーするか AI で一貫したプロンプトに統合します。"
+
+msgid "by"
+msgstr "作者："
+
+msgid "Add to Composer"
+msgstr "コンポーザーに追加"
+
+msgid "Folder"
+msgstr "フォルダ"
+
+msgid "No folder"
+msgstr "フォルダなし"
+
+msgid "Move"
+msgstr "移動"
+
+msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
+msgstr "お気に入りはまだありません。カードや詳細ページの ☆ お気に入りを使ってください。"
+
+msgid "%(n)s favorite is no longer available (withdrawn or made private)."
+msgstr "%(n)s 件のお気に入りは利用できなくなりました（公開停止または非公開）。"
+
+msgid "Folders"
+msgstr "フォルダ"
+
+msgid "All favorites (default list)"
+msgstr "すべてのお気に入り（既定のリスト）"
+
+msgid "New folder"
+msgstr "新しいフォルダ"
+
+msgid "Create"
+msgstr "作成"
+
+msgid "Rename folder"
+msgstr "フォルダ名を変更"
+
+msgid "Rename"
+msgstr "名前を変更"
+
+msgid "Delete folder"
+msgstr "フォルダを削除"
+
+msgid "Language shown"
+msgstr "表示中の言語"
+
+msgid "original"
+msgstr "原文"
+
+msgid "Published"
+msgstr "公開済み"
+
+msgid "Withdrawn"
+msgstr "公開停止"
+
+msgid "Private"
+msgstr "非公開"
+
+msgid "Quick preview"
+msgstr "クイックプレビュー"
+
+msgid "Import"
+msgstr "インポート"
+
+msgid "No results."
+msgstr "結果がありません。"
+
+msgid "Favorited"
+msgstr "お気に入り済み"
+
+msgid "Favorite"
+msgstr "お気に入りに追加"
+
+msgid "Added to favorites"
+msgstr "お気に入りに追加しました"
+
+msgid "Removed from favorites"
+msgstr "お気に入りから削除しました"
+
+msgid "Optional — the first line is used if empty."
+msgstr "任意。空欄なら 1 行目を使います。"
+
+msgid "Status"
+msgstr "状態"
+
+msgid "Already in your library with identical content. The existing revision was reused; nothing was charged."
+msgstr "同じ内容がすでにライブラリにあります。既存のリビジョンを再利用し、課金は発生していません。"
+
+msgid "Open the imported prompt"
+msgstr "インポートしたプロンプトを開く"
+
+msgid "Open full page"
+msgstr "ページ全体を開く"
+
+msgid "Showing the original (%(lang)s). The %(req)s version is not ready yet."
+msgstr "原文（%(lang)s）を表示中です。%(req)s 版はまだ準備できていません。"
+
+msgid "This translation is flagged for review."
+msgstr "この翻訳はレビュー待ちとしてマークされています。"
+
+msgid "Fill variables (kept on this device only)"
+msgstr "変数を入力（この端末のみに保持）"
+
+msgid "Copy with values"
+msgstr "値を入れてコピー"
+
+msgid "Copy template"
+msgstr "テンプレートをコピー"
+
+msgid "Active filters"
+msgstr "適用中のフィルタ"
+
+msgid "Category"
+msgstr "カテゴリ"
+
+msgid "%(n)s result"
+msgstr "%(n)s 件の結果"
+
+msgid "No clipboard entries match."
+msgstr "一致するクリップボードのエントリはありません。"
+
+msgid "Nothing matches yet. Try fewer words, another spelling or a parent category."
+msgstr "まだ一致するものがありません。語数を減らす、別の表記を試す、または親カテゴリを選んでください。"
+
+msgid "No prompts here yet."
+msgstr "ここにはまだプロンプトがありません。"
+
+msgid "Pages"
+msgstr "ページ送り"
+
+msgid "Previous"
+msgstr "前へ"
+
+msgid "Page %(a)s of %(b)s"
+msgstr "%(b)s ページ中 %(a)s ページ"
+
+msgid "Next"
+msgstr "次へ"
+
+msgid "AI suggestions"
+msgstr "AI の提案"
+
+msgid "No AI organisation was requested for this revision."
+msgstr "このリビジョンでは AI 整理は要求されていません。"
+
+msgid "Organising in the background… you can keep editing and copying."
+msgstr "バックグラウンドで整理中…編集とコピーは続けられます。"
+
+msgid "AI organisation is unavailable for this revision:"
+msgstr "このリビジョンでは AI 整理を利用できません："
+
+msgid "Your original is saved and can be copied, categorised and tagged manually."
+msgstr "原文は保存済みで、コピーや手動でのカテゴリ・タグ付けができます。"
+
+msgid "operator review"
+msgstr "運営レビュー"
+
+msgid "Source passage"
+msgstr "元の箇所"
+
+msgid "Edit suggestion"
+msgstr "提案を編集"
+
+msgid "Accept edited"
+msgstr "編集版を承認"
+
+msgid "Accept"
+msgstr "承認"
+
+msgid "Discard"
+msgstr "破棄"
+
+msgid "Open the new fragment"
+msgstr "新しいフラグメントを開く"
+
+msgid "prompts"
+msgstr "プロンプト"
+
+msgid "Copy-ready AI prompts and reusable fragments for %(c)s."
+msgstr "%(c)s 向けのコピーしてすぐ使える AI プロンプトと再利用可能なフラグメント。"
+
+msgid "Breadcrumb"
+msgstr "パンくずリスト"
+
+msgid "human-reviewed"
+msgstr "人手レビュー済み"
+
+msgid "translation"
+msgstr "翻訳"
+
+msgid "Save a copy"
+msgstr "コピーを保存"
+
+msgid "Save to My Clipboard"
+msgstr "マイクリップボードに保存"
+
+msgid "Plain text"
+msgstr "プレーンテキスト"
+
+msgid "Open in Composer"
+msgstr "コンポーザーで開く"
+
+msgid "Languages"
+msgstr "言語"
+
+msgid "ready"
+msgstr "準備完了"
+
+msgid "Translation status"
+msgstr "翻訳の状況"
+
+msgid "About"
+msgstr "概要"
+
+msgid "Author"
+msgstr "作者"
+
+msgid "Source"
+msgstr "出典"
+
+msgid "Copied from"
+msgstr "コピー元"
+
+msgid "Revision"
+msgstr "リビジョン"
+
+msgid "Categories"
+msgstr "カテゴリ"
+
+msgid "Built from"
+msgstr "構成元"
+
+msgid "Report"
+msgstr "報告"
+
+msgid "Reason"
+msgstr "理由"
+
+msgid "Copyright / license"
+msgstr "著作権・ライセンス"
+
+msgid "Spam"
+msgstr "スパム"
+
+msgid "Harmful content"
+msgstr "有害なコンテンツ"
+
+msgid "Wrong or broken"
+msgstr "誤りまたは破損"
+
+msgid "Other"
+msgstr "その他"
+
+msgid "Details"
+msgstr "詳細"
+
+msgid "Send report"
+msgstr "報告を送信"
+
+msgid "This draft differs from the published version, which stays unchanged until you publish again."
+msgstr "この下書きは公開中のバージョンと異なります。再度公開するまで公開中のバージョンは変わりません。"
+
+msgid "View"
+msgstr "表示"
+
+msgid "Revisions"
+msgstr "リビジョン"
+
+msgid "Translations"
+msgstr "翻訳"
+
+msgid "Publish this revision"
+msgstr "このリビジョンを公開"
+
+msgid "Publish…"
+msgstr "公開…"
+
+msgid "Withdraw"
+msgstr "公開を取り下げる"
+
+msgid "Make private"
+msgstr "非公開にする"
+
+msgid "Move to trash"
+msgstr "ごみ箱に移動"
+
+msgid "Save new revision"
+msgstr "新しいリビジョンとして保存"
+
+msgid "Selection → clipboard form"
+msgstr "選択範囲 → クリップボードフォーム"
+
+msgid "Loading AI suggestions…"
+msgstr "AI の提案を読み込み中…"
+
+msgid "Loading clipboard…"
+msgstr "クリップボードを読み込み中…"
+
+msgid "Background work"
+msgstr "バックグラウンド処理"
+
+msgid "None"
+msgstr "なし"
+
+msgid "PRTHub — industry prompts to copy, save and combine"
+msgstr "PRTHub — コピー・保存・組み合わせができる業界別プロンプト"
+
+msgid "Prompt library"
+msgstr "プロンプトライブラリ"
+
+msgid "Industry categories"
+msgstr "業界カテゴリ"
+
+msgid "Industries"
+msgstr "業界"
+
+msgid "Close"
+msgstr "閉じる"
+
+msgid "All industries"
+msgstr "すべての業界"
+
+msgid "Popular tags"
+msgstr "人気のタグ"
+
+msgid "Search prompts"
+msgstr "プロンプトを検索"
+
+msgid "e.g. RS-485, 运放, schematic review"
+msgstr "例：RS-485、オペアンプ、回路図レビュー"
+
+msgid "Suggestions"
+msgstr "候補"
+
+msgid "Scope"
+msgstr "範囲"
+
+msgid "All public"
+msgstr "すべての公開"
+
+msgid "Current category"
+msgstr "現在のカテゴリ"
+
+msgid "My favorites"
+msgstr "自分のお気に入り"
+
+msgid "My private prompts"
+msgstr "自分の非公開プロンプト"
+
+msgid "My clipboard"
+msgstr "自分のクリップボード"
+
+msgid "Sort"
+msgstr "並べ替え"
+
+msgid "Relevance"
+msgstr "関連度"
+
+msgid "Newest"
+msgstr "新着順"
+
+msgid "Most favorited"
+msgstr "お気に入り数順"
+
+msgid "Search"
+msgstr "検索"
+
+msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
+msgstr "正確な識別子、エイリアス、部分一致、綴りの誤りでも検索できます。検索で AI は使いません。"
+
+msgid "All types"
+msgstr "すべての種類"
+
+msgid "Complete prompts"
+msgstr "完全なプロンプト"
+
+msgid "Fragments"
+msgstr "フラグメント"
+
+msgid "Compositions"
+msgstr "コンポジション"
+
+msgid "Any status"
+msgstr "すべての状態"
+
+msgid "Trash"
+msgstr "ごみ箱"
+
+msgid "Filter"
+msgstr "絞り込み"
+
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "非公開プロンプトは、ライブラリの範囲「自分の非公開プロンプト」で検索してください。"
+
+msgid "translations pending"
+msgstr "翻訳は保留中"
+
+msgid "draft differs from published"
+msgstr "下書きが公開版と異なります"
+
+msgid "Restore"
+msgstr "復元"
+
+msgid "Nothing here yet. Write a prompt, save a fragment or import one."
+msgstr "まだ何もありません。プロンプトを書く、フラグメントを保存する、またはインポートしてください。"
+
+msgid "Write a prompt or fragment"
+msgstr "プロンプトまたはフラグメントを書く"
+
+msgid "Paste from another platform"
+msgstr "他のプラットフォームから貼り付け"
+
+msgid "Import from a supported source"
+msgstr "対応ソースからインポート"
+
+msgid "Import by URL"
+msgstr "URL からインポート"
+
+msgid "Supported sources:"
+msgstr "対応ソース："
+
+msgid "The request is saved first and fetched in the background."
+msgstr "リクエストを先に保存し、バックグラウンドで取得します。"
+
+msgid "Search %(n)s"
+msgstr "%(n)s を検索"
+
+msgid "Search terms"
+msgstr "検索語"
+
+msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
+msgstr "処理する権利のある素材だけを貼り付けてください。出典とライセンスを記録してください。共有権利が不明なものは非公開のままです。"
+
+msgid "Save privately"
+msgstr "非公開で保存"
+
+msgid "The original is saved immediately; AI organisation runs in the background."
+msgstr "原文はすぐに保存され、AI 整理はバックグラウンドで実行されます。"
+
+msgid "Publish"
+msgstr "公開する"
+
+msgid "This is exactly what becomes public. Per-use variable values are never published; placeholders stay as they are."
+msgstr "これがそのまま公開される内容です。使用時の変数値は公開されず、プレースホルダーはそのまま残ります。"
+
+msgid "Resolve before publishing"
+msgstr "公開前に解決してください"
+
+msgid "Sharing rights are unclear or not allowed for this licence. Choose a shareable licence and confirm you may share it."
+msgstr "共有の権利が不明確か、このライセンスでは許可されていません。共有可能なライセンスを選び、共有する権利があることを確認してください。"
+
+msgid "This licence requires an attribution notice."
+msgstr "このライセンスでは帰属表示が必要です。"
+
+msgid "This composition uses fragments that are not public. Remove them, or publish a shareable version you own and select it."
+msgstr "このコンポジションには非公開のフラグメントが含まれます。取り除くか、あなたが所有する共有可能なバージョンを公開して選択してください。"
+
+msgid "Public template"
+msgstr "公開テンプレート"
+
+msgid "Variables"
+msgstr "変数"
+
+msgid "Public fields"
+msgstr "公開される項目"
+
+msgid "Referenced revisions"
+msgstr "参照しているリビジョン"
+
+msgid "public"
+msgstr "公開"
+
+msgid "your private fragment"
+msgstr "あなたの非公開フラグメント"
+
+msgid "withdrawn"
+msgstr "公開停止"
+
+msgid "not public"
+msgstr "非公開"
+
+msgid "Publish that fragment"
+msgstr "そのフラグメントを公開"
+
+msgid "Pre-publication moderation is on: an operator reviews this before it becomes public."
+msgstr "公開前審査が有効です。運営担当者が確認してから公開されます。"
+
+msgid "Confirm and publish"
+msgstr "確認して公開"
+
+msgid "Back to editor"
+msgstr "エディタに戻る"
+
+msgid "Origin"
+msgstr "由来"
+
+msgid "Created"
+msgstr "作成日時"
+
+msgid "published"
+msgstr "公開済み"
+
+msgid "current"
+msgstr "現在"
+
+msgid "Compare"
+msgstr "比較"
+
+msgid "Prompts tagged %(t)s."
+msgstr "%(t)s タグのプロンプト。"
+
+msgid "Correct translation"
+msgstr "翻訳を修正"
+
+msgid "Translation"
+msgstr "翻訳"
+
+msgid "Lock this human correction (retries and late results will not overwrite it)"
+msgstr "この手動修正をロック（再試行や遅れて届いた結果で上書きされません）"
+
+msgid "Save as human-reviewed"
+msgstr "人手レビュー済みとして保存"
+
+msgid "Original language"
+msgstr "原文の言語"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Review"
+msgstr "レビュー"
+
+msgid "Model"
+msgstr "モデル"
+
+msgid "Updated"
+msgstr "更新日時"
+
+msgid "Correct and lock"
+msgstr "修正してロック"
+
+msgid "Retry"
+msgstr "再試行"
+
+msgid "No translations scheduled for this revision."
+msgstr "このリビジョンには翻訳が予定されていません。"
+
+msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
+msgstr "見積りは保留中：利用できるコストのサンプルがありません。容量ページでサンプルのトークン数を入力するか、いくつかジョブを実行してください。"
+
+msgid "Estimated available funds"
+msgstr "見積り可能な利用資金"
+
+msgid "Private-only items"
+msgstr "非公開のみの件数"
+
+msgid "Public-only items"
+msgstr "公開のみの件数"
+
+msgid "Weighted mix"
+msgstr "加重ミックス"
+
+msgid "Per item"
+msgstr "1 件あたり"
+
+msgid "Hosting costs are separate."
+msgstr "ホスティング費用は別です。"
+
+msgid "Assumptions"
+msgstr "前提条件"
+
+msgid "Platform ID"
+msgstr "プラットフォーム ID"
+
+msgid "Name"
+msgstr "名前"
+
+msgid "Connector"
+msgstr "コネクタ"
+
+msgid "Manual paste only"
+msgstr "手動貼り付けのみ"
+
+msgid "Allowed hosts (comma-separated)"
+msgstr "許可ホスト（カンマ区切り）"
+
+msgid "API base URL"
+msgstr "API ベース URL"
+
+msgid "Requests per minute"
+msgstr "毎分のリクエスト数"
+
+msgid "Default licence"
+msgstr "既定のライセンス"
+
+msgid "Default sharing rights"
+msgstr "既定の共有権利"
+
+msgid "Licence note"
+msgstr "ライセンスの注記"
+
+msgid "Enabled"
+msgstr "有効"
+
+msgid "AI settings"
+msgstr "AI 設定"
+
+msgid "Submitted prompt text is processed by the configured provider (OpenAI by default). Only the text needed for each task is sent."
+msgstr "送信されたプロンプトのテキストは設定済みのプロバイダ（既定は OpenAI）で処理され、各タスクに必要なテキストだけが送られます。"
+
+msgid "Provider keys"
+msgstr "プロバイダキー"
+
+msgid "A key is also provided by the deployment environment."
+msgstr "デプロイ環境からもキーが提供されています。"
+
+msgid "Label"
+msgstr "ラベル"
+
+msgid "Key"
+msgstr "キー"
+
+msgid "State"
+msgstr "状態"
+
+msgid "Last test"
+msgstr "前回のテスト"
+
+msgid "enabled"
+msgstr "有効"
+
+msgid "disabled"
+msgstr "無効"
+
+msgid "selected"
+msgstr "選択中"
+
+msgid "Test"
+msgstr "テスト"
+
+msgid "Disable"
+msgstr "無効にする"
+
+msgid "Enable"
+msgstr "有効にする"
+
+msgid "Select"
+msgstr "選択"
+
+msgid "new secret"
+msgstr "新しいシークレット"
+
+msgid "New secret"
+msgstr "新しいシークレット"
+
+msgid "Rotate"
+msgstr "ローテーション"
+
+msgid "API key (write-only)"
+msgstr "API キー（書き込み専用）"
+
+msgid "Save key"
+msgstr "キーを保存"
+
+msgid "Model routes"
+msgstr "モデルルート"
+
+msgid "Check provider catalog"
+msgstr "プロバイダのカタログを確認"
+
+msgid "Task"
+msgstr "タスク"
+
+msgid "Max output tokens"
+msgstr "最大出力トークン数"
+
+msgid "Batch"
+msgstr "バッチ"
+
+msgid "Verified models"
+msgstr "確認済みモデル"
+
+msgid "Prices (USD per million tokens)"
+msgstr "価格（USD / 100 万トークン）"
+
+msgid "Input"
+msgstr "入力"
+
+msgid "Output"
+msgstr "出力"
+
+msgid "Batch factor"
+msgstr "バッチ係数"
+
+msgid "Add price"
+msgstr "価格を追加"
+
+msgid "Budget and limits"
+msgstr "予算と上限"
+
+msgid "Monthly budget (USD)"
+msgstr "月間予算（USD）"
+
+msgid "Retry reserve %%"
+msgstr "再試行の予備 %%"
+
+msgid "Guest fusion trials per session"
+msgstr "セッションごとのゲスト統合お試し回数"
+
+msgid "Guest daily site quota"
+msgstr "ゲストの全サイト日次上限"
+
+msgid "Guest requests per IP per hour"
+msgstr "IP ごとの 1 時間あたりのゲストリクエスト数"
+
+msgid "Default user AI jobs per day"
+msgstr "ユーザーごとの 1 日あたり既定の AI ジョブ数"
+
+msgid "Publication policy"
+msgstr "公開ポリシー"
+
+msgid "Author-confirmed"
+msgstr "作者確認制"
+
+msgid "Pre-publication moderation"
+msgstr "公開前審査"
+
+msgid "Paid AI enabled"
+msgstr "有料 AI を有効化"
+
+msgid "Audit log"
+msgstr "監査ログ"
+
+msgid "When"
+msgstr "日時"
+
+msgid "Who"
+msgstr "実行者"
+
+msgid "What"
+msgstr "内容"
+
+msgid "Target"
+msgstr "対象"
+
+msgid "Result"
+msgstr "結果"
+
+msgid "Management"
+msgstr "管理"
+
+msgid "Overview"
+msgstr "概要"
+
+msgid "Users"
+msgstr "ユーザー"
+
+msgid "Public content"
+msgstr "公開コンテンツ"
+
+msgid "Moderation"
+msgstr "審査"
+
+msgid "Reports"
+msgstr "報告"
+
+msgid "Taxonomy"
+msgstr "分類体系"
+
+msgid "Glossary"
+msgstr "用語集"
+
+msgid "Sources"
+msgstr "ソース"
+
+msgid "Jobs"
+msgstr "ジョブ"
+
+msgid "Import / export"
+msgstr "インポート / エクスポート"
+
+msgid "Usage"
+msgstr "使用状況"
+
+msgid "Capacity"
+msgstr "キャパシティ"
+
+msgid "Confirm bulk action"
+msgstr "一括操作の確認"
+
+msgid "items will be affected."
+msgstr "件が影響を受けます。"
+
+msgid "Confirm"
+msgstr "確認"
+
+msgid "Affected IDs"
+msgstr "影響を受ける ID"
+
+msgid "Monthly capacity"
+msgstr "月間キャパシティ"
+
+msgid "Estimates only; labelled separately from actual spend (see Usage)."
+msgstr "見積りのみです。実際の支出とは別に表示します（「使用状況」参照）。"
+
+msgid "Sample tokens per job"
+msgstr "ジョブごとのサンプルトークン数"
+
+msgid "Recalculate"
+msgstr "再計算"
+
+msgid "Owner"
+msgstr "所有者"
+
+msgid "trash"
+msgstr "ごみ箱"
+
+msgid "Action on the selected rows, or on all matching rows if none are selected:"
+msgstr "選択した行に対して実行します。未選択の場合は一致するすべての行に対して実行します："
+
+msgid "Republish"
+msgstr "再公開"
+
+msgid "Restore from trash"
+msgstr "ごみ箱から復元"
+
+msgid "Management overview"
+msgstr "管理の概要"
+
+msgid "Awaiting moderation"
+msgstr "審査待ち"
+
+msgid "Open reports"
+msgstr "未対応の報告"
+
+msgid "Failed jobs"
+msgstr "失敗したジョブ"
+
+msgid "Open jobs"
+msgstr "未完了のジョブ"
+
+msgid "Translations needing review"
+msgstr "レビューが必要な翻訳"
+
+msgid "Taxonomy suggestions to review"
+msgstr "レビュー待ちの分類提案"
+
+msgid "AI budget"
+msgstr "AI 予算"
+
+msgid "Limit"
+msgstr "上限"
+
+msgid "Settled"
+msgstr "精算済み"
+
+msgid "Reserved"
+msgstr "予約済み"
+
+msgid "Available"
+msgstr "利用可能"
+
+msgid "Exports contain public records only. Private prompt and clipboard bodies are never exported."
+msgstr "エクスポートには公開レコードのみが含まれます。非公開のプロンプトとクリップボードの本文は決してエクスポートされません。"
+
+msgid "Public items"
+msgstr "公開アイテム"
+
+msgid "Import taxonomy or glossary JSON"
+msgstr "分類体系または用語集の JSON をインポート"
+
+msgid "Term"
+msgstr "用語"
+
+msgid "Industry"
+msgstr "業界"
+
+msgid "Never translate"
+msgstr "翻訳しない"
+
+msgid "Save entry"
+msgstr "エントリを保存"
+
+msgid "Protected"
+msgstr "保護"
+
+msgid "Kind"
+msgstr "種類"
+
+msgid "Item"
+msgstr "アイテム"
+
+msgid "Attempts"
+msgstr "試行回数"
+
+msgid "Error"
+msgstr "エラー"
+
+msgid "Publication review"
+msgstr "公開レビュー"
+
+msgid "Approve"
+msgstr "承認"
+
+msgid "Reject"
+msgstr "却下"
+
+msgid "Nothing awaiting review."
+msgstr "審査待ちはありません。"
+
+msgid "Withdraw item"
+msgstr "アイテムを公開停止"
+
+msgid "Resolve"
+msgstr "解決済みにする"
+
+msgid "Dismiss"
+msgstr "却下"
+
+msgid "No reports."
+msgstr "報告はありません。"
+
+msgid "Suggested taxonomy terms"
+msgstr "提案された分類用語"
+
+msgid "Only the proposed term is shown; private prompt text is not visible here."
+msgstr "ここには提案された用語のみが表示され、非公開のプロンプト本文は表示されません。"
+
+msgid "Nothing to review."
+msgstr "レビューするものはありません。"
+
+msgid "Import sources"
+msgstr "インポートソース"
+
+msgid "Platform"
+msgstr "プラットフォーム"
+
+msgid "Allowed hosts"
+msgstr "許可ホスト"
+
+msgid "Default license"
+msgstr "既定のライセンス"
+
+msgid "Redistribution"
+msgstr "再配布"
+
+msgid "Requests/min"
+msgstr "リクエスト/分"
+
+msgid "Add source"
+msgstr "ソースを追加"
+
+msgid "Review AI-suggested terms"
+msgstr "AI が提案した用語をレビュー"
+
+msgid "Parent"
+msgstr "親"
+
+msgid "Order"
+msgstr "順序"
+
+msgid "New parent ID"
+msgstr "新しい親 ID"
+
+msgid "parent id"
+msgstr "親 ID"
+
+msgid "Add category"
+msgstr "カテゴリを追加"
+
+msgid "Merge categories"
+msgstr "カテゴリを統合"
+
+msgid "From"
+msgstr "統合元"
+
+msgid "Into"
+msgstr "統合先"
+
+msgid "Merge"
+msgstr "統合"
+
+msgid "Items"
+msgstr "アイテム"
+
+msgid "Curated page"
+msgstr "キュレーションページ"
+
+msgid "Curated — remove"
+msgstr "キュレーション — 解除"
+
+msgid "Make curated"
+msgstr "キュレーションにする"
+
+msgid "Add tag"
+msgstr "タグを追加"
+
+msgid "Curated"
+msgstr "キュレーション済み"
+
+msgid "Merge tags"
+msgstr "タグを統合"
+
+msgid "Aliases"
+msgstr "エイリアス"
+
+msgid "Expansion"
+msgstr "展開形"
+
+msgid "Target kind"
+msgstr "対象の種類"
+
+msgid "Target ID"
+msgstr "対象 ID"
+
+msgid "Add alias"
+msgstr "エイリアスを追加"
+
+msgid "Retry all failed (this filter)"
+msgstr "失敗をすべて再試行（このフィルタ）"
+
+msgid "AI usage"
+msgstr "AI 使用状況"
+
+msgid "Period"
+msgstr "期間"
+
+msgid "Show"
+msgstr "表示"
+
+msgid "Actual spend"
+msgstr "実際の支出"
+
+msgid "Remaining"
+msgstr "残り"
+
+msgid "Pending jobs"
+msgstr "保留中のジョブ"
+
+msgid "Retried jobs"
+msgstr "再試行されたジョブ"
+
+msgid "By"
+msgstr "集計単位"
+
+msgid "Input tokens"
+msgstr "入力トークン"
+
+msgid "Output tokens"
+msgstr "出力トークン"
+
+msgid "Retries"
+msgstr "再試行回数"
+
+msgid "By user"
+msgstr "ユーザー別"
+
+msgid "Ambiguous reservations"
+msgstr "曖昧な予約"
+
+msgid "Release"
+msgstr "解放"
+
+msgid "Estimated throughput"
+msgstr "推定スループット"
+
+msgid "estimate, not actual spend"
+msgstr "見積りであり実際の支出ではありません"
+
+msgid "Role"
+msgstr "ロール"
+
+msgid "Active"
+msgstr "有効"
+
+msgid "Suspended"
+msgstr "停止中"
+
+msgid "Public"
+msgstr "公開"
+
+msgid "AI spend"
+msgstr "AI 支出"
+
+msgid "Change role"
+msgstr "ロールを変更"
+
+msgid "Suspend account"
+msgstr "アカウントを停止"
+
+msgid "Reactivate account"
+msgstr "アカウントを再有効化"
+
+msgid "Daily AI jobs"
+msgstr "1 日の AI ジョブ数"
+
+msgid "Monthly AI USD"
+msgstr "月間 AI 予算（USD）"
+
+msgid "Save quota"
+msgstr "クォータを保存"
+
+msgid "Recent changes"
+msgstr "最近の変更"
+
+msgid "Search users"
+msgstr "ユーザーを検索"
+
+msgid "Username"
+msgstr "ユーザー名"
+
+msgid "Joined"
+msgstr "登録日"

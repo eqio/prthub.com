@@ -1,0 +1,1 @@
+{% load prthub_tags %}{% for h in hits %}<li role="option"><a href="{% url 'library:detail' h.item_id %}">{{ h.title|highlight:q }}</a></li>{% endfor %}

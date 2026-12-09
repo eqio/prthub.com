@@ -1,0 +1,10 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "Publication review" %}</h1>
+{% for it in pending %}<form method="post" class="card">{% csrf_token %}<input type="hidden" name="id" value="{{ it.pk }}">
+<h2><a href="{% url 'library:detail' it.pk %}">{{ it.published_revision.title }}</a></h2><p>{{ it.owner.username }} · {{ it.license }}</p>
+<pre>{{ it.published_revision.body|truncatechars:1500 }}</pre>
+<label>{% translate "Reason" %} <input name="reason"></label>
+<button class="btn primary" name="action" value="approve">{% translate "Approve" %}</button> <button class="btn" name="action" value="reject">{% translate "Reject" %}</button></form>
+{% empty %}<p>{% translate "Nothing awaiting review." %}</p>{% endfor %}
+{% endblock %}

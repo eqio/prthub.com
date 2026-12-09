@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "Preferences" %} · PRTHub{% endblock %}
+{% block content %}
+<div class="panel narrow">
+<h1>{% translate "Preferences" %}</h1>
+<form method="post">{% csrf_token %}
+{% include "accounts/_form.html" %}
+{% if user.email %}<p class="help">{% if user.email_verified %}✓ {% translate "Email verified" %}{% else %}{% translate "Email not verified yet — check your inbox." %}{% endif %}</p>{% endif %}
+<p><button class="btn primary" type="submit">{% translate "Save" %}</button></p></form>
+</div>
+{% endblock %}

@@ -1,0 +1,1720 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ar\n"
+
+msgid "Email (optional, for password recovery)"
+msgstr "البريد الإلكتروني (اختياري، لاستعادة كلمة المرور)"
+
+msgid "Interface language"
+msgstr "لغة الواجهة"
+
+msgid "Preferred authoring language"
+msgstr "لغة الكتابة المفضلة"
+
+msgid "Content viewing and copying language"
+msgstr "لغة عرض المحتوى ونسخه"
+
+msgid "Same as interface"
+msgstr "مثل الواجهة"
+
+msgid "Welcome to PRTHub. Your account is ready."
+msgstr "مرحباً بك في PRTHub. حسابك جاهز."
+
+msgid "We sent a verification link to your email address."
+msgstr "أرسلنا رابط التحقق إلى بريدك الإلكتروني."
+
+msgid "Preferences saved."
+msgstr "تم حفظ التفضيلات."
+
+msgid "Verify your PRTHub email"
+msgstr "تحقق من بريدك في PRTHub"
+
+msgid "Email verified. You can now use it for password recovery."
+msgstr "تم التحقق من البريد. يمكنك الآن استخدامه لاستعادة كلمة المرور."
+
+msgid "This verification link is invalid or has expired."
+msgstr "رابط التحقق غير صالح أو منتهي الصلاحية."
+
+msgid "The entry is empty."
+msgstr "الإدخال فارغ."
+
+msgid "Saved to My Clipboard."
+msgstr "تم الحفظ في الحافظة الخاصة بي."
+
+msgid "Deleted."
+msgstr "تم الحذف."
+
+msgid "Converted to a private fragment. Your clipboard entry is unchanged."
+msgstr "تم التحويل إلى مقطع خاص. لم يتغير إدخال الحافظة."
+
+msgid "Added to Composer"
+msgstr "تمت الإضافة إلى المُركِّب"
+
+msgid "Same request as before: showing the existing result."
+msgstr "الطلب نفسه كما سبق: يتم عرض النتيجة الموجودة."
+
+msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
+msgstr "راجع العناصر المعلَّمة قبل الحفظ: هناك نص محمي مفقود أو تم تغيير مقطع مقفل."
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "تم قبول التعليمات المدمجة. يمكنك مواصلة تحريرها أو نسخها أو حفظها."
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "تمت ترقية المقطع إلى المراجعة الأحدث."
+
+msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
+msgstr "المسودة المدمجة مُعلَّمة. أصلحها أو أكّد الحفظ على أي حال."
+
+msgid "Composition saved privately."
+msgstr "تم حفظ التركيب بشكل خاص."
+
+msgid "Folder created."
+msgstr "تم إنشاء المجلد."
+
+msgid "Enter a folder name."
+msgstr "أدخل اسم المجلد."
+
+msgid "Folder deleted. Its favorites remain in your default list."
+msgstr "تم حذف المجلد. تبقى مفضلاته في القائمة الافتراضية."
+
+msgid "Favorite moved."
+msgstr "تم نقل المفضلة."
+
+msgid "Saved privately. The original text is stored exactly as entered."
+msgstr "تم الحفظ بشكل خاص. يُخزَّن النص الأصلي كما أُدخل تماماً."
+
+msgid "Enter a valid URL."
+msgstr "أدخل عنوان URL صالحاً."
+
+msgid "This URL is not a supported source. Use “Paste from another platform” and record the source and licence."
+msgstr "هذا العنوان ليس مصدراً مدعوماً. استخدم «لصق من منصة أخرى» وسجّل المصدر والترخيص."
+
+msgid "The source could not be reached. Try again later."
+msgstr "تعذر الوصول إلى المصدر. حاول مرة أخرى لاحقاً."
+
+msgid "Composition"
+msgstr "تركيب"
+
+msgid "Saved as a new private revision. Any published version is unchanged."
+msgstr "تم الحفظ كمراجعة خاصة جديدة. النسخة المنشورة لم تتغير."
+
+msgid "This item cannot be published yet. Resolve the issues listed below."
+msgstr "لا يمكن نشر هذا العنصر بعد. عالج المشكلات المدرجة أدناه."
+
+msgid "Submitted for review. It becomes public after an operator approves it."
+msgstr "تم الإرسال للمراجعة. سيصبح عاماً بعد موافقة مشغّل."
+
+msgid "Published. Translations into all site languages have been queued."
+msgstr "تم النشر. أُضيفت الترجمات إلى جميع لغات الموقع إلى قائمة الانتظار."
+
+msgid "The item is private again. Public links no longer show it."
+msgstr "أصبح العنصر خاصاً من جديد. لم تعد الروابط العامة تعرضه."
+
+msgid "Publication withdrawn. Public access stopped immediately."
+msgstr "تم سحب النشر. توقف الوصول العام فوراً."
+
+msgid "Moved to trash. You can restore it from My Library."
+msgstr "نُقل إلى سلة المهملات. يمكنك استعادته من مكتبتي."
+
+msgid "Restored."
+msgstr "تمت الاستعادة."
+
+msgid "Translation saved and marked human-reviewed."
+msgstr "تم حفظ الترجمة ووسمها كمراجعة بشرية."
+
+msgid "Type"
+msgstr "النوع"
+
+msgid "Complete prompt"
+msgstr "تعليمات كاملة"
+
+msgid "Fragment"
+msgstr "مقطع"
+
+msgid "Title"
+msgstr "العنوان"
+
+msgid "Summary"
+msgstr "ملخص"
+
+msgid "Prompt text"
+msgstr "نص التعليمات"
+
+msgid "Source language"
+msgstr "لغة المصدر"
+
+msgid "Detect automatically"
+msgstr "اكتشاف تلقائي"
+
+msgid "Primary category"
+msgstr "الفئة الرئيسية"
+
+msgid "Additional categories"
+msgstr "فئات إضافية"
+
+msgid "Tags"
+msgstr "الوسوم"
+
+msgid "License"
+msgstr "الترخيص"
+
+msgid "Sharing rights"
+msgstr "حقوق المشاركة"
+
+msgid "I may share this publicly"
+msgstr "يحق لي مشاركته علناً"
+
+msgid "Unknown"
+msgstr "غير معروف"
+
+msgid "Not allowed"
+msgstr "غير مسموح"
+
+msgid "Attribution"
+msgstr "الإسناد"
+
+msgid "Allow others to save copies"
+msgstr "السماح للآخرين بحفظ نسخ"
+
+msgid "Variables (one per line: name | description)"
+msgstr "المتغيرات (واحد في كل سطر: الاسم | الوصف)"
+
+msgid "Keep-verbatim passages (separate with a line containing ---)"
+msgstr "مقاطع تُحفظ حرفياً (افصل بينها بسطر يحتوي ---)"
+
+msgid "Source platform"
+msgstr "منصة المصدر"
+
+msgid "Source URL"
+msgstr "رابط المصدر"
+
+msgid "Original author"
+msgstr "المؤلف الأصلي"
+
+msgid "The author does not permit copies of this item."
+msgstr "لا يسمح المؤلف بنسخ هذا العنصر."
+
+msgid "Saved a private copy. The original and its author are unchanged."
+msgstr "تم حفظ نسخة خاصة. الأصل ومؤلفه لم يتغيرا."
+
+msgid "Thank you. An operator will review this report."
+msgstr "شكراً. سيراجع مشغّل هذا البلاغ."
+
+msgid "Only site administrators can change roles."
+msgstr "يمكن لمسؤولي الموقع فقط تغيير الأدوار."
+
+msgid "You cannot suspend yourself."
+msgstr "لا يمكنك تعليق حسابك بنفسك."
+
+msgid "Saved."
+msgstr "تم الحفظ."
+
+msgid "Choose a new, unique category ID."
+msgstr "اختر معرّف فئة جديداً وفريداً."
+
+msgid "Choose a new, unique tag ID."
+msgstr "اختر معرّف وسم جديداً وفريداً."
+
+msgid "Enter the alias term."
+msgstr "أدخل مصطلح الاسم المستعار."
+
+msgid "Glossary updated (version %(v)s)."
+msgstr "تم تحديث المسرد (الإصدار %(v)s)."
+
+msgid "%(n)s of %(m)s items changed."
+msgstr "تم تغيير %(n)s من %(m)s عنصراً."
+
+msgid "The file is not valid JSON."
+msgstr "الملف ليس JSON صالحاً."
+
+msgid "Unsupported import scope."
+msgstr "نطاق استيراد غير مدعوم."
+
+msgid "Imported %(n)s records."
+msgstr "تم استيراد %(n)s سجلاً."
+
+msgid "Key saved: %(m)s"
+msgstr "تم حفظ المفتاح: %(m)s"
+
+msgid "Key not saved: %(e)s"
+msgstr "لم يُحفظ المفتاح: %(e)s"
+
+msgid "Rotated. Active key: %(m)s"
+msgstr "تم التدوير. المفتاح النشط: %(m)s"
+
+msgid "Model %(m)s is not verified for this account. Run the catalog check."
+msgstr "النموذج %(m)s غير موثّق لهذا الحساب. شغّل فحص الفهرس."
+
+msgid "Enter valid prices."
+msgstr "أدخل أسعاراً صالحة."
+
+msgid "Enter a valid amount."
+msgstr "أدخل مبلغاً صالحاً."
+
+msgid "Key works: %(n)s models visible."
+msgstr "المفتاح يعمل: %(n)s نماذج ظاهرة."
+
+msgid "Key test failed: %(e)s"
+msgstr "فشل اختبار المفتاح: %(e)s"
+
+msgid "Catalog check failed: %(e)s"
+msgstr "فشل فحص الفهرس: %(e)s"
+
+msgid "Catalog checked: %(n)s models visible to this account."
+msgstr "تم فحص الفهرس: %(n)s نماذج ظاهرة لهذا الحساب."
+
+msgid "Access denied"
+msgstr "تم رفض الوصول"
+
+msgid "You do not have permission for this action."
+msgstr "ليس لديك إذن لتنفيذ هذا الإجراء."
+
+msgid "Not found"
+msgstr "غير موجود"
+
+msgid "This page does not exist or is not available to you."
+msgstr "هذه الصفحة غير موجودة أو غير متاحة لك."
+
+msgid "Back to the library"
+msgstr "العودة إلى المكتبة"
+
+msgid "Sign in"
+msgstr "تسجيل الدخول"
+
+msgid "Too many failed attempts. Please wait 15 minutes and try again."
+msgstr "محاولات فاشلة كثيرة. انتظر 15 دقيقة ثم أعد المحاولة."
+
+msgid "Forgot your password?"
+msgstr "هل نسيت كلمة المرور؟"
+
+msgid "Register"
+msgstr "إنشاء حساب"
+
+msgid "Reset password"
+msgstr "إعادة تعيين كلمة المرور"
+
+msgid "Recovery links are sent only to verified email addresses."
+msgstr "تُرسل روابط الاستعادة إلى عناوين البريد الموثّقة فقط."
+
+msgid "Send link"
+msgstr "إرسال الرابط"
+
+msgid "Choose a new password"
+msgstr "اختر كلمة مرور جديدة"
+
+msgid "Save"
+msgstr "حفظ"
+
+msgid "Check your email"
+msgstr "تحقق من بريدك الإلكتروني"
+
+msgid "If a verified account uses that address, a reset link is on its way."
+msgstr "إذا كان هناك حساب موثّق يستخدم هذا العنوان فرابط إعادة التعيين في الطريق."
+
+msgid "Reset your PRTHub password:"
+msgstr "أعد تعيين كلمة مرور PRTHub:"
+
+msgid "Preferences"
+msgstr "التفضيلات"
+
+msgid "Email verified"
+msgstr "تم التحقق من البريد"
+
+msgid "Email not verified yet — check your inbox."
+msgstr "لم يتم التحقق من البريد بعد، تحقق من صندوق الوارد."
+
+msgid "Create your account"
+msgstr "أنشئ حسابك"
+
+msgid "A username and password are enough. Email is optional and only used for password recovery after you verify it."
+msgstr "يكفي اسم مستخدم وكلمة مرور. البريد اختياري ويُستخدم بعد التحقق منه لاستعادة كلمة المرور فقط."
+
+msgid "Already registered?"
+msgstr "لديك حساب بالفعل؟"
+
+msgid "Find industry-specific AI prompts, copy them instantly, save fragments and combine them into complete prompts."
+msgstr "اعثر على تعليمات ذكاء اصطناعي خاصة بالصناعات، وانسخها فوراً، واحفظ المقاطع وادمجها في تعليمات كاملة."
+
+msgid "Copied"
+msgstr "تم النسخ"
+
+msgid "Copy failed"
+msgstr "فشل النسخ"
+
+msgid "Inserted at cursor"
+msgstr "تم الإدراج عند المؤشر"
+
+msgid "Skip to content"
+msgstr "انتقل إلى المحتوى"
+
+msgid "Main"
+msgstr "الرئيسية"
+
+msgid "Library"
+msgstr "المكتبة"
+
+msgid "My Library"
+msgstr "مكتبتي"
+
+msgid "Favorites"
+msgstr "المفضلة"
+
+msgid "Composer"
+msgstr "المُركِّب"
+
+msgid "My Clipboard"
+msgstr "الحافظة الخاصة بي"
+
+msgid "New or Import"
+msgstr "جديد أو استيراد"
+
+msgid "Manage"
+msgstr "الإدارة"
+
+msgid "Switch"
+msgstr "تبديل"
+
+msgid "Sign out"
+msgstr "تسجيل الخروج"
+
+msgid "Prompts you can copy, save and combine."
+msgstr "تعليمات يمكنك نسخها وحفظها ودمجها."
+
+msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
+msgstr "تُرسل ميزات الذكاء الاصطناعي إلى المزوّد المُعدّ (OpenAI افتراضياً) النص اللازم للمهمة فقط. التصفح والبحث والمفضلة والنسخ وقراءة الترجمات لا تستدعي أي نموذج أبداً."
+
+msgid "converted to fragment"
+msgstr "تم التحويل إلى مقطع"
+
+msgid "Copy"
+msgstr "نسخ"
+
+msgid "Unpin"
+msgstr "إلغاء التثبيت"
+
+msgid "Pin"
+msgstr "تثبيت"
+
+msgid "Edit"
+msgstr "تعديل"
+
+msgid "Convert to Prompt Fragment"
+msgstr "تحويل إلى مقطع تعليمات"
+
+msgid "Delete"
+msgstr "حذف"
+
+msgid "Your clipboard is empty or nothing matches."
+msgstr "الحافظة فارغة أو لا توجد نتائج مطابقة."
+
+msgid "Search clipboard"
+msgstr "ابحث في الحافظة"
+
+msgid "Insert puts the entry at the cursor in the prompt text."
+msgstr "«إدراج» يضع الإدخال عند المؤشر في نص التعليمات."
+
+msgid "Insert"
+msgstr "إدراج"
+
+msgid "No entries."
+msgstr "لا توجد إدخالات."
+
+msgid "New entry"
+msgstr "إدخال جديد"
+
+msgid "Edit clipboard entry"
+msgstr "تعديل إدخال الحافظة"
+
+msgid "New clipboard entry"
+msgstr "إدخال حافظة جديد"
+
+msgid "Title (optional — the first line is used)"
+msgstr "العنوان (اختياري — يُستخدم السطر الأول)"
+
+msgid "Text"
+msgstr "النص"
+
+msgid "Whitespace, tabs, indentation and line breaks are kept exactly."
+msgstr "تُحفظ المسافات والعلامات والمسافات البادئة وفواصل الأسطر كما هي تماماً."
+
+msgid "Tags (comma-separated)"
+msgstr "الوسوم (مفصولة بفواصل)"
+
+msgid "Cancel"
+msgstr "إلغاء"
+
+msgid "Private text you paste often — plain text, code or tab-separated rows. Available on every device you sign in to. Ordinary entries never use AI."
+msgstr "نص خاص تلصقه كثيراً: نص عادي أو شيفرة أو صفوف مفصولة بعلامات جدولة. متاح على كل جهاز تسجّل الدخول منه. الإدخالات العادية لا تستخدم الذكاء الاصطناعي أبداً."
+
+msgid "Remove filter"
+msgstr "إزالة التصفية"
+
+msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
+msgstr "تركيبك فارغ. استخدم «إضافة إلى المُركِّب» على أي تعليمات أو مقطع."
+
+msgid "Browse the library"
+msgstr "تصفح المكتبة"
+
+msgid "Ordered fragments"
+msgstr "المقاطع مرتبة"
+
+msgid "Own text"
+msgstr "نص خاص بك"
+
+msgid "Move up"
+msgstr "نقل لأعلى"
+
+msgid "Move down"
+msgstr "نقل لأسفل"
+
+msgid "Keep verbatim"
+msgstr "الإبقاء حرفياً"
+
+msgid "Remove"
+msgstr "إزالة"
+
+msgid "Update"
+msgstr "تحديث"
+
+msgid "Add your own text"
+msgstr "أضف نصك الخاص"
+
+msgid "Add"
+msgstr "إضافة"
+
+msgid "Newer revision available"
+msgstr "تتوفر مراجعة أحدث"
+
+msgid "Upgrade this composition"
+msgstr "ترقية هذا التركيب"
+
+msgid "Ordered original"
+msgstr "الأصل مرتباً"
+
+msgid "Always available — no AI needed."
+msgstr "متاح دائماً دون حاجة إلى الذكاء الاصطناعي."
+
+msgid "Preview with your values"
+msgstr "معاينة بقيمك"
+
+msgid "Copy ordered original"
+msgstr "نسخ الأصل مرتباً"
+
+msgid "Conflicting requirements"
+msgstr "متطلبات متعارضة"
+
+msgid "Output format conflict"
+msgstr "تعارض في تنسيق الإخراج"
+
+msgid "Apply my choice and fuse"
+msgstr "تطبيق اختياري والدمج"
+
+msgid "Fuse with AI"
+msgstr "دمج بالذكاء الاصطناعي"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "جارٍ الدمج… يبقى الأصل المرتب متاحاً أعلاه."
+
+msgid "Fusion did not complete:"
+msgstr "لم يكتمل الدمج:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "انسخ الأصل المرتب أو عدّله بدلاً من ذلك."
+
+msgid "All protected text and locked passages are present."
+msgstr "جميع النصوص المحمية والمقاطع المقفلة موجودة."
+
+msgid "Check before confirming:"
+msgstr "راجع قبل التأكيد:"
+
+msgid "locked passage missing"
+msgstr "مقطع مقفل مفقود"
+
+msgid "Your conflict decisions were applied."
+msgstr "تم تطبيق قراراتك بشأن التعارضات."
+
+msgid "Fused draft (editable)"
+msgstr "المسودة المدمجة (قابلة للتحرير)"
+
+msgid "Fused draft"
+msgstr "المسودة المدمجة"
+
+msgid "Accept edits"
+msgstr "قبول التعديلات"
+
+msgid "Copy fused prompt"
+msgstr "نسخ التعليمات المدمجة"
+
+msgid "Source fragments"
+msgstr "المقاطع المصدر"
+
+msgid "Fuse again (same request)"
+msgstr "دمج مجدداً (الطلب نفسه)"
+
+msgid "Regenerate (new request)"
+msgstr "إعادة التوليد (طلب جديد)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "الذكاء الاصطناعي غير مُعدّ؛ ما زال نسخ الأصل المرتب متاحاً."
+
+msgid "Goal and variables"
+msgstr "الهدف والمتغيرات"
+
+msgid "Task goal (optional)"
+msgstr "هدف المهمة (اختياري)"
+
+msgid "Named variables"
+msgstr "متغيرات مسمّاة"
+
+msgid "Variable name"
+msgstr "اسم المتغير"
+
+msgid "Description"
+msgstr "الوصف"
+
+msgid "New variable name"
+msgstr "اسم متغير جديد"
+
+msgid "Save goal and variables"
+msgstr "حفظ الهدف والمتغيرات"
+
+msgid "Your values (this device only)"
+msgstr "قيمك (على هذا الجهاز فقط)"
+
+msgid "Values such as customer names stay in this browser. They are used only for preview and copy, never saved or published."
+msgstr "القيم مثل أسماء العملاء تبقى في هذا المتصفح. تُستخدم للمعاينة والنسخ فقط ولا تُحفظ ولا تُنشر أبداً."
+
+msgid "Clear values"
+msgstr "مسح القيم"
+
+msgid "Accepted fused prompt"
+msgstr "التعليمات المدمجة المقبولة"
+
+msgid "Save even though the draft is flagged"
+msgstr "الحفظ حتى لو كانت المسودة مُعلَّمة"
+
+msgid "Save composition privately"
+msgstr "حفظ التركيب بشكل خاص"
+
+msgid "Sign in to save. Your selection is kept."
+msgstr "سجّل الدخول للحفظ. سيتم الاحتفاظ باختيارك."
+
+msgid "Start a new composition"
+msgstr "بدء تركيب جديد"
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "اجمع المقاطع من فئات مختلفة ورتّبها وأضف نصك، ثم انسخ الأصل المرتب أو ادمجه بالذكاء الاصطناعي في تعليمات متماسكة."
+
+msgid "by"
+msgstr "بواسطة"
+
+msgid "Add to Composer"
+msgstr "إضافة إلى المُركِّب"
+
+msgid "Folder"
+msgstr "مجلد"
+
+msgid "No folder"
+msgstr "بلا مجلد"
+
+msgid "Move"
+msgstr "نقل"
+
+msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
+msgstr "لا توجد مفضلة بعد. استخدم ☆ إضافة إلى المفضلة على أي بطاقة أو صفحة تفاصيل."
+
+msgid "%(n)s favorite is no longer available (withdrawn or made private)."
+msgstr "%(n)s من المفضلة لم يعد متاحاً (مسحوب أو أصبح خاصاً)."
+
+msgid "Folders"
+msgstr "المجلدات"
+
+msgid "All favorites (default list)"
+msgstr "كل المفضلة (القائمة الافتراضية)"
+
+msgid "New folder"
+msgstr "مجلد جديد"
+
+msgid "Create"
+msgstr "إنشاء"
+
+msgid "Rename folder"
+msgstr "إعادة تسمية المجلد"
+
+msgid "Rename"
+msgstr "إعادة التسمية"
+
+msgid "Delete folder"
+msgstr "حذف المجلد"
+
+msgid "Language shown"
+msgstr "اللغة المعروضة"
+
+msgid "original"
+msgstr "الأصل"
+
+msgid "Published"
+msgstr "منشور"
+
+msgid "Withdrawn"
+msgstr "مسحوب"
+
+msgid "Private"
+msgstr "خاص"
+
+msgid "Quick preview"
+msgstr "معاينة سريعة"
+
+msgid "Import"
+msgstr "استيراد"
+
+msgid "No results."
+msgstr "لا توجد نتائج."
+
+msgid "Favorited"
+msgstr "في المفضلة"
+
+msgid "Favorite"
+msgstr "إضافة إلى المفضلة"
+
+msgid "Added to favorites"
+msgstr "تمت الإضافة إلى المفضلة"
+
+msgid "Removed from favorites"
+msgstr "تمت الإزالة من المفضلة"
+
+msgid "Optional — the first line is used if empty."
+msgstr "اختياري — يُستخدم السطر الأول إن كان فارغاً."
+
+msgid "Status"
+msgstr "الحالة"
+
+msgid "Already in your library with identical content. The existing revision was reused; nothing was charged."
+msgstr "موجود بالفعل في مكتبتك بمحتوى مطابق. أُعيد استخدام المراجعة الحالية ولم تُحتسب أي تكلفة."
+
+msgid "Open the imported prompt"
+msgstr "فتح التعليمات المستوردة"
+
+msgid "Open full page"
+msgstr "فتح الصفحة كاملة"
+
+msgid "Showing the original (%(lang)s). The %(req)s version is not ready yet."
+msgstr "يُعرض الأصل (%(lang)s). نسخة %(req)s ليست جاهزة بعد."
+
+msgid "This translation is flagged for review."
+msgstr "هذه الترجمة مُعلَّمة للمراجعة."
+
+msgid "Fill variables (kept on this device only)"
+msgstr "املأ المتغيرات (تبقى على هذا الجهاز فقط)"
+
+msgid "Copy with values"
+msgstr "نسخ مع القيم"
+
+msgid "Copy template"
+msgstr "نسخ القالب"
+
+msgid "Active filters"
+msgstr "عوامل التصفية النشطة"
+
+msgid "Category"
+msgstr "الفئة"
+
+msgid "%(n)s result"
+msgstr "%(n)s نتيجة"
+
+msgid "No clipboard entries match."
+msgstr "لا توجد إدخالات حافظة مطابقة."
+
+msgid "Nothing matches yet. Try fewer words, another spelling or a parent category."
+msgstr "لا توجد نتائج مطابقة بعد. جرّب كلمات أقل أو تهجئة أخرى أو فئة أعلى."
+
+msgid "No prompts here yet."
+msgstr "لا توجد تعليمات هنا بعد."
+
+msgid "Pages"
+msgstr "الصفحات"
+
+msgid "Previous"
+msgstr "السابق"
+
+msgid "Page %(a)s of %(b)s"
+msgstr "الصفحة %(a)s من %(b)s"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "AI suggestions"
+msgstr "اقتراحات الذكاء الاصطناعي"
+
+msgid "No AI organisation was requested for this revision."
+msgstr "لم يُطلب تنظيم بالذكاء الاصطناعي لهذه المراجعة."
+
+msgid "Organising in the background… you can keep editing and copying."
+msgstr "جارٍ التنظيم في الخلفية… يمكنك متابعة التحرير والنسخ."
+
+msgid "AI organisation is unavailable for this revision:"
+msgstr "التنظيم بالذكاء الاصطناعي غير متاح لهذه المراجعة:"
+
+msgid "Your original is saved and can be copied, categorised and tagged manually."
+msgstr "تم حفظ أصلك ويمكن نسخه وتصنيفه ووسمه يدوياً."
+
+msgid "operator review"
+msgstr "مراجعة المشغّل"
+
+msgid "Source passage"
+msgstr "المقطع المصدر"
+
+msgid "Edit suggestion"
+msgstr "تعديل الاقتراح"
+
+msgid "Accept edited"
+msgstr "قبول النسخة المعدلة"
+
+msgid "Accept"
+msgstr "قبول"
+
+msgid "Discard"
+msgstr "تجاهل"
+
+msgid "Open the new fragment"
+msgstr "فتح المقطع الجديد"
+
+msgid "prompts"
+msgstr "تعليمات"
+
+msgid "Copy-ready AI prompts and reusable fragments for %(c)s."
+msgstr "تعليمات ذكاء اصطناعي جاهزة للنسخ ومقاطع قابلة لإعادة الاستخدام لـ %(c)s."
+
+msgid "Breadcrumb"
+msgstr "مسار التنقل"
+
+msgid "human-reviewed"
+msgstr "مراجعة بشرية"
+
+msgid "translation"
+msgstr "ترجمة"
+
+msgid "Save a copy"
+msgstr "حفظ نسخة"
+
+msgid "Save to My Clipboard"
+msgstr "حفظ في الحافظة الخاصة بي"
+
+msgid "Plain text"
+msgstr "نص عادي"
+
+msgid "Open in Composer"
+msgstr "فتح في المُركِّب"
+
+msgid "Languages"
+msgstr "اللغات"
+
+msgid "ready"
+msgstr "جاهز"
+
+msgid "Translation status"
+msgstr "حالة الترجمة"
+
+msgid "About"
+msgstr "حول"
+
+msgid "Author"
+msgstr "المؤلف"
+
+msgid "Source"
+msgstr "المصدر"
+
+msgid "Copied from"
+msgstr "منسوخ من"
+
+msgid "Revision"
+msgstr "المراجعة"
+
+msgid "Categories"
+msgstr "الفئات"
+
+msgid "Built from"
+msgstr "مبني من"
+
+msgid "Report"
+msgstr "إبلاغ"
+
+msgid "Reason"
+msgstr "السبب"
+
+msgid "Copyright / license"
+msgstr "حقوق النشر / الترخيص"
+
+msgid "Spam"
+msgstr "محتوى مزعج"
+
+msgid "Harmful content"
+msgstr "محتوى ضار"
+
+msgid "Wrong or broken"
+msgstr "خاطئ أو معطّل"
+
+msgid "Other"
+msgstr "أخرى"
+
+msgid "Details"
+msgstr "التفاصيل"
+
+msgid "Send report"
+msgstr "إرسال البلاغ"
+
+msgid "This draft differs from the published version, which stays unchanged until you publish again."
+msgstr "تختلف هذه المسودة عن النسخة المنشورة التي تبقى كما هي حتى تنشر مجدداً."
+
+msgid "View"
+msgstr "عرض"
+
+msgid "Revisions"
+msgstr "المراجعات"
+
+msgid "Translations"
+msgstr "الترجمات"
+
+msgid "Publish this revision"
+msgstr "نشر هذه المراجعة"
+
+msgid "Publish…"
+msgstr "نشر…"
+
+msgid "Withdraw"
+msgstr "سحب"
+
+msgid "Make private"
+msgstr "جعله خاصاً"
+
+msgid "Move to trash"
+msgstr "نقل إلى سلة المهملات"
+
+msgid "Save new revision"
+msgstr "حفظ كمراجعة جديدة"
+
+msgid "Selection → clipboard form"
+msgstr "التحديد ← نموذج الحافظة"
+
+msgid "Loading AI suggestions…"
+msgstr "جارٍ تحميل اقتراحات الذكاء الاصطناعي…"
+
+msgid "Loading clipboard…"
+msgstr "جارٍ تحميل الحافظة…"
+
+msgid "Background work"
+msgstr "العمل في الخلفية"
+
+msgid "None"
+msgstr "لا شيء"
+
+msgid "PRTHub — industry prompts to copy, save and combine"
+msgstr "PRTHub — تعليمات صناعية للنسخ والحفظ والدمج"
+
+msgid "Prompt library"
+msgstr "مكتبة التعليمات"
+
+msgid "Industry categories"
+msgstr "فئات الصناعات"
+
+msgid "Industries"
+msgstr "الصناعات"
+
+msgid "Close"
+msgstr "إغلاق"
+
+msgid "All industries"
+msgstr "كل الصناعات"
+
+msgid "Popular tags"
+msgstr "الوسوم الشائعة"
+
+msgid "Search prompts"
+msgstr "ابحث في التعليمات"
+
+msgid "e.g. RS-485, 运放, schematic review"
+msgstr "مثال: RS-485 أو مضخّم عمليّاتي أو مراجعة المخطط"
+
+msgid "Suggestions"
+msgstr "اقتراحات"
+
+msgid "Scope"
+msgstr "النطاق"
+
+msgid "All public"
+msgstr "كل العام"
+
+msgid "Current category"
+msgstr "الفئة الحالية"
+
+msgid "My favorites"
+msgstr "مفضلتي"
+
+msgid "My private prompts"
+msgstr "تعليماتي الخاصة"
+
+msgid "My clipboard"
+msgstr "حافظتي"
+
+msgid "Sort"
+msgstr "ترتيب"
+
+msgid "Relevance"
+msgstr "الصلة"
+
+msgid "Newest"
+msgstr "الأحدث"
+
+msgid "Most favorited"
+msgstr "الأكثر تفضيلاً"
+
+msgid "Search"
+msgstr "بحث"
+
+msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
+msgstr "تعمل المعرّفات الدقيقة والأسماء المستعارة والكلمات الجزئية والأخطاء الإملائية. البحث لا يستخدم الذكاء الاصطناعي أبداً."
+
+msgid "All types"
+msgstr "كل الأنواع"
+
+msgid "Complete prompts"
+msgstr "تعليمات كاملة"
+
+msgid "Fragments"
+msgstr "المقاطع"
+
+msgid "Compositions"
+msgstr "التركيبات"
+
+msgid "Any status"
+msgstr "أي حالة"
+
+msgid "Trash"
+msgstr "سلة المهملات"
+
+msgid "Filter"
+msgstr "تصفية"
+
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "ابحث في تعليماتك الخاصة من المكتبة بنطاق «تعليماتي الخاصة»."
+
+msgid "translations pending"
+msgstr "الترجمات قيد الانتظار"
+
+msgid "draft differs from published"
+msgstr "المسودة تختلف عن المنشور"
+
+msgid "Restore"
+msgstr "استعادة"
+
+msgid "Nothing here yet. Write a prompt, save a fragment or import one."
+msgstr "لا شيء هنا بعد. اكتب تعليمات أو احفظ مقطعاً أو استورد واحداً."
+
+msgid "Write a prompt or fragment"
+msgstr "كتابة تعليمات أو مقطع"
+
+msgid "Paste from another platform"
+msgstr "لصق من منصة أخرى"
+
+msgid "Import from a supported source"
+msgstr "استيراد من مصدر مدعوم"
+
+msgid "Import by URL"
+msgstr "استيراد عبر عنوان URL"
+
+msgid "Supported sources:"
+msgstr "المصادر المدعومة:"
+
+msgid "The request is saved first and fetched in the background."
+msgstr "يُحفظ الطلب أولاً ثم يُجلب في الخلفية."
+
+msgid "Search %(n)s"
+msgstr "ابحث عن %(n)s"
+
+msgid "Search terms"
+msgstr "مصطلحات البحث"
+
+msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
+msgstr "الصق فقط مواد يحق لك معالجتها. سجّل المصدر والترخيص؛ حقوق المشاركة غير المعروفة تُبقيه خاصاً."
+
+msgid "Save privately"
+msgstr "حفظ بشكل خاص"
+
+msgid "The original is saved immediately; AI organisation runs in the background."
+msgstr "يُحفظ الأصل فوراً ويعمل التنظيم بالذكاء الاصطناعي في الخلفية."
+
+msgid "Publish"
+msgstr "نشر"
+
+msgid "This is exactly what becomes public. Per-use variable values are never published; placeholders stay as they are."
+msgstr "هذا بالضبط ما سيصبح عاماً. قيم المتغيرات الخاصة بكل استخدام لا تُنشر أبداً وتبقى العناصر النائبة كما هي."
+
+msgid "Resolve before publishing"
+msgstr "يجب الحل قبل النشر"
+
+msgid "Sharing rights are unclear or not allowed for this licence. Choose a shareable licence and confirm you may share it."
+msgstr "حقوق المشاركة غير واضحة أو غير مسموحة بهذا الترخيص. اختر ترخيصاً قابلاً للمشاركة وأكّد أن لك الحق في المشاركة."
+
+msgid "This licence requires an attribution notice."
+msgstr "يتطلب هذا الترخيص إشعار إسناد."
+
+msgid "This composition uses fragments that are not public. Remove them, or publish a shareable version you own and select it."
+msgstr "يستخدم هذا التركيب مقاطع غير عامة. أزلها أو انشر نسخة قابلة للمشاركة تملكها واخترها."
+
+msgid "Public template"
+msgstr "القالب العام"
+
+msgid "Variables"
+msgstr "المتغيرات"
+
+msgid "Public fields"
+msgstr "الحقول العامة"
+
+msgid "Referenced revisions"
+msgstr "المراجعات المشار إليها"
+
+msgid "public"
+msgstr "عام"
+
+msgid "your private fragment"
+msgstr "مقطعك الخاص"
+
+msgid "withdrawn"
+msgstr "مسحوب"
+
+msgid "not public"
+msgstr "غير عام"
+
+msgid "Publish that fragment"
+msgstr "نشر ذلك المقطع"
+
+msgid "Pre-publication moderation is on: an operator reviews this before it becomes public."
+msgstr "التدقيق قبل النشر مفعّل: يراجعه مشغّل قبل أن يصبح عاماً."
+
+msgid "Confirm and publish"
+msgstr "تأكيد ونشر"
+
+msgid "Back to editor"
+msgstr "العودة إلى المحرر"
+
+msgid "Origin"
+msgstr "الأصل"
+
+msgid "Created"
+msgstr "تاريخ الإنشاء"
+
+msgid "published"
+msgstr "منشور"
+
+msgid "current"
+msgstr "الحالي"
+
+msgid "Compare"
+msgstr "مقارنة"
+
+msgid "Prompts tagged %(t)s."
+msgstr "تعليمات موسومة بـ %(t)s."
+
+msgid "Correct translation"
+msgstr "تصحيح الترجمة"
+
+msgid "Translation"
+msgstr "الترجمة"
+
+msgid "Lock this human correction (retries and late results will not overwrite it)"
+msgstr "قفل هذا التصحيح البشري (لن تستبدله إعادة المحاولات أو النتائج المتأخرة)"
+
+msgid "Save as human-reviewed"
+msgstr "حفظ كمراجعة بشرية"
+
+msgid "Original language"
+msgstr "لغة الأصل"
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "Review"
+msgstr "مراجعة"
+
+msgid "Model"
+msgstr "النموذج"
+
+msgid "Updated"
+msgstr "آخر تحديث"
+
+msgid "Correct and lock"
+msgstr "تصحيح وقفل"
+
+msgid "Retry"
+msgstr "إعادة المحاولة"
+
+msgid "No translations scheduled for this revision."
+msgstr "لا توجد ترجمات مجدولة لهذه المراجعة."
+
+msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
+msgstr "التقدير قيد الانتظار: لا توجد عينة تكلفة صالحة. أدخل أعداد رموز تجريبية في صفحة السعة أو شغّل بعض المهام."
+
+msgid "Estimated available funds"
+msgstr "الأموال المتاحة المقدّرة"
+
+msgid "Private-only items"
+msgstr "العناصر الخاصة فقط"
+
+msgid "Public-only items"
+msgstr "العناصر العامة فقط"
+
+msgid "Weighted mix"
+msgstr "مزيج مرجّح"
+
+msgid "Per item"
+msgstr "لكل عنصر"
+
+msgid "Hosting costs are separate."
+msgstr "تكاليف الاستضافة منفصلة."
+
+msgid "Assumptions"
+msgstr "الافتراضات"
+
+msgid "Platform ID"
+msgstr "معرّف المنصة"
+
+msgid "Name"
+msgstr "الاسم"
+
+msgid "Connector"
+msgstr "الموصل"
+
+msgid "Manual paste only"
+msgstr "لصق يدوي فقط"
+
+msgid "Allowed hosts (comma-separated)"
+msgstr "المضيفون المسموح بهم (مفصولون بفواصل)"
+
+msgid "API base URL"
+msgstr "عنوان API الأساسي"
+
+msgid "Requests per minute"
+msgstr "الطلبات في الدقيقة"
+
+msgid "Default licence"
+msgstr "الترخيص الافتراضي"
+
+msgid "Default sharing rights"
+msgstr "حقوق المشاركة الافتراضية"
+
+msgid "Licence note"
+msgstr "ملاحظة الترخيص"
+
+msgid "Enabled"
+msgstr "مفعّل"
+
+msgid "AI settings"
+msgstr "إعدادات الذكاء الاصطناعي"
+
+msgid "Submitted prompt text is processed by the configured provider (OpenAI by default). Only the text needed for each task is sent."
+msgstr "يعالج المزوّد المُعدّ (OpenAI افتراضياً) نص التعليمات المقدّمة، ويُرسل لكل مهمة النص اللازم فقط."
+
+msgid "Provider keys"
+msgstr "مفاتيح المزوّد"
+
+msgid "A key is also provided by the deployment environment."
+msgstr "يوفّر بيئة النشر مفتاحاً أيضاً."
+
+msgid "Label"
+msgstr "التسمية"
+
+msgid "Key"
+msgstr "المفتاح"
+
+msgid "State"
+msgstr "الحالة"
+
+msgid "Last test"
+msgstr "آخر اختبار"
+
+msgid "enabled"
+msgstr "مفعّل"
+
+msgid "disabled"
+msgstr "معطّل"
+
+msgid "selected"
+msgstr "مُختار"
+
+msgid "Test"
+msgstr "اختبار"
+
+msgid "Disable"
+msgstr "تعطيل"
+
+msgid "Enable"
+msgstr "تفعيل"
+
+msgid "Select"
+msgstr "اختيار"
+
+msgid "new secret"
+msgstr "سر جديد"
+
+msgid "New secret"
+msgstr "السر الجديد"
+
+msgid "Rotate"
+msgstr "تدوير"
+
+msgid "API key (write-only)"
+msgstr "مفتاح API (للكتابة فقط)"
+
+msgid "Save key"
+msgstr "حفظ المفتاح"
+
+msgid "Model routes"
+msgstr "مسارات النماذج"
+
+msgid "Check provider catalog"
+msgstr "فحص فهرس المزوّد"
+
+msgid "Task"
+msgstr "المهمة"
+
+msgid "Max output tokens"
+msgstr "أقصى رموز الإخراج"
+
+msgid "Batch"
+msgstr "دفعة"
+
+msgid "Verified models"
+msgstr "النماذج الموثّقة"
+
+msgid "Prices (USD per million tokens)"
+msgstr "الأسعار (دولار لكل مليون رمز)"
+
+msgid "Input"
+msgstr "الإدخال"
+
+msgid "Output"
+msgstr "الإخراج"
+
+msgid "Batch factor"
+msgstr "معامل الدفعة"
+
+msgid "Add price"
+msgstr "إضافة سعر"
+
+msgid "Budget and limits"
+msgstr "الميزانية والحدود"
+
+msgid "Monthly budget (USD)"
+msgstr "الميزانية الشهرية (دولار)"
+
+msgid "Retry reserve %%"
+msgstr "احتياطي إعادة المحاولة %%"
+
+msgid "Guest fusion trials per session"
+msgstr "تجارب الدمج للزائر لكل جلسة"
+
+msgid "Guest daily site quota"
+msgstr "الحصة اليومية للزوار على مستوى الموقع"
+
+msgid "Guest requests per IP per hour"
+msgstr "طلبات الزوار لكل IP في الساعة"
+
+msgid "Default user AI jobs per day"
+msgstr "مهام الذكاء الاصطناعي الافتراضية لكل مستخدم يومياً"
+
+msgid "Publication policy"
+msgstr "سياسة النشر"
+
+msgid "Author-confirmed"
+msgstr "بتأكيد المؤلف"
+
+msgid "Pre-publication moderation"
+msgstr "التدقيق قبل النشر"
+
+msgid "Paid AI enabled"
+msgstr "الذكاء الاصطناعي المدفوع مفعّل"
+
+msgid "Audit log"
+msgstr "سجل التدقيق"
+
+msgid "When"
+msgstr "متى"
+
+msgid "Who"
+msgstr "من"
+
+msgid "What"
+msgstr "ماذا"
+
+msgid "Target"
+msgstr "الهدف"
+
+msgid "Result"
+msgstr "النتيجة"
+
+msgid "Management"
+msgstr "الإدارة"
+
+msgid "Overview"
+msgstr "نظرة عامة"
+
+msgid "Users"
+msgstr "المستخدمون"
+
+msgid "Public content"
+msgstr "المحتوى العام"
+
+msgid "Moderation"
+msgstr "الإشراف"
+
+msgid "Reports"
+msgstr "البلاغات"
+
+msgid "Taxonomy"
+msgstr "التصنيف"
+
+msgid "Glossary"
+msgstr "المسرد"
+
+msgid "Sources"
+msgstr "المصادر"
+
+msgid "Jobs"
+msgstr "المهام"
+
+msgid "Import / export"
+msgstr "استيراد / تصدير"
+
+msgid "Usage"
+msgstr "الاستخدام"
+
+msgid "Capacity"
+msgstr "السعة"
+
+msgid "Confirm bulk action"
+msgstr "تأكيد الإجراء الجماعي"
+
+msgid "items will be affected."
+msgstr "عنصراً سيتأثر."
+
+msgid "Confirm"
+msgstr "تأكيد"
+
+msgid "Affected IDs"
+msgstr "المعرّفات المتأثرة"
+
+msgid "Monthly capacity"
+msgstr "السعة الشهرية"
+
+msgid "Estimates only; labelled separately from actual spend (see Usage)."
+msgstr "تقديرات فقط وتُعرض منفصلة عن الإنفاق الفعلي (انظر الاستخدام)."
+
+msgid "Sample tokens per job"
+msgstr "رموز عينة لكل مهمة"
+
+msgid "Recalculate"
+msgstr "إعادة الحساب"
+
+msgid "Owner"
+msgstr "المالك"
+
+msgid "trash"
+msgstr "سلة المهملات"
+
+msgid "Action on the selected rows, or on all matching rows if none are selected:"
+msgstr "إجراء على الصفوف المحددة، أو على كل الصفوف المطابقة إن لم يُحدد شيء:"
+
+msgid "Republish"
+msgstr "إعادة النشر"
+
+msgid "Restore from trash"
+msgstr "استعادة من سلة المهملات"
+
+msgid "Management overview"
+msgstr "نظرة عامة على الإدارة"
+
+msgid "Awaiting moderation"
+msgstr "بانتظار الإشراف"
+
+msgid "Open reports"
+msgstr "البلاغات المفتوحة"
+
+msgid "Failed jobs"
+msgstr "المهام الفاشلة"
+
+msgid "Open jobs"
+msgstr "المهام المفتوحة"
+
+msgid "Translations needing review"
+msgstr "ترجمات تحتاج إلى مراجعة"
+
+msgid "Taxonomy suggestions to review"
+msgstr "اقتراحات تصنيف للمراجعة"
+
+msgid "AI budget"
+msgstr "ميزانية الذكاء الاصطناعي"
+
+msgid "Limit"
+msgstr "الحد"
+
+msgid "Settled"
+msgstr "مُسوّى"
+
+msgid "Reserved"
+msgstr "محجوز"
+
+msgid "Available"
+msgstr "المتاح"
+
+msgid "Exports contain public records only. Private prompt and clipboard bodies are never exported."
+msgstr "تحتوي عمليات التصدير على السجلات العامة فقط. لا تُصدَّر التعليمات الخاصة ولا محتوى الحافظة أبداً."
+
+msgid "Public items"
+msgstr "العناصر العامة"
+
+msgid "Import taxonomy or glossary JSON"
+msgstr "استيراد JSON للتصنيف أو المسرد"
+
+msgid "Term"
+msgstr "المصطلح"
+
+msgid "Industry"
+msgstr "الصناعة"
+
+msgid "Never translate"
+msgstr "عدم الترجمة"
+
+msgid "Save entry"
+msgstr "حفظ الإدخال"
+
+msgid "Protected"
+msgstr "محمي"
+
+msgid "Kind"
+msgstr "النوع"
+
+msgid "Item"
+msgstr "العنصر"
+
+msgid "Attempts"
+msgstr "المحاولات"
+
+msgid "Error"
+msgstr "الخطأ"
+
+msgid "Publication review"
+msgstr "مراجعة النشر"
+
+msgid "Approve"
+msgstr "موافقة"
+
+msgid "Reject"
+msgstr "رفض"
+
+msgid "Nothing awaiting review."
+msgstr "لا شيء بانتظار المراجعة."
+
+msgid "Withdraw item"
+msgstr "سحب العنصر"
+
+msgid "Resolve"
+msgstr "حل"
+
+msgid "Dismiss"
+msgstr "تجاهل"
+
+msgid "No reports."
+msgstr "لا توجد بلاغات."
+
+msgid "Suggested taxonomy terms"
+msgstr "مصطلحات التصنيف المقترحة"
+
+msgid "Only the proposed term is shown; private prompt text is not visible here."
+msgstr "يُعرض المصطلح المقترح فقط ولا يظهر نص التعليمات الخاصة هنا."
+
+msgid "Nothing to review."
+msgstr "لا شيء للمراجعة."
+
+msgid "Import sources"
+msgstr "مصادر الاستيراد"
+
+msgid "Platform"
+msgstr "المنصة"
+
+msgid "Allowed hosts"
+msgstr "المضيفون المسموح بهم"
+
+msgid "Default license"
+msgstr "الترخيص الافتراضي"
+
+msgid "Redistribution"
+msgstr "إعادة التوزيع"
+
+msgid "Requests/min"
+msgstr "الطلبات/الدقيقة"
+
+msgid "Add source"
+msgstr "إضافة مصدر"
+
+msgid "Review AI-suggested terms"
+msgstr "مراجعة المصطلحات التي اقترحها الذكاء الاصطناعي"
+
+msgid "Parent"
+msgstr "الأصل"
+
+msgid "Order"
+msgstr "الترتيب"
+
+msgid "New parent ID"
+msgstr "معرّف الأصل الجديد"
+
+msgid "parent id"
+msgstr "معرّف الأصل"
+
+msgid "Add category"
+msgstr "إضافة فئة"
+
+msgid "Merge categories"
+msgstr "دمج الفئات"
+
+msgid "From"
+msgstr "من"
+
+msgid "Into"
+msgstr "إلى"
+
+msgid "Merge"
+msgstr "دمج"
+
+msgid "Items"
+msgstr "العناصر"
+
+msgid "Curated page"
+msgstr "صفحة منتقاة"
+
+msgid "Curated — remove"
+msgstr "منتقى — إزالة"
+
+msgid "Make curated"
+msgstr "جعله منتقى"
+
+msgid "Add tag"
+msgstr "إضافة وسم"
+
+msgid "Curated"
+msgstr "منتقى"
+
+msgid "Merge tags"
+msgstr "دمج الوسوم"
+
+msgid "Aliases"
+msgstr "الأسماء المستعارة"
+
+msgid "Expansion"
+msgstr "التوسعة"
+
+msgid "Target kind"
+msgstr "نوع الهدف"
+
+msgid "Target ID"
+msgstr "معرّف الهدف"
+
+msgid "Add alias"
+msgstr "إضافة اسم مستعار"
+
+msgid "Retry all failed (this filter)"
+msgstr "إعادة محاولة كل الفاشلة (هذا المرشح)"
+
+msgid "AI usage"
+msgstr "استخدام الذكاء الاصطناعي"
+
+msgid "Period"
+msgstr "الفترة"
+
+msgid "Show"
+msgstr "عرض"
+
+msgid "Actual spend"
+msgstr "الإنفاق الفعلي"
+
+msgid "Remaining"
+msgstr "المتبقي"
+
+msgid "Pending jobs"
+msgstr "المهام المعلّقة"
+
+msgid "Retried jobs"
+msgstr "المهام المُعاد محاولتها"
+
+msgid "By"
+msgstr "حسب"
+
+msgid "Input tokens"
+msgstr "رموز الإدخال"
+
+msgid "Output tokens"
+msgstr "رموز الإخراج"
+
+msgid "Retries"
+msgstr "إعادات المحاولة"
+
+msgid "By user"
+msgstr "حسب المستخدم"
+
+msgid "Ambiguous reservations"
+msgstr "حجوزات غامضة"
+
+msgid "Release"
+msgstr "تحرير"
+
+msgid "Estimated throughput"
+msgstr "الإنتاجية المقدّرة"
+
+msgid "estimate, not actual spend"
+msgstr "تقدير وليس إنفاقاً فعلياً"
+
+msgid "Role"
+msgstr "الدور"
+
+msgid "Active"
+msgstr "نشط"
+
+msgid "Suspended"
+msgstr "موقوف"
+
+msgid "Public"
+msgstr "عام"
+
+msgid "AI spend"
+msgstr "إنفاق الذكاء الاصطناعي"
+
+msgid "Change role"
+msgstr "تغيير الدور"
+
+msgid "Suspend account"
+msgstr "إيقاف الحساب"
+
+msgid "Reactivate account"
+msgstr "إعادة تفعيل الحساب"
+
+msgid "Daily AI jobs"
+msgstr "مهام الذكاء الاصطناعي اليومية"
+
+msgid "Monthly AI USD"
+msgstr "دولارات الذكاء الاصطناعي الشهرية"
+
+msgid "Save quota"
+msgstr "حفظ الحصة"
+
+msgid "Recent changes"
+msgstr "التغييرات الأخيرة"
+
+msgid "Search users"
+msgstr "ابحث عن مستخدمين"
+
+msgid "Username"
+msgstr "اسم المستخدم"
+
+msgid "Joined"
+msgstr "تاريخ الانضمام"

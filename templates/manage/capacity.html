@@ -1,0 +1,13 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "Monthly capacity" %}</h1>
+<p>{% translate "Estimates only; labelled separately from actual spend (see Usage)." %}</p>
+{% include "manage/_estimate.html" %}
+<form method="post">{% csrf_token %}
+{% for k, v in est.assumptions.items %}{% if k != "sample_tokens" %}<label>{{ k }} <input name="{{ k }}" value="{{ v }}"></label> {% endif %}{% endfor %}
+<h2>{% translate "Sample tokens per job" %}</h2>
+<label>extraction in <input name="extraction_in"></label> <label>out <input name="extraction_out"></label><br>
+<label>translation in <input name="translation_in"></label> <label>out <input name="translation_out"></label><br>
+<label>fusion in <input name="fusion_in"></label> <label>out <input name="fusion_out"></label><br>
+<button class="btn">{% translate "Recalculate" %}</button></form>
+{% endblock %}

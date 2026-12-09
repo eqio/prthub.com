@@ -1,0 +1,207 @@
+from django.contrib import messages
+from django.contrib.auth.decorators import login_required
+from django.http import Http404, HttpResponse
+from django.shortcuts import redirect, render
+from django.urls import reverse
+from django.utils.translation import gettext as _
+from django.views.decorators.http import require_POST
+
+from apps.ai.providers import provider_available
+from apps.core.middleware import mark_private
+from apps.library.models import Item
+from apps.library.services import get_editable_item, get_viewable_item
+
+from . import services
+from .models import ComposerPart, FusionRun
+
+REFUSAL_TEXT = {
+    "empty": "Add at least one fragment first.",
+    "unavailable": "AI fusion is unavailable right now. The ordered original below is ready to edit and copy.",
+    "guest_allowance": "The guest AI-fusion trial is used up. Sign in to continue; your selection is kept.",
+    "guest_daily_quota": "Today's guest AI quota is used up. Sign in to continue; your selection is kept.",
+    "guest_rate": "Too many guest requests from this network. Try again later or sign in.",
+    "user_quota": "You reached your daily AI limit. The ordered original remains available.",
+}
+
+
+def _ctx(request, draft):
+    user = request.user
+    parts = services.parts_of(draft) if draft else []
+    run = draft.fusion_run if draft else None
+    return {
+        "draft": draft, "parts": parts, "assembled": services.assemble(draft) if draft else "",
+        "conflicts": services.conflicts_for(draft) if draft else [],
+        "upgrades": services.upgrades_for(draft, user) if (draft and user.is_authenticated) else [],
+        "run": run, "ai_available": provider_available(),
+        "variables": draft.variables if draft else [],
+        "part_labels": {f"p{p.pk}": services.part_label(p, i) for i, p in enumerate(parts, 1)},
+    }
+
+
+def _render(request, draft, partial=True, status=200, notice=""):
+    tpl = "composer/_workspace.html" if (partial and request.htmx) else "composer/composer.html"
+    ctx = _ctx(request, draft)
+    ctx["notice"] = notice
+    resp = render(request, tpl, ctx, status=status)
+    return mark_private(resp)
+
+
+def composer(request):
+    return _render(request, services.get_draft(request), partial=False)
+
+
+@require_POST
+def add(request, item_id):
+    draft = services.get_draft(request, create=True)
+    item = get_viewable_item(request.user, item_id)
+    services.add_item(draft, request.user, item)
+    if request.htmx and request.POST.get("from") == "card":
+        resp = HttpResponse(f'<span class="added" role="status">{_("Added to Composer")} '
+                            f'({draft.parts.count()})</span>')
+        resp["HX-Trigger"] = "composerChanged"
+        return mark_private(resp)
+    if request.htmx:
+        return _render(request, draft)
+    return redirect("composer:index")
+
+
+@require_POST
+def add_text(request):
+    draft = services.get_draft(request, create=True)
+    text = request.POST.get("text", "")
+    if text.strip():
+        services.add_text(draft, text)
+    return _render(request, draft)
+
+
+def _draft_or_404(request):
+    draft = services.get_draft(request)
+    if draft is None:
+        raise Http404
+    return draft
+
+
+@require_POST
+def remove(request, part_id):
+    draft = _draft_or_404(request)
+    draft.parts.filter(pk=part_id).delete()
+    return _render(request, draft)
+
+
+@require_POST
+def move(request, part_id, direction):
+    draft = _draft_or_404(request)
+    services.move(draft, part_id, direction)
+    return _render(request, draft)
+
+
+@require_POST
+def reorder(request):
+    draft = _draft_or_404(request)
+    services.reorder(draft, request.POST.getlist("part"))
+    return _render(request, draft)
+
+
+@require_POST
+def verbatim(request, part_id):
+    draft = _draft_or_404(request)
+    p = draft.parts.filter(pk=part_id).first()
+    if p is None:
+        raise Http404
+    ComposerPart.objects.filter(pk=p.pk).update(keep_verbatim=not p.keep_verbatim)
+    return _render(request, draft)
+
+
+@require_POST
+def edit_text(request, part_id):
+    draft = _draft_or_404(request)
+    ComposerPart.objects.filter(pk=part_id, draft=draft, kind=ComposerPart.TEXT).update(
+        text=request.POST.get("text", ""))
+    return _render(request, draft)
+
+
+@require_POST
+def settings_(request):
+    draft = services.get_draft(request, create=True)
+    draft.goal = request.POST.get("goal", "")[:4000]
+    names = request.POST.getlist("var_name")
+    descs = request.POST.getlist("var_desc")
+    seen, variables = set(), []
+    for n, d in zip(names, descs):
+        n = n.strip().strip("{} ")[:60]
+        if n and n not in seen:
+            seen.add(n)
+            variables.append({"name": n, "description": d.strip()[:200]})
+    draft.variables = variables
+    draft.title = request.POST.get("title", draft.title)[:300]
+    draft.save()
+    return _render(request, draft)
+
+
+@require_POST
+def fuse(request):
+    draft = _draft_or_404(request)
+    decisions = {k[len("choice:"):]: v for k, v in request.POST.items() if k.startswith("choice:")}
+    try:
+        run, created = services.request_fusion(request, draft, decisions=decisions,
+                                               regenerate=request.POST.get("regenerate") == "1")
+    except services.FusionRefused as e:
+        return _render(request, draft, notice=_(REFUSAL_TEXT.get(str(e), "AI fusion is unavailable.")))
+    if not created and run.state == FusionRun.READY:
+        return _render(request, draft, notice=_("Same request as before: showing the existing result."))
+    return _render(request, draft)
+
+
+def run_status(request, run_id):
+    draft = _draft_or_404(request)
+    if draft.fusion_run_id != run_id:
+        raise Http404
+    return _render(request, draft)
+
+
+@require_POST
+def accept(request):
+    draft = _draft_or_404(request)
+    report = services.accept_text(draft, request.POST.get("text", ""))
+    if not report["ok"]:
+        return _render(request, draft, notice=_("Check the flagged items before saving: some protected text "
+                                                "is missing or a locked passage changed."))
+    return _render(request, draft, notice=_("Fused prompt accepted. You can still edit, copy or save it."))
+
+
+@require_POST
+def upgrade(request, part_id):
+    draft = _draft_or_404(request)
+    if not request.user.is_authenticated:
+        raise Http404
+    services.upgrade_part(draft, request.user, part_id)
+    return _render(request, draft, notice=_("Fragment upgraded to the newer revision."))
+
+
+@require_POST
+def clear(request):
+    request.session.pop(services.SESSION_KEY, None)
+    return redirect("composer:index")
+
+
+@require_POST
+def save(request):
+    draft = _draft_or_404(request)
+    if not request.user.is_authenticated:
+        return redirect(reverse("accounts:login") + "?next=" + reverse("composer:index"))
+    use_fused = request.POST.get("use") == "fused"
+    run = draft.fusion_run
+    if use_fused and run and not run.validation.get("ok", False) and request.POST.get("confirm_flagged") != "1":
+        return _render(request, draft, notice=_("The fused draft is flagged. Fix it, or confirm saving anyway."))
+    item = services.save_composition(draft, request.user, use_fused, request.POST.get("title", ""))
+    messages.success(request, _("Composition saved privately."))
+    return redirect("library:detail", item.pk)
+
+
+@login_required
+def open_saved(request, item_id):
+    item = get_editable_item(request.user, item_id)
+    if item.kind != Item.COMPOSITION:
+        raise Http404
+    services.open_composition(request, item)
+    return redirect("composer:index")

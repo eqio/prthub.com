@@ -1,0 +1,4 @@
+{% load i18n %}{% if page.paginator.num_pages > 1 %}<p class="pager">
+{% if page.has_previous %}<a href="?{% for k, v in params.items %}{% if k != 'page' %}{{ k }}={{ v|urlencode }}&amp;{% endif %}{% endfor %}page={{ page.previous_page_number }}">{% translate "Previous" %}</a>{% endif %}
+{{ page.number }} / {{ page.paginator.num_pages }}
+{% if page.has_next %}<a href="?{% for k, v in params.items %}{% if k != 'page' %}{{ k }}={{ v|urlencode }}&amp;{% endif %}{% endfor %}page={{ page.next_page_number }}">{% translate "Next" %}</a>{% endif %}</p>{% endif %}

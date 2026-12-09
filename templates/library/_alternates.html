@@ -1,0 +1,3 @@
+{% load i18n prthub_tags %}{% get_current_language as L %}<link rel="canonical" href="{{ request.scheme }}://{{ request.get_host }}{{ request.path }}">
+{% for code, name in LAUNCH_LOCALES %}{% language code %}<link rel="alternate" hreflang="{{ LOCALE_TAGS|get_item:code }}" href="{{ request.scheme }}://{{ request.get_host }}{% if fixed_category %}{% url 'library:category' fixed_category.pk %}{% elif fixed_tag %}{% url 'library:tag' fixed_tag.pk %}{% else %}{% url 'library:home' %}{% endif %}{% if page.number > 1 %}?page={{ page.number }}{% endif %}">{% endlanguage %}
+{% endfor %}

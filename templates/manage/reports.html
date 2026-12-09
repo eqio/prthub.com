@@ -1,0 +1,8 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "Reports" %}</h1>
+{% for r in rows %}<form method="post" class="card">{% csrf_token %}<input type="hidden" name="id" value="{{ r.pk }}">
+<b>{{ r.get_reason_display }}</b> · {{ r.state }} · <a href="{% url 'library:detail' r.item_id %}">{{ r.item.published_revision.title|default:r.item_id }}</a> · {{ r.reporter.username|default:"guest" }}
+<p>{{ r.detail }}</p>{% if r.state == "open" %}<button class="btn" name="action" value="withdraw">{% translate "Withdraw item" %}</button> <button class="btn" name="action" value="resolve">{% translate "Resolve" %}</button> <button class="btn" name="action" value="dismiss">{% translate "Dismiss" %}</button>{% endif %}</form>
+{% empty %}<p>{% translate "No reports." %}</p>{% endfor %}
+{% endblock %}

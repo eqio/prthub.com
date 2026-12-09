@@ -1,0 +1,20 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{{ u.username }}</h1>
+<p>{% translate "Role" %}: {{ u.get_role_display }} · {% translate "Status" %}: {% if u.is_active %}{% translate "Active" %}{% else %}{% translate "Suspended" %} {{ u.suspended_reason }}{% endif %}</p>
+<p>{% translate "Items" %}: {{ stats.items }} · {% translate "Public" %}: {{ stats.public }} · {% translate "AI spend" %}: ${{ stats.spend }}</p>
+{% if user.role == "admin" or user.is_superuser %}
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="role">
+<label>{% translate "Role" %} <select name="role">{% for v, n in roles %}<option value="{{ v }}" {% if v == u.role %}selected{% endif %}>{{ n }}</option>{% endfor %}</select></label>
+<button class="btn">{% translate "Change role" %}</button></form>
+{% endif %}
+<form method="post">{% csrf_token %}
+{% if u.is_active %}<input type="hidden" name="action" value="suspend"><label>{% translate "Reason" %} <input name="reason" maxlength="200"></label> <button class="btn">{% translate "Suspend account" %}</button>
+{% else %}<input type="hidden" name="action" value="reactivate"><button class="btn">{% translate "Reactivate account" %}</button>{% endif %}</form>
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="quota">
+<label>{% translate "Daily AI jobs" %} <input name="daily_ai_jobs" value="{{ u.daily_ai_jobs|default_if_none:'' }}"></label>
+<label>{% translate "Monthly AI USD" %} <input name="monthly_ai_usd" value="{{ u.monthly_ai_usd|default_if_none:'' }}"></label>
+<button class="btn">{% translate "Save quota" %}</button></form>
+<h2>{% translate "Recent changes" %}</h2>
+<ul>{% for a in log %}<li>{{ a.created_at|date:"Y-m-d H:i" }} {{ a.action }} ({{ a.result }})</li>{% endfor %}</ul>
+{% endblock %}

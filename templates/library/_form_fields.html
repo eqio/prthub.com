@@ -1,0 +1,21 @@
+{% load i18n %}{% if form.non_field_errors %}<div class="errorlist">{{ form.non_field_errors }}</div>{% endif %}
+<div class="form-grid">
+  <div>{{ form.kind.label_tag }}{{ form.kind }}</div>
+  <div>{{ form.language.label_tag }}{{ form.language }}</div>
+  <div class="wide">{{ form.title.label_tag }}{{ form.title }}<small class="help">{% translate "Optional — the first line is used if empty." %}</small></div>
+  <div class="wide">{{ form.body.label_tag }}{{ form.body.errors }}{{ form.body }}</div>
+  <div class="wide">{{ form.summary.label_tag }}{{ form.summary }}</div>
+  <div>{{ form.primary_category.label_tag }}{{ form.primary_category }}</div>
+  <div>{{ form.extra_categories.label_tag }}{{ form.extra_categories }}</div>
+  <div>{{ form.tags.label_tag }}{{ form.tags }}</div>
+  <div>{{ form.license.label_tag }}{{ form.license }}{{ form.redistribution.label_tag }}{{ form.redistribution }}</div>
+  <div class="wide">{{ form.attribution.label_tag }}{{ form.attribution }}</div>
+  <div class="wide"><label>{{ form.allow_copies }} {{ form.allow_copies.label }}</label></div>
+  <div>{{ form.variables.label_tag }}{{ form.variables }}</div>
+  <div>{{ form.locked.label_tag }}{{ form.locked }}</div>
+  {% if form.source_platform %}
+  <div>{{ form.source_platform.label_tag }}{{ form.source_platform }}</div>
+  <div>{{ form.source_author.label_tag }}{{ form.source_author }}</div>
+  <div class="wide">{{ form.source_url.label_tag }}{{ form.source_url }}</div>
+  {% endif %}
+</div>

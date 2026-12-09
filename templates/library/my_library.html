@@ -1,0 +1,39 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "My Library" %} · PRTHub{% endblock %}
+{% block content %}
+<h1>{% translate "My Library" %}</h1>
+<form class="actions" method="get">
+  <label class="visually-hidden" for="kind">{% translate "Type" %}</label>
+  <select id="kind" name="kind"><option value="">{% translate "All types" %}</option>
+    <option value="prompt" {% if kind == "prompt" %}selected{% endif %}>{% translate "Complete prompts" %}</option>
+    <option value="fragment" {% if kind == "fragment" %}selected{% endif %}>{% translate "Fragments" %}</option>
+    <option value="composition" {% if kind == "composition" %}selected{% endif %}>{% translate "Compositions" %}</option></select>
+  <label class="visually-hidden" for="state">{% translate "Status" %}</label>
+  <select id="state" name="state"><option value="">{% translate "Any status" %}</option>
+    <option value="private" {% if state == "private" %}selected{% endif %}>{% translate "Private" %}</option>
+    <option value="published" {% if state == "published" %}selected{% endif %}>{% translate "Published" %}</option>
+    <option value="withdrawn" {% if state == "withdrawn" %}selected{% endif %}>{% translate "Withdrawn" %}</option></select>
+  <label><input type="checkbox" name="trash" value="1" {% if show_trash %}checked{% endif %}> {% translate "Trash" %}</label>
+  <button class="btn" type="submit">{% translate "Filter" %}</button>
+  <a class="btn primary" href="{% url 'editor:new' %}">＋ {% translate "New or Import" %}</a>
+</form>
+<p class="help">{% translate "Search your private prompts from the Library with the scope “My private prompts”." %}</p>
+<div class="results">
+{% for it in items %}
+  <article class="card">
+    <h3><a href="{% url 'library:detail' it.pk %}">{{ it.rev.title }}</a></h3>
+    <div class="meta"><span class="tag">{{ it.get_kind_display }}</span><span class="state {{ it.state }}">{{ it.get_state_display }}</span>
+      <span class="lang">{{ it.rev.language }}</span><span>r{{ it.rev.number }}</span>
+      {% if it.pk in pending %}<span class="state pending">{% translate "translations pending" %}</span>{% endif %}
+      {% if it.published_revision_id and it.published_revision_id != it.current_revision_id %}<span class="state pending">{% translate "draft differs from published" %}</span>{% endif %}</div>
+    <div class="actions">
+      <template id="copy-{{ it.pk }}">{{ it.rev.body }}</template>
+      <button class="btn small primary" type="button" data-copy="copy-{{ it.pk }}"><span class="label">{% translate "Copy" %}</span></button>
+      {% if show_trash %}<form method="post" action="{% url 'editor:restore' it.pk %}">{% csrf_token %}<button class="btn small" type="submit">{% translate "Restore" %}</button></form>
+      {% else %}<a class="btn small" href="{% url 'editor:edit' it.pk %}">{% translate "Edit" %}</a>{% endif %}
+    </div>
+  </article>
+{% empty %}<p class="empty">{% translate "Nothing here yet. Write a prompt, save a fragment or import one." %}</p>{% endfor %}
+</div>
+{% if page.has_other_pages %}<nav class="pagination">{% if page.has_previous %}<a class="btn small" href="?page={{ page.previous_page_number }}&kind={{ kind }}&state={{ state }}">←</a>{% endif %}<span>{{ page.number }} / {{ page.paginator.num_pages }}</span>{% if page.has_next %}<a class="btn small" href="?page={{ page.next_page_number }}&kind={{ kind }}&state={{ state }}">→</a>{% endif %}</nav>{% endif %}
+{% endblock %}

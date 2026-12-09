@@ -1,0 +1,6 @@
+{% load i18n %}<div id="import-status" {% if req.state == "queued" or req.state == "fetching" %}hx-get="{% url 'editor:import_status' req.pk %}" hx-trigger="every 2s" hx-swap="outerHTML"{% endif %} role="status">
+  <p><strong>{% translate "Status" %}:</strong> <span class="state {% if req.state == 'failed' %}withdrawn{% elif req.state == 'done' or req.state == 'duplicate' %}published{% else %}pending{% endif %}">{{ req.state }}</span></p>
+  {% if req.state == "duplicate" %}<p>{% translate "Already in your library with identical content. The existing revision was reused; nothing was charged." %}</p>{% endif %}
+  {% if req.error %}<p class="flag">{{ req.error }}</p>{% endif %}
+  {% if req.item_id %}<p><a class="btn primary" href="{% url 'editor:edit' req.item_id %}">{% translate "Open the imported prompt" %}</a></p>{% endif %}
+</div>

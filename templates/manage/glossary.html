@@ -1,0 +1,13 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "Glossary" %} <small>v{{ version }}</small></h1>
+<form method="post">{% csrf_token %}<input type="hidden" name="action" value="save">
+<label>{% translate "Term" %} <input name="term" required></label> <label>{% translate "Source language" %} <input name="locale" value="en" size="6"></label>
+<label>{% translate "Industry" %} <input name="industry"></label> <label><input type="checkbox" name="protected"> {% translate "Never translate" %}</label>
+<details><summary>{% translate "Translations" %}</summary>{% for c in locales %}<label>{{ c }} <input name="t_{{ c }}"></label> {% endfor %}</details>
+<button class="btn">{% translate "Save entry" %}</button></form>
+<table><thead><tr><th>{% translate "Term" %}</th><th>{% translate "Language" %}</th><th>{% translate "Protected" %}</th><th>{% translate "Translations" %}</th><th></th></tr></thead><tbody>
+{% for e in entries %}<tr><td>{{ e.term }}</td><td>{{ e.locale }}</td><td>{{ e.protected|yesno }}</td><td>{% for k, v in e.translations.items %}{{ k }}: {{ v }}; {% endfor %}</td>
+<td><form method="post">{% csrf_token %}<input type="hidden" name="action" value="delete"><input type="hidden" name="id" value="{{ e.pk }}"><button class="btn small">{% translate "Delete" %}</button></form></td></tr>{% endfor %}
+</tbody></table>
+{% endblock %}

@@ -1,0 +1,18 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "Import sources" %}</h1>
+{% for s in sources %}<form method="post" class="card">{% csrf_token %}<input type="hidden" name="id" value="{{ s.pk }}">
+<h2>{{ s.name }}</h2>
+<label>{% translate "Platform" %} <input name="platform" value="{{ s.platform }}"></label> <label>{% translate "Name" %} <input name="name" value="{{ s.name }}"></label>
+<label>{% translate "Connector" %} <input name="connector" value="{{ s.connector }}"></label> <label>API <input name="api_base" value="{{ s.api_base }}"></label>
+<label>{% translate "Allowed hosts" %} <input name="allowed_hosts" value="{{ s.allowed_hosts|join:', ' }}"></label>
+<label>{% translate "Default license" %} <select name="default_license">{% for v, n in licenses %}<option value="{{ v }}" {% if v == s.default_license %}selected{% endif %}>{{ n }}</option>{% endfor %}</select></label>
+<label>{% translate "Redistribution" %} <input name="default_redistribution" value="{{ s.default_redistribution }}"></label>
+<label>{% translate "Requests/min" %} <input type="number" name="rate_per_minute" value="{{ s.rate_per_minute }}"></label>
+<label>{% translate "Licence note" %} <input name="license_note" value="{{ s.license_note }}"></label>
+<label><input type="checkbox" name="enabled" {% if s.enabled %}checked{% endif %}> {% translate "Enabled" %}</label>
+<button class="btn">{% translate "Save" %}</button></form>{% endfor %}
+<h2>{% translate "Add source" %}</h2>
+<form method="post">{% csrf_token %}<label>{% translate "Platform" %} <input name="platform" required></label> <label>{% translate "Name" %} <input name="name" required></label>
+<label>{% translate "Connector" %} <input name="connector" value="manual"></label> <label><input type="checkbox" name="enabled" checked> {% translate "Enabled" %}</label> <button class="btn">{% translate "Add" %}</button></form>
+{% endblock %}

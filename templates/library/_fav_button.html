@@ -1,0 +1,5 @@
+{% load i18n %}<form class="fav-form" hx-post="{% url 'library:favorite' it.pk %}" hx-swap="outerHTML" hx-target="this" method="post" action="{% url 'library:favorite' it.pk %}">{% csrf_token %}
+<input type="hidden" name="next" value="{{ request.get_full_path }}">
+<button class="btn small" type="submit" aria-pressed="{% if is_favorite %}true{% else %}false{% endif %}">{% if is_favorite %}★ {% translate "Favorited" %}{% else %}☆ {% translate "Favorite" %}{% endif %} <span class="muted">{{ it.favorite_count }}</span></button>
+{% if announce %}<span class="visually-hidden" role="status">{% if is_favorite %}{% translate "Added to favorites" %}{% else %}{% translate "Removed from favorites" %}{% endif %}</span>{% endif %}
+</form>

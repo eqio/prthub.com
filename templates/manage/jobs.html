@@ -1,0 +1,14 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "Jobs" %}</h1>
+<p>{% for k, n in stats.items %}{{ k }}: {{ n }} · {% endfor %}</p>
+<form method="get"><label>{% translate "Search" %} <input type="search" name="q" value="{{ params.q }}"></label>
+<label>{% translate "Kind" %} <select name="kind"><option value="">—</option>{% for v, n in kinds %}<option value="{{ v }}" {% if v == params.kind %}selected{% endif %}>{{ n }}</option>{% endfor %}</select></label>
+<label>{% translate "State" %} <select name="state"><option value="">—</option>{% for v, n in states %}<option value="{{ v }}" {% if v == params.state %}selected{% endif %}>{{ n }}</option>{% endfor %}</select></label>
+<button class="btn">{% translate "Filter" %}</button></form>
+<table><thead><tr><th>#</th><th>{% translate "Kind" %}</th><th>{% translate "State" %}</th><th>{% translate "Item" %}</th><th>{% translate "Language" %}</th><th>{% translate "Attempts" %}</th><th>{% translate "Error" %}</th><th></th></tr></thead><tbody>
+{% for j in page %}<tr><td>{{ j.pk }}</td><td>{{ j.kind }}</td><td>{{ j.state }}</td><td>{{ j.revision.item_id }}</td><td>{{ j.target_locale }}</td><td>{{ j.attempts }}/{{ j.max_attempts }}</td><td>{{ j.error }}</td>
+<td><form method="post">{% csrf_token %}<input type="hidden" name="id" value="{{ j.pk }}">{% if j.is_open %}<button class="btn small" name="action" value="cancel">{% translate "Cancel" %}</button>{% else %}<button class="btn small" name="action" value="retry">{% translate "Retry" %}</button>{% endif %}</form></td></tr>{% endfor %}
+</tbody></table>
+{% include "manage/_pager.html" %}
+{% endblock %}

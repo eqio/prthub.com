@@ -1,0 +1,4 @@
+{% load i18n %}{% if error %}<p class="flag">{{ error }}</p>{% endif %}
+{% if results %}<ul class="results">{% for r in results %}<li class="card"><strong>{{ r.title }}</strong> <small>— {{ r.author }}</small><p class="snippet">{{ r.description }}</p>
+<form method="post" action="{% url 'editor:import_by_id' %}">{% csrf_token %}<input type="hidden" name="platform" value="{{ platform }}"><input type="hidden" name="external_id" value="{{ r.id }}"><button class="btn small primary" type="submit">{% translate "Import" %}</button></form></li>{% endfor %}</ul>
+{% elif q %}<p class="muted">{% translate "No results." %}</p>{% endif %}

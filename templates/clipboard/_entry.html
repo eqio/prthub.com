@@ -1,0 +1,13 @@
+{% load i18n %}<article class="card clip-entry">
+  <h3>{% if e.pinned %}📌 {% endif %}<a href="{% url 'clipboard:edit' e.pk %}">{{ e.title }}</a></h3>
+  <div class="meta">{% for t in e.tags %}<a class="tag" href="{% url 'clipboard:index' %}?tag={{ t|urlencode }}">#{{ t }}</a>{% endfor %}<span>{{ e.updated_at|date:"Y-m-d H:i" }}</span>{% if e.converted_item_id %}<a href="{% url 'editor:edit' e.converted_item_id %}">{% translate "converted to fragment" %}</a>{% endif %}</div>
+  <pre class="prompt" id="clip-{{ e.pk }}">
+{{ e.body }}</pre>
+  <div class="actions">
+    <button class="btn small primary" type="button" data-copy="clip-{{ e.pk }}"><span class="label">{% translate "Copy" %}</span></button>
+    <form method="post" action="{% url 'clipboard:pin' e.pk %}">{% csrf_token %}<input type="hidden" name="next" value="{{ request.get_full_path }}"><button class="btn small" type="submit" aria-pressed="{% if e.pinned %}true{% else %}false{% endif %}">{% if e.pinned %}{% translate "Unpin" %}{% else %}{% translate "Pin" %}{% endif %}</button></form>
+    <a class="btn small" href="{% url 'clipboard:edit' e.pk %}">{% translate "Edit" %}</a>
+    <form method="post" action="{% url 'clipboard:convert' e.pk %}">{% csrf_token %}<button class="btn small" type="submit">{% translate "Convert to Prompt Fragment" %}</button></form>
+    <form method="post" action="{% url 'clipboard:delete' e.pk %}">{% csrf_token %}<button class="btn small danger" type="submit">{% translate "Delete" %}</button></form>
+  </div>
+</article>

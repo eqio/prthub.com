@@ -1,0 +1,1720 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: hi\n"
+
+msgid "Email (optional, for password recovery)"
+msgstr "ईमेल (वैकल्पिक, पासवर्ड पुनर्प्राप्ति के लिए)"
+
+msgid "Interface language"
+msgstr "इंटरफ़ेस भाषा"
+
+msgid "Preferred authoring language"
+msgstr "पसंदीदा लेखन भाषा"
+
+msgid "Content viewing and copying language"
+msgstr "सामग्री देखने और कॉपी करने की भाषा"
+
+msgid "Same as interface"
+msgstr "इंटरफ़ेस के समान"
+
+msgid "Welcome to PRTHub. Your account is ready."
+msgstr "PRTHub में आपका स्वागत है। आपका खाता तैयार है।"
+
+msgid "We sent a verification link to your email address."
+msgstr "हमने आपके ईमेल पते पर सत्यापन लिंक भेजा है।"
+
+msgid "Preferences saved."
+msgstr "प्राथमिकताएँ सहेजी गईं।"
+
+msgid "Verify your PRTHub email"
+msgstr "अपना PRTHub ईमेल सत्यापित करें"
+
+msgid "Email verified. You can now use it for password recovery."
+msgstr "ईमेल सत्यापित हो गया। अब इसे पासवर्ड पुनर्प्राप्ति के लिए उपयोग कर सकते हैं।"
+
+msgid "This verification link is invalid or has expired."
+msgstr "यह सत्यापन लिंक अमान्य है या समाप्त हो चुका है।"
+
+msgid "The entry is empty."
+msgstr "प्रविष्टि खाली है।"
+
+msgid "Saved to My Clipboard."
+msgstr "मेरे क्लिपबोर्ड में सहेजा गया।"
+
+msgid "Deleted."
+msgstr "हटा दिया गया।"
+
+msgid "Converted to a private fragment. Your clipboard entry is unchanged."
+msgstr "निजी अंश में बदला गया। आपकी क्लिपबोर्ड प्रविष्टि अपरिवर्तित है।"
+
+msgid "Added to Composer"
+msgstr "कंपोज़र में जोड़ा गया"
+
+msgid "Same request as before: showing the existing result."
+msgstr "पहले जैसा ही अनुरोध: मौजूदा परिणाम दिखाया जा रहा है।"
+
+msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
+msgstr "सहेजने से पहले चिह्नित आइटम जाँचें: कुछ सुरक्षित पाठ गायब है या लॉक किया गया अंश बदल गया है।"
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "संयोजित प्रॉम्प्ट स्वीकार किया गया। आप अब भी इसे संपादित, कॉपी या सहेज सकते हैं।"
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "अंश को नए संशोधन में अपग्रेड किया गया।"
+
+msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
+msgstr "संयोजित मसौदे पर चेतावनी है। इसे ठीक करें या फिर भी सहेजने की पुष्टि करें।"
+
+msgid "Composition saved privately."
+msgstr "संयोजन निजी रूप से सहेजा गया।"
+
+msgid "Folder created."
+msgstr "फ़ोल्डर बनाया गया।"
+
+msgid "Enter a folder name."
+msgstr "फ़ोल्डर का नाम दर्ज करें।"
+
+msgid "Folder deleted. Its favorites remain in your default list."
+msgstr "फ़ोल्डर हटाया गया। उसके पसंदीदा आपकी डिफ़ॉल्ट सूची में रहेंगे।"
+
+msgid "Favorite moved."
+msgstr "पसंदीदा स्थानांतरित किया गया।"
+
+msgid "Saved privately. The original text is stored exactly as entered."
+msgstr "निजी रूप से सहेजा गया। मूल पाठ ठीक वैसा ही संग्रहीत है जैसा दर्ज किया गया।"
+
+msgid "Enter a valid URL."
+msgstr "मान्य URL दर्ज करें।"
+
+msgid "This URL is not a supported source. Use “Paste from another platform” and record the source and licence."
+msgstr "यह URL समर्थित स्रोत नहीं है। “अन्य प्लेटफ़ॉर्म से पेस्ट करें” का उपयोग करें और स्रोत व लाइसेंस दर्ज करें।"
+
+msgid "The source could not be reached. Try again later."
+msgstr "स्रोत तक नहीं पहुँचा जा सका। बाद में पुनः प्रयास करें।"
+
+msgid "Composition"
+msgstr "संयोजन"
+
+msgid "Saved as a new private revision. Any published version is unchanged."
+msgstr "नए निजी संशोधन के रूप में सहेजा गया। प्रकाशित संस्करण अपरिवर्तित है।"
+
+msgid "This item cannot be published yet. Resolve the issues listed below."
+msgstr "यह आइटम अभी प्रकाशित नहीं किया जा सकता। नीचे सूचीबद्ध समस्याएँ हल करें।"
+
+msgid "Submitted for review. It becomes public after an operator approves it."
+msgstr "समीक्षा के लिए भेजा गया। ऑपरेटर की स्वीकृति के बाद यह सार्वजनिक होगा।"
+
+msgid "Published. Translations into all site languages have been queued."
+msgstr "प्रकाशित किया गया। सभी साइट भाषाओं में अनुवाद कतार में हैं।"
+
+msgid "The item is private again. Public links no longer show it."
+msgstr "आइटम फिर से निजी है। सार्वजनिक लिंक अब इसे नहीं दिखाते।"
+
+msgid "Publication withdrawn. Public access stopped immediately."
+msgstr "प्रकाशन वापस ले लिया गया। सार्वजनिक पहुँच तुरंत बंद हो गई।"
+
+msgid "Moved to trash. You can restore it from My Library."
+msgstr "कचरे में भेजा गया। आप इसे “मेरी लाइब्रेरी” से पुनर्स्थापित कर सकते हैं।"
+
+msgid "Restored."
+msgstr "पुनर्स्थापित किया गया।"
+
+msgid "Translation saved and marked human-reviewed."
+msgstr "अनुवाद सहेजा गया और मानव-समीक्षित चिह्नित किया गया।"
+
+msgid "Type"
+msgstr "प्रकार"
+
+msgid "Complete prompt"
+msgstr "प्रॉम्प्ट पूर्ण"
+
+msgid "Fragment"
+msgstr "अंश"
+
+msgid "Title"
+msgstr "शीर्षक"
+
+msgid "Summary"
+msgstr "सारांश"
+
+msgid "Prompt text"
+msgstr "प्रॉम्प्ट पाठ"
+
+msgid "Source language"
+msgstr "स्रोत भाषा"
+
+msgid "Detect automatically"
+msgstr "स्वतः पहचानें"
+
+msgid "Primary category"
+msgstr "मुख्य श्रेणी"
+
+msgid "Additional categories"
+msgstr "अतिरिक्त श्रेणियाँ"
+
+msgid "Tags"
+msgstr "टैग"
+
+msgid "License"
+msgstr "लाइसेंस"
+
+msgid "Sharing rights"
+msgstr "साझा करने के अधिकार"
+
+msgid "I may share this publicly"
+msgstr "मुझे इसे सार्वजनिक रूप से साझा करने का अधिकार है"
+
+msgid "Unknown"
+msgstr "अज्ञात"
+
+msgid "Not allowed"
+msgstr "अनुमति नहीं"
+
+msgid "Attribution"
+msgstr "श्रेय"
+
+msgid "Allow others to save copies"
+msgstr "दूसरों को प्रतियाँ सहेजने दें"
+
+msgid "Variables (one per line: name | description)"
+msgstr "चर (प्रति पंक्ति एक: नाम | विवरण)"
+
+msgid "Keep-verbatim passages (separate with a line containing ---)"
+msgstr "शब्दशः रखे जाने वाले अंश (--- वाली पंक्ति से अलग करें)"
+
+msgid "Source platform"
+msgstr "स्रोत प्लेटफ़ॉर्म"
+
+msgid "Source URL"
+msgstr "स्रोत URL"
+
+msgid "Original author"
+msgstr "मूल लेखक"
+
+msgid "The author does not permit copies of this item."
+msgstr "लेखक इस आइटम की प्रतियों की अनुमति नहीं देता।"
+
+msgid "Saved a private copy. The original and its author are unchanged."
+msgstr "निजी प्रति सहेजी गई। मूल और उसका लेखक अपरिवर्तित हैं।"
+
+msgid "Thank you. An operator will review this report."
+msgstr "धन्यवाद। ऑपरेटर इस रिपोर्ट की समीक्षा करेगा।"
+
+msgid "Only site administrators can change roles."
+msgstr "केवल साइट प्रशासक भूमिकाएँ बदल सकते हैं।"
+
+msgid "You cannot suspend yourself."
+msgstr "आप स्वयं को निलंबित नहीं कर सकते।"
+
+msgid "Saved."
+msgstr "सहेजा गया।"
+
+msgid "Choose a new, unique category ID."
+msgstr "नई, अद्वितीय श्रेणी ID चुनें।"
+
+msgid "Choose a new, unique tag ID."
+msgstr "नया, अद्वितीय टैग ID चुनें।"
+
+msgid "Enter the alias term."
+msgstr "उपनाम शब्द दर्ज करें।"
+
+msgid "Glossary updated (version %(v)s)."
+msgstr "शब्दावली अपडेट हुई (संस्करण %(v)s)।"
+
+msgid "%(n)s of %(m)s items changed."
+msgstr "%(m)s में से %(n)s आइटम बदले गए।"
+
+msgid "The file is not valid JSON."
+msgstr "फ़ाइल मान्य JSON नहीं है।"
+
+msgid "Unsupported import scope."
+msgstr "असमर्थित आयात दायरा।"
+
+msgid "Imported %(n)s records."
+msgstr "%(n)s रिकॉर्ड आयात किए गए।"
+
+msgid "Key saved: %(m)s"
+msgstr "कुंजी सहेजी गई: %(m)s"
+
+msgid "Key not saved: %(e)s"
+msgstr "कुंजी सहेजी नहीं गई: %(e)s"
+
+msgid "Rotated. Active key: %(m)s"
+msgstr "रोटेट किया गया। सक्रिय कुंजी: %(m)s"
+
+msgid "Model %(m)s is not verified for this account. Run the catalog check."
+msgstr "मॉडल %(m)s इस खाते के लिए सत्यापित नहीं है। कैटलॉग जाँच चलाएँ।"
+
+msgid "Enter valid prices."
+msgstr "मान्य कीमतें दर्ज करें।"
+
+msgid "Enter a valid amount."
+msgstr "मान्य राशि दर्ज करें।"
+
+msgid "Key works: %(n)s models visible."
+msgstr "कुंजी काम करती है: %(n)s मॉडल दिखाई दे रहे हैं।"
+
+msgid "Key test failed: %(e)s"
+msgstr "कुंजी परीक्षण विफल: %(e)s"
+
+msgid "Catalog check failed: %(e)s"
+msgstr "कैटलॉग जाँच विफल: %(e)s"
+
+msgid "Catalog checked: %(n)s models visible to this account."
+msgstr "कैटलॉग जाँचा गया: इस खाते के लिए %(n)s मॉडल दिखाई देते हैं।"
+
+msgid "Access denied"
+msgstr "पहुँच अस्वीकृत"
+
+msgid "You do not have permission for this action."
+msgstr "आपको इस कार्रवाई की अनुमति नहीं है।"
+
+msgid "Not found"
+msgstr "नहीं मिला"
+
+msgid "This page does not exist or is not available to you."
+msgstr "यह पृष्ठ मौजूद नहीं है या आपके लिए उपलब्ध नहीं है।"
+
+msgid "Back to the library"
+msgstr "लाइब्रेरी पर लौटें"
+
+msgid "Sign in"
+msgstr "साइन इन"
+
+msgid "Too many failed attempts. Please wait 15 minutes and try again."
+msgstr "बहुत अधिक असफल प्रयास। 15 मिनट प्रतीक्षा करके पुनः प्रयास करें।"
+
+msgid "Forgot your password?"
+msgstr "पासवर्ड भूल गए?"
+
+msgid "Register"
+msgstr "पंजीकरण"
+
+msgid "Reset password"
+msgstr "पासवर्ड रीसेट करें"
+
+msgid "Recovery links are sent only to verified email addresses."
+msgstr "पुनर्प्राप्ति लिंक केवल सत्यापित ईमेल पतों पर भेजे जाते हैं।"
+
+msgid "Send link"
+msgstr "लिंक भेजें"
+
+msgid "Choose a new password"
+msgstr "नया पासवर्ड चुनें"
+
+msgid "Save"
+msgstr "सहेजें"
+
+msgid "Check your email"
+msgstr "अपना ईमेल देखें"
+
+msgid "If a verified account uses that address, a reset link is on its way."
+msgstr "यदि कोई सत्यापित खाता उस पते का उपयोग करता है, तो रीसेट लिंक भेजा जा रहा है।"
+
+msgid "Reset your PRTHub password:"
+msgstr "अपना PRTHub पासवर्ड रीसेट करें:"
+
+msgid "Preferences"
+msgstr "प्राथमिकताएँ"
+
+msgid "Email verified"
+msgstr "ईमेल सत्यापित"
+
+msgid "Email not verified yet — check your inbox."
+msgstr "ईमेल अभी सत्यापित नहीं है — इनबॉक्स देखें।"
+
+msgid "Create your account"
+msgstr "अपना खाता बनाएं"
+
+msgid "A username and password are enough. Email is optional and only used for password recovery after you verify it."
+msgstr "केवल उपयोगकर्ता नाम और पासवर्ड पर्याप्त हैं। ईमेल वैकल्पिक है और सत्यापन के बाद केवल पासवर्ड पुनर्प्राप्ति के लिए उपयोग होता है।"
+
+msgid "Already registered?"
+msgstr "पहले से पंजीकृत हैं?"
+
+msgid "Find industry-specific AI prompts, copy them instantly, save fragments and combine them into complete prompts."
+msgstr "उद्योग-विशेष AI प्रॉम्प्ट खोजें, तुरंत कॉपी करें, अंश सहेजें और उन्हें पूर्ण प्रॉम्प्ट में जोड़ें।"
+
+msgid "Copied"
+msgstr "कॉपी हो गया"
+
+msgid "Copy failed"
+msgstr "कॉपी विफल रहा"
+
+msgid "Inserted at cursor"
+msgstr "कर्सर पर डाला गया"
+
+msgid "Skip to content"
+msgstr "सामग्री पर जाएं"
+
+msgid "Main"
+msgstr "मुख्य"
+
+msgid "Library"
+msgstr "लाइब्रेरी"
+
+msgid "My Library"
+msgstr "मेरी लाइब्रेरी"
+
+msgid "Favorites"
+msgstr "पसंदीदा"
+
+msgid "Composer"
+msgstr "कंपोज़र"
+
+msgid "My Clipboard"
+msgstr "मेरा क्लिपबोर्ड"
+
+msgid "New or Import"
+msgstr "नया या आयात"
+
+msgid "Manage"
+msgstr "प्रबंधन"
+
+msgid "Switch"
+msgstr "बदलें"
+
+msgid "Sign out"
+msgstr "साइन आउट"
+
+msgid "Prompts you can copy, save and combine."
+msgstr "प्रॉम्प्ट जिन्हें आप कॉपी, सहेज और जोड़ सकते हैं।"
+
+msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
+msgstr "AI सुविधाएँ कॉन्फ़िगर किए गए प्रदाता (डिफ़ॉल्ट OpenAI) को केवल कार्य के लिए आवश्यक पाठ भेजती हैं। ब्राउज़ करना, खोजना, पसंदीदा, कॉपी करना और अनुवाद पढ़ना कभी मॉडल को कॉल नहीं करता।"
+
+msgid "converted to fragment"
+msgstr "अंश में बदला गया"
+
+msgid "Copy"
+msgstr "कॉपी करें"
+
+msgid "Unpin"
+msgstr "पिन हटाएं"
+
+msgid "Pin"
+msgstr "पिन करें"
+
+msgid "Edit"
+msgstr "संपादित करें"
+
+msgid "Convert to Prompt Fragment"
+msgstr "प्रॉम्प्ट अंश में बदलें"
+
+msgid "Delete"
+msgstr "हटाएं"
+
+msgid "Your clipboard is empty or nothing matches."
+msgstr "आपका क्लिपबोर्ड खाली है या कुछ मेल नहीं खाता।"
+
+msgid "Search clipboard"
+msgstr "क्लिपबोर्ड खोजें"
+
+msgid "Insert puts the entry at the cursor in the prompt text."
+msgstr "“डालें” प्रविष्टि को प्रॉम्प्ट पाठ में कर्सर की जगह रखता है।"
+
+msgid "Insert"
+msgstr "डालें"
+
+msgid "No entries."
+msgstr "कोई प्रविष्टि नहीं।"
+
+msgid "New entry"
+msgstr "नई प्रविष्टि"
+
+msgid "Edit clipboard entry"
+msgstr "क्लिपबोर्ड प्रविष्टि संपादित करें"
+
+msgid "New clipboard entry"
+msgstr "नई क्लिपबोर्ड प्रविष्टि"
+
+msgid "Title (optional — the first line is used)"
+msgstr "शीर्षक (वैकल्पिक — पहली पंक्ति उपयोग होती है)"
+
+msgid "Text"
+msgstr "पाठ"
+
+msgid "Whitespace, tabs, indentation and line breaks are kept exactly."
+msgstr "रिक्त स्थान, टैब, इंडेंटेशन और पंक्ति विराम ठीक वैसे ही रखे जाते हैं।"
+
+msgid "Tags (comma-separated)"
+msgstr "टैग (अल्पविराम से अलग)"
+
+msgid "Cancel"
+msgstr "रद्द करें"
+
+msgid "Private text you paste often — plain text, code or tab-separated rows. Available on every device you sign in to. Ordinary entries never use AI."
+msgstr "आप जो निजी पाठ अक्सर पेस्ट करते हैं: सादा पाठ, कोड या टैब से अलग पंक्तियाँ। साइन इन किए हर डिवाइस पर उपलब्ध। सामान्य प्रविष्टियाँ कभी AI का उपयोग नहीं करतीं।"
+
+msgid "Remove filter"
+msgstr "फ़िल्टर हटाएं"
+
+msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
+msgstr "आपका संयोजन खाली है। किसी भी प्रॉम्प्ट या अंश पर “कंपोज़र में जोड़ें” का उपयोग करें।"
+
+msgid "Browse the library"
+msgstr "लाइब्रेरी ब्राउज़ करें"
+
+msgid "Ordered fragments"
+msgstr "क्रमबद्ध अंश"
+
+msgid "Own text"
+msgstr "स्वयं का पाठ"
+
+msgid "Move up"
+msgstr "ऊपर ले जाएं"
+
+msgid "Move down"
+msgstr "नीचे ले जाएं"
+
+msgid "Keep verbatim"
+msgstr "शब्दशः रखें"
+
+msgid "Remove"
+msgstr "हटाएं"
+
+msgid "Update"
+msgstr "अपडेट करें"
+
+msgid "Add your own text"
+msgstr "अपना पाठ जोड़ें"
+
+msgid "Add"
+msgstr "जोड़ें"
+
+msgid "Newer revision available"
+msgstr "नया संशोधन उपलब्ध है"
+
+msgid "Upgrade this composition"
+msgstr "इस संयोजन को अपग्रेड करें"
+
+msgid "Ordered original"
+msgstr "क्रमबद्ध मूल"
+
+msgid "Always available — no AI needed."
+msgstr "हमेशा उपलब्ध, AI की आवश्यकता नहीं।"
+
+msgid "Preview with your values"
+msgstr "आपके मानों के साथ पूर्वावलोकन"
+
+msgid "Copy ordered original"
+msgstr "क्रमबद्ध मूल कॉपी करें"
+
+msgid "Conflicting requirements"
+msgstr "परस्पर विरोधी आवश्यकताएँ"
+
+msgid "Output format conflict"
+msgstr "आउटपुट प्रारूप में टकराव"
+
+msgid "Apply my choice and fuse"
+msgstr "मेरा चयन लागू करके संयोजित करें"
+
+msgid "Fuse with AI"
+msgstr "AI से संयोजित करें"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "संयोजित हो रहा है… क्रमबद्ध मूल ऊपर उपलब्ध रहता है।"
+
+msgid "Fusion did not complete:"
+msgstr "संयोजन पूरा नहीं हुआ:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "इसके बजाय क्रमबद्ध मूल कॉपी या संपादित करें।"
+
+msgid "All protected text and locked passages are present."
+msgstr "सभी सुरक्षित पाठ और लॉक किए गए अंश मौजूद हैं।"
+
+msgid "Check before confirming:"
+msgstr "पुष्टि से पहले जाँचें:"
+
+msgid "locked passage missing"
+msgstr "लॉक किया गया अंश गायब है"
+
+msgid "Your conflict decisions were applied."
+msgstr "आपके टकराव संबंधी निर्णय लागू किए गए।"
+
+msgid "Fused draft (editable)"
+msgstr "संयोजित मसौदा (संपादन योग्य)"
+
+msgid "Fused draft"
+msgstr "संयोजित मसौदा"
+
+msgid "Accept edits"
+msgstr "संपादन स्वीकार करें"
+
+msgid "Copy fused prompt"
+msgstr "संयोजित प्रॉम्प्ट कॉपी करें"
+
+msgid "Source fragments"
+msgstr "स्रोत अंश"
+
+msgid "Fuse again (same request)"
+msgstr "फिर से संयोजित करें (वही अनुरोध)"
+
+msgid "Regenerate (new request)"
+msgstr "पुनः बनाएँ (नया अनुरोध)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "AI कॉन्फ़िगर नहीं है; क्रमबद्ध मूल कॉपी करना अब भी काम करता है।"
+
+msgid "Goal and variables"
+msgstr "लक्ष्य और चर"
+
+msgid "Task goal (optional)"
+msgstr "कार्य लक्ष्य (वैकल्पिक)"
+
+msgid "Named variables"
+msgstr "नामित चर"
+
+msgid "Variable name"
+msgstr "चर का नाम"
+
+msgid "Description"
+msgstr "विवरण"
+
+msgid "New variable name"
+msgstr "नए चर का नाम"
+
+msgid "Save goal and variables"
+msgstr "लक्ष्य और चर सहेजें"
+
+msgid "Your values (this device only)"
+msgstr "आपके मान (केवल इस डिवाइस पर)"
+
+msgid "Values such as customer names stay in this browser. They are used only for preview and copy, never saved or published."
+msgstr "ग्राहक नाम जैसे मान इसी ब्राउज़र में रहते हैं। इनका उपयोग केवल पूर्वावलोकन और कॉपी के लिए होता है; इन्हें कभी सहेजा या प्रकाशित नहीं किया जाता।"
+
+msgid "Clear values"
+msgstr "मान साफ़ करें"
+
+msgid "Accepted fused prompt"
+msgstr "स्वीकृत संयोजित प्रॉम्प्ट"
+
+msgid "Save even though the draft is flagged"
+msgstr "मसौदे पर चेतावनी होने पर भी सहेजें"
+
+msgid "Save composition privately"
+msgstr "संयोजन को निजी रूप से सहेजें"
+
+msgid "Sign in to save. Your selection is kept."
+msgstr "सहेजने के लिए साइन इन करें। आपका चयन सुरक्षित रहेगा।"
+
+msgid "Start a new composition"
+msgstr "नया संयोजन शुरू करें"
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "श्रेणियों से अंश इकट्ठा करें, उन्हें क्रमबद्ध करें, अपना पाठ जोड़ें, फिर क्रमबद्ध मूल कॉपी करें या AI से एक सुसंगत प्रॉम्प्ट में संयोजित करें।"
+
+msgid "by"
+msgstr "द्वारा"
+
+msgid "Add to Composer"
+msgstr "कंपोज़र में जोड़ें"
+
+msgid "Folder"
+msgstr "फ़ोल्डर"
+
+msgid "No folder"
+msgstr "कोई फ़ोल्डर नहीं"
+
+msgid "Move"
+msgstr "स्थानांतरित करें"
+
+msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
+msgstr "अभी कोई पसंदीदा नहीं। किसी भी कार्ड या विवरण पृष्ठ पर ☆ पसंदीदा में जोड़ें का उपयोग करें।"
+
+msgid "%(n)s favorite is no longer available (withdrawn or made private)."
+msgstr "%(n)s पसंदीदा अब उपलब्ध नहीं (वापस लिया गया या निजी किया गया)।"
+
+msgid "Folders"
+msgstr "फ़ोल्डर"
+
+msgid "All favorites (default list)"
+msgstr "सभी पसंदीदा (डिफ़ॉल्ट सूची)"
+
+msgid "New folder"
+msgstr "नया फ़ोल्डर"
+
+msgid "Create"
+msgstr "बनाएँ"
+
+msgid "Rename folder"
+msgstr "फ़ोल्डर का नाम बदलें"
+
+msgid "Rename"
+msgstr "नाम बदलें"
+
+msgid "Delete folder"
+msgstr "फ़ोल्डर हटाएँ"
+
+msgid "Language shown"
+msgstr "दिखाई गई भाषा"
+
+msgid "original"
+msgstr "मूल"
+
+msgid "Published"
+msgstr "प्रकाशित"
+
+msgid "Withdrawn"
+msgstr "वापस लिया गया"
+
+msgid "Private"
+msgstr "निजी"
+
+msgid "Quick preview"
+msgstr "त्वरित पूर्वावलोकन"
+
+msgid "Import"
+msgstr "आयात करें"
+
+msgid "No results."
+msgstr "कोई परिणाम नहीं।"
+
+msgid "Favorited"
+msgstr "पसंदीदा में है"
+
+msgid "Favorite"
+msgstr "पसंदीदा में जोड़ें"
+
+msgid "Added to favorites"
+msgstr "पसंदीदा में जोड़ा गया"
+
+msgid "Removed from favorites"
+msgstr "पसंदीदा से हटाया गया"
+
+msgid "Optional — the first line is used if empty."
+msgstr "वैकल्पिक — खाली होने पर पहली पंक्ति उपयोग होती है।"
+
+msgid "Status"
+msgstr "स्थिति"
+
+msgid "Already in your library with identical content. The existing revision was reused; nothing was charged."
+msgstr "समान सामग्री के साथ पहले से आपकी लाइब्रेरी में है। मौजूदा संशोधन पुनः उपयोग किया गया; कोई शुल्क नहीं लगा।"
+
+msgid "Open the imported prompt"
+msgstr "आयातित प्रॉम्प्ट खोलें"
+
+msgid "Open full page"
+msgstr "पूरा पृष्ठ खोलें"
+
+msgid "Showing the original (%(lang)s). The %(req)s version is not ready yet."
+msgstr "मूल (%(lang)s) दिखाया जा रहा है। %(req)s संस्करण अभी तैयार नहीं है।"
+
+msgid "This translation is flagged for review."
+msgstr "इस अनुवाद को समीक्षा के लिए चिह्नित किया गया है।"
+
+msgid "Fill variables (kept on this device only)"
+msgstr "चर भरें (केवल इस डिवाइस पर रहते हैं)"
+
+msgid "Copy with values"
+msgstr "मानों के साथ कॉपी करें"
+
+msgid "Copy template"
+msgstr "टेम्पलेट कॉपी करें"
+
+msgid "Active filters"
+msgstr "सक्रिय फ़िल्टर"
+
+msgid "Category"
+msgstr "श्रेणी"
+
+msgid "%(n)s result"
+msgstr "%(n)s परिणाम"
+
+msgid "No clipboard entries match."
+msgstr "कोई क्लिपबोर्ड प्रविष्टि मेल नहीं खाती।"
+
+msgid "Nothing matches yet. Try fewer words, another spelling or a parent category."
+msgstr "अभी कुछ मेल नहीं खाता। कम शब्द, दूसरी वर्तनी या मूल श्रेणी आज़माएँ।"
+
+msgid "No prompts here yet."
+msgstr "यहाँ अभी कोई प्रॉम्प्ट नहीं।"
+
+msgid "Pages"
+msgstr "पृष्ठ"
+
+msgid "Previous"
+msgstr "पिछला"
+
+msgid "Page %(a)s of %(b)s"
+msgstr "पृष्ठ %(a)s / %(b)s"
+
+msgid "Next"
+msgstr "अगला"
+
+msgid "AI suggestions"
+msgstr "AI सुझाव"
+
+msgid "No AI organisation was requested for this revision."
+msgstr "इस संशोधन के लिए AI व्यवस्थित करना अनुरोधित नहीं था।"
+
+msgid "Organising in the background… you can keep editing and copying."
+msgstr "पृष्ठभूमि में व्यवस्थित हो रहा है… आप संपादन और कॉपी जारी रख सकते हैं।"
+
+msgid "AI organisation is unavailable for this revision:"
+msgstr "इस संशोधन के लिए AI व्यवस्थित करना उपलब्ध नहीं है:"
+
+msgid "Your original is saved and can be copied, categorised and tagged manually."
+msgstr "आपका मूल सहेजा गया है और उसे कॉपी, श्रेणीबद्ध और टैग किया जा सकता है।"
+
+msgid "operator review"
+msgstr "ऑपरेटर समीक्षा"
+
+msgid "Source passage"
+msgstr "स्रोत अंश"
+
+msgid "Edit suggestion"
+msgstr "सुझाव संपादित करें"
+
+msgid "Accept edited"
+msgstr "संपादित संस्करण स्वीकार करें"
+
+msgid "Accept"
+msgstr "स्वीकार करें"
+
+msgid "Discard"
+msgstr "छोड़ें"
+
+msgid "Open the new fragment"
+msgstr "नया अंश खोलें"
+
+msgid "prompts"
+msgstr "प्रॉम्प्ट"
+
+msgid "Copy-ready AI prompts and reusable fragments for %(c)s."
+msgstr "%(c)s के लिए कॉपी-तैयार AI प्रॉम्प्ट और पुन: उपयोग योग्य अंश।"
+
+msgid "Breadcrumb"
+msgstr "ब्रेडक्रम्ब"
+
+msgid "human-reviewed"
+msgstr "मानव द्वारा समीक्षित"
+
+msgid "translation"
+msgstr "अनुवाद"
+
+msgid "Save a copy"
+msgstr "प्रति सहेजें"
+
+msgid "Save to My Clipboard"
+msgstr "मेरे क्लिपबोर्ड में सहेजें"
+
+msgid "Plain text"
+msgstr "सादा पाठ"
+
+msgid "Open in Composer"
+msgstr "कंपोज़र में खोलें"
+
+msgid "Languages"
+msgstr "भाषाएँ"
+
+msgid "ready"
+msgstr "तैयार"
+
+msgid "Translation status"
+msgstr "अनुवाद स्थिति"
+
+msgid "About"
+msgstr "के बारे में"
+
+msgid "Author"
+msgstr "लेखक"
+
+msgid "Source"
+msgstr "स्रोत"
+
+msgid "Copied from"
+msgstr "कॉपी का स्रोत"
+
+msgid "Revision"
+msgstr "संशोधन"
+
+msgid "Categories"
+msgstr "श्रेणियाँ"
+
+msgid "Built from"
+msgstr "इनसे बना"
+
+msgid "Report"
+msgstr "रिपोर्ट करें"
+
+msgid "Reason"
+msgstr "कारण"
+
+msgid "Copyright / license"
+msgstr "कॉपीराइट / लाइसेंस"
+
+msgid "Spam"
+msgstr "स्पैम"
+
+msgid "Harmful content"
+msgstr "हानिकारक सामग्री"
+
+msgid "Wrong or broken"
+msgstr "गलत या टूटा हुआ"
+
+msgid "Other"
+msgstr "अन्य"
+
+msgid "Details"
+msgstr "विवरण"
+
+msgid "Send report"
+msgstr "रिपोर्ट भेजें"
+
+msgid "This draft differs from the published version, which stays unchanged until you publish again."
+msgstr "यह मसौदा प्रकाशित संस्करण से अलग है, जो दोबारा प्रकाशित करने तक अपरिवर्तित रहता है।"
+
+msgid "View"
+msgstr "देखें"
+
+msgid "Revisions"
+msgstr "संशोधन"
+
+msgid "Translations"
+msgstr "अनुवाद"
+
+msgid "Publish this revision"
+msgstr "यह संशोधन प्रकाशित करें"
+
+msgid "Publish…"
+msgstr "प्रकाशित करें…"
+
+msgid "Withdraw"
+msgstr "वापस लें"
+
+msgid "Make private"
+msgstr "निजी बनाएं"
+
+msgid "Move to trash"
+msgstr "कचरे में भेजें"
+
+msgid "Save new revision"
+msgstr "नए संशोधन के रूप में सहेजें"
+
+msgid "Selection → clipboard form"
+msgstr "चयन → क्लिपबोर्ड फ़ॉर्म"
+
+msgid "Loading AI suggestions…"
+msgstr "AI सुझाव लोड हो रहे हैं…"
+
+msgid "Loading clipboard…"
+msgstr "क्लिपबोर्ड लोड हो रहा है…"
+
+msgid "Background work"
+msgstr "पृष्ठभूमि कार्य"
+
+msgid "None"
+msgstr "कोई नहीं"
+
+msgid "PRTHub — industry prompts to copy, save and combine"
+msgstr "PRTHub — कॉपी, सहेज और जोड़ने योग्य उद्योग प्रॉम्प्ट"
+
+msgid "Prompt library"
+msgstr "प्रॉम्प्ट लाइब्रेरी"
+
+msgid "Industry categories"
+msgstr "उद्योग श्रेणियाँ"
+
+msgid "Industries"
+msgstr "उद्योग"
+
+msgid "Close"
+msgstr "बंद करें"
+
+msgid "All industries"
+msgstr "सभी उद्योग"
+
+msgid "Popular tags"
+msgstr "लोकप्रिय टैग"
+
+msgid "Search prompts"
+msgstr "प्रॉम्प्ट खोजें"
+
+msgid "e.g. RS-485, 运放, schematic review"
+msgstr "जैसे RS-485, ऑप-एम्प, स्कीमैटिक समीक्षा"
+
+msgid "Suggestions"
+msgstr "सुझाव"
+
+msgid "Scope"
+msgstr "दायरा"
+
+msgid "All public"
+msgstr "सभी सार्वजनिक"
+
+msgid "Current category"
+msgstr "वर्तमान श्रेणी"
+
+msgid "My favorites"
+msgstr "मेरे पसंदीदा"
+
+msgid "My private prompts"
+msgstr "मेरे निजी प्रॉम्प्ट"
+
+msgid "My clipboard"
+msgstr "मेरा क्लिपबोर्ड"
+
+msgid "Sort"
+msgstr "क्रमबद्ध करें"
+
+msgid "Relevance"
+msgstr "प्रासंगिकता"
+
+msgid "Newest"
+msgstr "नवीनतम"
+
+msgid "Most favorited"
+msgstr "सबसे अधिक पसंद किए गए"
+
+msgid "Search"
+msgstr "खोजें"
+
+msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
+msgstr "सटीक पहचानकर्ता, उपनाम, आंशिक शब्द और वर्तनी की गलतियाँ सब काम करती हैं। खोज कभी AI का उपयोग नहीं करती।"
+
+msgid "All types"
+msgstr "सभी प्रकार"
+
+msgid "Complete prompts"
+msgstr "पूर्ण प्रॉम्प्ट"
+
+msgid "Fragments"
+msgstr "अंश"
+
+msgid "Compositions"
+msgstr "संयोजन"
+
+msgid "Any status"
+msgstr "कोई भी स्थिति"
+
+msgid "Trash"
+msgstr "कचरा"
+
+msgid "Filter"
+msgstr "फ़िल्टर"
+
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "अपने निजी प्रॉम्प्ट लाइब्रेरी में “मेरे निजी प्रॉम्प्ट” दायरे से खोजें।"
+
+msgid "translations pending"
+msgstr "अनुवाद लंबित"
+
+msgid "draft differs from published"
+msgstr "मसौदा प्रकाशित संस्करण से अलग है"
+
+msgid "Restore"
+msgstr "पुनर्स्थापित करें"
+
+msgid "Nothing here yet. Write a prompt, save a fragment or import one."
+msgstr "यहाँ अभी कुछ नहीं। प्रॉम्प्ट लिखें, अंश सहेजें या आयात करें।"
+
+msgid "Write a prompt or fragment"
+msgstr "प्रॉम्प्ट या अंश लिखें"
+
+msgid "Paste from another platform"
+msgstr "अन्य प्लेटफ़ॉर्म से पेस्ट करें"
+
+msgid "Import from a supported source"
+msgstr "समर्थित स्रोत से आयात करें"
+
+msgid "Import by URL"
+msgstr "URL से आयात करें"
+
+msgid "Supported sources:"
+msgstr "समर्थित स्रोत:"
+
+msgid "The request is saved first and fetched in the background."
+msgstr "अनुरोध पहले सहेजा जाता है, फिर पृष्ठभूमि में लाया जाता है।"
+
+msgid "Search %(n)s"
+msgstr "%(n)s खोजें"
+
+msgid "Search terms"
+msgstr "खोज शब्द"
+
+msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
+msgstr "केवल वही सामग्री पेस्ट करें जिसे प्रोसेस करने का आपको अधिकार है। स्रोत और लाइसेंस दर्ज करें; अज्ञात साझाकरण अधिकार इसे निजी रखते हैं।"
+
+msgid "Save privately"
+msgstr "निजी रूप से सहेजें"
+
+msgid "The original is saved immediately; AI organisation runs in the background."
+msgstr "मूल तुरंत सहेजा जाता है; AI व्यवस्थित करना पृष्ठभूमि में चलता है।"
+
+msgid "Publish"
+msgstr "प्रकाशित करें"
+
+msgid "This is exactly what becomes public. Per-use variable values are never published; placeholders stay as they are."
+msgstr "सार्वजनिक होने वाली सामग्री ठीक यही है। प्रति-उपयोग चर मान कभी प्रकाशित नहीं होते; प्लेसहोल्डर जैसे हैं वैसे रहते हैं।"
+
+msgid "Resolve before publishing"
+msgstr "प्रकाशन से पहले हल करें"
+
+msgid "Sharing rights are unclear or not allowed for this licence. Choose a shareable licence and confirm you may share it."
+msgstr "साझाकरण अधिकार अस्पष्ट हैं या इस लाइसेंस में अनुमत नहीं हैं। साझा करने योग्य लाइसेंस चुनें और पुष्टि करें कि आपको साझा करने का अधिकार है।"
+
+msgid "This licence requires an attribution notice."
+msgstr "इस लाइसेंस के लिए श्रेय सूचना आवश्यक है।"
+
+msgid "This composition uses fragments that are not public. Remove them, or publish a shareable version you own and select it."
+msgstr "इस संयोजन में गैर-सार्वजनिक अंश उपयोग हुए हैं। उन्हें हटाएँ, या अपने स्वामित्व वाला साझा करने योग्य संस्करण प्रकाशित करके चुनें।"
+
+msgid "Public template"
+msgstr "सार्वजनिक टेम्पलेट"
+
+msgid "Variables"
+msgstr "चर"
+
+msgid "Public fields"
+msgstr "सार्वजनिक फ़ील्ड"
+
+msgid "Referenced revisions"
+msgstr "संदर्भित संशोधन"
+
+msgid "public"
+msgstr "सार्वजनिक"
+
+msgid "your private fragment"
+msgstr "आपका निजी अंश"
+
+msgid "withdrawn"
+msgstr "वापस लिया गया"
+
+msgid "not public"
+msgstr "सार्वजनिक नहीं"
+
+msgid "Publish that fragment"
+msgstr "वह अंश प्रकाशित करें"
+
+msgid "Pre-publication moderation is on: an operator reviews this before it becomes public."
+msgstr "प्रकाशन-पूर्व मॉडरेशन चालू है: सार्वजनिक होने से पहले ऑपरेटर इसकी समीक्षा करता है।"
+
+msgid "Confirm and publish"
+msgstr "पुष्टि करें और प्रकाशित करें"
+
+msgid "Back to editor"
+msgstr "संपादक पर लौटें"
+
+msgid "Origin"
+msgstr "उत्पत्ति"
+
+msgid "Created"
+msgstr "बनाया गया"
+
+msgid "published"
+msgstr "प्रकाशित"
+
+msgid "current"
+msgstr "वर्तमान"
+
+msgid "Compare"
+msgstr "तुलना करें"
+
+msgid "Prompts tagged %(t)s."
+msgstr "%(t)s टैग वाले प्रॉम्प्ट।"
+
+msgid "Correct translation"
+msgstr "अनुवाद सुधारें"
+
+msgid "Translation"
+msgstr "अनुवाद"
+
+msgid "Lock this human correction (retries and late results will not overwrite it)"
+msgstr "इस मानवीय सुधार को लॉक करें (पुनः प्रयास और देर से आए परिणाम इसे नहीं बदलेंगे)"
+
+msgid "Save as human-reviewed"
+msgstr "मानव-समीक्षित के रूप में सहेजें"
+
+msgid "Original language"
+msgstr "मूल भाषा"
+
+msgid "Language"
+msgstr "भाषा"
+
+msgid "Review"
+msgstr "समीक्षा"
+
+msgid "Model"
+msgstr "मॉडल"
+
+msgid "Updated"
+msgstr "अपडेट किया गया"
+
+msgid "Correct and lock"
+msgstr "सुधारें और लॉक करें"
+
+msgid "Retry"
+msgstr "पुनः प्रयास करें"
+
+msgid "No translations scheduled for this revision."
+msgstr "इस संशोधन के लिए कोई अनुवाद निर्धारित नहीं है।"
+
+msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
+msgstr "अनुमान लंबित: कोई उपयोगी लागत नमूना नहीं है। क्षमता पृष्ठ पर नमूना टोकन संख्या दर्ज करें या कुछ कार्य चलाएँ।"
+
+msgid "Estimated available funds"
+msgstr "अनुमानित उपलब्ध धनराशि"
+
+msgid "Private-only items"
+msgstr "केवल निजी आइटम"
+
+msgid "Public-only items"
+msgstr "केवल सार्वजनिक आइटम"
+
+msgid "Weighted mix"
+msgstr "भारित मिश्रण"
+
+msgid "Per item"
+msgstr "प्रति आइटम"
+
+msgid "Hosting costs are separate."
+msgstr "होस्टिंग लागत अलग है।"
+
+msgid "Assumptions"
+msgstr "मान्यताएँ"
+
+msgid "Platform ID"
+msgstr "प्लेटफ़ॉर्म ID"
+
+msgid "Name"
+msgstr "नाम"
+
+msgid "Connector"
+msgstr "कनेक्टर"
+
+msgid "Manual paste only"
+msgstr "केवल मैन्युअल पेस्ट"
+
+msgid "Allowed hosts (comma-separated)"
+msgstr "अनुमत होस्ट (अल्पविराम से अलग)"
+
+msgid "API base URL"
+msgstr "API आधार URL"
+
+msgid "Requests per minute"
+msgstr "प्रति मिनट अनुरोध"
+
+msgid "Default licence"
+msgstr "डिफ़ॉल्ट लाइसेंस"
+
+msgid "Default sharing rights"
+msgstr "डिफ़ॉल्ट साझाकरण अधिकार"
+
+msgid "Licence note"
+msgstr "लाइसेंस नोट"
+
+msgid "Enabled"
+msgstr "सक्षम"
+
+msgid "AI settings"
+msgstr "AI सेटिंग्स"
+
+msgid "Submitted prompt text is processed by the configured provider (OpenAI by default). Only the text needed for each task is sent."
+msgstr "सबमिट किया गया प्रॉम्प्ट पाठ कॉन्फ़िगर किए गए प्रदाता (डिफ़ॉल्ट OpenAI) द्वारा प्रोसेस होता है। प्रत्येक कार्य के लिए केवल आवश्यक पाठ भेजा जाता है।"
+
+msgid "Provider keys"
+msgstr "प्रदाता कुंजियाँ"
+
+msgid "A key is also provided by the deployment environment."
+msgstr "परिनियोजन परिवेश भी एक कुंजी प्रदान करता है।"
+
+msgid "Label"
+msgstr "लेबल"
+
+msgid "Key"
+msgstr "कुंजी"
+
+msgid "State"
+msgstr "स्थिति"
+
+msgid "Last test"
+msgstr "अंतिम परीक्षण"
+
+msgid "enabled"
+msgstr "सक्षम"
+
+msgid "disabled"
+msgstr "अक्षम"
+
+msgid "selected"
+msgstr "चयनित"
+
+msgid "Test"
+msgstr "परीक्षण"
+
+msgid "Disable"
+msgstr "अक्षम करें"
+
+msgid "Enable"
+msgstr "सक्षम करें"
+
+msgid "Select"
+msgstr "चुनें"
+
+msgid "new secret"
+msgstr "नया सीक्रेट"
+
+msgid "New secret"
+msgstr "नया सीक्रेट"
+
+msgid "Rotate"
+msgstr "रोटेट करें"
+
+msgid "API key (write-only)"
+msgstr "API कुंजी (केवल लिखने योग्य)"
+
+msgid "Save key"
+msgstr "कुंजी सहेजें"
+
+msgid "Model routes"
+msgstr "मॉडल रूट"
+
+msgid "Check provider catalog"
+msgstr "प्रदाता कैटलॉग जाँचें"
+
+msgid "Task"
+msgstr "कार्य"
+
+msgid "Max output tokens"
+msgstr "अधिकतम आउटपुट टोकन"
+
+msgid "Batch"
+msgstr "बैच"
+
+msgid "Verified models"
+msgstr "सत्यापित मॉडल"
+
+msgid "Prices (USD per million tokens)"
+msgstr "कीमतें (USD प्रति दस लाख टोकन)"
+
+msgid "Input"
+msgstr "इनपुट"
+
+msgid "Output"
+msgstr "आउटपुट"
+
+msgid "Batch factor"
+msgstr "बैच गुणक"
+
+msgid "Add price"
+msgstr "कीमत जोड़ें"
+
+msgid "Budget and limits"
+msgstr "बजट और सीमाएँ"
+
+msgid "Monthly budget (USD)"
+msgstr "मासिक बजट (USD)"
+
+msgid "Retry reserve %%"
+msgstr "पुनः प्रयास आरक्षित %%"
+
+msgid "Guest fusion trials per session"
+msgstr "प्रति सत्र अतिथि संयोजन परीक्षण"
+
+msgid "Guest daily site quota"
+msgstr "अतिथियों का दैनिक साइट-व्यापी कोटा"
+
+msgid "Guest requests per IP per hour"
+msgstr "प्रति IP प्रति घंटा अतिथि अनुरोध"
+
+msgid "Default user AI jobs per day"
+msgstr "प्रति उपयोगकर्ता प्रतिदिन डिफ़ॉल्ट AI कार्य"
+
+msgid "Publication policy"
+msgstr "प्रकाशन नीति"
+
+msgid "Author-confirmed"
+msgstr "लेखक द्वारा पुष्टि"
+
+msgid "Pre-publication moderation"
+msgstr "प्रकाशन-पूर्व मॉडरेशन"
+
+msgid "Paid AI enabled"
+msgstr "सशुल्क AI सक्षम"
+
+msgid "Audit log"
+msgstr "ऑडिट लॉग"
+
+msgid "When"
+msgstr "कब"
+
+msgid "Who"
+msgstr "कौन"
+
+msgid "What"
+msgstr "क्या"
+
+msgid "Target"
+msgstr "लक्ष्य"
+
+msgid "Result"
+msgstr "परिणाम"
+
+msgid "Management"
+msgstr "प्रबंधन"
+
+msgid "Overview"
+msgstr "अवलोकन"
+
+msgid "Users"
+msgstr "उपयोगकर्ता"
+
+msgid "Public content"
+msgstr "सार्वजनिक सामग्री"
+
+msgid "Moderation"
+msgstr "मॉडरेशन"
+
+msgid "Reports"
+msgstr "रिपोर्टें"
+
+msgid "Taxonomy"
+msgstr "वर्गीकरण"
+
+msgid "Glossary"
+msgstr "शब्दावली"
+
+msgid "Sources"
+msgstr "स्रोत"
+
+msgid "Jobs"
+msgstr "जॉब"
+
+msgid "Import / export"
+msgstr "आयात / निर्यात"
+
+msgid "Usage"
+msgstr "उपयोग"
+
+msgid "Capacity"
+msgstr "क्षमता"
+
+msgid "Confirm bulk action"
+msgstr "बल्क कार्रवाई की पुष्टि करें"
+
+msgid "items will be affected."
+msgstr "आइटम प्रभावित होंगे।"
+
+msgid "Confirm"
+msgstr "पुष्टि करें"
+
+msgid "Affected IDs"
+msgstr "प्रभावित ID"
+
+msgid "Monthly capacity"
+msgstr "मासिक क्षमता"
+
+msgid "Estimates only; labelled separately from actual spend (see Usage)."
+msgstr "केवल अनुमान; वास्तविक खर्च से अलग दर्शाए गए हैं (देखें उपयोग)।"
+
+msgid "Sample tokens per job"
+msgstr "प्रति कार्य नमूना टोकन"
+
+msgid "Recalculate"
+msgstr "पुनर्गणना करें"
+
+msgid "Owner"
+msgstr "स्वामी"
+
+msgid "trash"
+msgstr "कचरा"
+
+msgid "Action on the selected rows, or on all matching rows if none are selected:"
+msgstr "चयनित पंक्तियों पर कार्रवाई, या कोई चयन न होने पर सभी मेल खाती पंक्तियों पर:"
+
+msgid "Republish"
+msgstr "पुनः प्रकाशित करें"
+
+msgid "Restore from trash"
+msgstr "कचरे से पुनर्स्थापित करें"
+
+msgid "Management overview"
+msgstr "प्रबंधन अवलोकन"
+
+msgid "Awaiting moderation"
+msgstr "मॉडरेशन की प्रतीक्षा में"
+
+msgid "Open reports"
+msgstr "खुली रिपोर्टें"
+
+msgid "Failed jobs"
+msgstr "विफल जॉब"
+
+msgid "Open jobs"
+msgstr "खुले जॉब"
+
+msgid "Translations needing review"
+msgstr "समीक्षा योग्य अनुवाद"
+
+msgid "Taxonomy suggestions to review"
+msgstr "समीक्षा योग्य वर्गीकरण सुझाव"
+
+msgid "AI budget"
+msgstr "AI बजट"
+
+msgid "Limit"
+msgstr "सीमा"
+
+msgid "Settled"
+msgstr "निपटाया गया"
+
+msgid "Reserved"
+msgstr "आरक्षित"
+
+msgid "Available"
+msgstr "उपलब्ध"
+
+msgid "Exports contain public records only. Private prompt and clipboard bodies are never exported."
+msgstr "निर्यात में केवल सार्वजनिक रिकॉर्ड होते हैं। निजी प्रॉम्प्ट और क्लिपबोर्ड सामग्री कभी निर्यात नहीं होती।"
+
+msgid "Public items"
+msgstr "सार्वजनिक आइटम"
+
+msgid "Import taxonomy or glossary JSON"
+msgstr "वर्गीकरण या शब्दावली JSON आयात करें"
+
+msgid "Term"
+msgstr "शब्द"
+
+msgid "Industry"
+msgstr "उद्योग"
+
+msgid "Never translate"
+msgstr "अनुवाद न करें"
+
+msgid "Save entry"
+msgstr "प्रविष्टि सहेजें"
+
+msgid "Protected"
+msgstr "सुरक्षित"
+
+msgid "Kind"
+msgstr "प्रकार"
+
+msgid "Item"
+msgstr "आइटम"
+
+msgid "Attempts"
+msgstr "प्रयास"
+
+msgid "Error"
+msgstr "त्रुटि"
+
+msgid "Publication review"
+msgstr "प्रकाशन समीक्षा"
+
+msgid "Approve"
+msgstr "स्वीकृत करें"
+
+msgid "Reject"
+msgstr "अस्वीकार करें"
+
+msgid "Nothing awaiting review."
+msgstr "समीक्षा के लिए कुछ लंबित नहीं।"
+
+msgid "Withdraw item"
+msgstr "आइटम वापस लें"
+
+msgid "Resolve"
+msgstr "हल करें"
+
+msgid "Dismiss"
+msgstr "खारिज करें"
+
+msgid "No reports."
+msgstr "कोई रिपोर्ट नहीं।"
+
+msgid "Suggested taxonomy terms"
+msgstr "सुझाए गए वर्गीकरण शब्द"
+
+msgid "Only the proposed term is shown; private prompt text is not visible here."
+msgstr "यहाँ केवल प्रस्तावित शब्द दिखाया जाता है; निजी प्रॉम्प्ट पाठ दिखाई नहीं देता।"
+
+msgid "Nothing to review."
+msgstr "समीक्षा के लिए कुछ नहीं।"
+
+msgid "Import sources"
+msgstr "आयात स्रोत"
+
+msgid "Platform"
+msgstr "प्लेटफ़ॉर्म"
+
+msgid "Allowed hosts"
+msgstr "अनुमत होस्ट"
+
+msgid "Default license"
+msgstr "डिफ़ॉल्ट लाइसेंस"
+
+msgid "Redistribution"
+msgstr "पुनर्वितरण"
+
+msgid "Requests/min"
+msgstr "अनुरोध/मिनट"
+
+msgid "Add source"
+msgstr "स्रोत जोड़ें"
+
+msgid "Review AI-suggested terms"
+msgstr "AI-सुझाए शब्दों की समीक्षा करें"
+
+msgid "Parent"
+msgstr "मूल"
+
+msgid "Order"
+msgstr "क्रम"
+
+msgid "New parent ID"
+msgstr "नया मूल ID"
+
+msgid "parent id"
+msgstr "ID induk"
+
+msgid "Add category"
+msgstr "श्रेणी जोड़ें"
+
+msgid "Merge categories"
+msgstr "श्रेणियाँ मर्ज करें"
+
+msgid "From"
+msgstr "से"
+
+msgid "Into"
+msgstr "में"
+
+msgid "Merge"
+msgstr "मर्ज करें"
+
+msgid "Items"
+msgstr "आइटम"
+
+msgid "Curated page"
+msgstr "चयनित पृष्ठ"
+
+msgid "Curated — remove"
+msgstr "चयनित — हटाएँ"
+
+msgid "Make curated"
+msgstr "चयनित बनाएँ"
+
+msgid "Add tag"
+msgstr "टैग जोड़ें"
+
+msgid "Curated"
+msgstr "चयनित"
+
+msgid "Merge tags"
+msgstr "टैग मर्ज करें"
+
+msgid "Aliases"
+msgstr "उपनाम"
+
+msgid "Expansion"
+msgstr "विस्तार"
+
+msgid "Target kind"
+msgstr "लक्ष्य प्रकार"
+
+msgid "Target ID"
+msgstr "लक्ष्य ID"
+
+msgid "Add alias"
+msgstr "उपनाम जोड़ें"
+
+msgid "Retry all failed (this filter)"
+msgstr "सभी विफल पुनः प्रयास करें (यह फ़िल्टर)"
+
+msgid "AI usage"
+msgstr "AI उपयोग"
+
+msgid "Period"
+msgstr "अवधि"
+
+msgid "Show"
+msgstr "दिखाएँ"
+
+msgid "Actual spend"
+msgstr "वास्तविक खर्च"
+
+msgid "Remaining"
+msgstr "शेष"
+
+msgid "Pending jobs"
+msgstr "लंबित जॉब"
+
+msgid "Retried jobs"
+msgstr "पुनः प्रयास किए गए जॉब"
+
+msgid "By"
+msgstr "के अनुसार"
+
+msgid "Input tokens"
+msgstr "इनपुट टोकन"
+
+msgid "Output tokens"
+msgstr "आउटपुट टोकन"
+
+msgid "Retries"
+msgstr "पुनः प्रयास"
+
+msgid "By user"
+msgstr "उपयोगकर्ता के अनुसार"
+
+msgid "Ambiguous reservations"
+msgstr "अस्पष्ट आरक्षण"
+
+msgid "Release"
+msgstr "मुक्त करें"
+
+msgid "Estimated throughput"
+msgstr "अनुमानित थ्रूपुट"
+
+msgid "estimate, not actual spend"
+msgstr "अनुमान, वास्तविक खर्च नहीं"
+
+msgid "Role"
+msgstr "भूमिका"
+
+msgid "Active"
+msgstr "सक्रिय"
+
+msgid "Suspended"
+msgstr "निलंबित"
+
+msgid "Public"
+msgstr "सार्वजनिक"
+
+msgid "AI spend"
+msgstr "AI खर्च"
+
+msgid "Change role"
+msgstr "भूमिका बदलें"
+
+msgid "Suspend account"
+msgstr "खाता निलंबित करें"
+
+msgid "Reactivate account"
+msgstr "खाता पुनः सक्रिय करें"
+
+msgid "Daily AI jobs"
+msgstr "दैनिक AI जॉब"
+
+msgid "Monthly AI USD"
+msgstr "मासिक AI USD"
+
+msgid "Save quota"
+msgstr "कोटा सहेजें"
+
+msgid "Recent changes"
+msgstr "हाल के परिवर्तन"
+
+msgid "Search users"
+msgstr "उपयोगकर्ता खोजें"
+
+msgid "Username"
+msgstr "उपयोगकर्ता नाम"
+
+msgid "Joined"
+msgstr "शामिल हुए"

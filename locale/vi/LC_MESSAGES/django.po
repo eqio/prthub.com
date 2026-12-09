@@ -1,0 +1,1720 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: vi\n"
+
+msgid "Email (optional, for password recovery)"
+msgstr "Email (tùy chọn, để khôi phục mật khẩu)"
+
+msgid "Interface language"
+msgstr "Ngôn ngữ giao diện"
+
+msgid "Preferred authoring language"
+msgstr "Ngôn ngữ soạn thảo ưu tiên"
+
+msgid "Content viewing and copying language"
+msgstr "Ngôn ngữ xem và sao chép nội dung"
+
+msgid "Same as interface"
+msgstr "Giống giao diện"
+
+msgid "Welcome to PRTHub. Your account is ready."
+msgstr "Chào mừng đến với PRTHub. Tài khoản của bạn đã sẵn sàng."
+
+msgid "We sent a verification link to your email address."
+msgstr "Chúng tôi đã gửi liên kết xác minh tới email của bạn."
+
+msgid "Preferences saved."
+msgstr "Đã lưu tùy chọn."
+
+msgid "Verify your PRTHub email"
+msgstr "Xác minh email PRTHub của bạn"
+
+msgid "Email verified. You can now use it for password recovery."
+msgstr "Đã xác minh email. Bạn có thể dùng nó để khôi phục mật khẩu."
+
+msgid "This verification link is invalid or has expired."
+msgstr "Liên kết xác minh không hợp lệ hoặc đã hết hạn."
+
+msgid "The entry is empty."
+msgstr "Mục nhập trống."
+
+msgid "Saved to My Clipboard."
+msgstr "Đã lưu vào Bảng nhớ tạm của tôi."
+
+msgid "Deleted."
+msgstr "Đã xóa."
+
+msgid "Converted to a private fragment. Your clipboard entry is unchanged."
+msgstr "Đã chuyển thành đoạn riêng tư. Mục trong bảng nhớ tạm không đổi."
+
+msgid "Added to Composer"
+msgstr "Đã thêm vào trình soạn"
+
+msgid "Same request as before: showing the existing result."
+msgstr "Yêu cầu giống lần trước: hiển thị kết quả hiện có."
+
+msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
+msgstr "Hãy kiểm tra các mục được đánh dấu trước khi lưu: thiếu văn bản được bảo vệ hoặc đoạn bị khóa đã thay đổi."
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "Đã chấp nhận prompt hợp nhất. Bạn vẫn có thể sửa, sao chép hoặc lưu."
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "Đã nâng cấp đoạn lên bản sửa đổi mới hơn."
+
+msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
+msgstr "Bản nháp hợp nhất bị đánh dấu. Hãy sửa hoặc xác nhận vẫn lưu."
+
+msgid "Composition saved privately."
+msgstr "Đã lưu bản tổng hợp riêng tư."
+
+msgid "Folder created."
+msgstr "Đã tạo thư mục."
+
+msgid "Enter a folder name."
+msgstr "Nhập tên thư mục."
+
+msgid "Folder deleted. Its favorites remain in your default list."
+msgstr "Đã xóa thư mục. Các mục yêu thích vẫn nằm trong danh sách mặc định."
+
+msgid "Favorite moved."
+msgstr "Đã di chuyển mục yêu thích."
+
+msgid "Saved privately. The original text is stored exactly as entered."
+msgstr "Đã lưu riêng tư. Văn bản gốc được lưu đúng như đã nhập."
+
+msgid "Enter a valid URL."
+msgstr "Nhập URL hợp lệ."
+
+msgid "This URL is not a supported source. Use “Paste from another platform” and record the source and licence."
+msgstr "URL này không phải nguồn được hỗ trợ. Hãy dùng “Dán từ nền tảng khác” và ghi lại nguồn và giấy phép."
+
+msgid "The source could not be reached. Try again later."
+msgstr "Không thể kết nối tới nguồn. Hãy thử lại sau."
+
+msgid "Composition"
+msgstr "Bản tổng hợp"
+
+msgid "Saved as a new private revision. Any published version is unchanged."
+msgstr "Đã lưu thành bản sửa đổi riêng tư mới. Bản đã xuất bản không thay đổi."
+
+msgid "This item cannot be published yet. Resolve the issues listed below."
+msgstr "Mục này chưa thể xuất bản. Hãy xử lý các vấn đề bên dưới."
+
+msgid "Submitted for review. It becomes public after an operator approves it."
+msgstr "Đã gửi để duyệt. Sẽ công khai sau khi người vận hành phê duyệt."
+
+msgid "Published. Translations into all site languages have been queued."
+msgstr "Đã xuất bản. Bản dịch sang mọi ngôn ngữ của trang đã được xếp hàng."
+
+msgid "The item is private again. Public links no longer show it."
+msgstr "Mục đã trở lại riêng tư. Liên kết công khai không còn hiển thị nó."
+
+msgid "Publication withdrawn. Public access stopped immediately."
+msgstr "Đã gỡ xuất bản. Truy cập công khai dừng ngay lập tức."
+
+msgid "Moved to trash. You can restore it from My Library."
+msgstr "Đã chuyển vào thùng rác. Bạn có thể khôi phục từ Thư viện của tôi."
+
+msgid "Restored."
+msgstr "Đã khôi phục."
+
+msgid "Translation saved and marked human-reviewed."
+msgstr "Đã lưu bản dịch và đánh dấu đã được người duyệt."
+
+msgid "Type"
+msgstr "Loại"
+
+msgid "Complete prompt"
+msgstr "Prompt hoàn chỉnh"
+
+msgid "Fragment"
+msgstr "Đoạn"
+
+msgid "Title"
+msgstr "Tiêu đề"
+
+msgid "Summary"
+msgstr "Tóm tắt"
+
+msgid "Prompt text"
+msgstr "Nội dung prompt"
+
+msgid "Source language"
+msgstr "Ngôn ngữ nguồn"
+
+msgid "Detect automatically"
+msgstr "Tự động phát hiện"
+
+msgid "Primary category"
+msgstr "Danh mục chính"
+
+msgid "Additional categories"
+msgstr "Danh mục bổ sung"
+
+msgid "Tags"
+msgstr "Thẻ"
+
+msgid "License"
+msgstr "Giấy phép"
+
+msgid "Sharing rights"
+msgstr "Quyền chia sẻ"
+
+msgid "I may share this publicly"
+msgstr "Tôi có quyền chia sẻ công khai"
+
+msgid "Unknown"
+msgstr "Không rõ"
+
+msgid "Not allowed"
+msgstr "Không được phép"
+
+msgid "Attribution"
+msgstr "Ghi nhận tác giả"
+
+msgid "Allow others to save copies"
+msgstr "Cho phép người khác lưu bản sao"
+
+msgid "Variables (one per line: name | description)"
+msgstr "Biến (mỗi dòng một biến: tên | mô tả)"
+
+msgid "Keep-verbatim passages (separate with a line containing ---)"
+msgstr "Đoạn giữ nguyên văn (ngăn cách bằng dòng chứa ---)"
+
+msgid "Source platform"
+msgstr "Nền tảng nguồn"
+
+msgid "Source URL"
+msgstr "URL nguồn"
+
+msgid "Original author"
+msgstr "Tác giả gốc"
+
+msgid "The author does not permit copies of this item."
+msgstr "Tác giả không cho phép sao chép mục này."
+
+msgid "Saved a private copy. The original and its author are unchanged."
+msgstr "Đã lưu bản sao riêng tư. Bản gốc và tác giả không thay đổi."
+
+msgid "Thank you. An operator will review this report."
+msgstr "Cảm ơn bạn. Người vận hành sẽ xem xét báo cáo này."
+
+msgid "Only site administrators can change roles."
+msgstr "Chỉ quản trị viên trang mới đổi được vai trò."
+
+msgid "You cannot suspend yourself."
+msgstr "Bạn không thể tự tạm khóa mình."
+
+msgid "Saved."
+msgstr "Đã lưu."
+
+msgid "Choose a new, unique category ID."
+msgstr "Chọn ID danh mục mới, duy nhất."
+
+msgid "Choose a new, unique tag ID."
+msgstr "Chọn ID thẻ mới, duy nhất."
+
+msgid "Enter the alias term."
+msgstr "Nhập thuật ngữ bí danh."
+
+msgid "Glossary updated (version %(v)s)."
+msgstr "Đã cập nhật bảng thuật ngữ (phiên bản %(v)s)."
+
+msgid "%(n)s of %(m)s items changed."
+msgstr "Đã thay đổi %(n)s trên %(m)s mục."
+
+msgid "The file is not valid JSON."
+msgstr "Tệp không phải JSON hợp lệ."
+
+msgid "Unsupported import scope."
+msgstr "Phạm vi nhập không được hỗ trợ."
+
+msgid "Imported %(n)s records."
+msgstr "Đã nhập %(n)s bản ghi."
+
+msgid "Key saved: %(m)s"
+msgstr "Đã lưu khóa: %(m)s"
+
+msgid "Key not saved: %(e)s"
+msgstr "Không lưu được khóa: %(e)s"
+
+msgid "Rotated. Active key: %(m)s"
+msgstr "Đã xoay vòng. Khóa đang dùng: %(m)s"
+
+msgid "Model %(m)s is not verified for this account. Run the catalog check."
+msgstr "Mô hình %(m)s chưa được xác minh cho tài khoản này. Hãy chạy kiểm tra danh mục."
+
+msgid "Enter valid prices."
+msgstr "Nhập giá hợp lệ."
+
+msgid "Enter a valid amount."
+msgstr "Nhập số tiền hợp lệ."
+
+msgid "Key works: %(n)s models visible."
+msgstr "Khóa hoạt động: thấy %(n)s mô hình."
+
+msgid "Key test failed: %(e)s"
+msgstr "Kiểm tra khóa thất bại: %(e)s"
+
+msgid "Catalog check failed: %(e)s"
+msgstr "Kiểm tra danh mục thất bại: %(e)s"
+
+msgid "Catalog checked: %(n)s models visible to this account."
+msgstr "Đã kiểm tra danh mục: tài khoản này thấy %(n)s mô hình."
+
+msgid "Access denied"
+msgstr "Truy cập bị từ chối"
+
+msgid "You do not have permission for this action."
+msgstr "Bạn không có quyền thực hiện thao tác này."
+
+msgid "Not found"
+msgstr "Không tìm thấy"
+
+msgid "This page does not exist or is not available to you."
+msgstr "Trang này không tồn tại hoặc bạn không có quyền xem."
+
+msgid "Back to the library"
+msgstr "Quay lại thư viện"
+
+msgid "Sign in"
+msgstr "Đăng nhập"
+
+msgid "Too many failed attempts. Please wait 15 minutes and try again."
+msgstr "Quá nhiều lần thất bại. Vui lòng đợi 15 phút rồi thử lại."
+
+msgid "Forgot your password?"
+msgstr "Quên mật khẩu?"
+
+msgid "Register"
+msgstr "Đăng ký"
+
+msgid "Reset password"
+msgstr "Đặt lại mật khẩu"
+
+msgid "Recovery links are sent only to verified email addresses."
+msgstr "Liên kết khôi phục chỉ được gửi tới email đã xác minh."
+
+msgid "Send link"
+msgstr "Gửi liên kết"
+
+msgid "Choose a new password"
+msgstr "Chọn mật khẩu mới"
+
+msgid "Save"
+msgstr "Lưu"
+
+msgid "Check your email"
+msgstr "Hãy kiểm tra email"
+
+msgid "If a verified account uses that address, a reset link is on its way."
+msgstr "Nếu có tài khoản đã xác minh dùng địa chỉ đó, liên kết đặt lại đang được gửi."
+
+msgid "Reset your PRTHub password:"
+msgstr "Đặt lại mật khẩu PRTHub của bạn:"
+
+msgid "Preferences"
+msgstr "Tùy chọn"
+
+msgid "Email verified"
+msgstr "Đã xác minh email"
+
+msgid "Email not verified yet — check your inbox."
+msgstr "Email chưa được xác minh — hãy kiểm tra hộp thư."
+
+msgid "Create your account"
+msgstr "Tạo tài khoản"
+
+msgid "A username and password are enough. Email is optional and only used for password recovery after you verify it."
+msgstr "Chỉ cần tên đăng nhập và mật khẩu. Email là tùy chọn và sau khi xác minh chỉ dùng để khôi phục mật khẩu."
+
+msgid "Already registered?"
+msgstr "Đã có tài khoản?"
+
+msgid "Find industry-specific AI prompts, copy them instantly, save fragments and combine them into complete prompts."
+msgstr "Tìm prompt AI theo ngành, sao chép ngay, lưu đoạn và ghép thành prompt hoàn chỉnh."
+
+msgid "Copied"
+msgstr "Đã sao chép"
+
+msgid "Copy failed"
+msgstr "Sao chép thất bại"
+
+msgid "Inserted at cursor"
+msgstr "Đã chèn tại con trỏ"
+
+msgid "Skip to content"
+msgstr "Chuyển đến nội dung"
+
+msgid "Main"
+msgstr "Chính"
+
+msgid "Library"
+msgstr "Thư viện"
+
+msgid "My Library"
+msgstr "Thư viện của tôi"
+
+msgid "Favorites"
+msgstr "Yêu thích"
+
+msgid "Composer"
+msgstr "Trình soạn"
+
+msgid "My Clipboard"
+msgstr "Bảng nhớ tạm của tôi"
+
+msgid "New or Import"
+msgstr "Mới hoặc nhập"
+
+msgid "Manage"
+msgstr "Quản lý"
+
+msgid "Switch"
+msgstr "Chuyển"
+
+msgid "Sign out"
+msgstr "Đăng xuất"
+
+msgid "Prompts you can copy, save and combine."
+msgstr "Prompt có thể sao chép, lưu và kết hợp."
+
+msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
+msgstr "Tính năng AI chỉ gửi văn bản cần thiết cho tác vụ tới nhà cung cấp đã cấu hình (mặc định OpenAI). Duyệt, tìm kiếm, yêu thích, sao chép và đọc bản dịch không bao giờ gọi mô hình."
+
+msgid "converted to fragment"
+msgstr "đã chuyển thành đoạn"
+
+msgid "Copy"
+msgstr "Sao chép"
+
+msgid "Unpin"
+msgstr "Bỏ ghim"
+
+msgid "Pin"
+msgstr "Ghim"
+
+msgid "Edit"
+msgstr "Sửa"
+
+msgid "Convert to Prompt Fragment"
+msgstr "Chuyển thành đoạn prompt"
+
+msgid "Delete"
+msgstr "Xóa"
+
+msgid "Your clipboard is empty or nothing matches."
+msgstr "Bảng nhớ tạm trống hoặc không có kết quả khớp."
+
+msgid "Search clipboard"
+msgstr "Tìm trong bảng nhớ tạm"
+
+msgid "Insert puts the entry at the cursor in the prompt text."
+msgstr "“Chèn” đặt mục vào vị trí con trỏ trong nội dung prompt."
+
+msgid "Insert"
+msgstr "Chèn"
+
+msgid "No entries."
+msgstr "Không có mục nào."
+
+msgid "New entry"
+msgstr "Mục mới"
+
+msgid "Edit clipboard entry"
+msgstr "Sửa mục bảng nhớ tạm"
+
+msgid "New clipboard entry"
+msgstr "Mục bảng nhớ tạm mới"
+
+msgid "Title (optional — the first line is used)"
+msgstr "Tiêu đề (tùy chọn — dùng dòng đầu tiên)"
+
+msgid "Text"
+msgstr "Văn bản"
+
+msgid "Whitespace, tabs, indentation and line breaks are kept exactly."
+msgstr "Khoảng trắng, tab, thụt lề và ngắt dòng được giữ nguyên."
+
+msgid "Tags (comma-separated)"
+msgstr "Thẻ (phân tách bằng dấu phẩy)"
+
+msgid "Cancel"
+msgstr "Hủy"
+
+msgid "Private text you paste often — plain text, code or tab-separated rows. Available on every device you sign in to. Ordinary entries never use AI."
+msgstr "Văn bản riêng tư bạn hay dán: văn bản thuần, mã hoặc các dòng phân tách bằng tab. Có trên mọi thiết bị bạn đăng nhập. Mục thông thường không bao giờ dùng AI."
+
+msgid "Remove filter"
+msgstr "Bỏ bộ lọc"
+
+msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
+msgstr "Bản tổng hợp của bạn trống. Hãy dùng “Thêm vào trình soạn” trên bất kỳ prompt hoặc đoạn nào."
+
+msgid "Browse the library"
+msgstr "Duyệt thư viện"
+
+msgid "Ordered fragments"
+msgstr "Các đoạn theo thứ tự"
+
+msgid "Own text"
+msgstr "Văn bản của bạn"
+
+msgid "Move up"
+msgstr "Di chuyển lên"
+
+msgid "Move down"
+msgstr "Di chuyển xuống"
+
+msgid "Keep verbatim"
+msgstr "Giữ nguyên văn"
+
+msgid "Remove"
+msgstr "Gỡ bỏ"
+
+msgid "Update"
+msgstr "Cập nhật"
+
+msgid "Add your own text"
+msgstr "Thêm văn bản của bạn"
+
+msgid "Add"
+msgstr "Thêm"
+
+msgid "Newer revision available"
+msgstr "Có bản sửa đổi mới hơn"
+
+msgid "Upgrade this composition"
+msgstr "Nâng cấp bản tổng hợp này"
+
+msgid "Ordered original"
+msgstr "Bản gốc theo thứ tự"
+
+msgid "Always available — no AI needed."
+msgstr "Luôn có sẵn, không cần AI."
+
+msgid "Preview with your values"
+msgstr "Xem trước với giá trị của bạn"
+
+msgid "Copy ordered original"
+msgstr "Sao chép bản gốc theo thứ tự"
+
+msgid "Conflicting requirements"
+msgstr "Yêu cầu mâu thuẫn"
+
+msgid "Output format conflict"
+msgstr "Xung đột định dạng đầu ra"
+
+msgid "Apply my choice and fuse"
+msgstr "Áp dụng lựa chọn và hợp nhất"
+
+msgid "Fuse with AI"
+msgstr "Hợp nhất bằng AI"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "Đang hợp nhất… bản gốc theo thứ tự vẫn có ở trên."
+
+msgid "Fusion did not complete:"
+msgstr "Hợp nhất không hoàn tất:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "Hãy sao chép hoặc sửa bản gốc theo thứ tự."
+
+msgid "All protected text and locked passages are present."
+msgstr "Mọi văn bản được bảo vệ và đoạn bị khóa đều có mặt."
+
+msgid "Check before confirming:"
+msgstr "Kiểm tra trước khi xác nhận:"
+
+msgid "locked passage missing"
+msgstr "thiếu đoạn bị khóa"
+
+msgid "Your conflict decisions were applied."
+msgstr "Đã áp dụng các quyết định xử lý xung đột của bạn."
+
+msgid "Fused draft (editable)"
+msgstr "Bản nháp hợp nhất (có thể sửa)"
+
+msgid "Fused draft"
+msgstr "Bản nháp hợp nhất"
+
+msgid "Accept edits"
+msgstr "Chấp nhận chỉnh sửa"
+
+msgid "Copy fused prompt"
+msgstr "Sao chép prompt hợp nhất"
+
+msgid "Source fragments"
+msgstr "Các đoạn nguồn"
+
+msgid "Fuse again (same request)"
+msgstr "Hợp nhất lại (cùng yêu cầu)"
+
+msgid "Regenerate (new request)"
+msgstr "Tạo lại (yêu cầu mới)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "Chưa cấu hình AI; vẫn có thể sao chép bản gốc theo thứ tự."
+
+msgid "Goal and variables"
+msgstr "Mục tiêu và biến"
+
+msgid "Task goal (optional)"
+msgstr "Mục tiêu tác vụ (tùy chọn)"
+
+msgid "Named variables"
+msgstr "Biến có tên"
+
+msgid "Variable name"
+msgstr "Tên biến"
+
+msgid "Description"
+msgstr "Mô tả"
+
+msgid "New variable name"
+msgstr "Tên biến mới"
+
+msgid "Save goal and variables"
+msgstr "Lưu mục tiêu và biến"
+
+msgid "Your values (this device only)"
+msgstr "Giá trị của bạn (chỉ trên thiết bị này)"
+
+msgid "Values such as customer names stay in this browser. They are used only for preview and copy, never saved or published."
+msgstr "Các giá trị như tên khách hàng chỉ nằm trong trình duyệt này. Chúng chỉ dùng để xem trước và sao chép, không bao giờ được lưu hay xuất bản."
+
+msgid "Clear values"
+msgstr "Xóa giá trị"
+
+msgid "Accepted fused prompt"
+msgstr "Prompt hợp nhất đã chấp nhận"
+
+msgid "Save even though the draft is flagged"
+msgstr "Vẫn lưu dù bản nháp bị đánh dấu"
+
+msgid "Save composition privately"
+msgstr "Lưu bản tổng hợp ở chế độ riêng tư"
+
+msgid "Sign in to save. Your selection is kept."
+msgstr "Đăng nhập để lưu. Lựa chọn của bạn được giữ lại."
+
+msgid "Start a new composition"
+msgstr "Bắt đầu bản tổng hợp mới"
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "Thu thập các đoạn từ nhiều danh mục, sắp thứ tự, thêm văn bản của bạn rồi sao chép bản gốc theo thứ tự hoặc dùng AI hợp nhất thành một prompt mạch lạc."
+
+msgid "by"
+msgstr "bởi"
+
+msgid "Add to Composer"
+msgstr "Thêm vào trình soạn"
+
+msgid "Folder"
+msgstr "Thư mục"
+
+msgid "No folder"
+msgstr "Không có thư mục"
+
+msgid "Move"
+msgstr "Di chuyển"
+
+msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
+msgstr "Chưa có mục yêu thích. Hãy dùng ☆ Yêu thích trên thẻ hoặc trang chi tiết bất kỳ."
+
+msgid "%(n)s favorite is no longer available (withdrawn or made private)."
+msgstr "%(n)s mục yêu thích không còn khả dụng (đã gỡ hoặc chuyển riêng tư)."
+
+msgid "Folders"
+msgstr "Thư mục"
+
+msgid "All favorites (default list)"
+msgstr "Tất cả yêu thích (danh sách mặc định)"
+
+msgid "New folder"
+msgstr "Thư mục mới"
+
+msgid "Create"
+msgstr "Tạo"
+
+msgid "Rename folder"
+msgstr "Đổi tên thư mục"
+
+msgid "Rename"
+msgstr "Đổi tên"
+
+msgid "Delete folder"
+msgstr "Xóa thư mục"
+
+msgid "Language shown"
+msgstr "Ngôn ngữ hiển thị"
+
+msgid "original"
+msgstr "bản gốc"
+
+msgid "Published"
+msgstr "Đã xuất bản"
+
+msgid "Withdrawn"
+msgstr "Đã gỡ"
+
+msgid "Private"
+msgstr "Riêng tư"
+
+msgid "Quick preview"
+msgstr "Xem nhanh"
+
+msgid "Import"
+msgstr "Nhập"
+
+msgid "No results."
+msgstr "Không có kết quả."
+
+msgid "Favorited"
+msgstr "Đã yêu thích"
+
+msgid "Favorite"
+msgstr "Yêu thích"
+
+msgid "Added to favorites"
+msgstr "Đã thêm vào yêu thích"
+
+msgid "Removed from favorites"
+msgstr "Đã bỏ yêu thích"
+
+msgid "Optional — the first line is used if empty."
+msgstr "Tùy chọn — nếu trống sẽ dùng dòng đầu tiên."
+
+msgid "Status"
+msgstr "Trạng thái"
+
+msgid "Already in your library with identical content. The existing revision was reused; nothing was charged."
+msgstr "Đã có trong thư viện của bạn với nội dung giống hệt. Dùng lại bản sửa đổi hiện có; không tính phí."
+
+msgid "Open the imported prompt"
+msgstr "Mở prompt đã nhập"
+
+msgid "Open full page"
+msgstr "Mở trang đầy đủ"
+
+msgid "Showing the original (%(lang)s). The %(req)s version is not ready yet."
+msgstr "Đang hiển thị bản gốc (%(lang)s). Bản %(req)s chưa sẵn sàng."
+
+msgid "This translation is flagged for review."
+msgstr "Bản dịch này được đánh dấu để duyệt."
+
+msgid "Fill variables (kept on this device only)"
+msgstr "Điền biến (chỉ giữ trên thiết bị này)"
+
+msgid "Copy with values"
+msgstr "Sao chép kèm giá trị"
+
+msgid "Copy template"
+msgstr "Sao chép mẫu"
+
+msgid "Active filters"
+msgstr "Bộ lọc đang dùng"
+
+msgid "Category"
+msgstr "Danh mục"
+
+msgid "%(n)s result"
+msgstr "%(n)s kết quả"
+
+msgid "No clipboard entries match."
+msgstr "Không có mục bảng nhớ tạm nào khớp."
+
+msgid "Nothing matches yet. Try fewer words, another spelling or a parent category."
+msgstr "Chưa có kết quả khớp. Hãy thử ít từ hơn, chính tả khác hoặc danh mục cha."
+
+msgid "No prompts here yet."
+msgstr "Chưa có prompt nào ở đây."
+
+msgid "Pages"
+msgstr "Trang"
+
+msgid "Previous"
+msgstr "Trước"
+
+msgid "Page %(a)s of %(b)s"
+msgstr "Trang %(a)s / %(b)s"
+
+msgid "Next"
+msgstr "Sau"
+
+msgid "AI suggestions"
+msgstr "Gợi ý của AI"
+
+msgid "No AI organisation was requested for this revision."
+msgstr "Chưa yêu cầu AI sắp xếp cho bản sửa đổi này."
+
+msgid "Organising in the background… you can keep editing and copying."
+msgstr "Đang sắp xếp ở nền… bạn vẫn có thể sửa và sao chép."
+
+msgid "AI organisation is unavailable for this revision:"
+msgstr "AI sắp xếp không khả dụng cho bản sửa đổi này:"
+
+msgid "Your original is saved and can be copied, categorised and tagged manually."
+msgstr "Bản gốc đã được lưu, có thể sao chép, phân loại và gắn thẻ thủ công."
+
+msgid "operator review"
+msgstr "operator duyệt"
+
+msgid "Source passage"
+msgstr "Đoạn nguồn"
+
+msgid "Edit suggestion"
+msgstr "Sửa gợi ý"
+
+msgid "Accept edited"
+msgstr "Chấp nhận bản đã sửa"
+
+msgid "Accept"
+msgstr "Chấp nhận"
+
+msgid "Discard"
+msgstr "Bỏ qua"
+
+msgid "Open the new fragment"
+msgstr "Mở đoạn mới"
+
+msgid "prompts"
+msgstr "prompt"
+
+msgid "Copy-ready AI prompts and reusable fragments for %(c)s."
+msgstr "Prompt AI sẵn sàng sao chép và các đoạn có thể tái sử dụng cho %(c)s."
+
+msgid "Breadcrumb"
+msgstr "Đường dẫn"
+
+msgid "human-reviewed"
+msgstr "đã được người duyệt"
+
+msgid "translation"
+msgstr "bản dịch"
+
+msgid "Save a copy"
+msgstr "Lưu bản sao"
+
+msgid "Save to My Clipboard"
+msgstr "Lưu vào Bảng nhớ tạm của tôi"
+
+msgid "Plain text"
+msgstr "Văn bản thuần"
+
+msgid "Open in Composer"
+msgstr "Mở trong trình soạn"
+
+msgid "Languages"
+msgstr "Ngôn ngữ"
+
+msgid "ready"
+msgstr "sẵn sàng"
+
+msgid "Translation status"
+msgstr "Trạng thái bản dịch"
+
+msgid "About"
+msgstr "Giới thiệu"
+
+msgid "Author"
+msgstr "Tác giả"
+
+msgid "Source"
+msgstr "Nguồn"
+
+msgid "Copied from"
+msgstr "Sao chép từ"
+
+msgid "Revision"
+msgstr "Bản sửa đổi"
+
+msgid "Categories"
+msgstr "Danh mục"
+
+msgid "Built from"
+msgstr "Được tạo từ"
+
+msgid "Report"
+msgstr "Báo cáo"
+
+msgid "Reason"
+msgstr "Lý do"
+
+msgid "Copyright / license"
+msgstr "Bản quyền / giấy phép"
+
+msgid "Spam"
+msgstr "Spam"
+
+msgid "Harmful content"
+msgstr "Nội dung có hại"
+
+msgid "Wrong or broken"
+msgstr "Sai hoặc hỏng"
+
+msgid "Other"
+msgstr "Khác"
+
+msgid "Details"
+msgstr "Chi tiết"
+
+msgid "Send report"
+msgstr "Gửi báo cáo"
+
+msgid "This draft differs from the published version, which stays unchanged until you publish again."
+msgstr "Bản nháp này khác bản đã xuất bản; bản đã xuất bản giữ nguyên cho tới khi bạn xuất bản lại."
+
+msgid "View"
+msgstr "Xem"
+
+msgid "Revisions"
+msgstr "Các bản sửa đổi"
+
+msgid "Translations"
+msgstr "Bản dịch"
+
+msgid "Publish this revision"
+msgstr "Xuất bản bản sửa đổi này"
+
+msgid "Publish…"
+msgstr "Xuất bản…"
+
+msgid "Withdraw"
+msgstr "Gỡ xuống"
+
+msgid "Make private"
+msgstr "Chuyển về riêng tư"
+
+msgid "Move to trash"
+msgstr "Chuyển vào thùng rác"
+
+msgid "Save new revision"
+msgstr "Lưu thành bản sửa đổi mới"
+
+msgid "Selection → clipboard form"
+msgstr "Vùng chọn → biểu mẫu bảng nhớ tạm"
+
+msgid "Loading AI suggestions…"
+msgstr "Đang tải gợi ý AI…"
+
+msgid "Loading clipboard…"
+msgstr "Đang tải bảng nhớ tạm…"
+
+msgid "Background work"
+msgstr "Tác vụ nền"
+
+msgid "None"
+msgstr "Không có"
+
+msgid "PRTHub — industry prompts to copy, save and combine"
+msgstr "PRTHub — prompt theo ngành để sao chép, lưu và kết hợp"
+
+msgid "Prompt library"
+msgstr "Thư viện prompt"
+
+msgid "Industry categories"
+msgstr "Danh mục ngành"
+
+msgid "Industries"
+msgstr "Ngành"
+
+msgid "Close"
+msgstr "Đóng"
+
+msgid "All industries"
+msgstr "Tất cả ngành"
+
+msgid "Popular tags"
+msgstr "Thẻ phổ biến"
+
+msgid "Search prompts"
+msgstr "Tìm prompt"
+
+msgid "e.g. RS-485, 运放, schematic review"
+msgstr "vd. RS-485, op-amp, rà soát sơ đồ"
+
+msgid "Suggestions"
+msgstr "Gợi ý"
+
+msgid "Scope"
+msgstr "Phạm vi"
+
+msgid "All public"
+msgstr "Tất cả công khai"
+
+msgid "Current category"
+msgstr "Danh mục hiện tại"
+
+msgid "My favorites"
+msgstr "Yêu thích của tôi"
+
+msgid "My private prompts"
+msgstr "Prompt riêng của tôi"
+
+msgid "My clipboard"
+msgstr "Bảng nhớ tạm của tôi"
+
+msgid "Sort"
+msgstr "Sắp xếp"
+
+msgid "Relevance"
+msgstr "Độ liên quan"
+
+msgid "Newest"
+msgstr "Mới nhất"
+
+msgid "Most favorited"
+msgstr "Được yêu thích nhất"
+
+msgid "Search"
+msgstr "Tìm kiếm"
+
+msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
+msgstr "Mã định danh chính xác, bí danh, từ một phần và lỗi chính tả đều tìm được. Tìm kiếm không bao giờ dùng AI."
+
+msgid "All types"
+msgstr "Mọi loại"
+
+msgid "Complete prompts"
+msgstr "Prompt hoàn chỉnh"
+
+msgid "Fragments"
+msgstr "Các đoạn"
+
+msgid "Compositions"
+msgstr "Bản tổng hợp"
+
+msgid "Any status"
+msgstr "Mọi trạng thái"
+
+msgid "Trash"
+msgstr "Thùng rác"
+
+msgid "Filter"
+msgstr "Lọc"
+
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "Hãy tìm prompt riêng tư từ Thư viện với phạm vi “Prompt riêng của tôi”."
+
+msgid "translations pending"
+msgstr "bản dịch đang chờ"
+
+msgid "draft differs from published"
+msgstr "bản nháp khác bản đã xuất bản"
+
+msgid "Restore"
+msgstr "Khôi phục"
+
+msgid "Nothing here yet. Write a prompt, save a fragment or import one."
+msgstr "Chưa có gì. Hãy viết prompt, lưu một đoạn hoặc nhập vào."
+
+msgid "Write a prompt or fragment"
+msgstr "Viết prompt hoặc đoạn"
+
+msgid "Paste from another platform"
+msgstr "Dán từ nền tảng khác"
+
+msgid "Import from a supported source"
+msgstr "Nhập từ nguồn được hỗ trợ"
+
+msgid "Import by URL"
+msgstr "Nhập bằng URL"
+
+msgid "Supported sources:"
+msgstr "Nguồn được hỗ trợ:"
+
+msgid "The request is saved first and fetched in the background."
+msgstr "Yêu cầu được lưu trước rồi tải ở nền."
+
+msgid "Search %(n)s"
+msgstr "Tìm %(n)s"
+
+msgid "Search terms"
+msgstr "Từ khóa tìm kiếm"
+
+msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
+msgstr "Chỉ dán tài liệu bạn có quyền xử lý. Ghi lại nguồn và giấy phép; quyền chia sẻ không rõ sẽ giữ nó ở chế độ riêng tư."
+
+msgid "Save privately"
+msgstr "Lưu riêng tư"
+
+msgid "The original is saved immediately; AI organisation runs in the background."
+msgstr "Bản gốc được lưu ngay; AI sắp xếp chạy ở nền."
+
+msgid "Publish"
+msgstr "Xuất bản"
+
+msgid "This is exactly what becomes public. Per-use variable values are never published; placeholders stay as they are."
+msgstr "Đây chính xác là nội dung sẽ công khai. Giá trị biến cho từng lần dùng không bao giờ được xuất bản; chỗ giữ chỗ được giữ nguyên."
+
+msgid "Resolve before publishing"
+msgstr "Cần xử lý trước khi xuất bản"
+
+msgid "Sharing rights are unclear or not allowed for this licence. Choose a shareable licence and confirm you may share it."
+msgstr "Quyền chia sẻ không rõ hoặc giấy phép này không cho phép. Hãy chọn giấy phép có thể chia sẻ và xác nhận bạn có quyền chia sẻ."
+
+msgid "This licence requires an attribution notice."
+msgstr "Giấy phép này yêu cầu ghi nhận tác giả."
+
+msgid "This composition uses fragments that are not public. Remove them, or publish a shareable version you own and select it."
+msgstr "Bản tổng hợp này dùng các đoạn không công khai. Hãy gỡ chúng hoặc xuất bản một phiên bản chia sẻ được do bạn sở hữu rồi chọn nó."
+
+msgid "Public template"
+msgstr "Mẫu công khai"
+
+msgid "Variables"
+msgstr "Biến"
+
+msgid "Public fields"
+msgstr "Trường công khai"
+
+msgid "Referenced revisions"
+msgstr "Bản sửa đổi được tham chiếu"
+
+msgid "public"
+msgstr "công khai"
+
+msgid "your private fragment"
+msgstr "đoạn riêng tư của bạn"
+
+msgid "withdrawn"
+msgstr "đã gỡ"
+
+msgid "not public"
+msgstr "không công khai"
+
+msgid "Publish that fragment"
+msgstr "Xuất bản đoạn đó"
+
+msgid "Pre-publication moderation is on: an operator reviews this before it becomes public."
+msgstr "Đã bật kiểm duyệt trước khi xuất bản: người vận hành sẽ duyệt trước khi công khai."
+
+msgid "Confirm and publish"
+msgstr "Xác nhận và xuất bản"
+
+msgid "Back to editor"
+msgstr "Quay lại trình soạn thảo"
+
+msgid "Origin"
+msgstr "Nguồn gốc"
+
+msgid "Created"
+msgstr "Đã tạo"
+
+msgid "published"
+msgstr "đã xuất bản"
+
+msgid "current"
+msgstr "hiện tại"
+
+msgid "Compare"
+msgstr "So sánh"
+
+msgid "Prompts tagged %(t)s."
+msgstr "Prompt gắn thẻ %(t)s."
+
+msgid "Correct translation"
+msgstr "Sửa bản dịch"
+
+msgid "Translation"
+msgstr "Bản dịch"
+
+msgid "Lock this human correction (retries and late results will not overwrite it)"
+msgstr "Khóa chỉnh sửa thủ công này (thử lại và kết quả đến muộn sẽ không ghi đè)"
+
+msgid "Save as human-reviewed"
+msgstr "Lưu là đã được người duyệt"
+
+msgid "Original language"
+msgstr "Ngôn ngữ gốc"
+
+msgid "Language"
+msgstr "Ngôn ngữ"
+
+msgid "Review"
+msgstr "Duyệt"
+
+msgid "Model"
+msgstr "Mô hình"
+
+msgid "Updated"
+msgstr "Đã cập nhật"
+
+msgid "Correct and lock"
+msgstr "Sửa và khóa"
+
+msgid "Retry"
+msgstr "Thử lại"
+
+msgid "No translations scheduled for this revision."
+msgstr "Không có bản dịch nào được lên lịch cho bản sửa đổi này."
+
+msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
+msgstr "Ước tính đang chờ: chưa có mẫu chi phí dùng được. Hãy nhập số token mẫu ở trang dung lượng hoặc chạy vài tác vụ."
+
+msgid "Estimated available funds"
+msgstr "Ước tính quỹ khả dụng"
+
+msgid "Private-only items"
+msgstr "Chỉ mục riêng tư"
+
+msgid "Public-only items"
+msgstr "Chỉ mục công khai"
+
+msgid "Weighted mix"
+msgstr "Hỗn hợp có trọng số"
+
+msgid "Per item"
+msgstr "Mỗi mục"
+
+msgid "Hosting costs are separate."
+msgstr "Chi phí lưu trữ tính riêng."
+
+msgid "Assumptions"
+msgstr "Giả định"
+
+msgid "Platform ID"
+msgstr "ID nền tảng"
+
+msgid "Name"
+msgstr "Tên"
+
+msgid "Connector"
+msgstr "Trình kết nối"
+
+msgid "Manual paste only"
+msgstr "Chỉ dán thủ công"
+
+msgid "Allowed hosts (comma-separated)"
+msgstr "Máy chủ được phép (phân tách bằng dấu phẩy)"
+
+msgid "API base URL"
+msgstr "URL cơ sở của API"
+
+msgid "Requests per minute"
+msgstr "Yêu cầu mỗi phút"
+
+msgid "Default licence"
+msgstr "Giấy phép mặc định"
+
+msgid "Default sharing rights"
+msgstr "Quyền chia sẻ mặc định"
+
+msgid "Licence note"
+msgstr "Ghi chú giấy phép"
+
+msgid "Enabled"
+msgstr "Đã bật"
+
+msgid "AI settings"
+msgstr "Cài đặt AI"
+
+msgid "Submitted prompt text is processed by the configured provider (OpenAI by default). Only the text needed for each task is sent."
+msgstr "Văn bản prompt gửi lên được nhà cung cấp đã cấu hình (mặc định OpenAI) xử lý. Mỗi tác vụ chỉ gửi phần văn bản cần thiết."
+
+msgid "Provider keys"
+msgstr "Khóa nhà cung cấp"
+
+msgid "A key is also provided by the deployment environment."
+msgstr "Môi trường triển khai cũng cung cấp một khóa."
+
+msgid "Label"
+msgstr "Nhãn"
+
+msgid "Key"
+msgstr "Khóa"
+
+msgid "State"
+msgstr "Trạng thái"
+
+msgid "Last test"
+msgstr "Lần thử gần nhất"
+
+msgid "enabled"
+msgstr "đã bật"
+
+msgid "disabled"
+msgstr "đã tắt"
+
+msgid "selected"
+msgstr "đã chọn"
+
+msgid "Test"
+msgstr "Kiểm tra"
+
+msgid "Disable"
+msgstr "Tắt"
+
+msgid "Enable"
+msgstr "Bật"
+
+msgid "Select"
+msgstr "Chọn"
+
+msgid "new secret"
+msgstr "bí mật mới"
+
+msgid "New secret"
+msgstr "Bí mật mới"
+
+msgid "Rotate"
+msgstr "Xoay vòng"
+
+msgid "API key (write-only)"
+msgstr "Khóa API (chỉ ghi)"
+
+msgid "Save key"
+msgstr "Lưu khóa"
+
+msgid "Model routes"
+msgstr "Tuyến mô hình"
+
+msgid "Check provider catalog"
+msgstr "Kiểm tra danh mục nhà cung cấp"
+
+msgid "Task"
+msgstr "Tác vụ"
+
+msgid "Max output tokens"
+msgstr "Token đầu ra tối đa"
+
+msgid "Batch"
+msgstr "Lô"
+
+msgid "Verified models"
+msgstr "Mô hình đã xác minh"
+
+msgid "Prices (USD per million tokens)"
+msgstr "Giá (USD mỗi triệu token)"
+
+msgid "Input"
+msgstr "Đầu vào"
+
+msgid "Output"
+msgstr "Đầu ra"
+
+msgid "Batch factor"
+msgstr "Hệ số lô"
+
+msgid "Add price"
+msgstr "Thêm giá"
+
+msgid "Budget and limits"
+msgstr "Ngân sách và giới hạn"
+
+msgid "Monthly budget (USD)"
+msgstr "Ngân sách hằng tháng (USD)"
+
+msgid "Retry reserve %%"
+msgstr "Dự phòng thử lại %%"
+
+msgid "Guest fusion trials per session"
+msgstr "Số lần thử hợp nhất của khách mỗi phiên"
+
+msgid "Guest daily site quota"
+msgstr "Hạn mức hằng ngày của khách toàn trang"
+
+msgid "Guest requests per IP per hour"
+msgstr "Yêu cầu của khách mỗi IP mỗi giờ"
+
+msgid "Default user AI jobs per day"
+msgstr "Số tác vụ AI mặc định mỗi người dùng mỗi ngày"
+
+msgid "Publication policy"
+msgstr "Chính sách xuất bản"
+
+msgid "Author-confirmed"
+msgstr "Tác giả xác nhận"
+
+msgid "Pre-publication moderation"
+msgstr "Kiểm duyệt trước khi xuất bản"
+
+msgid "Paid AI enabled"
+msgstr "Bật AI trả phí"
+
+msgid "Audit log"
+msgstr "Nhật ký kiểm tra"
+
+msgid "When"
+msgstr "Khi nào"
+
+msgid "Who"
+msgstr "Ai"
+
+msgid "What"
+msgstr "Cái gì"
+
+msgid "Target"
+msgstr "Đối tượng"
+
+msgid "Result"
+msgstr "Kết quả"
+
+msgid "Management"
+msgstr "Quản lý"
+
+msgid "Overview"
+msgstr "Tổng quan"
+
+msgid "Users"
+msgstr "Người dùng"
+
+msgid "Public content"
+msgstr "Nội dung công khai"
+
+msgid "Moderation"
+msgstr "Kiểm duyệt"
+
+msgid "Reports"
+msgstr "Báo cáo"
+
+msgid "Taxonomy"
+msgstr "Phân loại"
+
+msgid "Glossary"
+msgstr "Bảng thuật ngữ"
+
+msgid "Sources"
+msgstr "Nguồn"
+
+msgid "Jobs"
+msgstr "Công việc"
+
+msgid "Import / export"
+msgstr "Nhập / xuất"
+
+msgid "Usage"
+msgstr "Mức dùng"
+
+msgid "Capacity"
+msgstr "Dung lượng"
+
+msgid "Confirm bulk action"
+msgstr "Xác nhận thao tác hàng loạt"
+
+msgid "items will be affected."
+msgstr "mục sẽ bị ảnh hưởng."
+
+msgid "Confirm"
+msgstr "Xác nhận"
+
+msgid "Affected IDs"
+msgstr "ID bị ảnh hưởng"
+
+msgid "Monthly capacity"
+msgstr "Dung lượng hằng tháng"
+
+msgid "Estimates only; labelled separately from actual spend (see Usage)."
+msgstr "Chỉ là ước tính; tách biệt với chi tiêu thực tế (xem Mức dùng)."
+
+msgid "Sample tokens per job"
+msgstr "Token mẫu mỗi tác vụ"
+
+msgid "Recalculate"
+msgstr "Tính lại"
+
+msgid "Owner"
+msgstr "Chủ sở hữu"
+
+msgid "trash"
+msgstr "thùng rác"
+
+msgid "Action on the selected rows, or on all matching rows if none are selected:"
+msgstr "Thao tác trên các dòng đã chọn, hoặc trên mọi dòng khớp nếu chưa chọn dòng nào:"
+
+msgid "Republish"
+msgstr "Xuất bản lại"
+
+msgid "Restore from trash"
+msgstr "Khôi phục từ thùng rác"
+
+msgid "Management overview"
+msgstr "Tổng quan quản lý"
+
+msgid "Awaiting moderation"
+msgstr "Đang chờ kiểm duyệt"
+
+msgid "Open reports"
+msgstr "Báo cáo đang mở"
+
+msgid "Failed jobs"
+msgstr "Công việc thất bại"
+
+msgid "Open jobs"
+msgstr "Công việc đang mở"
+
+msgid "Translations needing review"
+msgstr "Bản dịch cần duyệt"
+
+msgid "Taxonomy suggestions to review"
+msgstr "Gợi ý phân loại cần duyệt"
+
+msgid "AI budget"
+msgstr "Ngân sách AI"
+
+msgid "Limit"
+msgstr "Giới hạn"
+
+msgid "Settled"
+msgstr "Đã quyết toán"
+
+msgid "Reserved"
+msgstr "Đã đặt trước"
+
+msgid "Available"
+msgstr "Khả dụng"
+
+msgid "Exports contain public records only. Private prompt and clipboard bodies are never exported."
+msgstr "Bản xuất chỉ chứa bản ghi công khai. Nội dung prompt riêng tư và bảng nhớ tạm không bao giờ được xuất."
+
+msgid "Public items"
+msgstr "Mục công khai"
+
+msgid "Import taxonomy or glossary JSON"
+msgstr "Nhập JSON phân loại hoặc thuật ngữ"
+
+msgid "Term"
+msgstr "Thuật ngữ"
+
+msgid "Industry"
+msgstr "Ngành"
+
+msgid "Never translate"
+msgstr "Không dịch"
+
+msgid "Save entry"
+msgstr "Lưu mục"
+
+msgid "Protected"
+msgstr "Được bảo vệ"
+
+msgid "Kind"
+msgstr "Loại"
+
+msgid "Item"
+msgstr "Mục"
+
+msgid "Attempts"
+msgstr "Số lần thử"
+
+msgid "Error"
+msgstr "Lỗi"
+
+msgid "Publication review"
+msgstr "Duyệt xuất bản"
+
+msgid "Approve"
+msgstr "Phê duyệt"
+
+msgid "Reject"
+msgstr "Từ chối"
+
+msgid "Nothing awaiting review."
+msgstr "Không có gì chờ duyệt."
+
+msgid "Withdraw item"
+msgstr "Gỡ mục"
+
+msgid "Resolve"
+msgstr "Giải quyết"
+
+msgid "Dismiss"
+msgstr "Bỏ qua"
+
+msgid "No reports."
+msgstr "Không có báo cáo."
+
+msgid "Suggested taxonomy terms"
+msgstr "Thuật ngữ phân loại được gợi ý"
+
+msgid "Only the proposed term is shown; private prompt text is not visible here."
+msgstr "Chỉ hiển thị thuật ngữ được đề xuất; văn bản prompt riêng tư không hiển thị ở đây."
+
+msgid "Nothing to review."
+msgstr "Không có gì cần duyệt."
+
+msgid "Import sources"
+msgstr "Nguồn nhập"
+
+msgid "Platform"
+msgstr "Nền tảng"
+
+msgid "Allowed hosts"
+msgstr "Máy chủ được phép"
+
+msgid "Default license"
+msgstr "Giấy phép mặc định"
+
+msgid "Redistribution"
+msgstr "Phân phối lại"
+
+msgid "Requests/min"
+msgstr "Yêu cầu/phút"
+
+msgid "Add source"
+msgstr "Thêm nguồn"
+
+msgid "Review AI-suggested terms"
+msgstr "Duyệt thuật ngữ do AI gợi ý"
+
+msgid "Parent"
+msgstr "Cha"
+
+msgid "Order"
+msgstr "Thứ tự"
+
+msgid "New parent ID"
+msgstr "ID cha mới"
+
+msgid "parent id"
+msgstr "ID cha"
+
+msgid "Add category"
+msgstr "Thêm danh mục"
+
+msgid "Merge categories"
+msgstr "Gộp danh mục"
+
+msgid "From"
+msgstr "Từ"
+
+msgid "Into"
+msgstr "Vào"
+
+msgid "Merge"
+msgstr "Gộp"
+
+msgid "Items"
+msgstr "Mục"
+
+msgid "Curated page"
+msgstr "Trang tuyển chọn"
+
+msgid "Curated — remove"
+msgstr "Tuyển chọn — gỡ"
+
+msgid "Make curated"
+msgstr "Đặt làm tuyển chọn"
+
+msgid "Add tag"
+msgstr "Thêm thẻ"
+
+msgid "Curated"
+msgstr "Tuyển chọn"
+
+msgid "Merge tags"
+msgstr "Gộp thẻ"
+
+msgid "Aliases"
+msgstr "Bí danh"
+
+msgid "Expansion"
+msgstr "Dạng mở rộng"
+
+msgid "Target kind"
+msgstr "Loại đối tượng"
+
+msgid "Target ID"
+msgstr "ID đối tượng"
+
+msgid "Add alias"
+msgstr "Thêm bí danh"
+
+msgid "Retry all failed (this filter)"
+msgstr "Thử lại mọi mục lỗi (bộ lọc này)"
+
+msgid "AI usage"
+msgstr "Mức dùng AI"
+
+msgid "Period"
+msgstr "Giai đoạn"
+
+msgid "Show"
+msgstr "Hiển thị"
+
+msgid "Actual spend"
+msgstr "Chi tiêu thực tế"
+
+msgid "Remaining"
+msgstr "Còn lại"
+
+msgid "Pending jobs"
+msgstr "Công việc đang chờ"
+
+msgid "Retried jobs"
+msgstr "Công việc đã thử lại"
+
+msgid "By"
+msgstr "Theo"
+
+msgid "Input tokens"
+msgstr "Token đầu vào"
+
+msgid "Output tokens"
+msgstr "Token đầu ra"
+
+msgid "Retries"
+msgstr "Lần thử lại"
+
+msgid "By user"
+msgstr "Theo người dùng"
+
+msgid "Ambiguous reservations"
+msgstr "Khoản đặt trước không rõ ràng"
+
+msgid "Release"
+msgstr "Giải phóng"
+
+msgid "Estimated throughput"
+msgstr "Thông lượng ước tính"
+
+msgid "estimate, not actual spend"
+msgstr "ước tính, không phải chi tiêu thực tế"
+
+msgid "Role"
+msgstr "Vai trò"
+
+msgid "Active"
+msgstr "Hoạt động"
+
+msgid "Suspended"
+msgstr "Bị đình chỉ"
+
+msgid "Public"
+msgstr "Công khai"
+
+msgid "AI spend"
+msgstr "Chi tiêu AI"
+
+msgid "Change role"
+msgstr "Đổi vai trò"
+
+msgid "Suspend account"
+msgstr "Đình chỉ tài khoản"
+
+msgid "Reactivate account"
+msgstr "Kích hoạt lại tài khoản"
+
+msgid "Daily AI jobs"
+msgstr "Tác vụ AI mỗi ngày"
+
+msgid "Monthly AI USD"
+msgstr "USD AI hằng tháng"
+
+msgid "Save quota"
+msgstr "Lưu hạn mức"
+
+msgid "Recent changes"
+msgstr "Thay đổi gần đây"
+
+msgid "Search users"
+msgstr "Tìm người dùng"
+
+msgid "Username"
+msgstr "Tên người dùng"
+
+msgid "Joined"
+msgstr "Ngày tham gia"

@@ -1,0 +1,1720 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ru\n"
+
+msgid "Email (optional, for password recovery)"
+msgstr "Эл. почта (необязательно, для восстановления пароля)"
+
+msgid "Interface language"
+msgstr "Язык интерфейса"
+
+msgid "Preferred authoring language"
+msgstr "Предпочитаемый язык написания"
+
+msgid "Content viewing and copying language"
+msgstr "Язык просмотра и копирования контента"
+
+msgid "Same as interface"
+msgstr "Как интерфейс"
+
+msgid "Welcome to PRTHub. Your account is ready."
+msgstr "Добро пожаловать в PRTHub. Ваш аккаунт готов."
+
+msgid "We sent a verification link to your email address."
+msgstr "Мы отправили ссылку для подтверждения на вашу почту."
+
+msgid "Preferences saved."
+msgstr "Настройки сохранены."
+
+msgid "Verify your PRTHub email"
+msgstr "Подтвердите почту PRTHub"
+
+msgid "Email verified. You can now use it for password recovery."
+msgstr "Почта подтверждена. Теперь её можно использовать для восстановления пароля."
+
+msgid "This verification link is invalid or has expired."
+msgstr "Ссылка для подтверждения недействительна или устарела."
+
+msgid "The entry is empty."
+msgstr "Запись пуста."
+
+msgid "Saved to My Clipboard."
+msgstr "Сохранено в мой буфер."
+
+msgid "Deleted."
+msgstr "Удалено."
+
+msgid "Converted to a private fragment. Your clipboard entry is unchanged."
+msgstr "Преобразовано в личный фрагмент. Запись в буфере не изменилась."
+
+msgid "Added to Composer"
+msgstr "Добавлено в конструктор"
+
+msgid "Same request as before: showing the existing result."
+msgstr "Тот же запрос: показан существующий результат."
+
+msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
+msgstr "Проверьте отмеченные пункты перед сохранением: отсутствует защищённый текст или изменён заблокированный фрагмент."
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "Объединённый промпт принят. Его по-прежнему можно изменить, скопировать или сохранить."
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "Фрагмент обновлён до более новой ревизии."
+
+msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
+msgstr "Объединённый черновик помечен. Исправьте его или подтвердите сохранение."
+
+msgid "Composition saved privately."
+msgstr "Композиция сохранена как личная."
+
+msgid "Folder created."
+msgstr "Папка создана."
+
+msgid "Enter a folder name."
+msgstr "Введите название папки."
+
+msgid "Folder deleted. Its favorites remain in your default list."
+msgstr "Папка удалена. Избранное осталось в списке по умолчанию."
+
+msgid "Favorite moved."
+msgstr "Избранное перемещено."
+
+msgid "Saved privately. The original text is stored exactly as entered."
+msgstr "Сохранено как личное. Исходный текст хранится в точности как введён."
+
+msgid "Enter a valid URL."
+msgstr "Введите корректный URL."
+
+msgid "This URL is not a supported source. Use “Paste from another platform” and record the source and licence."
+msgstr "Этот URL не поддерживается. Используйте «Вставить с другой платформы» и укажите источник и лицензию."
+
+msgid "The source could not be reached. Try again later."
+msgstr "Не удалось связаться с источником. Повторите позже."
+
+msgid "Composition"
+msgstr "Композиция"
+
+msgid "Saved as a new private revision. Any published version is unchanged."
+msgstr "Сохранено как новая личная ревизия. Опубликованная версия не изменилась."
+
+msgid "This item cannot be published yet. Resolve the issues listed below."
+msgstr "Элемент пока нельзя опубликовать. Устраните перечисленные ниже проблемы."
+
+msgid "Submitted for review. It becomes public after an operator approves it."
+msgstr "Отправлено на проверку. Станет публичным после одобрения оператором."
+
+msgid "Published. Translations into all site languages have been queued."
+msgstr "Опубликовано. Переводы на все языки сайта поставлены в очередь."
+
+msgid "The item is private again. Public links no longer show it."
+msgstr "Элемент снова личный. Публичные ссылки его больше не показывают."
+
+msgid "Publication withdrawn. Public access stopped immediately."
+msgstr "Публикация отозвана. Публичный доступ немедленно прекращён."
+
+msgid "Moved to trash. You can restore it from My Library."
+msgstr "Перемещено в корзину. Восстановить можно в «Моей библиотеке»."
+
+msgid "Restored."
+msgstr "Восстановлено."
+
+msgid "Translation saved and marked human-reviewed."
+msgstr "Перевод сохранён и помечен как проверенный человеком."
+
+msgid "Type"
+msgstr "Тип"
+
+msgid "Complete prompt"
+msgstr "Полный промпт"
+
+msgid "Fragment"
+msgstr "Фрагмент"
+
+msgid "Title"
+msgstr "Заголовок"
+
+msgid "Summary"
+msgstr "Краткое описание"
+
+msgid "Prompt text"
+msgstr "Текст промпта"
+
+msgid "Source language"
+msgstr "Исходный язык"
+
+msgid "Detect automatically"
+msgstr "Определять автоматически"
+
+msgid "Primary category"
+msgstr "Основная категория"
+
+msgid "Additional categories"
+msgstr "Дополнительные категории"
+
+msgid "Tags"
+msgstr "Теги"
+
+msgid "License"
+msgstr "Лицензия"
+
+msgid "Sharing rights"
+msgstr "Права на распространение"
+
+msgid "I may share this publicly"
+msgstr "Я вправе публиковать это"
+
+msgid "Unknown"
+msgstr "Неизвестно"
+
+msgid "Not allowed"
+msgstr "Не разрешено"
+
+msgid "Attribution"
+msgstr "Указание авторства"
+
+msgid "Allow others to save copies"
+msgstr "Разрешить другим сохранять копии"
+
+msgid "Variables (one per line: name | description)"
+msgstr "Переменные (по одной в строке: имя | описание)"
+
+msgid "Keep-verbatim passages (separate with a line containing ---)"
+msgstr "Дословные фрагменты (разделяйте строкой с ---)"
+
+msgid "Source platform"
+msgstr "Платформа-источник"
+
+msgid "Source URL"
+msgstr "URL источника"
+
+msgid "Original author"
+msgstr "Исходный автор"
+
+msgid "The author does not permit copies of this item."
+msgstr "Автор не разрешает копировать этот элемент."
+
+msgid "Saved a private copy. The original and its author are unchanged."
+msgstr "Личная копия сохранена. Оригинал и его автор не изменились."
+
+msgid "Thank you. An operator will review this report."
+msgstr "Спасибо. Оператор рассмотрит эту жалобу."
+
+msgid "Only site administrators can change roles."
+msgstr "Только администраторы сайта могут менять роли."
+
+msgid "You cannot suspend yourself."
+msgstr "Нельзя заблокировать самого себя."
+
+msgid "Saved."
+msgstr "Сохранено."
+
+msgid "Choose a new, unique category ID."
+msgstr "Выберите новый уникальный ID категории."
+
+msgid "Choose a new, unique tag ID."
+msgstr "Выберите новый уникальный ID тега."
+
+msgid "Enter the alias term."
+msgstr "Введите термин-псевдоним."
+
+msgid "Glossary updated (version %(v)s)."
+msgstr "Глоссарий обновлён (версия %(v)s)."
+
+msgid "%(n)s of %(m)s items changed."
+msgstr "Изменено элементов: %(n)s из %(m)s."
+
+msgid "The file is not valid JSON."
+msgstr "Файл не является корректным JSON."
+
+msgid "Unsupported import scope."
+msgstr "Неподдерживаемая область импорта."
+
+msgid "Imported %(n)s records."
+msgstr "Импортировано записей: %(n)s."
+
+msgid "Key saved: %(m)s"
+msgstr "Ключ сохранён: %(m)s"
+
+msgid "Key not saved: %(e)s"
+msgstr "Ключ не сохранён: %(e)s"
+
+msgid "Rotated. Active key: %(m)s"
+msgstr "Ротация выполнена. Активный ключ: %(m)s"
+
+msgid "Model %(m)s is not verified for this account. Run the catalog check."
+msgstr "Модель %(m)s не проверена для этого аккаунта. Запустите проверку каталога."
+
+msgid "Enter valid prices."
+msgstr "Введите корректные цены."
+
+msgid "Enter a valid amount."
+msgstr "Введите корректную сумму."
+
+msgid "Key works: %(n)s models visible."
+msgstr "Ключ работает: доступно моделей — %(n)s."
+
+msgid "Key test failed: %(e)s"
+msgstr "Не удалось проверить ключ: %(e)s"
+
+msgid "Catalog check failed: %(e)s"
+msgstr "Не удалось проверить каталог: %(e)s"
+
+msgid "Catalog checked: %(n)s models visible to this account."
+msgstr "Каталог проверен: для аккаунта доступно моделей — %(n)s."
+
+msgid "Access denied"
+msgstr "Доступ запрещён"
+
+msgid "You do not have permission for this action."
+msgstr "У вас нет прав на это действие."
+
+msgid "Not found"
+msgstr "Не найдено"
+
+msgid "This page does not exist or is not available to you."
+msgstr "Страница не существует или недоступна вам."
+
+msgid "Back to the library"
+msgstr "Назад в библиотеку"
+
+msgid "Sign in"
+msgstr "Войти"
+
+msgid "Too many failed attempts. Please wait 15 minutes and try again."
+msgstr "Слишком много неудачных попыток. Подождите 15 минут и повторите."
+
+msgid "Forgot your password?"
+msgstr "Забыли пароль?"
+
+msgid "Register"
+msgstr "Регистрация"
+
+msgid "Reset password"
+msgstr "Сбросить пароль"
+
+msgid "Recovery links are sent only to verified email addresses."
+msgstr "Ссылки для восстановления отправляются только на подтверждённые адреса."
+
+msgid "Send link"
+msgstr "Отправить ссылку"
+
+msgid "Choose a new password"
+msgstr "Задайте новый пароль"
+
+msgid "Save"
+msgstr "Сохранить"
+
+msgid "Check your email"
+msgstr "Проверьте почту"
+
+msgid "If a verified account uses that address, a reset link is on its way."
+msgstr "Если подтверждённый аккаунт использует этот адрес, ссылка для сброса уже отправлена."
+
+msgid "Reset your PRTHub password:"
+msgstr "Сбросьте пароль PRTHub:"
+
+msgid "Preferences"
+msgstr "Настройки"
+
+msgid "Email verified"
+msgstr "Почта подтверждена"
+
+msgid "Email not verified yet — check your inbox."
+msgstr "Почта ещё не подтверждена — проверьте входящие."
+
+msgid "Create your account"
+msgstr "Создайте аккаунт"
+
+msgid "A username and password are enough. Email is optional and only used for password recovery after you verify it."
+msgstr "Достаточно имени пользователя и пароля. Почта необязательна и после подтверждения используется только для восстановления пароля."
+
+msgid "Already registered?"
+msgstr "Уже есть аккаунт?"
+
+msgid "Find industry-specific AI prompts, copy them instantly, save fragments and combine them into complete prompts."
+msgstr "Находите отраслевые ИИ-промпты, копируйте их сразу, сохраняйте фрагменты и собирайте полные промпты."
+
+msgid "Copied"
+msgstr "Скопировано"
+
+msgid "Copy failed"
+msgstr "Не удалось скопировать"
+
+msgid "Inserted at cursor"
+msgstr "Вставлено в позицию курсора"
+
+msgid "Skip to content"
+msgstr "Перейти к содержимому"
+
+msgid "Main"
+msgstr "Основное"
+
+msgid "Library"
+msgstr "Библиотека"
+
+msgid "My Library"
+msgstr "Моя библиотека"
+
+msgid "Favorites"
+msgstr "Избранное"
+
+msgid "Composer"
+msgstr "Конструктор"
+
+msgid "My Clipboard"
+msgstr "Мой буфер"
+
+msgid "New or Import"
+msgstr "Создать или импорт"
+
+msgid "Manage"
+msgstr "Управление"
+
+msgid "Switch"
+msgstr "Сменить"
+
+msgid "Sign out"
+msgstr "Выйти"
+
+msgid "Prompts you can copy, save and combine."
+msgstr "Промпты, которые можно копировать, сохранять и объединять."
+
+msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
+msgstr "Функции ИИ отправляют настроенному провайдеру (по умолчанию OpenAI) только текст, необходимый для задачи. Просмотр, поиск, избранное, копирование и чтение переводов никогда не обращаются к модели."
+
+msgid "converted to fragment"
+msgstr "преобразовано во фрагмент"
+
+msgid "Copy"
+msgstr "Копировать"
+
+msgid "Unpin"
+msgstr "Открепить"
+
+msgid "Pin"
+msgstr "Закрепить"
+
+msgid "Edit"
+msgstr "Изменить"
+
+msgid "Convert to Prompt Fragment"
+msgstr "Преобразовать во фрагмент промпта"
+
+msgid "Delete"
+msgstr "Удалить"
+
+msgid "Your clipboard is empty or nothing matches."
+msgstr "Буфер пуст или ничего не найдено."
+
+msgid "Search clipboard"
+msgstr "Поиск в буфере"
+
+msgid "Insert puts the entry at the cursor in the prompt text."
+msgstr "«Вставить» помещает запись в позицию курсора в тексте промпта."
+
+msgid "Insert"
+msgstr "Вставить"
+
+msgid "No entries."
+msgstr "Записей нет."
+
+msgid "New entry"
+msgstr "Новая запись"
+
+msgid "Edit clipboard entry"
+msgstr "Изменить запись буфера"
+
+msgid "New clipboard entry"
+msgstr "Новая запись буфера"
+
+msgid "Title (optional — the first line is used)"
+msgstr "Заголовок (необязательно — берётся первая строка)"
+
+msgid "Text"
+msgstr "Текст"
+
+msgid "Whitespace, tabs, indentation and line breaks are kept exactly."
+msgstr "Пробелы, табуляции, отступы и переводы строк сохраняются точно."
+
+msgid "Tags (comma-separated)"
+msgstr "Теги (через запятую)"
+
+msgid "Cancel"
+msgstr "Отмена"
+
+msgid "Private text you paste often — plain text, code or tab-separated rows. Available on every device you sign in to. Ordinary entries never use AI."
+msgstr "Личный текст, который вы часто вставляете: обычный текст, код или строки с табуляцией. Доступен на всех устройствах, где вы вошли. Обычные записи никогда не используют ИИ."
+
+msgid "Remove filter"
+msgstr "Убрать фильтр"
+
+msgid "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
+msgstr "Композиция пуста. Нажмите «Добавить в конструктор» у любого промпта или фрагмента."
+
+msgid "Browse the library"
+msgstr "Просмотреть библиотеку"
+
+msgid "Ordered fragments"
+msgstr "Упорядоченные фрагменты"
+
+msgid "Own text"
+msgstr "Собственный текст"
+
+msgid "Move up"
+msgstr "Вверх"
+
+msgid "Move down"
+msgstr "Вниз"
+
+msgid "Keep verbatim"
+msgstr "Сохранить дословно"
+
+msgid "Remove"
+msgstr "Убрать"
+
+msgid "Update"
+msgstr "Обновить"
+
+msgid "Add your own text"
+msgstr "Добавить свой текст"
+
+msgid "Add"
+msgstr "Добавить"
+
+msgid "Newer revision available"
+msgstr "Доступна более новая ревизия"
+
+msgid "Upgrade this composition"
+msgstr "Обновить эту композицию"
+
+msgid "Ordered original"
+msgstr "Исходный текст по порядку"
+
+msgid "Always available — no AI needed."
+msgstr "Всегда доступно, ИИ не нужен."
+
+msgid "Preview with your values"
+msgstr "Просмотр с вашими значениями"
+
+msgid "Copy ordered original"
+msgstr "Копировать исходный текст"
+
+msgid "Conflicting requirements"
+msgstr "Конфликт требований"
+
+msgid "Output format conflict"
+msgstr "Конфликт формата вывода"
+
+msgid "Apply my choice and fuse"
+msgstr "Применить выбор и объединить"
+
+msgid "Fuse with AI"
+msgstr "Объединить с помощью ИИ"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "Идёт объединение… исходный текст по порядку остаётся выше."
+
+msgid "Fusion did not complete:"
+msgstr "Объединение не завершено:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "Скопируйте или отредактируйте исходный текст по порядку."
+
+msgid "All protected text and locked passages are present."
+msgstr "Весь защищённый текст и заблокированные фрагменты на месте."
+
+msgid "Check before confirming:"
+msgstr "Проверьте перед подтверждением:"
+
+msgid "locked passage missing"
+msgstr "отсутствует заблокированный фрагмент"
+
+msgid "Your conflict decisions were applied."
+msgstr "Ваши решения по конфликтам применены."
+
+msgid "Fused draft (editable)"
+msgstr "Объединённый черновик (можно править)"
+
+msgid "Fused draft"
+msgstr "Объединённый черновик"
+
+msgid "Accept edits"
+msgstr "Принять правки"
+
+msgid "Copy fused prompt"
+msgstr "Копировать объединённый промпт"
+
+msgid "Source fragments"
+msgstr "Исходные фрагменты"
+
+msgid "Fuse again (same request)"
+msgstr "Объединить снова (тот же запрос)"
+
+msgid "Regenerate (new request)"
+msgstr "Сгенерировать заново (новый запрос)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "ИИ не настроен; копирование исходного текста по порядку по-прежнему работает."
+
+msgid "Goal and variables"
+msgstr "Цель и переменные"
+
+msgid "Task goal (optional)"
+msgstr "Цель задачи (необязательно)"
+
+msgid "Named variables"
+msgstr "Именованные переменные"
+
+msgid "Variable name"
+msgstr "Имя переменной"
+
+msgid "Description"
+msgstr "Описание"
+
+msgid "New variable name"
+msgstr "Имя новой переменной"
+
+msgid "Save goal and variables"
+msgstr "Сохранить цель и переменные"
+
+msgid "Your values (this device only)"
+msgstr "Ваши значения (только на этом устройстве)"
+
+msgid "Values such as customer names stay in this browser. They are used only for preview and copy, never saved or published."
+msgstr "Значения вроде имён клиентов остаются в этом браузере. Они используются только для просмотра и копирования и никогда не сохраняются и не публикуются."
+
+msgid "Clear values"
+msgstr "Очистить значения"
+
+msgid "Accepted fused prompt"
+msgstr "Принятый объединённый промпт"
+
+msgid "Save even though the draft is flagged"
+msgstr "Сохранить, даже если черновик помечен"
+
+msgid "Save composition privately"
+msgstr "Сохранить композицию как личную"
+
+msgid "Sign in to save. Your selection is kept."
+msgstr "Войдите, чтобы сохранить. Ваш выбор сохранится."
+
+msgid "Start a new composition"
+msgstr "Начать новую композицию"
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "Собирайте фрагменты из разных категорий, упорядочивайте их, добавляйте свой текст, затем копируйте исходный текст по порядку или объединяйте его с помощью ИИ в связный промпт."
+
+msgid "by"
+msgstr "автор"
+
+msgid "Add to Composer"
+msgstr "Добавить в конструктор"
+
+msgid "Folder"
+msgstr "Папка"
+
+msgid "No folder"
+msgstr "Без папки"
+
+msgid "Move"
+msgstr "Переместить"
+
+msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
+msgstr "Пока нет избранного. Нажмите ☆ «В избранное» на любой карточке или странице."
+
+msgid "%(n)s favorite is no longer available (withdrawn or made private)."
+msgstr "Избранных больше недоступно: %(n)s (отозваны или стали личными)."
+
+msgid "Folders"
+msgstr "Папки"
+
+msgid "All favorites (default list)"
+msgstr "Всё избранное (список по умолчанию)"
+
+msgid "New folder"
+msgstr "Новая папка"
+
+msgid "Create"
+msgstr "Создать"
+
+msgid "Rename folder"
+msgstr "Переименовать папку"
+
+msgid "Rename"
+msgstr "Переименовать"
+
+msgid "Delete folder"
+msgstr "Удалить папку"
+
+msgid "Language shown"
+msgstr "Язык отображения"
+
+msgid "original"
+msgstr "оригинал"
+
+msgid "Published"
+msgstr "Опубликовано"
+
+msgid "Withdrawn"
+msgstr "Отозвано"
+
+msgid "Private"
+msgstr "Личное"
+
+msgid "Quick preview"
+msgstr "Быстрый просмотр"
+
+msgid "Import"
+msgstr "Импорт"
+
+msgid "No results."
+msgstr "Ничего не найдено."
+
+msgid "Favorited"
+msgstr "В избранном"
+
+msgid "Favorite"
+msgstr "В избранное"
+
+msgid "Added to favorites"
+msgstr "Добавлено в избранное"
+
+msgid "Removed from favorites"
+msgstr "Удалено из избранного"
+
+msgid "Optional — the first line is used if empty."
+msgstr "Необязательно: если пусто, берётся первая строка."
+
+msgid "Status"
+msgstr "Статус"
+
+msgid "Already in your library with identical content. The existing revision was reused; nothing was charged."
+msgstr "Уже есть в вашей библиотеке с тем же содержимым. Использована существующая ревизия; плата не списана."
+
+msgid "Open the imported prompt"
+msgstr "Открыть импортированный промпт"
+
+msgid "Open full page"
+msgstr "Открыть страницу"
+
+msgid "Showing the original (%(lang)s). The %(req)s version is not ready yet."
+msgstr "Показан оригинал (%(lang)s). Версия на языке «%(req)s» ещё не готова."
+
+msgid "This translation is flagged for review."
+msgstr "Этот перевод помечен для проверки."
+
+msgid "Fill variables (kept on this device only)"
+msgstr "Заполнить переменные (хранятся только на этом устройстве)"
+
+msgid "Copy with values"
+msgstr "Копировать со значениями"
+
+msgid "Copy template"
+msgstr "Копировать шаблон"
+
+msgid "Active filters"
+msgstr "Активные фильтры"
+
+msgid "Category"
+msgstr "Категория"
+
+msgid "%(n)s result"
+msgstr "Результатов: %(n)s"
+
+msgid "No clipboard entries match."
+msgstr "Подходящих записей буфера нет."
+
+msgid "Nothing matches yet. Try fewer words, another spelling or a parent category."
+msgstr "Пока ничего не найдено. Попробуйте меньше слов, другое написание или родительскую категорию."
+
+msgid "No prompts here yet."
+msgstr "Здесь пока нет промптов."
+
+msgid "Pages"
+msgstr "Страницы"
+
+msgid "Previous"
+msgstr "Назад"
+
+msgid "Page %(a)s of %(b)s"
+msgstr "Страница %(a)s из %(b)s"
+
+msgid "Next"
+msgstr "Далее"
+
+msgid "AI suggestions"
+msgstr "Предложения ИИ"
+
+msgid "No AI organisation was requested for this revision."
+msgstr "Для этой ревизии ИИ-организация не запрашивалась."
+
+msgid "Organising in the background… you can keep editing and copying."
+msgstr "Идёт обработка в фоне… вы можете продолжать редактировать и копировать."
+
+msgid "AI organisation is unavailable for this revision:"
+msgstr "ИИ-организация для этой ревизии недоступна:"
+
+msgid "Your original is saved and can be copied, categorised and tagged manually."
+msgstr "Ваш оригинал сохранён; его можно копировать, а также вручную категоризировать и помечать тегами."
+
+msgid "operator review"
+msgstr "проверка оператором"
+
+msgid "Source passage"
+msgstr "Исходный фрагмент"
+
+msgid "Edit suggestion"
+msgstr "Изменить предложение"
+
+msgid "Accept edited"
+msgstr "Принять изменённый вариант"
+
+msgid "Accept"
+msgstr "Принять"
+
+msgid "Discard"
+msgstr "Отклонить"
+
+msgid "Open the new fragment"
+msgstr "Открыть новый фрагмент"
+
+msgid "prompts"
+msgstr "промпты"
+
+msgid "Copy-ready AI prompts and reusable fragments for %(c)s."
+msgstr "Готовые к копированию ИИ-промпты и повторно используемые фрагменты для категории «%(c)s»."
+
+msgid "Breadcrumb"
+msgstr "Навигационная цепочка"
+
+msgid "human-reviewed"
+msgstr "проверено человеком"
+
+msgid "translation"
+msgstr "перевод"
+
+msgid "Save a copy"
+msgstr "Сохранить копию"
+
+msgid "Save to My Clipboard"
+msgstr "Сохранить в мой буфер"
+
+msgid "Plain text"
+msgstr "Простой текст"
+
+msgid "Open in Composer"
+msgstr "Открыть в конструкторе"
+
+msgid "Languages"
+msgstr "Языки"
+
+msgid "ready"
+msgstr "готово"
+
+msgid "Translation status"
+msgstr "Статус перевода"
+
+msgid "About"
+msgstr "О материале"
+
+msgid "Author"
+msgstr "Автор"
+
+msgid "Source"
+msgstr "Источник"
+
+msgid "Copied from"
+msgstr "Скопировано из"
+
+msgid "Revision"
+msgstr "Ревизия"
+
+msgid "Categories"
+msgstr "Категории"
+
+msgid "Built from"
+msgstr "Состоит из"
+
+msgid "Report"
+msgstr "Пожаловаться"
+
+msgid "Reason"
+msgstr "Причина"
+
+msgid "Copyright / license"
+msgstr "Авторское право / лицензия"
+
+msgid "Spam"
+msgstr "Спам"
+
+msgid "Harmful content"
+msgstr "Вредный контент"
+
+msgid "Wrong or broken"
+msgstr "Ошибка или повреждение"
+
+msgid "Other"
+msgstr "Другое"
+
+msgid "Details"
+msgstr "Подробности"
+
+msgid "Send report"
+msgstr "Отправить жалобу"
+
+msgid "This draft differs from the published version, which stays unchanged until you publish again."
+msgstr "Этот черновик отличается от опубликованной версии, которая не изменится, пока вы не опубликуете снова."
+
+msgid "View"
+msgstr "Просмотр"
+
+msgid "Revisions"
+msgstr "Ревизии"
+
+msgid "Translations"
+msgstr "Переводы"
+
+msgid "Publish this revision"
+msgstr "Опубликовать эту ревизию"
+
+msgid "Publish…"
+msgstr "Опубликовать…"
+
+msgid "Withdraw"
+msgstr "Отозвать"
+
+msgid "Make private"
+msgstr "Сделать личным"
+
+msgid "Move to trash"
+msgstr "В корзину"
+
+msgid "Save new revision"
+msgstr "Сохранить как новую ревизию"
+
+msgid "Selection → clipboard form"
+msgstr "Выделение → форма буфера"
+
+msgid "Loading AI suggestions…"
+msgstr "Загрузка предложений ИИ…"
+
+msgid "Loading clipboard…"
+msgstr "Загрузка буфера…"
+
+msgid "Background work"
+msgstr "Фоновые задачи"
+
+msgid "None"
+msgstr "Нет"
+
+msgid "PRTHub — industry prompts to copy, save and combine"
+msgstr "PRTHub — отраслевые промпты: копируйте, сохраняйте, объединяйте"
+
+msgid "Prompt library"
+msgstr "Библиотека промптов"
+
+msgid "Industry categories"
+msgstr "Отраслевые категории"
+
+msgid "Industries"
+msgstr "Отрасли"
+
+msgid "Close"
+msgstr "Закрыть"
+
+msgid "All industries"
+msgstr "Все отрасли"
+
+msgid "Popular tags"
+msgstr "Популярные теги"
+
+msgid "Search prompts"
+msgstr "Поиск промптов"
+
+msgid "e.g. RS-485, 运放, schematic review"
+msgstr "напр. RS-485, операционный усилитель, проверка схемы"
+
+msgid "Suggestions"
+msgstr "Подсказки"
+
+msgid "Scope"
+msgstr "Область"
+
+msgid "All public"
+msgstr "Все публичные"
+
+msgid "Current category"
+msgstr "Текущая категория"
+
+msgid "My favorites"
+msgstr "Моё избранное"
+
+msgid "My private prompts"
+msgstr "Мои личные промпты"
+
+msgid "My clipboard"
+msgstr "Мой буфер обмена"
+
+msgid "Sort"
+msgstr "Сортировка"
+
+msgid "Relevance"
+msgstr "Релевантность"
+
+msgid "Newest"
+msgstr "Новые"
+
+msgid "Most favorited"
+msgstr "Чаще в избранном"
+
+msgid "Search"
+msgstr "Найти"
+
+msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
+msgstr "Работают точные идентификаторы, псевдонимы, части слов и опечатки. Поиск никогда не использует ИИ."
+
+msgid "All types"
+msgstr "Все типы"
+
+msgid "Complete prompts"
+msgstr "Полные промпты"
+
+msgid "Fragments"
+msgstr "Фрагменты"
+
+msgid "Compositions"
+msgstr "Композиции"
+
+msgid "Any status"
+msgstr "Любой статус"
+
+msgid "Trash"
+msgstr "Корзина"
+
+msgid "Filter"
+msgstr "Фильтр"
+
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "Ищите личные промпты в библиотеке с областью «Мои личные промпты»."
+
+msgid "translations pending"
+msgstr "переводы ожидают"
+
+msgid "draft differs from published"
+msgstr "черновик отличается от опубликованного"
+
+msgid "Restore"
+msgstr "Восстановить"
+
+msgid "Nothing here yet. Write a prompt, save a fragment or import one."
+msgstr "Здесь пока пусто. Напишите промпт, сохраните фрагмент или импортируйте его."
+
+msgid "Write a prompt or fragment"
+msgstr "Написать промпт или фрагмент"
+
+msgid "Paste from another platform"
+msgstr "Вставить с другой платформы"
+
+msgid "Import from a supported source"
+msgstr "Импорт из поддерживаемого источника"
+
+msgid "Import by URL"
+msgstr "Импорт по URL"
+
+msgid "Supported sources:"
+msgstr "Поддерживаемые источники:"
+
+msgid "The request is saved first and fetched in the background."
+msgstr "Запрос сначала сохраняется, затем загружается в фоне."
+
+msgid "Search %(n)s"
+msgstr "Искать: %(n)s"
+
+msgid "Search terms"
+msgstr "Поисковые слова"
+
+msgid "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private."
+msgstr "Вставляйте только материалы, которые вы вправе обрабатывать. Укажите источник и лицензию; при неизвестных правах материал остаётся личным."
+
+msgid "Save privately"
+msgstr "Сохранить как личное"
+
+msgid "The original is saved immediately; AI organisation runs in the background."
+msgstr "Оригинал сохраняется сразу; ИИ-обработка идёт в фоне."
+
+msgid "Publish"
+msgstr "Опубликовать"
+
+msgid "This is exactly what becomes public. Per-use variable values are never published; placeholders stay as they are."
+msgstr "Именно это станет публичным. Значения переменных для конкретного использования никогда не публикуются; плейсхолдеры остаются как есть."
+
+msgid "Resolve before publishing"
+msgstr "Исправьте перед публикацией"
+
+msgid "Sharing rights are unclear or not allowed for this licence. Choose a shareable licence and confirm you may share it."
+msgstr "Права на распространение неясны или не разрешены этой лицензией. Выберите разрешающую лицензию и подтвердите, что вправе делиться."
+
+msgid "This licence requires an attribution notice."
+msgstr "Эта лицензия требует указания авторства."
+
+msgid "This composition uses fragments that are not public. Remove them, or publish a shareable version you own and select it."
+msgstr "Эта композиция использует непубличные фрагменты. Удалите их или опубликуйте принадлежащую вам версию и выберите её."
+
+msgid "Public template"
+msgstr "Публичный шаблон"
+
+msgid "Variables"
+msgstr "Переменные"
+
+msgid "Public fields"
+msgstr "Публичные поля"
+
+msgid "Referenced revisions"
+msgstr "Используемые ревизии"
+
+msgid "public"
+msgstr "публичный"
+
+msgid "your private fragment"
+msgstr "ваш личный фрагмент"
+
+msgid "withdrawn"
+msgstr "отозван"
+
+msgid "not public"
+msgstr "не публичный"
+
+msgid "Publish that fragment"
+msgstr "Опубликовать этот фрагмент"
+
+msgid "Pre-publication moderation is on: an operator reviews this before it becomes public."
+msgstr "Включена премодерация: оператор проверит это до публикации."
+
+msgid "Confirm and publish"
+msgstr "Подтвердить и опубликовать"
+
+msgid "Back to editor"
+msgstr "Назад в редактор"
+
+msgid "Origin"
+msgstr "Происхождение"
+
+msgid "Created"
+msgstr "Создано"
+
+msgid "published"
+msgstr "опубликовано"
+
+msgid "current"
+msgstr "текущая"
+
+msgid "Compare"
+msgstr "Сравнить"
+
+msgid "Prompts tagged %(t)s."
+msgstr "Промпты с тегом %(t)s."
+
+msgid "Correct translation"
+msgstr "Исправить перевод"
+
+msgid "Translation"
+msgstr "Перевод"
+
+msgid "Lock this human correction (retries and late results will not overwrite it)"
+msgstr "Заблокировать эту правку (повторы и запоздавшие результаты её не перезапишут)"
+
+msgid "Save as human-reviewed"
+msgstr "Сохранить как проверенное человеком"
+
+msgid "Original language"
+msgstr "Язык оригинала"
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Review"
+msgstr "Проверка"
+
+msgid "Model"
+msgstr "Модель"
+
+msgid "Updated"
+msgstr "Обновлено"
+
+msgid "Correct and lock"
+msgstr "Исправить и заблокировать"
+
+msgid "Retry"
+msgstr "Повторить"
+
+msgid "No translations scheduled for this revision."
+msgstr "Для этой ревизии переводы не запланированы."
+
+msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
+msgstr "Оценка в ожидании: нет пригодного образца стоимости. Введите примерное число токенов на странице ёмкости или выполните несколько задач."
+
+msgid "Estimated available funds"
+msgstr "Оценка доступных средств"
+
+msgid "Private-only items"
+msgstr "Только личные элементы"
+
+msgid "Public-only items"
+msgstr "Только публичные элементы"
+
+msgid "Weighted mix"
+msgstr "Взвешенная смесь"
+
+msgid "Per item"
+msgstr "На элемент"
+
+msgid "Hosting costs are separate."
+msgstr "Расходы на хостинг не включены."
+
+msgid "Assumptions"
+msgstr "Допущения"
+
+msgid "Platform ID"
+msgstr "ID платформы"
+
+msgid "Name"
+msgstr "Название"
+
+msgid "Connector"
+msgstr "Коннектор"
+
+msgid "Manual paste only"
+msgstr "Только ручная вставка"
+
+msgid "Allowed hosts (comma-separated)"
+msgstr "Разрешённые хосты (через запятую)"
+
+msgid "API base URL"
+msgstr "Базовый URL API"
+
+msgid "Requests per minute"
+msgstr "Запросов в минуту"
+
+msgid "Default licence"
+msgstr "Лицензия по умолчанию"
+
+msgid "Default sharing rights"
+msgstr "Права распространения по умолчанию"
+
+msgid "Licence note"
+msgstr "Примечание к лицензии"
+
+msgid "Enabled"
+msgstr "Включено"
+
+msgid "AI settings"
+msgstr "Настройки ИИ"
+
+msgid "Submitted prompt text is processed by the configured provider (OpenAI by default). Only the text needed for each task is sent."
+msgstr "Текст отправленных промптов обрабатывает настроенный провайдер (по умолчанию OpenAI). Для каждой задачи отправляется только необходимый текст."
+
+msgid "Provider keys"
+msgstr "Ключи провайдера"
+
+msgid "A key is also provided by the deployment environment."
+msgstr "Ключ также предоставлен средой развёртывания."
+
+msgid "Label"
+msgstr "Метка"
+
+msgid "Key"
+msgstr "Ключ"
+
+msgid "State"
+msgstr "Состояние"
+
+msgid "Last test"
+msgstr "Последний тест"
+
+msgid "enabled"
+msgstr "включён"
+
+msgid "disabled"
+msgstr "отключён"
+
+msgid "selected"
+msgstr "выбран"
+
+msgid "Test"
+msgstr "Проверить"
+
+msgid "Disable"
+msgstr "Отключить"
+
+msgid "Enable"
+msgstr "Включить"
+
+msgid "Select"
+msgstr "Выбрать"
+
+msgid "new secret"
+msgstr "новый секрет"
+
+msgid "New secret"
+msgstr "Новый секрет"
+
+msgid "Rotate"
+msgstr "Сменить"
+
+msgid "API key (write-only)"
+msgstr "API-ключ (только запись)"
+
+msgid "Save key"
+msgstr "Сохранить ключ"
+
+msgid "Model routes"
+msgstr "Маршруты моделей"
+
+msgid "Check provider catalog"
+msgstr "Проверить каталог провайдера"
+
+msgid "Task"
+msgstr "Задача"
+
+msgid "Max output tokens"
+msgstr "Макс. выходных токенов"
+
+msgid "Batch"
+msgstr "Пакет"
+
+msgid "Verified models"
+msgstr "Проверенные модели"
+
+msgid "Prices (USD per million tokens)"
+msgstr "Цены (USD за миллион токенов)"
+
+msgid "Input"
+msgstr "Вход"
+
+msgid "Output"
+msgstr "Выход"
+
+msgid "Batch factor"
+msgstr "Коэффициент пакета"
+
+msgid "Add price"
+msgstr "Добавить цену"
+
+msgid "Budget and limits"
+msgstr "Бюджет и лимиты"
+
+msgid "Monthly budget (USD)"
+msgstr "Месячный бюджет (USD)"
+
+msgid "Retry reserve %%"
+msgstr "Резерв на повторы %%"
+
+msgid "Guest fusion trials per session"
+msgstr "Пробных объединений для гостя за сессию"
+
+msgid "Guest daily site quota"
+msgstr "Суточная квота гостей на весь сайт"
+
+msgid "Guest requests per IP per hour"
+msgstr "Запросов гостей с одного IP в час"
+
+msgid "Default user AI jobs per day"
+msgstr "Задач ИИ по умолчанию на пользователя в день"
+
+msgid "Publication policy"
+msgstr "Политика публикации"
+
+msgid "Author-confirmed"
+msgstr "Подтверждает автор"
+
+msgid "Pre-publication moderation"
+msgstr "Премодерация"
+
+msgid "Paid AI enabled"
+msgstr "Платный ИИ включён"
+
+msgid "Audit log"
+msgstr "Журнал аудита"
+
+msgid "When"
+msgstr "Когда"
+
+msgid "Who"
+msgstr "Кто"
+
+msgid "What"
+msgstr "Что"
+
+msgid "Target"
+msgstr "Объект"
+
+msgid "Result"
+msgstr "Результат"
+
+msgid "Management"
+msgstr "Управление"
+
+msgid "Overview"
+msgstr "Обзор"
+
+msgid "Users"
+msgstr "Пользователи"
+
+msgid "Public content"
+msgstr "Публичный контент"
+
+msgid "Moderation"
+msgstr "Модерация"
+
+msgid "Reports"
+msgstr "Жалобы"
+
+msgid "Taxonomy"
+msgstr "Таксономия"
+
+msgid "Glossary"
+msgstr "Глоссарий"
+
+msgid "Sources"
+msgstr "Источники"
+
+msgid "Jobs"
+msgstr "Задания"
+
+msgid "Import / export"
+msgstr "Импорт / экспорт"
+
+msgid "Usage"
+msgstr "Использование"
+
+msgid "Capacity"
+msgstr "Ёмкость"
+
+msgid "Confirm bulk action"
+msgstr "Подтвердите массовое действие"
+
+msgid "items will be affected."
+msgstr "элементов будет затронуто."
+
+msgid "Confirm"
+msgstr "Подтвердить"
+
+msgid "Affected IDs"
+msgstr "Затронутые ID"
+
+msgid "Monthly capacity"
+msgstr "Месячная ёмкость"
+
+msgid "Estimates only; labelled separately from actual spend (see Usage)."
+msgstr "Только оценки; отделены от фактических расходов (см. «Использование»)."
+
+msgid "Sample tokens per job"
+msgstr "Примерное число токенов на задачу"
+
+msgid "Recalculate"
+msgstr "Пересчитать"
+
+msgid "Owner"
+msgstr "Владелец"
+
+msgid "trash"
+msgstr "корзина"
+
+msgid "Action on the selected rows, or on all matching rows if none are selected:"
+msgstr "Действие для выбранных строк или для всех подходящих, если ничего не выбрано:"
+
+msgid "Republish"
+msgstr "Опубликовать снова"
+
+msgid "Restore from trash"
+msgstr "Восстановить из корзины"
+
+msgid "Management overview"
+msgstr "Обзор управления"
+
+msgid "Awaiting moderation"
+msgstr "Ожидает модерации"
+
+msgid "Open reports"
+msgstr "Открытые жалобы"
+
+msgid "Failed jobs"
+msgstr "Неудавшиеся задания"
+
+msgid "Open jobs"
+msgstr "Открытые задания"
+
+msgid "Translations needing review"
+msgstr "Переводы на проверку"
+
+msgid "Taxonomy suggestions to review"
+msgstr "Предложения таксономии на проверку"
+
+msgid "AI budget"
+msgstr "Бюджет ИИ"
+
+msgid "Limit"
+msgstr "Лимит"
+
+msgid "Settled"
+msgstr "Списано"
+
+msgid "Reserved"
+msgstr "Зарезервировано"
+
+msgid "Available"
+msgstr "Доступно"
+
+msgid "Exports contain public records only. Private prompt and clipboard bodies are never exported."
+msgstr "Экспорт содержит только публичные записи. Личные промпты и содержимое буфера никогда не экспортируются."
+
+msgid "Public items"
+msgstr "Публичные элементы"
+
+msgid "Import taxonomy or glossary JSON"
+msgstr "Импорт JSON таксономии или глоссария"
+
+msgid "Term"
+msgstr "Термин"
+
+msgid "Industry"
+msgstr "Отрасль"
+
+msgid "Never translate"
+msgstr "Не переводить"
+
+msgid "Save entry"
+msgstr "Сохранить запись"
+
+msgid "Protected"
+msgstr "Защищено"
+
+msgid "Kind"
+msgstr "Тип"
+
+msgid "Item"
+msgstr "Элемент"
+
+msgid "Attempts"
+msgstr "Попытки"
+
+msgid "Error"
+msgstr "Ошибка"
+
+msgid "Publication review"
+msgstr "Проверка публикации"
+
+msgid "Approve"
+msgstr "Одобрить"
+
+msgid "Reject"
+msgstr "Отклонить"
+
+msgid "Nothing awaiting review."
+msgstr "Нет материалов на проверку."
+
+msgid "Withdraw item"
+msgstr "Отозвать элемент"
+
+msgid "Resolve"
+msgstr "Решить"
+
+msgid "Dismiss"
+msgstr "Отклонить"
+
+msgid "No reports."
+msgstr "Жалоб нет."
+
+msgid "Suggested taxonomy terms"
+msgstr "Предложенные термины таксономии"
+
+msgid "Only the proposed term is shown; private prompt text is not visible here."
+msgstr "Показан только предложенный термин; текст личных промптов здесь не виден."
+
+msgid "Nothing to review."
+msgstr "Проверять нечего."
+
+msgid "Import sources"
+msgstr "Источники импорта"
+
+msgid "Platform"
+msgstr "Платформа"
+
+msgid "Allowed hosts"
+msgstr "Разрешённые хосты"
+
+msgid "Default license"
+msgstr "Лицензия по умолчанию"
+
+msgid "Redistribution"
+msgstr "Распространение"
+
+msgid "Requests/min"
+msgstr "Запросов/мин"
+
+msgid "Add source"
+msgstr "Добавить источник"
+
+msgid "Review AI-suggested terms"
+msgstr "Проверить термины, предложенные ИИ"
+
+msgid "Parent"
+msgstr "Родитель"
+
+msgid "Order"
+msgstr "Порядок"
+
+msgid "New parent ID"
+msgstr "Новый ID родителя"
+
+msgid "parent id"
+msgstr "ID родителя"
+
+msgid "Add category"
+msgstr "Добавить категорию"
+
+msgid "Merge categories"
+msgstr "Объединить категории"
+
+msgid "From"
+msgstr "Из"
+
+msgid "Into"
+msgstr "В"
+
+msgid "Merge"
+msgstr "Объединить"
+
+msgid "Items"
+msgstr "Элементы"
+
+msgid "Curated page"
+msgstr "Подборка"
+
+msgid "Curated — remove"
+msgstr "В подборке — убрать"
+
+msgid "Make curated"
+msgstr "Сделать подборкой"
+
+msgid "Add tag"
+msgstr "Добавить тег"
+
+msgid "Curated"
+msgstr "В подборке"
+
+msgid "Merge tags"
+msgstr "Объединить теги"
+
+msgid "Aliases"
+msgstr "Псевдонимы"
+
+msgid "Expansion"
+msgstr "Расширение"
+
+msgid "Target kind"
+msgstr "Тип цели"
+
+msgid "Target ID"
+msgstr "ID цели"
+
+msgid "Add alias"
+msgstr "Добавить псевдоним"
+
+msgid "Retry all failed (this filter)"
+msgstr "Повторить все неудавшиеся (этот фильтр)"
+
+msgid "AI usage"
+msgstr "Использование ИИ"
+
+msgid "Period"
+msgstr "Период"
+
+msgid "Show"
+msgstr "Показать"
+
+msgid "Actual spend"
+msgstr "Фактические расходы"
+
+msgid "Remaining"
+msgstr "Осталось"
+
+msgid "Pending jobs"
+msgstr "Ожидающие задания"
+
+msgid "Retried jobs"
+msgstr "Повторённые задания"
+
+msgid "By"
+msgstr "По"
+
+msgid "Input tokens"
+msgstr "Входные токены"
+
+msgid "Output tokens"
+msgstr "Выходные токены"
+
+msgid "Retries"
+msgstr "Повторы"
+
+msgid "By user"
+msgstr "По пользователям"
+
+msgid "Ambiguous reservations"
+msgstr "Неоднозначные резервы"
+
+msgid "Release"
+msgstr "Освободить"
+
+msgid "Estimated throughput"
+msgstr "Оценка пропускной способности"
+
+msgid "estimate, not actual spend"
+msgstr "оценка, а не фактические расходы"
+
+msgid "Role"
+msgstr "Роль"
+
+msgid "Active"
+msgstr "Активен"
+
+msgid "Suspended"
+msgstr "Заблокирован"
+
+msgid "Public"
+msgstr "Публично"
+
+msgid "AI spend"
+msgstr "Расходы на ИИ"
+
+msgid "Change role"
+msgstr "Изменить роль"
+
+msgid "Suspend account"
+msgstr "Заблокировать аккаунт"
+
+msgid "Reactivate account"
+msgstr "Разблокировать аккаунт"
+
+msgid "Daily AI jobs"
+msgstr "Задач ИИ в день"
+
+msgid "Monthly AI USD"
+msgstr "Месячный лимит ИИ в USD"
+
+msgid "Save quota"
+msgstr "Сохранить квоту"
+
+msgid "Recent changes"
+msgstr "Последние изменения"
+
+msgid "Search users"
+msgstr "Поиск пользователей"
+
+msgid "Username"
+msgstr "Имя пользователя"
+
+msgid "Joined"
+msgstr "Дата регистрации"

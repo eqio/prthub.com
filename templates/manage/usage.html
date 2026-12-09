@@ -1,0 +1,14 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "AI usage" %} — {{ period }}</h1>
+<form method="get"><select name="period" aria-label="{% translate 'Period' %}">{% for p in periods %}<option {% if p == period %}selected{% endif %}>{{ p }}</option>{% endfor %}</select> <button class="btn">{% translate "Show" %}</button> <a href="?period={{ period }}&amp;format=json">JSON</a></form>
+<p><b>{% translate "Actual spend" %}</b>: {% translate "Limit" %} ${{ b.limit }} · {% translate "Settled" %} ${{ b.settled }} · {% translate "Reserved" %} ${{ b.reserved }} · {% translate "Remaining" %} ${{ b.available }}</p>
+<p>{% translate "Pending jobs" %}: {% for k, n in pending.items %}{{ k }} {{ n }} · {% empty %}0{% endfor %} · {% translate "Retried jobs" %}: {{ retries }}</p>
+{% for dim, rows in by.items %}<h2>{% translate "By" %} {{ dim }}</h2><table><thead><tr><th>{{ dim }}</th><th>{% translate "Settled" %}</th><th>{% translate "Reserved" %}</th><th>{% translate "Input tokens" %}</th><th>{% translate "Output tokens" %}</th><th>{% translate "Retries" %}</th></tr></thead><tbody>
+{% for r in rows %}<tr><td>{% if dim == "task" %}{{ r.task }}{% elif dim == "model" %}{{ r.model }}{% else %}{{ r.pool }}{% endif %}</td><td>${{ r.settled|default:0 }}</td><td>${{ r.reserved|default:0 }}</td><td>{{ r.tin|default:0 }}</td><td>{{ r.tout|default:0 }}</td><td>{{ r.retries|default:0 }}</td></tr>{% endfor %}</tbody></table>{% endfor %}
+<h2>{% translate "By user" %}</h2><ul>{% for r in by_user %}<li>{{ r.user__username }}: ${{ r.settled|default:0 }} ({{ r.n }})</li>{% endfor %}</ul>
+<h2>{% translate "Ambiguous reservations" %}</h2>
+{% for r in ambiguous %}<form method="post" action="{% url 'manage:release_reservation' r.pk %}">{% csrf_token %}#{{ r.pk }} ${{ r.estimated_usd }} <button class="btn small">{% translate "Release" %}</button></form>{% empty %}<p>—</p>{% endfor %}
+<h2>{% translate "Estimated throughput" %} <small>({% translate "estimate, not actual spend" %})</small></h2>
+{% include "manage/_estimate.html" %}
+{% endblock %}

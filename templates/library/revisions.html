@@ -1,0 +1,11 @@
+{% extends "base.html" %}{% load i18n %}
+{% block content %}
+<h1>{% translate "Revisions" %}</h1><p><a href="{% url 'editor:edit' item.pk %}">← {% translate "Back to editor" %}</a></p>
+<form method="get" class="panel">
+<table class="grid"><thead><tr><th>A</th><th>B</th><th>{% translate "Revision" %}</th><th>{% translate "Origin" %}</th><th>{% translate "Created" %}</th><th>{% translate "Title" %}</th></tr></thead><tbody>
+{% for r in revs %}<tr><td><input type="radio" name="a" value="{{ r.pk }}" aria-label="A r{{ r.number }}" {% if a == r.pk|stringformat:"s" %}checked{% endif %}></td><td><input type="radio" name="b" value="{{ r.pk }}" aria-label="B r{{ r.number }}" {% if b == r.pk|stringformat:"s" %}checked{% endif %}></td>
+<td>r{{ r.number }}{% if r.pk == item.published_revision_id %} · <span class="state published">{% translate "published" %}</span>{% endif %}{% if r.pk == item.current_revision_id %} · {% translate "current" %}{% endif %}</td><td>{{ r.get_origin_display }}</td><td>{{ r.created_at|date:"Y-m-d H:i" }}</td><td>{{ r.title }}</td></tr>{% endfor %}
+</tbody></table><p><button class="btn" type="submit">{% translate "Compare" %}</button></p></form>
+{% if diff %}<div class="diff panel">{% for line in diff %}<span class="{% if line|slice:':1' == '+' %}add{% elif line|slice:':1' == '-' %}del{% endif %}">{{ line }}</span>
+{% endfor %}</div>{% endif %}
+{% endblock %}

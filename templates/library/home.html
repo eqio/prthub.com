@@ -1,0 +1,65 @@
+{% extends "base.html" %}{% load i18n prthub_tags %}
+{% block title %}{% block page_title %}{% translate "PRTHub — industry prompts to copy, save and combine" %}{% endblock %}{% endblock %}
+{% block seo %}{{ block.super }}{% if not noindex %}{% include "library/_alternates.html" %}{% endif %}{% endblock %}
+{% block content %}
+{% block intro %}<h1 class="visually-hidden">{% translate "Prompt library" %}</h1>{% endblock %}
+<div class="library">
+  <aside class="tree-panel" id="tree-drawer" aria-label="{% translate 'Industry categories' %}">
+    <div class="actions"><h2>{% translate "Industries" %}</h2><button class="btn small drawer-toggle" type="button" data-drawer-toggle aria-controls="tree-drawer">{% translate "Close" %}</button></div>
+    <nav id="tree">
+      <a href="{% url 'library:home' %}" data-cat="" {% if not category %}aria-current="true"{% endif %}>{% translate "All industries" %}</a>
+      {% include "library/_tree.html" with nodes=tree %}
+    </nav>
+    {% if popular_tags %}<h2>{% translate "Popular tags" %}</h2>
+    <p>{% for tid, tname, n in popular_tags %}<a class="tag" href="{% url 'library:tag' tid %}" data-tag="{{ tid }}">#{{ tname }}</a> {% endfor %}</p>{% endif %}
+  </aside>
+  <section aria-labelledby="search-label">
+    <form id="filters" role="search" method="get" action="{% url 'library:home' %}"
+          hx-get="{% url 'library:home' %}" hx-trigger="prthub:query" hx-target="#results" hx-push-url="true"
+          hx-sync="this:replace" hx-indicator="#results">
+      <div class="searchbar">
+        <div class="q">
+          <label id="search-label" for="q">{% translate "Search prompts" %}</label>
+          <input id="q" type="search" name="q" value="{{ q }}" autocomplete="off" placeholder="{% translate 'e.g. RS-485, 运放, schematic review' %}"
+                 hx-get="{% url 'library:suggest' %}" hx-trigger="prthub:suggest" hx-target="#suggest" hx-include="[name=scope]" aria-describedby="search-help">
+          <ul id="suggest" class="suggest" role="listbox" aria-label="{% translate 'Suggestions' %}"></ul>
+        </div>
+        <div>
+          <label for="scope">{% translate "Scope" %}</label>
+          <select id="scope" name="scope">
+            <option value="public" {% if scope == "public" %}selected{% endif %}>{% translate "All public" %}</option>
+            <option value="category" {% if scope == "category" %}selected{% endif %}>{% translate "Current category" %}</option>
+            {% if user.is_authenticated %}
+            <option value="favorites" {% if scope == "favorites" %}selected{% endif %}>{% translate "My favorites" %}</option>
+            <option value="private" {% if scope == "private" %}selected{% endif %}>{% translate "My private prompts" %}</option>
+            <option value="clipboard" {% if scope == "clipboard" %}selected{% endif %}>{% translate "My clipboard" %}</option>
+            {% endif %}
+          </select>
+        </div>
+        <div>
+          <label for="sort">{% translate "Sort" %}</label>
+          <select id="sort" name="sort">
+            <option value="relevance" {% if sort == "relevance" %}selected{% endif %}>{% translate "Relevance" %}</option>
+            <option value="new" {% if sort == "new" %}selected{% endif %}>{% translate "Newest" %}</option>
+            <option value="popular" {% if sort == "popular" %}selected{% endif %}>{% translate "Most favorited" %}</option>
+          </select>
+        </div>
+        <div class="actions">
+          <button class="btn primary" type="submit">{% translate "Search" %}</button>
+          <button class="btn drawer-toggle" type="button" data-drawer-toggle aria-controls="tree-drawer" aria-expanded="false">☰ {% translate "Categories" %}</button>
+        </div>
+      </div>
+      <p id="search-help" class="help">{% translate "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI." %}</p>
+      {% if category %}<input type="hidden" name="cat" value="{{ category.pk }}">{% endif %}
+      {% for t in tag_ids %}<input type="hidden" name="tag" value="{{ t }}">{% endfor %}
+      <input type="hidden" name="page" value="">
+    </form>
+    {% block lead %}{% endblock %}
+    <div id="results" aria-live="polite">{% include "library/_results.html" %}</div>
+  </section>
+</div>
+<dialog id="preview" aria-labelledby="preview-title">
+  <div class="dlg-head"><strong id="preview-title">{% translate "Quick preview" %}</strong><button class="btn small" type="button" data-close-dialog>{% translate "Close" %}</button></div>
+  <div class="dlg-body" id="preview-body"></div>
+</dialog>
+{% endblock %}

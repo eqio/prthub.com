@@ -1,0 +1,8 @@
+{% load i18n %}<h2>{% translate "My Clipboard" %}</h2>
+<form hx-get="{% url 'clipboard:panel' %}" hx-target="closest .side-panel" hx-trigger="submit, input changed delay:300ms from:#panel-q"><label class="visually-hidden" for="panel-q">{% translate "Search clipboard" %}</label><input id="panel-q" type="search" name="q" value="{{ q }}" placeholder="{% translate 'Search clipboard' %}"></form>
+<p class="help">{% translate "Insert puts the entry at the cursor in the prompt text." %}</p>
+{% for e in entries|slice:":30" %}<div class="sugg">{% if e.pinned %}📌 {% endif %}<strong>{{ e.title }}</strong>
+  <template id="pclip-{{ e.pk }}">{{ e.body }}</template>
+  <div class="actions"><button class="btn small primary" type="button" data-insert="pclip-{{ e.pk }}" data-insert-into="prompt-body">{% translate "Insert" %}</button>
+  <button class="btn small" type="button" data-copy="pclip-{{ e.pk }}"><span class="label">{% translate "Copy" %}</span></button></div></div>
+{% empty %}<p class="muted">{% translate "No entries." %} <a href="{% url 'clipboard:new' %}">{% translate "New entry" %}</a></p>{% endfor %}

@@ -1,0 +1,17 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "Management overview" %}</h1>
+<ul class="stats">
+  <li><a href="{% url 'manage:moderation' %}">{% translate "Awaiting moderation" %}: <b>{{ pending_moderation }}</b></a></li>
+  <li><a href="{% url 'manage:reports' %}">{% translate "Open reports" %}: <b>{{ open_reports }}</b></a></li>
+  <li><a href="{% url 'manage:jobs' %}?state=failed">{% translate "Failed jobs" %}: <b>{{ failed_jobs }}</b></a></li>
+  <li><a href="{% url 'manage:jobs' %}">{% translate "Open jobs" %}: <b>{{ open_jobs }}</b></a></li>
+  <li><a href="{% url 'manage:translations' %}">{% translate "Translations needing review" %}: <b>{{ review_translations }}</b></a></li>
+  <li><a href="{% url 'manage:review_taxonomy' %}">{% translate "Taxonomy suggestions to review" %}: <b>{{ review_taxonomy }}</b></a></li>
+</ul>
+{% if user.role == "admin" or user.is_superuser %}
+<h2>{% translate "AI budget" %} ({{ budget.period }})</h2>
+<p>{% translate "Limit" %}: ${{ budget.limit }} · {% translate "Settled" %}: ${{ budget.settled }} · {% translate "Reserved" %}: ${{ budget.reserved }} · {% translate "Available" %}: ${{ budget.available }}</p>
+{% endif %}
+<p>{% translate "Publication policy" %}: <b>{{ settings.publication_policy }}</b></p>
+{% endblock %}

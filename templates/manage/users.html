@@ -1,0 +1,9 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "Users" %}</h1>
+<form method="get"><label>{% translate "Search users" %} <input type="search" name="q" value="{{ q }}"></label> <button class="btn">{% translate "Search" %}</button></form>
+<table><thead><tr><th>{% translate "Username" %}</th><th>{% translate "Role" %}</th><th>{% translate "Status" %}</th><th>{% translate "Joined" %}</th></tr></thead><tbody>
+{% for u in page %}<tr><td><a href="{% url 'manage:user' u.pk %}">{{ u.username }}</a></td><td>{{ u.get_role_display }}</td><td>{% if u.is_active %}{% translate "Active" %}{% else %}{% translate "Suspended" %}{% endif %}</td><td>{{ u.date_joined|date:"Y-m-d" }}</td></tr>{% endfor %}
+</tbody></table>
+{% include "manage/_pager.html" with params=request.GET %}
+{% endblock %}

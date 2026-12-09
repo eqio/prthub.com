@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% load i18n %}
+{% block title %}{% translate "Register" %} · PRTHub{% endblock %}
+{% block content %}
+<div class="panel narrow">
+<h1>{% translate "Create your account" %}</h1>
+<p class="help">{% translate "A username and password are enough. Email is optional and only used for password recovery after you verify it." %}</p>
+<form method="post">{% csrf_token %}<input type="hidden" name="next" value="{{ next }}">
+{% include "accounts/_form.html" %}
+<p><button class="btn primary" type="submit">{% translate "Register" %}</button></p></form>
+<p>{% translate "Already registered?" %} <a href="{% url 'accounts:login' %}?next={{ next|urlencode }}">{% translate "Sign in" %}</a></p>
+</div>
+{% endblock %}

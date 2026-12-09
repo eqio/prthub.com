@@ -1,0 +1,25 @@
+{% load i18n prthub_tags %}<div id="results-inner">
+<div class="filters-line" aria-label="{% translate 'Active filters' %}">
+  {% if category %}<span class="chip">{% translate "Category" %}: {{ category.name }}<button type="button" data-remove-filter="cat:{{ category.pk }}" aria-label="{% translate 'Remove filter' %} {{ category.name }}">×</button></span>{% endif %}
+  {% for tid, tname in active_tags %}<span class="chip">#{{ tname }}<button type="button" data-remove-filter="tag:{{ tid }}" aria-label="{% translate 'Remove filter' %} {{ tname }}">×</button></span>{% endfor %}
+</div>
+<p class="status-line" id="results-status" role="status">
+  {% blocktranslate count n=page.paginator.count %}{{ n }} result{% plural %}{{ n }} results{% endblocktranslate %}{% if q %} · “{{ q }}”{% endif %}{% if elapsed_ms is not None %} · {{ elapsed_ms|floatformat:0 }} ms{% endif %}
+</p>
+{% if clips %}
+  <div class="results">{% for e in results %}{% include "clipboard/_entry.html" %}{% empty %}<p class="empty">{% translate "No clipboard entries match." %}</p>{% endfor %}</div>
+{% else %}
+  <div class="results">
+  {% for it in results %}{% include "library/_card.html" %}{% empty %}
+    <p class="empty">{% if q %}{% translate "Nothing matches yet. Try fewer words, another spelling or a parent category." %}{% else %}{% translate "No prompts here yet." %}{% endif %}</p>
+  {% endfor %}
+  </div>
+{% endif %}
+{% if page.has_other_pages %}
+<nav class="pagination" aria-label="{% translate 'Pages' %}">
+  {% if page.has_previous %}<a class="btn small" rel="prev" href="{% qs page=page.previous_page_number %}" hx-get="{% qs page=page.previous_page_number %}" hx-target="#results" hx-push-url="true" hx-sync="#filters:replace">← {% translate "Previous" %}</a>{% endif %}
+  <span>{% blocktranslate with a=page.number b=page.paginator.num_pages %}Page {{ a }} of {{ b }}{% endblocktranslate %}</span>
+  {% if page.has_next %}<a class="btn small" rel="next" href="{% qs page=page.next_page_number %}" hx-get="{% qs page=page.next_page_number %}" hx-target="#results" hx-push-url="true" hx-sync="#filters:replace">{% translate "Next" %} →</a>{% endif %}
+</nav>
+{% endif %}
+</div>

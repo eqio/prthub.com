@@ -1,0 +1,19 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<h1>{% translate "Public content" %} ({{ count }})</h1>
+<form method="get"><label>{% translate "Search" %} <input type="search" name="q" value="{{ params.q }}"></label>
+<label>{% translate "State" %} <select name="state"><option value="">—</option><option value="published" {% if params.state == "published" %}selected{% endif %}>{% translate "Published" %}</option><option value="withdrawn" {% if params.state == "withdrawn" %}selected{% endif %}>{% translate "Withdrawn" %}</option></select></label>
+<label>{% translate "Category" %} <input name="cat" value="{{ params.cat }}"></label>
+<label><input type="checkbox" name="trash" value="1" {% if params.trash == "1" %}checked{% endif %}> {% translate "Trash" %}</label>
+<button class="btn">{% translate "Filter" %}</button></form>
+<form method="post" action="{% url 'manage:bulk' %}?{{ request.GET.urlencode }}">{% csrf_token %}
+<table><thead><tr><th></th><th>ID</th><th>{% translate "Title" %}</th><th>{% translate "Owner" %}</th><th>{% translate "State" %}</th></tr></thead><tbody>
+{% for it in page %}<tr><td><input type="checkbox" name="ids" value="{{ it.pk }}" aria-label="{{ it.pk }}"></td><td>{{ it.pk }}</td><td><a href="{% url 'library:detail' it.pk %}">{{ it.published_revision.title }}</a></td><td>{{ it.owner.username }}</td><td>{{ it.state }}{% if it.trashed_at %} ({% translate "trash" %}){% endif %}</td></tr>{% endfor %}
+</tbody></table>
+<p>{% translate "Action on the selected rows, or on all matching rows if none are selected:" %}
+<button class="btn" name="action" value="withdraw">{% translate "Withdraw" %}</button>
+<button class="btn" name="action" value="restore_publication">{% translate "Republish" %}</button>
+<button class="btn" name="action" value="trash">{% translate "Move to trash" %}</button>
+<button class="btn" name="action" value="restore">{% translate "Restore from trash" %}</button></p></form>
+{% include "manage/_pager.html" %}
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends "library/home.html" %}{% load i18n %}
+{% block page_title %}{{ fixed_category.name }} — {% translate "prompts" %} · PRTHub{% endblock %}
+{% block description %}{% blocktranslate with c=fixed_category.name %}Copy-ready AI prompts and reusable fragments for {{ c }}.{% endblocktranslate %}{% endblock %}
+{% block intro %}
+<nav class="breadcrumbs" aria-label="{% translate 'Breadcrumb' %}"><ol>
+  <li><a href="{% url 'library:home' %}">{% translate "Library" %}</a></li>
+  {% for c in category_path %}<li>{% if not forloop.last %}<a href="{% url 'library:category' c.pk %}">{{ c.name }}</a>{% else %}<span aria-current="page">{{ c.name }}</span>{% endif %}</li>{% endfor %}
+</ol></nav>
+<h1>{{ fixed_category.name }}</h1>
+{% endblock %}

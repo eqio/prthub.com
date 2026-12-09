@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% load i18n %}
+{% block content %}
+<h1>{% if entry %}{% translate "Edit clipboard entry" %}{% else %}{% translate "New clipboard entry" %}{% endif %}</h1>
+<form method="post" class="panel">{% csrf_token %}
+  <label for="ctitle">{% translate "Title (optional — the first line is used)" %}</label><input id="ctitle" type="text" name="title" value="{{ entry.title|default:'' }}" maxlength="200">
+  <label for="cbody">{% translate "Text" %}</label>
+  <textarea id="cbody" name="body" rows="16" spellcheck="false" wrap="off">
+{% if entry %}{{ entry.body }}{% endif %}</textarea>
+  <p class="help">{% translate "Whitespace, tabs, indentation and line breaks are kept exactly." %}</p>
+  <label for="ctags">{% translate "Tags (comma-separated)" %}</label><input id="ctags" type="text" name="tags" value="{{ entry.tags|join:', ' }}">
+  <p class="actions"><button class="btn primary" type="submit">{% translate "Save" %}</button><a class="btn" href="{% url 'clipboard:index' %}">{% translate "Cancel" %}</a></p>
+</form>
+{% endblock %}

@@ -1,0 +1,4 @@
+{% load i18n prthub_tags %}<h2 lang="{{ r.lang }}">{{ r.title }}</h2>
+<p class="muted">{{ r.lang|lang_label }}{% if r.fallback %} · {% translate "original" %}{% endif %}{% if r.summary %} — {{ r.summary }}{% endif %}</p>
+{% include "library/_rendition.html" %}
+<p><a href="{% url 'library:detail' item.pk %}">{% translate "Open full page" %}</a></p>

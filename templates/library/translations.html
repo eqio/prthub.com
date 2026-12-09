@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% load i18n %}
+{% block content %}
+<h1>{% translate "Translations" %} — {{ rev.title }} <small>r{{ rev.number }}</small></h1>
+<p><a href="{% url 'editor:edit' item.pk %}">← {% translate "Back to editor" %}</a> · {% translate "Original language" %}: {{ rev.language }}</p>
+<table class="grid"><thead><tr><th>{% translate "Language" %}</th><th>{% translate "Status" %}</th><th>{% translate "Review" %}</th><th>{% translate "Model" %}</th><th>{% translate "Updated" %}</th><th></th></tr></thead><tbody>
+{% for t in rows %}<tr><td>{{ t.locale }}</td><td><span class="state {% if t.state == 'ready' or t.state == 'human_reviewed' %}published{% elif t.state == 'failed' %}withdrawn{% else %}pending{% endif %}">{{ t.get_state_display }}</span>{% if t.locked %} 🔒{% endif %}</td>
+<td>{% if t.needs_review %}<span class="flag">{{ t.review_flags|join:", " }}</span>{% endif %}</td><td>{{ t.model }}</td><td>{{ t.updated_at|date:"Y-m-d H:i" }}</td>
+<td class="actions">{% if t.state != "pending" %}<a class="btn small" href="{% url 'editor:translation_edit' item.pk t.pk %}">{% translate "Correct and lock" %}</a>{% endif %}
+{% if t.state == "failed" or t.state == "cancelled" %}<form method="post" action="{% url 'editor:translation_retry' item.pk t.pk %}">{% csrf_token %}<button class="btn small" type="submit">{% translate "Retry" %}</button></form>{% endif %}</td></tr>
+{% empty %}<tr><td colspan="6" class="muted">{% translate "No translations scheduled for this revision." %}</td></tr>{% endfor %}
+</tbody></table>
+{% endblock %}
