@@ -84,3 +84,19 @@ def test_export_and_admin_page(seeded, admin, tmp_path):
     assert a.get(f"/en/manage/sessions/{rows[0]['session']}/").status_code == 200
     assert b"/en/" in b"".join(a.get("/en/manage/sessions/export/?days=1").streaming_content)
     assert Client().get("/en/manage/sessions/").status_code in (302, 403)
+
+
+def test_parallel_first_requests_with_the_same_new_session_id(seeded):
+    """The web app's server render fires several API calls at once with an id it just issued. A request that does
+    not see the row yet (lost race) must reuse it instead of failing on the primary key."""
+    from unittest import mock
+
+    from django.db.models.query import QuerySet
+    sid = "c" * 32
+    c = Client()
+    c.cookies["prt_sid"] = sid
+    assert c.get("/api/v1/meta", HTTP_X_PRTHUB_SSR="1").status_code == 200
+    with mock.patch.object(QuerySet, "first", return_value=None):  # simulate the lost race
+        assert c.get("/api/v1/meta", HTTP_X_PRTHUB_SSR="1").status_code == 200
+    assert VisitSession.objects.filter(pk=sid).count() == 1
+    assert RequestLog.objects.filter(session_id=sid).count() == 2

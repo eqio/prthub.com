@@ -53,19 +53,12 @@ class AnalyticsMiddleware:
         t0 = time.perf_counter()
         now = timezone.now()
         idle = timezone.timedelta(minutes=getattr(settings, "ANALYTICS_SESSION_IDLE_MINUTES", 30))
-        vid = request.COOKIES.get(VID, "")
-        vid = vid if ID_RE.match(vid) else secrets.token_hex(16)
-        sid = request.COOKIES.get(SID, "")
-        sess = VisitSession.objects.filter(pk=sid).first() if ID_RE.match(sid) else None
-        if sess is None or now - sess.last_seen_at > idle:
-            # a web-app server render may pass a fresh id it just issued; otherwise mint one
-            new_id = sid if (ID_RE.match(sid) and sess is None) else secrets.token_hex(16)
-            ua = request.META.get("HTTP_USER_AGENT", "")[:300]
-            sess = VisitSession.objects.create(
-                id=new_id, visitor_id=vid, started_at=now, last_seen_at=now,
-                locale=getattr(request, "LANGUAGE_CODE", "") or "", landing_path=request.path[:500],
-                referrer=request.META.get("HTTP_REFERER", "")[:500], user_agent=ua, is_bot=bool(BOT_RE.search(ua)),
-                ip_hash=ip_hash(client_ip(request)))
+        try:
+            sess = self._session(request, now, idle)
+        except Exception:  # analytics must never break a page
+            import logging
+            logging.getLogger("prthub.analytics").exception("session setup failed")
+            return self.get_response(request)
         request.analytics_session = sess
         token = current.set((sess.pk, None))
         try:
@@ -82,6 +75,24 @@ class AnalyticsMiddleware:
                             secure=secure)
         response.set_cookie(VID, sess.visitor_id, max_age=365 * 86400, httponly=True, samesite="Lax", secure=secure)
         return response
+
+    def _session(self, request, now, idle):
+        vid = request.COOKIES.get(VID, "")
+        vid = vid if ID_RE.match(vid) else secrets.token_hex(16)
+        sid = request.COOKIES.get(SID, "")
+        sess = VisitSession.objects.filter(pk=sid).first() if ID_RE.match(sid) else None
+        if sess is not None and now - sess.last_seen_at <= idle:
+            return sess
+        # A web-app server render may pass a fresh id it just issued, and fires several API calls with it at once:
+        # insert with ON CONFLICT DO NOTHING and read the row back, so parallel requests share one session.
+        new_id = sid if (ID_RE.match(sid) and sess is None) else secrets.token_hex(16)
+        ua = request.META.get("HTTP_USER_AGENT", "")[:300]
+        VisitSession.objects.bulk_create([VisitSession(
+            id=new_id, visitor_id=vid, started_at=now, last_seen_at=now,
+            locale=getattr(request, "LANGUAGE_CODE", "") or "", landing_path=request.path[:500],
+            referrer=request.META.get("HTTP_REFERER", "")[:500], user_agent=ua, is_bot=bool(BOT_RE.search(ua)),
+            ip_hash=ip_hash(client_ip(request)))], ignore_conflicts=True)
+        return VisitSession.objects.get(pk=new_id)
 
     def _log(self, request, response, sess, t0, now):
         user = getattr(request, "user", None)
