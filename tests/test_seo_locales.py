@@ -114,3 +114,15 @@ def test_language_select_autosubmits(seeded, as_user):
     html = as_user().get("/en/").content.decode()
     assert "data-autosubmit" in html and "logo-mark" in html
     assert "Prompts you can copy, save and combine." in html
+
+
+def test_public_prompts_import_has_provenance_and_is_idempotent(db):
+    from django.core.management import call_command
+    from apps.library.models import SourceRecord
+    call_command("seed_public_prompts")
+    n = Item.objects.count()
+    assert n >= 40
+    src = SourceRecord.objects.filter(platform="awesome-chatgpt-prompts")
+    assert src.count() == n and all(s.license == "cc0-1.0" and s.attribution for s in src)
+    call_command("seed_public_prompts")
+    assert Item.objects.count() == n
