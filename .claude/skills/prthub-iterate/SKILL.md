@@ -20,6 +20,16 @@ description: Entry point for any change to PRTHub (prthub.com). Use at the start
    - Listings and search show only the selected language (`services.in_locale_q`); detail pages may fall back to the original with a notice.
    - Search, browse, favorites, copy never call a model. AI calls go through `apps/ai` with budget reservation.
    - Private content must never reach public pages, sitemaps or search; keep `Item.objects.public()` gating.
+   - Django styling lives in one design system, `static/css/prthub.css` (tokens: type `--t-*`, spacing `--s-*`,
+     controls `--h-sm` 32 / `--h-md` 40). Reuse its components (`.page-head`, `.panel`, `.card`, `.toolbar`, `.kind`,
+     `.pin`, `.seg`, `.parts`). **No inline `style=`**: the CSP (`style-src 'self'`) silently drops them. No emoji as
+     icons (missing glyphs on many systems); use inline SVG with `class="ico"`. Per-page findings: `docs/LAYOUT_AUDIT.md`.
+   - Counts are phrased "Label: n". Never use `{% blocktranslate count %}` / `ngettext` (the catalog builder writes
+     singular entries only; a test enforces this).
+   - Analytics (`apps/analytics`): every request and record change is logged per browsing session (`prt_sid`).
+     Never log prompt or clipboard text; add new client actions to `CLIENT_EVENTS` and call `track()` in JS.
+   - AI fusion output is bilingual for non-English UIs (`### <native>` + `### English`, see `apps/ai/fusion.py`);
+     English is always included.
    - Secrets only in env files (`.env` locally, `/etc/prthub/prthub.env` on the server). Never commit keys.
 3. **Verify** — `.venv/bin/python -m pytest tests -q` (must stay green; includes API gating and web catalog checks).
    For web/: `cd web && npx tsc --noEmit && npm run build && npm run audit:assets`, then `/prthub-ui-check`.

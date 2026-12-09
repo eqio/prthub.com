@@ -399,6 +399,12 @@ msgstr "Çıkış yap"
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "Yapay zekâ özellikleri yapılandırılmış sağlayıcıya (varsayılan OpenAI) yalnızca görev için gereken metni gönderir. Gezinme, arama, favoriler, kopyalama ve çevirileri okuma hiçbir zaman model çağırmaz."
 
+msgid "To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard)."
+msgstr "PRTHub'ı geliştirmek için sayfa isteklerini ve işlemleri tarama oturumu başına kaydederiz (yollar, kimlikler ve süreler — istemlerinizin veya panonuzun metnini asla)."
+
+msgid "Pinned"
+msgstr "Sabitlendi"
+
 msgid "converted to fragment"
 msgstr "parçaya dönüştürüldü"
 
@@ -522,75 +528,6 @@ msgstr "Daha yeni revizyon mevcut"
 msgid "Upgrade this composition"
 msgstr "Bu birleşimi yükselt"
 
-msgid "Ordered original"
-msgstr "Sıralı orijinal"
-
-msgid "Always available — no AI needed."
-msgstr "Her zaman kullanılabilir, yapay zekâ gerekmez."
-
-msgid "Preview with your values"
-msgstr "Değerlerinizle önizleme"
-
-msgid "Copy ordered original"
-msgstr "Sıralı orijinali kopyala"
-
-msgid "Conflicting requirements"
-msgstr "Çelişen gereksinimler"
-
-msgid "Output format conflict"
-msgstr "Çıktı biçimi çakışması"
-
-msgid "Apply my choice and fuse"
-msgstr "Seçimimi uygula ve birleştir"
-
-msgid "Fuse with AI"
-msgstr "Yapay zekâ ile birleştir"
-
-msgid "Fusing… the ordered original stays available above."
-msgstr "Birleştiriliyor… sıralı orijinal yukarıda kullanılabilir durumda."
-
-msgid "Fusion did not complete:"
-msgstr "Birleştirme tamamlanamadı:"
-
-msgid "Copy or edit the ordered original instead."
-msgstr "Bunun yerine sıralı orijinali kopyalayın veya düzenleyin."
-
-msgid "All protected text and locked passages are present."
-msgstr "Tüm korumalı metin ve kilitli bölümler mevcut."
-
-msgid "Check before confirming:"
-msgstr "Onaylamadan önce kontrol edin:"
-
-msgid "locked passage missing"
-msgstr "kilitli bölüm eksik"
-
-msgid "Your conflict decisions were applied."
-msgstr "Çakışma kararlarınız uygulandı."
-
-msgid "Fused draft (editable)"
-msgstr "Birleştirilmiş taslak (düzenlenebilir)"
-
-msgid "Fused draft"
-msgstr "Birleştirilmiş taslak"
-
-msgid "Accept edits"
-msgstr "Düzenlemeleri kabul et"
-
-msgid "Copy fused prompt"
-msgstr "Birleştirilmiş istemi kopyala"
-
-msgid "Source fragments"
-msgstr "Kaynak parçalar"
-
-msgid "Fuse again (same request)"
-msgstr "Yeniden birleştir (aynı istek)"
-
-msgid "Regenerate (new request)"
-msgstr "Yeniden oluştur (yeni istek)"
-
-msgid "AI is not configured; copying the ordered original still works."
-msgstr "Yapay zekâ yapılandırılmamış; sıralı orijinali kopyalamak yine de çalışır."
-
 msgid "Goal and variables"
 msgstr "Hedef ve değişkenler"
 
@@ -611,6 +548,78 @@ msgstr "Yeni değişken adı"
 
 msgid "Save goal and variables"
 msgstr "Hedef ve değişkenleri kaydet"
+
+msgid "Conflicting requirements"
+msgstr "Çelişen gereksinimler"
+
+msgid "Output format conflict"
+msgstr "Çıktı biçimi çakışması"
+
+msgid "Apply my choice and fuse"
+msgstr "Seçimimi uygula ve birleştir"
+
+msgid "Result"
+msgstr "Sonuç"
+
+msgid "Ordered original"
+msgstr "Sıralı orijinal"
+
+msgid "Fuse with AI"
+msgstr "Yapay zekâ ile birleştir"
+
+msgid "Always available — no AI needed."
+msgstr "Her zaman kullanılabilir, yapay zekâ gerekmez."
+
+msgid "Preview with your values"
+msgstr "Değerlerinizle önizleme"
+
+msgid "Copy ordered original"
+msgstr "Sıralı orijinali kopyala"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "Birleştiriliyor… sıralı orijinal yukarıda kullanılabilir durumda."
+
+msgid "Fusion did not complete:"
+msgstr "Birleştirme tamamlanamadı:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "Bunun yerine sıralı orijinali kopyalayın veya düzenleyin."
+
+msgid "All protected text and locked passages are present."
+msgstr "Tüm korumalı metin ve kilitli bölümler mevcut."
+
+msgid "Check before confirming:"
+msgstr "Onaylamadan önce kontrol edin:"
+
+msgid "locked passage missing"
+msgstr "kilitli bölüm eksik"
+
+msgid "English version missing"
+msgstr "İngilizce sürüm eksik"
+
+msgid "Your conflict decisions were applied."
+msgstr "Çakışma kararlarınız uygulandı."
+
+msgid "Fused draft (editable)"
+msgstr "Birleştirilmiş taslak (düzenlenebilir)"
+
+msgid "Copy fused prompt"
+msgstr "Birleştirilmiş istemi kopyala"
+
+msgid "Accept edits"
+msgstr "Düzenlemeleri kabul et"
+
+msgid "AI merges the ordered fragments into one coherent prompt. Protected terms, numbers and locked passages are checked afterwards."
+msgstr "Yapay zekâ sıralı parçaları tek ve tutarlı bir isteme birleştirir. Ardından korunan terimler, sayılar ve kilitli bölümler denetlenir."
+
+msgid "Fuse again (same request)"
+msgstr "Yeniden birleştir (aynı istek)"
+
+msgid "Regenerate (new request)"
+msgstr "Yeniden oluştur (yeni istek)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "Yapay zekâ yapılandırılmamış; sıralı orijinali kopyalamak yine de çalışır."
 
 msgid "Your values (this device only)"
 msgstr "Değerleriniz (yalnızca bu cihazda)"
@@ -636,23 +645,23 @@ msgstr "Kaydetmek için giriş yapın. Seçiminiz korunur."
 msgid "Start a new composition"
 msgstr "Yeni birleşim başlat"
 
-msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
-msgstr "Kategoriler arasından parçalar toplayın, sıralayın, kendi metninizi ekleyin; sonra sıralı orijinali kopyalayın veya yapay zekâ ile tutarlı tek bir istemde birleştirin."
-
 msgid "Fuser"
 msgstr "Birleştirici"
 
 msgid "Untitled fuser"
 msgstr "Adsız birleştirici"
 
-msgid "New fuser"
-msgstr "Yeni birleştirici"
-
 msgid "My fusers"
 msgstr "Birleştiricilerim"
 
+msgid "New fuser"
+msgstr "Yeni birleştirici"
+
 msgid "Sign in to keep several fusers."
 msgstr "Birden çok birleştiriciyi saklamak için giriş yapın."
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "Kategoriler arasından parçalar toplayın, sıralayın, kendi metninizi ekleyin; sonra sıralı orijinali kopyalayın veya yapay zekâ ile tutarlı tek bir istemde birleştirin."
 
 msgid "Quick find"
 msgstr "Hızlı bul"
@@ -693,8 +702,8 @@ msgstr "Taşı"
 msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
 msgstr "Henüz favori yok. Herhangi bir kart veya ayrıntı sayfasında ☆ Favorilere ekle'yi kullanın."
 
-msgid "%(n)s favorite is no longer available (withdrawn or made private)."
-msgstr "%(n)s favori artık kullanılamıyor (geri çekildi veya özel yapıldı)."
+msgid "No longer available (withdrawn or made private): %(n)s"
+msgstr "Artık kullanılamıyor (geri çekildi veya özel yapıldı): %(n)s"
 
 msgid "Folders"
 msgstr "Klasörler"
@@ -783,8 +792,8 @@ msgstr "Etkin filtreler"
 msgid "Category"
 msgstr "Kategori"
 
-msgid "%(n)s result"
-msgstr "%(n)s sonuç"
+msgid "Results: %(n)s"
+msgstr "Sonuç: %(n)s"
 
 msgid "No clipboard entries match."
 msgstr "Eşleşen pano girdisi yok."
@@ -1038,6 +1047,9 @@ msgstr "Ara"
 msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
 msgstr "Tam tanımlayıcılar, takma adlar, kısmi sözcükler ve yazım hataları çalışır. Arama hiçbir zaman yapay zekâ kullanmaz."
 
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "Özel istemlerinizi Kütüphane'de \"Özel istemlerim\" kapsamıyla arayın."
+
 msgid "All types"
 msgstr "Tüm türler"
 
@@ -1058,9 +1070,6 @@ msgstr "Çöp kutusu"
 
 msgid "Filter"
 msgstr "Filtrele"
-
-msgid "Search your private prompts from the Library with the scope “My private prompts”."
-msgstr "Özel istemlerinizi Kütüphane'de \"Özel istemlerim\" kapsamıyla arayın."
 
 msgid "translations pending"
 msgstr "çeviriler bekliyor"
@@ -1407,9 +1416,6 @@ msgstr "Ne"
 msgid "Target"
 msgstr "Hedef"
 
-msgid "Result"
-msgstr "Sonuç"
-
 msgid "Management"
 msgstr "Yönetim"
 
@@ -1445,6 +1451,9 @@ msgstr "İçe / dışa aktar"
 
 msgid "Usage"
 msgstr "Kullanım"
+
+msgid "Sessions"
+msgstr "Oturumlar"
 
 msgid "Capacity"
 msgstr "Kapasite"
@@ -1592,6 +1601,69 @@ msgstr "Yalnızca önerilen terim gösterilir; özel istem metni burada görünm
 
 msgid "Nothing to review."
 msgstr "İncelenecek bir şey yok."
+
+msgid "Session"
+msgstr "Oturum"
+
+msgid "Visitor"
+msgstr "Ziyaretçi"
+
+msgid "User"
+msgstr "Kullanıcı"
+
+msgid "Started"
+msgstr "Başlangıç"
+
+msgid "Last seen"
+msgstr "Son görülme"
+
+msgid "Referrer"
+msgstr "Yönlendiren"
+
+msgid "Browser"
+msgstr "Tarayıcı"
+
+msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
+msgstr "Tarama oturumuna göre gruplanmış her istek ve kayıt değişikliği. İçerik saklanmaz: yalnızca yollar, sorgu parametreleri, kimlikler ve boyutlar."
+
+msgid "Sessions (24 h)"
+msgstr "Oturumlar (24 sa)"
+
+msgid "Requests (24 h)"
+msgstr "İstekler (24 sa)"
+
+msgid "Copies (24 h)"
+msgstr "Kopyalamalar (24 sa)"
+
+msgid "Record changes (24 h)"
+msgstr "Kayıt değişiklikleri (24 sa)"
+
+msgid "session, visitor, user or path"
+msgstr "oturum, ziyaretçi, kullanıcı veya yol"
+
+msgid "Include bots"
+msgstr "Botları dahil et"
+
+msgid "Export 7 days (JSONL)"
+msgstr "7 günü dışa aktar (JSONL)"
+
+msgid "Export 30 days (JSONL)"
+msgstr "30 günü dışa aktar (JSONL)"
+
+msgid "Landing page"
+msgstr "Giriş sayfası"
+
+msgid "Requests"
+msgstr "İstekler"
+
+msgid "Events"
+msgstr "Olaylar"
+
+msgid "Duration"
+msgstr "Süre"
+
+msgid "No sessions yet."
+msgstr "Henüz oturum yok."
 
 msgid "Import sources"
 msgstr "İçe aktarma kaynakları"

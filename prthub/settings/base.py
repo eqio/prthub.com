@@ -44,6 +44,7 @@ INSTALLED_APPS = [
     "apps.publishing",
     "apps.manage",
     "apps.api",
+    "apps.analytics",
 ]
 
 MIDDLEWARE = [
@@ -55,6 +56,7 @@ MIDDLEWARE = [
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
     "django.contrib.auth.middleware.AuthenticationMiddleware",
+    "apps.analytics.middleware.AnalyticsMiddleware",
     "django.contrib.messages.middleware.MessageMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
     "django_htmx.middleware.HtmxMiddleware",
@@ -162,3 +164,9 @@ LOGGING = {
     "loggers": {"httpx": {"level": "WARNING"}, "openai": {"level": "WARNING"},
                 "procrastinate": {"level": "WARNING"}},
 }
+
+# Per-session usage log (apps.analytics): requests, record changes, client events. No content is stored.
+ANALYTICS_ENABLED = env_bool("PRTHUB_ANALYTICS", True)
+ANALYTICS_SESSION_IDLE_MINUTES = 30
+ANALYTICS_RETENTION_DAYS = int(env("PRTHUB_ANALYTICS_RETENTION_DAYS", "365"))
+ANALYTICS_TRUST_PROXY = env_bool("DJANGO_BEHIND_PROXY", False)

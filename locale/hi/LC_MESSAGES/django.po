@@ -399,6 +399,12 @@ msgstr "साइन आउट"
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "AI सुविधाएँ कॉन्फ़िगर किए गए प्रदाता (डिफ़ॉल्ट OpenAI) को केवल कार्य के लिए आवश्यक पाठ भेजती हैं। ब्राउज़ करना, खोजना, पसंदीदा, कॉपी करना और अनुवाद पढ़ना कभी मॉडल को कॉल नहीं करता।"
 
+msgid "To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard)."
+msgstr "PRTHub को बेहतर बनाने के लिए हम प्रत्येक ब्राउज़िंग सत्र के पेज अनुरोध और कार्रवाइयाँ लॉग करते हैं (पथ, आईडी और समय — आपके प्रॉम्प्ट या क्लिपबोर्ड का पाठ कभी नहीं)।"
+
+msgid "Pinned"
+msgstr "पिन किया गया"
+
 msgid "converted to fragment"
 msgstr "अंश में बदला गया"
 
@@ -522,75 +528,6 @@ msgstr "नया संशोधन उपलब्ध है"
 msgid "Upgrade this composition"
 msgstr "इस संयोजन को अपग्रेड करें"
 
-msgid "Ordered original"
-msgstr "क्रमबद्ध मूल"
-
-msgid "Always available — no AI needed."
-msgstr "हमेशा उपलब्ध, AI की आवश्यकता नहीं।"
-
-msgid "Preview with your values"
-msgstr "आपके मानों के साथ पूर्वावलोकन"
-
-msgid "Copy ordered original"
-msgstr "क्रमबद्ध मूल कॉपी करें"
-
-msgid "Conflicting requirements"
-msgstr "परस्पर विरोधी आवश्यकताएँ"
-
-msgid "Output format conflict"
-msgstr "आउटपुट प्रारूप में टकराव"
-
-msgid "Apply my choice and fuse"
-msgstr "मेरा चयन लागू करके संयोजित करें"
-
-msgid "Fuse with AI"
-msgstr "AI से संयोजित करें"
-
-msgid "Fusing… the ordered original stays available above."
-msgstr "संयोजित हो रहा है… क्रमबद्ध मूल ऊपर उपलब्ध रहता है।"
-
-msgid "Fusion did not complete:"
-msgstr "संयोजन पूरा नहीं हुआ:"
-
-msgid "Copy or edit the ordered original instead."
-msgstr "इसके बजाय क्रमबद्ध मूल कॉपी या संपादित करें।"
-
-msgid "All protected text and locked passages are present."
-msgstr "सभी सुरक्षित पाठ और लॉक किए गए अंश मौजूद हैं।"
-
-msgid "Check before confirming:"
-msgstr "पुष्टि से पहले जाँचें:"
-
-msgid "locked passage missing"
-msgstr "लॉक किया गया अंश गायब है"
-
-msgid "Your conflict decisions were applied."
-msgstr "आपके टकराव संबंधी निर्णय लागू किए गए।"
-
-msgid "Fused draft (editable)"
-msgstr "संयोजित मसौदा (संपादन योग्य)"
-
-msgid "Fused draft"
-msgstr "संयोजित मसौदा"
-
-msgid "Accept edits"
-msgstr "संपादन स्वीकार करें"
-
-msgid "Copy fused prompt"
-msgstr "संयोजित प्रॉम्प्ट कॉपी करें"
-
-msgid "Source fragments"
-msgstr "स्रोत अंश"
-
-msgid "Fuse again (same request)"
-msgstr "फिर से संयोजित करें (वही अनुरोध)"
-
-msgid "Regenerate (new request)"
-msgstr "पुनः बनाएँ (नया अनुरोध)"
-
-msgid "AI is not configured; copying the ordered original still works."
-msgstr "AI कॉन्फ़िगर नहीं है; क्रमबद्ध मूल कॉपी करना अब भी काम करता है।"
-
 msgid "Goal and variables"
 msgstr "लक्ष्य और चर"
 
@@ -611,6 +548,78 @@ msgstr "नए चर का नाम"
 
 msgid "Save goal and variables"
 msgstr "लक्ष्य और चर सहेजें"
+
+msgid "Conflicting requirements"
+msgstr "परस्पर विरोधी आवश्यकताएँ"
+
+msgid "Output format conflict"
+msgstr "आउटपुट प्रारूप में टकराव"
+
+msgid "Apply my choice and fuse"
+msgstr "मेरा चयन लागू करके संयोजित करें"
+
+msgid "Result"
+msgstr "परिणाम"
+
+msgid "Ordered original"
+msgstr "क्रमबद्ध मूल"
+
+msgid "Fuse with AI"
+msgstr "AI से संयोजित करें"
+
+msgid "Always available — no AI needed."
+msgstr "हमेशा उपलब्ध, AI की आवश्यकता नहीं।"
+
+msgid "Preview with your values"
+msgstr "आपके मानों के साथ पूर्वावलोकन"
+
+msgid "Copy ordered original"
+msgstr "क्रमबद्ध मूल कॉपी करें"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "संयोजित हो रहा है… क्रमबद्ध मूल ऊपर उपलब्ध रहता है।"
+
+msgid "Fusion did not complete:"
+msgstr "संयोजन पूरा नहीं हुआ:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "इसके बजाय क्रमबद्ध मूल कॉपी या संपादित करें।"
+
+msgid "All protected text and locked passages are present."
+msgstr "सभी सुरक्षित पाठ और लॉक किए गए अंश मौजूद हैं।"
+
+msgid "Check before confirming:"
+msgstr "पुष्टि से पहले जाँचें:"
+
+msgid "locked passage missing"
+msgstr "लॉक किया गया अंश गायब है"
+
+msgid "English version missing"
+msgstr "अंग्रेज़ी संस्करण गायब है"
+
+msgid "Your conflict decisions were applied."
+msgstr "आपके टकराव संबंधी निर्णय लागू किए गए।"
+
+msgid "Fused draft (editable)"
+msgstr "संयोजित मसौदा (संपादन योग्य)"
+
+msgid "Copy fused prompt"
+msgstr "संयोजित प्रॉम्प्ट कॉपी करें"
+
+msgid "Accept edits"
+msgstr "संपादन स्वीकार करें"
+
+msgid "AI merges the ordered fragments into one coherent prompt. Protected terms, numbers and locked passages are checked afterwards."
+msgstr "AI क्रमबद्ध अंशों को एक सुसंगत प्रॉम्प्ट में मिलाता है। इसके बाद संरक्षित शब्दों, संख्याओं और लॉक किए गए अंशों की जाँच होती है।"
+
+msgid "Fuse again (same request)"
+msgstr "फिर से संयोजित करें (वही अनुरोध)"
+
+msgid "Regenerate (new request)"
+msgstr "पुनः बनाएँ (नया अनुरोध)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "AI कॉन्फ़िगर नहीं है; क्रमबद्ध मूल कॉपी करना अब भी काम करता है।"
 
 msgid "Your values (this device only)"
 msgstr "आपके मान (केवल इस डिवाइस पर)"
@@ -636,23 +645,23 @@ msgstr "सहेजने के लिए साइन इन करें। 
 msgid "Start a new composition"
 msgstr "नया संयोजन शुरू करें"
 
-msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
-msgstr "श्रेणियों से अंश इकट्ठा करें, उन्हें क्रमबद्ध करें, अपना पाठ जोड़ें, फिर क्रमबद्ध मूल कॉपी करें या AI से एक सुसंगत प्रॉम्प्ट में संयोजित करें।"
-
 msgid "Fuser"
 msgstr "फ्यूज़र"
 
 msgid "Untitled fuser"
 msgstr "बिना शीर्षक का फ्यूज़र"
 
-msgid "New fuser"
-msgstr "नया फ्यूज़र"
-
 msgid "My fusers"
 msgstr "मेरे फ्यूज़र"
 
+msgid "New fuser"
+msgstr "नया फ्यूज़र"
+
 msgid "Sign in to keep several fusers."
 msgstr "कई फ्यूज़र रखने के लिए साइन इन करें।"
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "श्रेणियों से अंश इकट्ठा करें, उन्हें क्रमबद्ध करें, अपना पाठ जोड़ें, फिर क्रमबद्ध मूल कॉपी करें या AI से एक सुसंगत प्रॉम्प्ट में संयोजित करें।"
 
 msgid "Quick find"
 msgstr "त्वरित खोज"
@@ -693,8 +702,8 @@ msgstr "स्थानांतरित करें"
 msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
 msgstr "अभी कोई पसंदीदा नहीं। किसी भी कार्ड या विवरण पृष्ठ पर ☆ पसंदीदा में जोड़ें का उपयोग करें।"
 
-msgid "%(n)s favorite is no longer available (withdrawn or made private)."
-msgstr "%(n)s पसंदीदा अब उपलब्ध नहीं (वापस लिया गया या निजी किया गया)।"
+msgid "No longer available (withdrawn or made private): %(n)s"
+msgstr "अब उपलब्ध नहीं (वापस लिए गए या निजी किए गए): %(n)s"
 
 msgid "Folders"
 msgstr "फ़ोल्डर"
@@ -783,8 +792,8 @@ msgstr "सक्रिय फ़िल्टर"
 msgid "Category"
 msgstr "श्रेणी"
 
-msgid "%(n)s result"
-msgstr "%(n)s परिणाम"
+msgid "Results: %(n)s"
+msgstr "परिणाम: %(n)s"
 
 msgid "No clipboard entries match."
 msgstr "कोई क्लिपबोर्ड प्रविष्टि मेल नहीं खाती।"
@@ -1038,6 +1047,9 @@ msgstr "खोजें"
 msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
 msgstr "सटीक पहचानकर्ता, उपनाम, आंशिक शब्द और वर्तनी की गलतियाँ सब काम करती हैं। खोज कभी AI का उपयोग नहीं करती।"
 
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "अपने निजी प्रॉम्प्ट लाइब्रेरी में “मेरे निजी प्रॉम्प्ट” दायरे से खोजें।"
+
 msgid "All types"
 msgstr "सभी प्रकार"
 
@@ -1058,9 +1070,6 @@ msgstr "कचरा"
 
 msgid "Filter"
 msgstr "फ़िल्टर"
-
-msgid "Search your private prompts from the Library with the scope “My private prompts”."
-msgstr "अपने निजी प्रॉम्प्ट लाइब्रेरी में “मेरे निजी प्रॉम्प्ट” दायरे से खोजें।"
 
 msgid "translations pending"
 msgstr "अनुवाद लंबित"
@@ -1407,9 +1416,6 @@ msgstr "क्या"
 msgid "Target"
 msgstr "लक्ष्य"
 
-msgid "Result"
-msgstr "परिणाम"
-
 msgid "Management"
 msgstr "प्रबंधन"
 
@@ -1445,6 +1451,9 @@ msgstr "आयात / निर्यात"
 
 msgid "Usage"
 msgstr "उपयोग"
+
+msgid "Sessions"
+msgstr "सत्र"
 
 msgid "Capacity"
 msgstr "क्षमता"
@@ -1592,6 +1601,69 @@ msgstr "यहाँ केवल प्रस्तावित शब्द �
 
 msgid "Nothing to review."
 msgstr "समीक्षा के लिए कुछ नहीं।"
+
+msgid "Session"
+msgstr "सत्र"
+
+msgid "Visitor"
+msgstr "आगंतुक"
+
+msgid "User"
+msgstr "उपयोगकर्ता"
+
+msgid "Started"
+msgstr "शुरुआत"
+
+msgid "Last seen"
+msgstr "अंतिम गतिविधि"
+
+msgid "Referrer"
+msgstr "रेफ़रर"
+
+msgid "Browser"
+msgstr "ब्राउज़र"
+
+msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
+msgstr "ब्राउज़िंग सत्र के अनुसार समूहित हर अनुरोध और रिकॉर्ड परिवर्तन। सामग्री संग्रहीत नहीं होती: केवल पथ, क्वेरी पैरामीटर, आईडी और आकार।"
+
+msgid "Sessions (24 h)"
+msgstr "सत्र (24 घंटे)"
+
+msgid "Requests (24 h)"
+msgstr "अनुरोध (24 घंटे)"
+
+msgid "Copies (24 h)"
+msgstr "कॉपी (24 घंटे)"
+
+msgid "Record changes (24 h)"
+msgstr "रिकॉर्ड परिवर्तन (24 घंटे)"
+
+msgid "session, visitor, user or path"
+msgstr "सत्र, आगंतुक, उपयोगकर्ता या पथ"
+
+msgid "Include bots"
+msgstr "बॉट शामिल करें"
+
+msgid "Export 7 days (JSONL)"
+msgstr "7 दिन निर्यात करें (JSONL)"
+
+msgid "Export 30 days (JSONL)"
+msgstr "30 दिन निर्यात करें (JSONL)"
+
+msgid "Landing page"
+msgstr "लैंडिंग पेज"
+
+msgid "Requests"
+msgstr "अनुरोध"
+
+msgid "Events"
+msgstr "घटनाएँ"
+
+msgid "Duration"
+msgstr "अवधि"
+
+msgid "No sessions yet."
+msgstr "अभी कोई सत्र नहीं।"
 
 msgid "Import sources"
 msgstr "आयात स्रोत"

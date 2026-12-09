@@ -151,3 +151,13 @@ def test_no_external_resource_references(seeded, as_user):
         html = c.get(path).content.decode()
         for m in re.finditer(r'<(?:script|link|img)[^>]+(?:src|href)="(https?://[^"]+)"', html):
             assert m.group(1).startswith("http://localhost") or 'rel="canonical"' in m.group(0) or 'hreflang' in m.group(0), m.group(1)
+
+
+def test_templates_use_no_plural_forms():
+    """build_locales.py writes singular catalog entries only, so {% blocktranslate count %} / ngettext would fall
+    back to English in every language. Phrase counts as 'Label: n' instead."""
+    import pathlib
+    root = pathlib.Path(__file__).resolve().parent.parent
+    offenders = [str(p) for p in (root / "templates").rglob("*.html") if "blocktranslate count" in p.read_text("utf-8")]
+    offenders += [str(p) for p in (root / "apps").rglob("*.py") if "ngettext(" in p.read_text("utf-8")]
+    assert not offenders, offenders

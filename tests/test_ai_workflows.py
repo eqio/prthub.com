@@ -193,3 +193,36 @@ def test_withdrawn_revision_late_job_writes_nothing(db, alice):
     assert not JobRecord.objects.filter(revision=item.current_revision, state="queued", kind="translate").exists()
     assert run_all("translate") == 0
     assert not Translation.objects.filter(revision=item.current_revision, state=Translation.READY).exists()
+
+
+def test_fusion_output_is_native_plus_english_for_non_english_ui(db, alice, as_user):
+    a = frag(alice, "Ref", "Every issue must name the component reference, e.g. R17.")
+    b = frag(alice, "Tab", "Return a table: Ref | Issue | Fix.")
+    c = as_user(alice)
+    build_draft(c, [a, b])
+    c.post("/zh-hans/composer/fuse/")
+    job = JobRecord.objects.get(kind="fuse")
+    assert job.payload["languages"] == ["zh-hans", "en"]
+    run_all("fuse")
+    run_ = FusionRun.objects.get()
+    assert run_.languages == ["zh-hans", "en"] and run_.state == FusionRun.READY and run_.validation["ok"]
+    native, english = run_.result_text.split("### English")
+    assert native.startswith("### 简体中文") and "R17" in native and "R17" in english
+    assert "Return a table: Ref | Issue | Fix." in english
+    # English UI: English only, no headings
+    FusionRun.objects.all().delete()
+    c.post("/en/composer/fuse/", {"regenerate": "1"})
+    run_all("fuse")
+    en_run = FusionRun.objects.get()
+    assert en_run.languages == ["en"] and "###" not in en_run.result_text
+
+
+def test_fusion_flags_a_missing_english_version(db, alice, as_user):
+    fake.set_fake_state(drop_english=True)
+    a = frag(alice, "Ref", "Every issue must name the component reference, e.g. R17.")
+    c = as_user(alice)
+    build_draft(c, [a])
+    c.post("/ja/composer/fuse/")
+    run_all("fuse")
+    run_ = FusionRun.objects.get()
+    assert run_.validation["missing_english"] is True and run_.validation["ok"] is False

@@ -7,7 +7,7 @@ from django.db import transaction
 from django.db.models import Max, Sum
 from django.dispatch import receiver
 from django.http import Http404
-from django.utils import timezone
+from django.utils import timezone, translation
 
 from apps.ai.providers import provider_available
 from apps.ai.routes import get_route
@@ -176,6 +176,12 @@ def upgrade_part(draft, user, part_id):
 
 # --- fusion ------------------------------------------------------------------------------
 
+def output_languages(ui_locale):
+    """Generated prompts always include English; a non-English interface also gets its own language, first."""
+    loc = ui_locale if ui_locale in launch.LOCALE_CODES else "en"
+    return ["en"] if loc == "en" else [loc, "en"]
+
+
 def _guest_allowed(request):
     s = SiteSettings.get()
     from apps.ai.models import GuestUsage
@@ -247,14 +253,16 @@ def request_fusion(request, draft, decisions=None, regenerate=False):
     route = get_route("fusion")
     fragments, locks, literals, authored, ordered, decision_list = build_fusion_payload(draft, decisions)
     unresolved = [c for c in conflicts_for(draft) if c["id"] not in decisions]
+    languages = output_languages(translation.get_language())
     fp = fingerprint("fuse", ordered, authored, draft.goal, locks, sorted(decisions.items()), route.model,
-                     launch.FUSION_RULES_VERSION)
+                     launch.FUSION_RULES_VERSION, languages)
     if unresolved:
         run = FusionRun.objects.create(
             draft=draft, owner=user, guest_key="" if user else request.session.session_key or "",
             fingerprint=fp, request_identity=uuid.uuid4().hex, ordered_revision_ids=ordered,
             authored_text=authored, goal=draft.goal, locked_clauses=locks, conflict_choices=decisions,
-            conflicts=unresolved, model=route.model, state=FusionRun.NEEDS_CHOICE, validation={"literals": literals})
+            conflicts=unresolved, model=route.model, state=FusionRun.NEEDS_CHOICE, validation={"literals": literals},
+            languages=languages)
         draft.fusion_run = run
         draft.save(update_fields=["fusion_run"])
         return run, False
@@ -276,11 +284,12 @@ def request_fusion(request, draft, decisions=None, regenerate=False):
     run = FusionRun.objects.create(
         draft=draft, owner=user, guest_key="" if user else request.session.session_key or "", fingerprint=fp,
         request_identity=identity, ordered_revision_ids=ordered, authored_text=authored, goal=draft.goal,
-        locked_clauses=locks, conflict_choices=decisions, model=route.model, validation={"literals": literals})
+        locked_clauses=locks, conflict_choices=decisions, model=route.model, validation={"literals": literals},
+        languages=languages)
     job, _ = enqueue("fuse", fingerprint("fuse-job", identity), owner=user,
                      guest_key=run.guest_key, rules_version=launch.FUSION_RULES_VERSION,
                      payload={"goal": draft.goal, "fragments": fragments, "decisions": decision_list,
-                              "run": run.pk}, request_identity=identity)
+                              "run": run.pk, "languages": languages}, request_identity=identity)
     run.job = job
     run.save(update_fields=["job"])
     draft.fusion_run = run

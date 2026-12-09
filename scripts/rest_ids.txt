@@ -458,3 +458,31 @@ Copy to my composer
 Password
 Wrong username or password.
 Something went wrong. Please try again.
+To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard).
+Pinned
+English version missing
+AI merges the ordered fragments into one coherent prompt. Protected terms, numbers and locked passages are checked afterwards.
+No longer available (withdrawn or made private): %(n)s
+Results: %(n)s
+Sessions
+Session
+Visitor
+User
+Started
+Last seen
+Referrer
+Browser
+Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes.
+Sessions (24 h)
+Requests (24 h)
+Copies (24 h)
+Record changes (24 h)
+session, visitor, user or path
+Include bots
+Export 7 days (JSONL)
+Export 30 days (JSONL)
+Landing page
+Requests
+Events
+Duration
+No sessions yet.

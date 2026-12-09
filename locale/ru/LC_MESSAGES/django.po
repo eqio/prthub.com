@@ -399,6 +399,12 @@ msgstr "Выйти"
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "Функции ИИ отправляют настроенному провайдеру (по умолчанию OpenAI) только текст, необходимый для задачи. Просмотр, поиск, избранное, копирование и чтение переводов никогда не обращаются к модели."
 
+msgid "To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard)."
+msgstr "Чтобы улучшать PRTHub, мы записываем запросы страниц и действия по сеансам просмотра (пути, идентификаторы и время — никогда не текст ваших промптов или буфера)."
+
+msgid "Pinned"
+msgstr "Закреплено"
+
 msgid "converted to fragment"
 msgstr "преобразовано во фрагмент"
 
@@ -522,75 +528,6 @@ msgstr "Доступна более новая ревизия"
 msgid "Upgrade this composition"
 msgstr "Обновить эту композицию"
 
-msgid "Ordered original"
-msgstr "Исходный текст по порядку"
-
-msgid "Always available — no AI needed."
-msgstr "Всегда доступно, ИИ не нужен."
-
-msgid "Preview with your values"
-msgstr "Просмотр с вашими значениями"
-
-msgid "Copy ordered original"
-msgstr "Копировать исходный текст"
-
-msgid "Conflicting requirements"
-msgstr "Конфликт требований"
-
-msgid "Output format conflict"
-msgstr "Конфликт формата вывода"
-
-msgid "Apply my choice and fuse"
-msgstr "Применить выбор и объединить"
-
-msgid "Fuse with AI"
-msgstr "Объединить с помощью ИИ"
-
-msgid "Fusing… the ordered original stays available above."
-msgstr "Идёт объединение… исходный текст по порядку остаётся выше."
-
-msgid "Fusion did not complete:"
-msgstr "Объединение не завершено:"
-
-msgid "Copy or edit the ordered original instead."
-msgstr "Скопируйте или отредактируйте исходный текст по порядку."
-
-msgid "All protected text and locked passages are present."
-msgstr "Весь защищённый текст и заблокированные фрагменты на месте."
-
-msgid "Check before confirming:"
-msgstr "Проверьте перед подтверждением:"
-
-msgid "locked passage missing"
-msgstr "отсутствует заблокированный фрагмент"
-
-msgid "Your conflict decisions were applied."
-msgstr "Ваши решения по конфликтам применены."
-
-msgid "Fused draft (editable)"
-msgstr "Объединённый черновик (можно править)"
-
-msgid "Fused draft"
-msgstr "Объединённый черновик"
-
-msgid "Accept edits"
-msgstr "Принять правки"
-
-msgid "Copy fused prompt"
-msgstr "Копировать объединённый промпт"
-
-msgid "Source fragments"
-msgstr "Исходные фрагменты"
-
-msgid "Fuse again (same request)"
-msgstr "Объединить снова (тот же запрос)"
-
-msgid "Regenerate (new request)"
-msgstr "Сгенерировать заново (новый запрос)"
-
-msgid "AI is not configured; copying the ordered original still works."
-msgstr "ИИ не настроен; копирование исходного текста по порядку по-прежнему работает."
-
 msgid "Goal and variables"
 msgstr "Цель и переменные"
 
@@ -611,6 +548,78 @@ msgstr "Имя новой переменной"
 
 msgid "Save goal and variables"
 msgstr "Сохранить цель и переменные"
+
+msgid "Conflicting requirements"
+msgstr "Конфликт требований"
+
+msgid "Output format conflict"
+msgstr "Конфликт формата вывода"
+
+msgid "Apply my choice and fuse"
+msgstr "Применить выбор и объединить"
+
+msgid "Result"
+msgstr "Результат"
+
+msgid "Ordered original"
+msgstr "Исходный текст по порядку"
+
+msgid "Fuse with AI"
+msgstr "Объединить с помощью ИИ"
+
+msgid "Always available — no AI needed."
+msgstr "Всегда доступно, ИИ не нужен."
+
+msgid "Preview with your values"
+msgstr "Просмотр с вашими значениями"
+
+msgid "Copy ordered original"
+msgstr "Копировать исходный текст"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "Идёт объединение… исходный текст по порядку остаётся выше."
+
+msgid "Fusion did not complete:"
+msgstr "Объединение не завершено:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "Скопируйте или отредактируйте исходный текст по порядку."
+
+msgid "All protected text and locked passages are present."
+msgstr "Весь защищённый текст и заблокированные фрагменты на месте."
+
+msgid "Check before confirming:"
+msgstr "Проверьте перед подтверждением:"
+
+msgid "locked passage missing"
+msgstr "отсутствует заблокированный фрагмент"
+
+msgid "English version missing"
+msgstr "Нет английской версии"
+
+msgid "Your conflict decisions were applied."
+msgstr "Ваши решения по конфликтам применены."
+
+msgid "Fused draft (editable)"
+msgstr "Объединённый черновик (можно править)"
+
+msgid "Copy fused prompt"
+msgstr "Копировать объединённый промпт"
+
+msgid "Accept edits"
+msgstr "Принять правки"
+
+msgid "AI merges the ordered fragments into one coherent prompt. Protected terms, numbers and locked passages are checked afterwards."
+msgstr "ИИ объединяет упорядоченные фрагменты в один связный промпт. Затем проверяются защищённые термины, числа и заблокированные фрагменты."
+
+msgid "Fuse again (same request)"
+msgstr "Объединить снова (тот же запрос)"
+
+msgid "Regenerate (new request)"
+msgstr "Сгенерировать заново (новый запрос)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "ИИ не настроен; копирование исходного текста по порядку по-прежнему работает."
 
 msgid "Your values (this device only)"
 msgstr "Ваши значения (только на этом устройстве)"
@@ -636,23 +645,23 @@ msgstr "Войдите, чтобы сохранить. Ваш выбор сох�
 msgid "Start a new composition"
 msgstr "Начать новую композицию"
 
-msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
-msgstr "Собирайте фрагменты из разных категорий, упорядочивайте их, добавляйте свой текст, затем копируйте исходный текст по порядку или объединяйте его с помощью ИИ в связный промпт."
-
 msgid "Fuser"
 msgstr "Фьюзер"
 
 msgid "Untitled fuser"
 msgstr "Фьюзер без названия"
 
-msgid "New fuser"
-msgstr "Новый фьюзер"
-
 msgid "My fusers"
 msgstr "Мои фьюзеры"
 
+msgid "New fuser"
+msgstr "Новый фьюзер"
+
 msgid "Sign in to keep several fusers."
 msgstr "Войдите, чтобы хранить несколько фьюзеров."
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "Собирайте фрагменты из разных категорий, упорядочивайте их, добавляйте свой текст, затем копируйте исходный текст по порядку или объединяйте его с помощью ИИ в связный промпт."
 
 msgid "Quick find"
 msgstr "Быстрый поиск"
@@ -693,8 +702,8 @@ msgstr "Переместить"
 msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
 msgstr "Пока нет избранного. Нажмите ☆ «В избранное» на любой карточке или странице."
 
-msgid "%(n)s favorite is no longer available (withdrawn or made private)."
-msgstr "Избранных больше недоступно: %(n)s (отозваны или стали личными)."
+msgid "No longer available (withdrawn or made private): %(n)s"
+msgstr "Больше недоступно (отозвано или сделано личным): %(n)s"
 
 msgid "Folders"
 msgstr "Папки"
@@ -783,7 +792,7 @@ msgstr "Активные фильтры"
 msgid "Category"
 msgstr "Категория"
 
-msgid "%(n)s result"
+msgid "Results: %(n)s"
 msgstr "Результатов: %(n)s"
 
 msgid "No clipboard entries match."
@@ -1038,6 +1047,9 @@ msgstr "Найти"
 msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
 msgstr "Работают точные идентификаторы, псевдонимы, части слов и опечатки. Поиск никогда не использует ИИ."
 
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "Ищите личные промпты в библиотеке с областью «Мои личные промпты»."
+
 msgid "All types"
 msgstr "Все типы"
 
@@ -1058,9 +1070,6 @@ msgstr "Корзина"
 
 msgid "Filter"
 msgstr "Фильтр"
-
-msgid "Search your private prompts from the Library with the scope “My private prompts”."
-msgstr "Ищите личные промпты в библиотеке с областью «Мои личные промпты»."
 
 msgid "translations pending"
 msgstr "переводы ожидают"
@@ -1407,9 +1416,6 @@ msgstr "Что"
 msgid "Target"
 msgstr "Объект"
 
-msgid "Result"
-msgstr "Результат"
-
 msgid "Management"
 msgstr "Управление"
 
@@ -1445,6 +1451,9 @@ msgstr "Импорт / экспорт"
 
 msgid "Usage"
 msgstr "Использование"
+
+msgid "Sessions"
+msgstr "Сеансы"
 
 msgid "Capacity"
 msgstr "Ёмкость"
@@ -1592,6 +1601,69 @@ msgstr "Показан только предложенный термин; те�
 
 msgid "Nothing to review."
 msgstr "Проверять нечего."
+
+msgid "Session"
+msgstr "Сеанс"
+
+msgid "Visitor"
+msgstr "Посетитель"
+
+msgid "User"
+msgstr "Пользователь"
+
+msgid "Started"
+msgstr "Начало"
+
+msgid "Last seen"
+msgstr "Последняя активность"
+
+msgid "Referrer"
+msgstr "Источник перехода"
+
+msgid "Browser"
+msgstr "Браузер"
+
+msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
+msgstr "Каждый запрос и изменение записи, сгруппированные по сеансам. Содержимое не сохраняется: только пути, параметры запроса, идентификаторы и размеры."
+
+msgid "Sessions (24 h)"
+msgstr "Сеансы (24 ч)"
+
+msgid "Requests (24 h)"
+msgstr "Запросы (24 ч)"
+
+msgid "Copies (24 h)"
+msgstr "Копирования (24 ч)"
+
+msgid "Record changes (24 h)"
+msgstr "Изменения записей (24 ч)"
+
+msgid "session, visitor, user or path"
+msgstr "сеанс, посетитель, пользователь или путь"
+
+msgid "Include bots"
+msgstr "Включая ботов"
+
+msgid "Export 7 days (JSONL)"
+msgstr "Экспорт за 7 дней (JSONL)"
+
+msgid "Export 30 days (JSONL)"
+msgstr "Экспорт за 30 дней (JSONL)"
+
+msgid "Landing page"
+msgstr "Страница входа"
+
+msgid "Requests"
+msgstr "Запросы"
+
+msgid "Events"
+msgstr "События"
+
+msgid "Duration"
+msgstr "Длительность"
+
+msgid "No sessions yet."
+msgstr "Сеансов пока нет."
 
 msgid "Import sources"
 msgstr "Источники импорта"

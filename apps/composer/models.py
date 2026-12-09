@@ -48,6 +48,8 @@ class FusionRun(models.Model):
     authored_text = models.JSONField(default=list)
     goal = models.TextField(blank=True)
     locked_clauses = models.JSONField(default=list)
+    # Output languages, native first: [ui_locale, "en"] for non-English interfaces, ["en"] otherwise.
+    languages = models.JSONField(default=list, blank=True)
     conflict_choices = models.JSONField(default=dict, blank=True)
     conflicts = models.JSONField(default=list, blank=True)
     model = models.CharField(max_length=80, blank=True)

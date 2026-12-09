@@ -399,6 +399,12 @@ msgstr "Se déconnecter"
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "Les fonctions d'IA n'envoient au fournisseur configuré (OpenAI par défaut) que le texte nécessaire à la tâche. Parcourir, rechercher, ajouter aux favoris, copier et lire les traductions n'appellent jamais de modèle."
 
+msgid "To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard)."
+msgstr "Pour améliorer PRTHub, nous enregistrons les requêtes de pages et les actions par session de navigation (chemins, identifiants et durées — jamais le texte de vos prompts ou de votre presse-papiers)."
+
+msgid "Pinned"
+msgstr "Épinglé"
+
 msgid "converted to fragment"
 msgstr "converti en fragment"
 
@@ -522,75 +528,6 @@ msgstr "Révision plus récente disponible"
 msgid "Upgrade this composition"
 msgstr "Mettre à niveau cette composition"
 
-msgid "Ordered original"
-msgstr "Original ordonné"
-
-msgid "Always available — no AI needed."
-msgstr "Toujours disponible, sans IA."
-
-msgid "Preview with your values"
-msgstr "Aperçu avec vos valeurs"
-
-msgid "Copy ordered original"
-msgstr "Copier l'original ordonné"
-
-msgid "Conflicting requirements"
-msgstr "Exigences contradictoires"
-
-msgid "Output format conflict"
-msgstr "Conflit de format de sortie"
-
-msgid "Apply my choice and fuse"
-msgstr "Appliquer mon choix et fusionner"
-
-msgid "Fuse with AI"
-msgstr "Fusionner avec l'IA"
-
-msgid "Fusing… the ordered original stays available above."
-msgstr "Fusion en cours… l'original ordonné reste disponible ci-dessus."
-
-msgid "Fusion did not complete:"
-msgstr "La fusion n'a pas abouti :"
-
-msgid "Copy or edit the ordered original instead."
-msgstr "Copiez ou modifiez plutôt l'original ordonné."
-
-msgid "All protected text and locked passages are present."
-msgstr "Tous les textes protégés et passages verrouillés sont présents."
-
-msgid "Check before confirming:"
-msgstr "À vérifier avant de confirmer :"
-
-msgid "locked passage missing"
-msgstr "passage verrouillé manquant"
-
-msgid "Your conflict decisions were applied."
-msgstr "Vos décisions sur les conflits ont été appliquées."
-
-msgid "Fused draft (editable)"
-msgstr "Brouillon fusionné (modifiable)"
-
-msgid "Fused draft"
-msgstr "Brouillon fusionné"
-
-msgid "Accept edits"
-msgstr "Accepter les modifications"
-
-msgid "Copy fused prompt"
-msgstr "Copier le prompt fusionné"
-
-msgid "Source fragments"
-msgstr "Fragments sources"
-
-msgid "Fuse again (same request)"
-msgstr "Fusionner à nouveau (même requête)"
-
-msgid "Regenerate (new request)"
-msgstr "Régénérer (nouvelle requête)"
-
-msgid "AI is not configured; copying the ordered original still works."
-msgstr "L'IA n'est pas configurée ; la copie de l'original ordonné fonctionne toujours."
-
 msgid "Goal and variables"
 msgstr "Objectif et variables"
 
@@ -611,6 +548,78 @@ msgstr "Nom de la nouvelle variable"
 
 msgid "Save goal and variables"
 msgstr "Enregistrer l'objectif et les variables"
+
+msgid "Conflicting requirements"
+msgstr "Exigences contradictoires"
+
+msgid "Output format conflict"
+msgstr "Conflit de format de sortie"
+
+msgid "Apply my choice and fuse"
+msgstr "Appliquer mon choix et fusionner"
+
+msgid "Result"
+msgstr "Résultat"
+
+msgid "Ordered original"
+msgstr "Original ordonné"
+
+msgid "Fuse with AI"
+msgstr "Fusionner avec l'IA"
+
+msgid "Always available — no AI needed."
+msgstr "Toujours disponible, sans IA."
+
+msgid "Preview with your values"
+msgstr "Aperçu avec vos valeurs"
+
+msgid "Copy ordered original"
+msgstr "Copier l'original ordonné"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "Fusion en cours… l'original ordonné reste disponible ci-dessus."
+
+msgid "Fusion did not complete:"
+msgstr "La fusion n'a pas abouti :"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "Copiez ou modifiez plutôt l'original ordonné."
+
+msgid "All protected text and locked passages are present."
+msgstr "Tous les textes protégés et passages verrouillés sont présents."
+
+msgid "Check before confirming:"
+msgstr "À vérifier avant de confirmer :"
+
+msgid "locked passage missing"
+msgstr "passage verrouillé manquant"
+
+msgid "English version missing"
+msgstr "Version anglaise manquante"
+
+msgid "Your conflict decisions were applied."
+msgstr "Vos décisions sur les conflits ont été appliquées."
+
+msgid "Fused draft (editable)"
+msgstr "Brouillon fusionné (modifiable)"
+
+msgid "Copy fused prompt"
+msgstr "Copier le prompt fusionné"
+
+msgid "Accept edits"
+msgstr "Accepter les modifications"
+
+msgid "AI merges the ordered fragments into one coherent prompt. Protected terms, numbers and locked passages are checked afterwards."
+msgstr "L'IA fusionne les fragments ordonnés en un prompt cohérent. Les termes protégés, les nombres et les passages verrouillés sont ensuite vérifiés."
+
+msgid "Fuse again (same request)"
+msgstr "Fusionner à nouveau (même requête)"
+
+msgid "Regenerate (new request)"
+msgstr "Régénérer (nouvelle requête)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "L'IA n'est pas configurée ; la copie de l'original ordonné fonctionne toujours."
 
 msgid "Your values (this device only)"
 msgstr "Vos valeurs (cet appareil uniquement)"
@@ -636,23 +645,23 @@ msgstr "Connectez-vous pour enregistrer. Votre sélection est conservée."
 msgid "Start a new composition"
 msgstr "Commencer une nouvelle composition"
 
-msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
-msgstr "Rassemblez des fragments de toutes catégories, ordonnez-les, ajoutez votre texte, puis copiez l'original ordonné ou fusionnez-le avec l'IA en un prompt cohérent."
-
 msgid "Fuser"
 msgstr "Fuser"
 
 msgid "Untitled fuser"
 msgstr "Fuser sans titre"
 
-msgid "New fuser"
-msgstr "Nouveau fuser"
-
 msgid "My fusers"
 msgstr "Mes fusers"
 
+msgid "New fuser"
+msgstr "Nouveau fuser"
+
 msgid "Sign in to keep several fusers."
 msgstr "Connectez-vous pour conserver plusieurs fusers."
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "Rassemblez des fragments de toutes catégories, ordonnez-les, ajoutez votre texte, puis copiez l'original ordonné ou fusionnez-le avec l'IA en un prompt cohérent."
 
 msgid "Quick find"
 msgstr "Recherche rapide"
@@ -693,8 +702,8 @@ msgstr "Déplacer"
 msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
 msgstr "Pas encore de favoris. Utilisez ☆ Ajouter aux favoris sur une carte ou une page de détail."
 
-msgid "%(n)s favorite is no longer available (withdrawn or made private)."
-msgstr "%(n)s favori n'est plus disponible (retiré ou rendu privé)."
+msgid "No longer available (withdrawn or made private): %(n)s"
+msgstr "Plus disponibles (retirés ou rendus privés) : %(n)s"
 
 msgid "Folders"
 msgstr "Dossiers"
@@ -783,8 +792,8 @@ msgstr "Filtres actifs"
 msgid "Category"
 msgstr "Catégorie"
 
-msgid "%(n)s result"
-msgstr "%(n)s résultat"
+msgid "Results: %(n)s"
+msgstr "Résultats : %(n)s"
 
 msgid "No clipboard entries match."
 msgstr "Aucune entrée du presse-papiers ne correspond."
@@ -1038,6 +1047,9 @@ msgstr "Rechercher"
 msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
 msgstr "Identifiants exacts, alias, mots partiels et fautes de frappe fonctionnent. La recherche n'utilise jamais l'IA."
 
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "Recherchez vos prompts privés depuis la bibliothèque avec la portée « Mes prompts privés »."
+
 msgid "All types"
 msgstr "Tous les types"
 
@@ -1058,9 +1070,6 @@ msgstr "Corbeille"
 
 msgid "Filter"
 msgstr "Filtrer"
-
-msgid "Search your private prompts from the Library with the scope “My private prompts”."
-msgstr "Recherchez vos prompts privés depuis la bibliothèque avec la portée « Mes prompts privés »."
 
 msgid "translations pending"
 msgstr "traductions en attente"
@@ -1407,9 +1416,6 @@ msgstr "Quoi"
 msgid "Target"
 msgstr "Cible"
 
-msgid "Result"
-msgstr "Résultat"
-
 msgid "Management"
 msgstr "Gestion"
 
@@ -1445,6 +1451,9 @@ msgstr "Import / export"
 
 msgid "Usage"
 msgstr "Utilisation"
+
+msgid "Sessions"
+msgstr "Sessions"
 
 msgid "Capacity"
 msgstr "Capacité"
@@ -1592,6 +1601,69 @@ msgstr "Seul le terme proposé est affiché ; le texte des prompts privés n'est
 
 msgid "Nothing to review."
 msgstr "Rien à examiner."
+
+msgid "Session"
+msgstr "Session"
+
+msgid "Visitor"
+msgstr "Visiteur"
+
+msgid "User"
+msgstr "Utilisateur"
+
+msgid "Started"
+msgstr "Début"
+
+msgid "Last seen"
+msgstr "Dernière activité"
+
+msgid "Referrer"
+msgstr "Référent"
+
+msgid "Browser"
+msgstr "Navigateur"
+
+msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
+msgstr "Chaque requête et modification d'enregistrement, regroupées par session de navigation. Aucun contenu n'est stocké : seulement chemins, paramètres, identifiants et tailles."
+
+msgid "Sessions (24 h)"
+msgstr "Sessions (24 h)"
+
+msgid "Requests (24 h)"
+msgstr "Requêtes (24 h)"
+
+msgid "Copies (24 h)"
+msgstr "Copies (24 h)"
+
+msgid "Record changes (24 h)"
+msgstr "Modifications (24 h)"
+
+msgid "session, visitor, user or path"
+msgstr "session, visiteur, utilisateur ou chemin"
+
+msgid "Include bots"
+msgstr "Inclure les robots"
+
+msgid "Export 7 days (JSONL)"
+msgstr "Exporter 7 jours (JSONL)"
+
+msgid "Export 30 days (JSONL)"
+msgstr "Exporter 30 jours (JSONL)"
+
+msgid "Landing page"
+msgstr "Page d'entrée"
+
+msgid "Requests"
+msgstr "Requêtes"
+
+msgid "Events"
+msgstr "Événements"
+
+msgid "Duration"
+msgstr "Durée"
+
+msgid "No sessions yet."
+msgstr "Aucune session pour l'instant."
 
 msgid "Import sources"
 msgstr "Sources d'import"

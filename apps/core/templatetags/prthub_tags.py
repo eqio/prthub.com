@@ -80,3 +80,9 @@ def lang_label(code):
 def locale_url(name, locale, *args):
     from apps.core.utils import locale_reverse
     return locale_reverse(name, locale, *args)
+
+
+@register.filter
+def label(bound_field):
+    """<label> for a form field without Django's trailing ':' suffix (cleaner in every language)."""
+    return bound_field.label_tag(label_suffix="")

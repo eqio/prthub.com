@@ -43,10 +43,10 @@
         <noscript><button class="btn small" type="submit">{% translate "Switch" %}</button></noscript>
       </form>
       {% if user.is_authenticated %}
-        <a href="{% url 'accounts:preferences' %}">{{ user.username }}</a>
-        <form action="{% url 'accounts:logout' %}" method="post">{% csrf_token %}<button class="btn small" type="submit">{% translate "Sign out" %}</button></form>
+        <a class="user" href="{% url 'accounts:preferences' %}">{{ user.username }}</a>
+        <form action="{% url 'accounts:logout' %}" method="post">{% csrf_token %}<button class="btn small ghost" type="submit">{% translate "Sign out" %}</button></form>
       {% else %}
-        <a class="btn small" href="{% url 'accounts:login' %}?next={{ request.get_full_path|urlencode }}">{% translate "Sign in" %}</a>
+        <a class="btn small ghost" href="{% url 'accounts:login' %}?next={{ request.get_full_path|urlencode }}">{% translate "Sign in" %}</a>
         <a class="btn small primary" href="{% url 'accounts:register' %}?next={{ request.get_full_path|urlencode }}">{% translate "Register" %}</a>
       {% endif %}
     </div>
@@ -58,9 +58,10 @@
   {% block content %}{% endblock %}
 </main>
 <div id="live" class="visually-hidden" aria-live="polite" role="status"></div>
-<footer class="site-footer">
-  <p>PRTHub · {% translate "Prompts you can copy, save and combine." %} · <a href="/sitemap.xml">Sitemap</a></p>
+<footer class="site-footer"><div class="inner">
+  <p><strong>PRTHub</strong> · {% translate "Prompts you can copy, save and combine." %} · <a href="/sitemap.xml">Sitemap</a></p>
   <p>{% translate "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model." %}</p>
-</footer>
+  <p>{% translate "To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard)." %}</p>
+</div></footer>
 </body>
 </html>

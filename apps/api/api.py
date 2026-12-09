@@ -9,7 +9,7 @@ from django.contrib.auth import authenticate, login, logout
 from django.core.paginator import Paginator
 from django.http import Http404
 from django.middleware.csrf import get_token
-from django.views.decorators.csrf import csrf_protect, ensure_csrf_cookie
+from django.views.decorators.csrf import csrf_exempt, csrf_protect, ensure_csrf_cookie
 from ninja import NinjaAPI, Router, Schema
 from ninja.decorators import decorate_view
 from ninja.errors import HttpError
@@ -312,3 +312,23 @@ def composer_add(request, item_id: str):
     draft = composer.get_draft(request, create=True)
     composer.add_item(draft, request.user, item)
     return {"ok": True, "parts": draft.parts.count()}
+
+
+# ---------- analytics ----------
+class EventIn(Schema):
+    kind: str
+    object_id: str = ""
+    data: dict = {}
+
+
+@api.post("/events")
+@decorate_view(csrf_exempt)
+def event(request, ev: EventIn):
+    """Client-side usage events (copies, inserts). Same-origin only; nothing but ids and small fields is kept."""
+    from apps.analytics.services import client_event
+    origin = request.headers.get("Origin")
+    if origin and origin.split("://", 1)[-1] != request.get_host():
+        raise HttpError(403, "cross_origin")
+    if not client_event(request, ev.kind, ev.object_id, ev.data):
+        raise HttpError(400, "unknown_event")
+    return {"ok": True}

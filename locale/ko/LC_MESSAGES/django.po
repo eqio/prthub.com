@@ -399,6 +399,12 @@ msgstr "로그아웃"
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "AI 기능은 작업에 필요한 텍스트만 설정된 제공업체(기본 OpenAI)로 보냅니다. 탐색, 검색, 즐겨찾기, 복사, 번역 읽기는 모델을 호출하지 않습니다."
 
+msgid "To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard)."
+msgstr "PRTHub 개선을 위해 브라우징 세션별로 페이지 요청과 작업을 기록합니다(경로, ID, 소요 시간만 — 프롬프트나 클립보드 텍스트는 절대 기록하지 않습니다)."
+
+msgid "Pinned"
+msgstr "고정됨"
+
 msgid "converted to fragment"
 msgstr "조각으로 변환됨"
 
@@ -522,75 +528,6 @@ msgstr "최신 리비전이 있습니다"
 msgid "Upgrade this composition"
 msgstr "이 조합 업그레이드"
 
-msgid "Ordered original"
-msgstr "순서대로 정렬된 원문"
-
-msgid "Always available — no AI needed."
-msgstr "항상 사용할 수 있으며 AI가 필요하지 않습니다."
-
-msgid "Preview with your values"
-msgstr "내 값으로 미리보기"
-
-msgid "Copy ordered original"
-msgstr "순서대로 정렬된 원문 복사"
-
-msgid "Conflicting requirements"
-msgstr "요구사항 충돌"
-
-msgid "Output format conflict"
-msgstr "출력 형식 충돌"
-
-msgid "Apply my choice and fuse"
-msgstr "내 선택을 적용하고 융합"
-
-msgid "Fuse with AI"
-msgstr "AI로 융합"
-
-msgid "Fusing… the ordered original stays available above."
-msgstr "융합 중… 순서대로 정렬된 원문은 위에서 계속 사용할 수 있습니다."
-
-msgid "Fusion did not complete:"
-msgstr "융합이 완료되지 않았습니다:"
-
-msgid "Copy or edit the ordered original instead."
-msgstr "대신 순서대로 정렬된 원문을 복사하거나 편집하세요."
-
-msgid "All protected text and locked passages are present."
-msgstr "보호된 텍스트와 잠긴 구절이 모두 있습니다."
-
-msgid "Check before confirming:"
-msgstr "확인 전에 점검하세요:"
-
-msgid "locked passage missing"
-msgstr "잠긴 구절 누락"
-
-msgid "Your conflict decisions were applied."
-msgstr "충돌에 대한 결정을 적용했습니다."
-
-msgid "Fused draft (editable)"
-msgstr "융합 초안(편집 가능)"
-
-msgid "Fused draft"
-msgstr "융합 초안"
-
-msgid "Accept edits"
-msgstr "편집 내용 수락"
-
-msgid "Copy fused prompt"
-msgstr "융합된 프롬프트 복사"
-
-msgid "Source fragments"
-msgstr "원본 조각"
-
-msgid "Fuse again (same request)"
-msgstr "다시 융합(동일 요청)"
-
-msgid "Regenerate (new request)"
-msgstr "다시 생성(새 요청)"
-
-msgid "AI is not configured; copying the ordered original still works."
-msgstr "AI가 설정되지 않았습니다. 순서대로 정렬된 원문 복사는 계속 사용할 수 있습니다."
-
 msgid "Goal and variables"
 msgstr "목표 및 변수"
 
@@ -611,6 +548,78 @@ msgstr "새 변수 이름"
 
 msgid "Save goal and variables"
 msgstr "목표 및 변수 저장"
+
+msgid "Conflicting requirements"
+msgstr "요구사항 충돌"
+
+msgid "Output format conflict"
+msgstr "출력 형식 충돌"
+
+msgid "Apply my choice and fuse"
+msgstr "내 선택을 적용하고 융합"
+
+msgid "Result"
+msgstr "결과"
+
+msgid "Ordered original"
+msgstr "순서대로 정렬된 원문"
+
+msgid "Fuse with AI"
+msgstr "AI로 융합"
+
+msgid "Always available — no AI needed."
+msgstr "항상 사용할 수 있으며 AI가 필요하지 않습니다."
+
+msgid "Preview with your values"
+msgstr "내 값으로 미리보기"
+
+msgid "Copy ordered original"
+msgstr "순서대로 정렬된 원문 복사"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "융합 중… 순서대로 정렬된 원문은 위에서 계속 사용할 수 있습니다."
+
+msgid "Fusion did not complete:"
+msgstr "융합이 완료되지 않았습니다:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "대신 순서대로 정렬된 원문을 복사하거나 편집하세요."
+
+msgid "All protected text and locked passages are present."
+msgstr "보호된 텍스트와 잠긴 구절이 모두 있습니다."
+
+msgid "Check before confirming:"
+msgstr "확인 전에 점검하세요:"
+
+msgid "locked passage missing"
+msgstr "잠긴 구절 누락"
+
+msgid "English version missing"
+msgstr "영어 버전 누락"
+
+msgid "Your conflict decisions were applied."
+msgstr "충돌에 대한 결정을 적용했습니다."
+
+msgid "Fused draft (editable)"
+msgstr "융합 초안(편집 가능)"
+
+msgid "Copy fused prompt"
+msgstr "융합된 프롬프트 복사"
+
+msgid "Accept edits"
+msgstr "편집 내용 수락"
+
+msgid "AI merges the ordered fragments into one coherent prompt. Protected terms, numbers and locked passages are checked afterwards."
+msgstr "AI가 정렬된 조각을 하나의 일관된 프롬프트로 융합합니다. 이후 보호된 용어, 숫자, 잠긴 단락을 검사합니다."
+
+msgid "Fuse again (same request)"
+msgstr "다시 융합(동일 요청)"
+
+msgid "Regenerate (new request)"
+msgstr "다시 생성(새 요청)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "AI가 설정되지 않았습니다. 순서대로 정렬된 원문 복사는 계속 사용할 수 있습니다."
 
 msgid "Your values (this device only)"
 msgstr "내 값(이 기기에만 저장)"
@@ -636,23 +645,23 @@ msgstr "저장하려면 로그인하세요. 선택 항목은 유지됩니다."
 msgid "Start a new composition"
 msgstr "새 조합 시작"
 
-msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
-msgstr "카테고리를 넘나들며 조각을 모으고 순서를 정하고 직접 쓴 텍스트를 더한 뒤, 순서대로 정렬된 원문을 복사하거나 AI로 하나의 일관된 프롬프트로 융합하세요."
-
 msgid "Fuser"
 msgstr "퓨저"
 
 msgid "Untitled fuser"
 msgstr "이름 없는 퓨저"
 
-msgid "New fuser"
-msgstr "새 퓨저"
-
 msgid "My fusers"
 msgstr "내 퓨저"
 
+msgid "New fuser"
+msgstr "새 퓨저"
+
 msgid "Sign in to keep several fusers."
 msgstr "로그인하면 여러 퓨저를 보관할 수 있습니다."
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "카테고리를 넘나들며 조각을 모으고 순서를 정하고 직접 쓴 텍스트를 더한 뒤, 순서대로 정렬된 원문을 복사하거나 AI로 하나의 일관된 프롬프트로 융합하세요."
 
 msgid "Quick find"
 msgstr "빠른 찾기"
@@ -693,8 +702,8 @@ msgstr "이동"
 msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
 msgstr "아직 즐겨찾기가 없습니다. 카드나 상세 페이지에서 ☆ 즐겨찾기를 사용하세요."
 
-msgid "%(n)s favorite is no longer available (withdrawn or made private)."
-msgstr "즐겨찾기 %(n)s개를 더 이상 사용할 수 없습니다(철회되었거나 비공개로 전환됨)."
+msgid "No longer available (withdrawn or made private): %(n)s"
+msgstr "더 이상 사용할 수 없음(철회 또는 비공개): %(n)s"
 
 msgid "Folders"
 msgstr "폴더"
@@ -783,8 +792,8 @@ msgstr "활성 필터"
 msgid "Category"
 msgstr "카테고리"
 
-msgid "%(n)s result"
-msgstr "결과 %(n)s개"
+msgid "Results: %(n)s"
+msgstr "결과: %(n)s개"
 
 msgid "No clipboard entries match."
 msgstr "일치하는 클립보드 항목이 없습니다."
@@ -1038,6 +1047,9 @@ msgstr "검색"
 msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
 msgstr "정확한 식별자, 별칭, 부분 단어, 오타도 검색됩니다. 검색은 AI를 사용하지 않습니다."
 
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "비공개 프롬프트는 라이브러리에서 범위를 \"내 비공개 프롬프트\"로 선택해 검색하세요."
+
 msgid "All types"
 msgstr "모든 유형"
 
@@ -1058,9 +1070,6 @@ msgstr "휴지통"
 
 msgid "Filter"
 msgstr "필터"
-
-msgid "Search your private prompts from the Library with the scope “My private prompts”."
-msgstr "비공개 프롬프트는 라이브러리에서 범위를 \"내 비공개 프롬프트\"로 선택해 검색하세요."
 
 msgid "translations pending"
 msgstr "번역 대기 중"
@@ -1407,9 +1416,6 @@ msgstr "작업"
 msgid "Target"
 msgstr "대상"
 
-msgid "Result"
-msgstr "결과"
-
 msgid "Management"
 msgstr "관리"
 
@@ -1445,6 +1451,9 @@ msgstr "가져오기 / 내보내기"
 
 msgid "Usage"
 msgstr "사용량"
+
+msgid "Sessions"
+msgstr "세션"
 
 msgid "Capacity"
 msgstr "용량"
@@ -1592,6 +1601,69 @@ msgstr "여기에는 제안된 용어만 표시되며 비공개 프롬프트 텍
 
 msgid "Nothing to review."
 msgstr "검토할 항목이 없습니다."
+
+msgid "Session"
+msgstr "세션"
+
+msgid "Visitor"
+msgstr "방문자"
+
+msgid "User"
+msgstr "사용자"
+
+msgid "Started"
+msgstr "시작"
+
+msgid "Last seen"
+msgstr "마지막 활동"
+
+msgid "Referrer"
+msgstr "리퍼러"
+
+msgid "Browser"
+msgstr "브라우저"
+
+msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
+msgstr "브라우징 세션별로 묶은 모든 요청과 레코드 변경입니다. 내용은 저장하지 않으며 경로, 쿼리 매개변수, ID, 크기만 기록합니다."
+
+msgid "Sessions (24 h)"
+msgstr "세션(24시간)"
+
+msgid "Requests (24 h)"
+msgstr "요청(24시간)"
+
+msgid "Copies (24 h)"
+msgstr "복사(24시간)"
+
+msgid "Record changes (24 h)"
+msgstr "레코드 변경(24시간)"
+
+msgid "session, visitor, user or path"
+msgstr "세션, 방문자, 사용자 또는 경로"
+
+msgid "Include bots"
+msgstr "봇 포함"
+
+msgid "Export 7 days (JSONL)"
+msgstr "7일 내보내기(JSONL)"
+
+msgid "Export 30 days (JSONL)"
+msgstr "30일 내보내기(JSONL)"
+
+msgid "Landing page"
+msgstr "랜딩 페이지"
+
+msgid "Requests"
+msgstr "요청"
+
+msgid "Events"
+msgstr "이벤트"
+
+msgid "Duration"
+msgstr "지속 시간"
+
+msgid "No sessions yet."
+msgstr "아직 세션이 없습니다."
 
 msgid "Import sources"
 msgstr "가져오기 출처"

@@ -399,6 +399,12 @@ msgstr "Uitloggen"
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "AI-functies sturen alleen de voor de taak benodigde tekst naar de geconfigureerde aanbieder (standaard OpenAI). Bladeren, zoeken, favorieten, kopiëren en vertalingen lezen roepen nooit een model aan."
 
+msgid "To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard)."
+msgstr "Om PRTHub te verbeteren, registreren we paginaverzoeken en acties per browsersessie (paden, ID's en tijden — nooit de tekst van je prompts of klembord)."
+
+msgid "Pinned"
+msgstr "Vastgezet"
+
 msgid "converted to fragment"
 msgstr "omgezet naar fragment"
 
@@ -522,75 +528,6 @@ msgstr "Nieuwere revisie beschikbaar"
 msgid "Upgrade this composition"
 msgstr "Deze compositie upgraden"
 
-msgid "Ordered original"
-msgstr "Geordend origineel"
-
-msgid "Always available — no AI needed."
-msgstr "Altijd beschikbaar, geen AI nodig."
-
-msgid "Preview with your values"
-msgstr "Voorbeeld met je waarden"
-
-msgid "Copy ordered original"
-msgstr "Geordend origineel kopiëren"
-
-msgid "Conflicting requirements"
-msgstr "Tegenstrijdige eisen"
-
-msgid "Output format conflict"
-msgstr "Conflict in uitvoerformaat"
-
-msgid "Apply my choice and fuse"
-msgstr "Mijn keuze toepassen en samenvoegen"
-
-msgid "Fuse with AI"
-msgstr "Samenvoegen met AI"
-
-msgid "Fusing… the ordered original stays available above."
-msgstr "Samenvoegen… het geordende origineel blijft hierboven beschikbaar."
-
-msgid "Fusion did not complete:"
-msgstr "Samenvoegen is niet voltooid:"
-
-msgid "Copy or edit the ordered original instead."
-msgstr "Kopieer of bewerk in plaats daarvan het geordende origineel."
-
-msgid "All protected text and locked passages are present."
-msgstr "Alle beschermde tekst en vergrendelde passages zijn aanwezig."
-
-msgid "Check before confirming:"
-msgstr "Controleer vóór bevestigen:"
-
-msgid "locked passage missing"
-msgstr "vergrendelde passage ontbreekt"
-
-msgid "Your conflict decisions were applied."
-msgstr "Je beslissingen over conflicten zijn toegepast."
-
-msgid "Fused draft (editable)"
-msgstr "Samengevoegde versie (bewerkbaar)"
-
-msgid "Fused draft"
-msgstr "Samengevoegde versie"
-
-msgid "Accept edits"
-msgstr "Wijzigingen accepteren"
-
-msgid "Copy fused prompt"
-msgstr "Samengevoegde prompt kopiëren"
-
-msgid "Source fragments"
-msgstr "Bronfragmenten"
-
-msgid "Fuse again (same request)"
-msgstr "Opnieuw samenvoegen (zelfde verzoek)"
-
-msgid "Regenerate (new request)"
-msgstr "Opnieuw genereren (nieuw verzoek)"
-
-msgid "AI is not configured; copying the ordered original still works."
-msgstr "AI is niet geconfigureerd; het geordende origineel kopiëren werkt nog steeds."
-
 msgid "Goal and variables"
 msgstr "Doel en variabelen"
 
@@ -611,6 +548,78 @@ msgstr "Nieuwe variabelenaam"
 
 msgid "Save goal and variables"
 msgstr "Doel en variabelen opslaan"
+
+msgid "Conflicting requirements"
+msgstr "Tegenstrijdige eisen"
+
+msgid "Output format conflict"
+msgstr "Conflict in uitvoerformaat"
+
+msgid "Apply my choice and fuse"
+msgstr "Mijn keuze toepassen en samenvoegen"
+
+msgid "Result"
+msgstr "Resultaat"
+
+msgid "Ordered original"
+msgstr "Geordend origineel"
+
+msgid "Fuse with AI"
+msgstr "Samenvoegen met AI"
+
+msgid "Always available — no AI needed."
+msgstr "Altijd beschikbaar, geen AI nodig."
+
+msgid "Preview with your values"
+msgstr "Voorbeeld met je waarden"
+
+msgid "Copy ordered original"
+msgstr "Geordend origineel kopiëren"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "Samenvoegen… het geordende origineel blijft hierboven beschikbaar."
+
+msgid "Fusion did not complete:"
+msgstr "Samenvoegen is niet voltooid:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "Kopieer of bewerk in plaats daarvan het geordende origineel."
+
+msgid "All protected text and locked passages are present."
+msgstr "Alle beschermde tekst en vergrendelde passages zijn aanwezig."
+
+msgid "Check before confirming:"
+msgstr "Controleer vóór bevestigen:"
+
+msgid "locked passage missing"
+msgstr "vergrendelde passage ontbreekt"
+
+msgid "English version missing"
+msgstr "Engelse versie ontbreekt"
+
+msgid "Your conflict decisions were applied."
+msgstr "Je beslissingen over conflicten zijn toegepast."
+
+msgid "Fused draft (editable)"
+msgstr "Samengevoegde versie (bewerkbaar)"
+
+msgid "Copy fused prompt"
+msgstr "Samengevoegde prompt kopiëren"
+
+msgid "Accept edits"
+msgstr "Wijzigingen accepteren"
+
+msgid "AI merges the ordered fragments into one coherent prompt. Protected terms, numbers and locked passages are checked afterwards."
+msgstr "AI voegt de geordende fragmenten samen tot één samenhangende prompt. Beschermde termen, getallen en vergrendelde passages worden daarna gecontroleerd."
+
+msgid "Fuse again (same request)"
+msgstr "Opnieuw samenvoegen (zelfde verzoek)"
+
+msgid "Regenerate (new request)"
+msgstr "Opnieuw genereren (nieuw verzoek)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "AI is niet geconfigureerd; het geordende origineel kopiëren werkt nog steeds."
 
 msgid "Your values (this device only)"
 msgstr "Je waarden (alleen op dit apparaat)"
@@ -636,23 +645,23 @@ msgstr "Log in om op te slaan. Je selectie blijft behouden."
 msgid "Start a new composition"
 msgstr "Nieuwe compositie starten"
 
-msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
-msgstr "Verzamel fragmenten uit alle categorieën, orden ze, voeg eigen tekst toe en kopieer dan het geordende origineel of voeg het met AI samen tot één samenhangende prompt."
-
 msgid "Fuser"
 msgstr "Fuser"
 
 msgid "Untitled fuser"
 msgstr "Naamloze fuser"
 
-msgid "New fuser"
-msgstr "Nieuwe fuser"
-
 msgid "My fusers"
 msgstr "Mijn fusers"
 
+msgid "New fuser"
+msgstr "Nieuwe fuser"
+
 msgid "Sign in to keep several fusers."
 msgstr "Log in om meerdere fusers te bewaren."
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "Verzamel fragmenten uit alle categorieën, orden ze, voeg eigen tekst toe en kopieer dan het geordende origineel of voeg het met AI samen tot één samenhangende prompt."
 
 msgid "Quick find"
 msgstr "Snel zoeken"
@@ -693,8 +702,8 @@ msgstr "Verplaatsen"
 msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
 msgstr "Nog geen favorieten. Gebruik ☆ Favoriet op een kaart of detailpagina."
 
-msgid "%(n)s favorite is no longer available (withdrawn or made private)."
-msgstr "%(n)s favoriet is niet meer beschikbaar (ingetrokken of privé gemaakt)."
+msgid "No longer available (withdrawn or made private): %(n)s"
+msgstr "Niet meer beschikbaar (ingetrokken of privé gemaakt): %(n)s"
 
 msgid "Folders"
 msgstr "Mappen"
@@ -783,8 +792,8 @@ msgstr "Actieve filters"
 msgid "Category"
 msgstr "Categorie"
 
-msgid "%(n)s result"
-msgstr "%(n)s resultaat"
+msgid "Results: %(n)s"
+msgstr "Resultaten: %(n)s"
 
 msgid "No clipboard entries match."
 msgstr "Geen klembordinvoer komt overeen."
@@ -1038,6 +1047,9 @@ msgstr "Zoeken"
 msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
 msgstr "Exacte identificaties, aliassen, woorddelen en typefouten werken allemaal. Zoeken gebruikt nooit AI."
 
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "Zoek je privéprompts in de bibliotheek met het bereik 'Mijn privéprompts'."
+
 msgid "All types"
 msgstr "Alle typen"
 
@@ -1058,9 +1070,6 @@ msgstr "Prullenbak"
 
 msgid "Filter"
 msgstr "Filteren"
-
-msgid "Search your private prompts from the Library with the scope “My private prompts”."
-msgstr "Zoek je privéprompts in de bibliotheek met het bereik 'Mijn privéprompts'."
 
 msgid "translations pending"
 msgstr "vertalingen in behandeling"
@@ -1407,9 +1416,6 @@ msgstr "Wat"
 msgid "Target"
 msgstr "Doel"
 
-msgid "Result"
-msgstr "Resultaat"
-
 msgid "Management"
 msgstr "Beheer"
 
@@ -1445,6 +1451,9 @@ msgstr "Import / export"
 
 msgid "Usage"
 msgstr "Gebruik"
+
+msgid "Sessions"
+msgstr "Sessies"
 
 msgid "Capacity"
 msgstr "Capaciteit"
@@ -1592,6 +1601,69 @@ msgstr "Alleen de voorgestelde term wordt getoond; privéprompttekst is hier nie
 
 msgid "Nothing to review."
 msgstr "Niets te beoordelen."
+
+msgid "Session"
+msgstr "Sessie"
+
+msgid "Visitor"
+msgstr "Bezoeker"
+
+msgid "User"
+msgstr "Gebruiker"
+
+msgid "Started"
+msgstr "Gestart"
+
+msgid "Last seen"
+msgstr "Laatst gezien"
+
+msgid "Referrer"
+msgstr "Verwijzer"
+
+msgid "Browser"
+msgstr "Browser"
+
+msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
+msgstr "Elk verzoek en elke recordwijziging, gegroepeerd per browsersessie. Inhoud wordt niet opgeslagen: alleen paden, queryparameters, ID's en groottes."
+
+msgid "Sessions (24 h)"
+msgstr "Sessies (24 u)"
+
+msgid "Requests (24 h)"
+msgstr "Verzoeken (24 u)"
+
+msgid "Copies (24 h)"
+msgstr "Kopieën (24 u)"
+
+msgid "Record changes (24 h)"
+msgstr "Recordwijzigingen (24 u)"
+
+msgid "session, visitor, user or path"
+msgstr "sessie, bezoeker, gebruiker of pad"
+
+msgid "Include bots"
+msgstr "Bots meenemen"
+
+msgid "Export 7 days (JSONL)"
+msgstr "7 dagen exporteren (JSONL)"
+
+msgid "Export 30 days (JSONL)"
+msgstr "30 dagen exporteren (JSONL)"
+
+msgid "Landing page"
+msgstr "Landingspagina"
+
+msgid "Requests"
+msgstr "Verzoeken"
+
+msgid "Events"
+msgstr "Gebeurtenissen"
+
+msgid "Duration"
+msgstr "Duur"
+
+msgid "No sessions yet."
+msgstr "Nog geen sessies."
 
 msgid "Import sources"
 msgstr "Importbronnen"

@@ -19,6 +19,7 @@
   {% if user.role == "admin" or user.is_superuser %}
   <a href="{% url 'manage:ai' %}">{% translate "AI settings" %}</a>
   <a href="{% url 'manage:usage' %}">{% translate "Usage" %}</a>
+  <a href="{% url 'manage:sessions' %}">{% translate "Sessions" %}</a>
   <a href="{% url 'manage:capacity' %}">{% translate "Capacity" %}</a>
   {% endif %}
 </nav>

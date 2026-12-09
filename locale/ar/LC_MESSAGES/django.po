@@ -399,6 +399,12 @@ msgstr "تسجيل الخروج"
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "تُرسل ميزات الذكاء الاصطناعي إلى المزوّد المُعدّ (OpenAI افتراضياً) النص اللازم للمهمة فقط. التصفح والبحث والمفضلة والنسخ وقراءة الترجمات لا تستدعي أي نموذج أبداً."
 
+msgid "To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard)."
+msgstr "لتحسين PRTHub نسجّل طلبات الصفحات والإجراءات لكل جلسة تصفّح (المسارات والمعرّفات والأوقات — وليس نص مطالباتك أو حافظتك أبدًا)."
+
+msgid "Pinned"
+msgstr "مثبّت"
+
 msgid "converted to fragment"
 msgstr "تم التحويل إلى مقطع"
 
@@ -522,75 +528,6 @@ msgstr "تتوفر مراجعة أحدث"
 msgid "Upgrade this composition"
 msgstr "ترقية هذا التركيب"
 
-msgid "Ordered original"
-msgstr "الأصل مرتباً"
-
-msgid "Always available — no AI needed."
-msgstr "متاح دائماً دون حاجة إلى الذكاء الاصطناعي."
-
-msgid "Preview with your values"
-msgstr "معاينة بقيمك"
-
-msgid "Copy ordered original"
-msgstr "نسخ الأصل مرتباً"
-
-msgid "Conflicting requirements"
-msgstr "متطلبات متعارضة"
-
-msgid "Output format conflict"
-msgstr "تعارض في تنسيق الإخراج"
-
-msgid "Apply my choice and fuse"
-msgstr "تطبيق اختياري والدمج"
-
-msgid "Fuse with AI"
-msgstr "دمج بالذكاء الاصطناعي"
-
-msgid "Fusing… the ordered original stays available above."
-msgstr "جارٍ الدمج… يبقى الأصل المرتب متاحاً أعلاه."
-
-msgid "Fusion did not complete:"
-msgstr "لم يكتمل الدمج:"
-
-msgid "Copy or edit the ordered original instead."
-msgstr "انسخ الأصل المرتب أو عدّله بدلاً من ذلك."
-
-msgid "All protected text and locked passages are present."
-msgstr "جميع النصوص المحمية والمقاطع المقفلة موجودة."
-
-msgid "Check before confirming:"
-msgstr "راجع قبل التأكيد:"
-
-msgid "locked passage missing"
-msgstr "مقطع مقفل مفقود"
-
-msgid "Your conflict decisions were applied."
-msgstr "تم تطبيق قراراتك بشأن التعارضات."
-
-msgid "Fused draft (editable)"
-msgstr "المسودة المدمجة (قابلة للتحرير)"
-
-msgid "Fused draft"
-msgstr "المسودة المدمجة"
-
-msgid "Accept edits"
-msgstr "قبول التعديلات"
-
-msgid "Copy fused prompt"
-msgstr "نسخ التعليمات المدمجة"
-
-msgid "Source fragments"
-msgstr "المقاطع المصدر"
-
-msgid "Fuse again (same request)"
-msgstr "دمج مجدداً (الطلب نفسه)"
-
-msgid "Regenerate (new request)"
-msgstr "إعادة التوليد (طلب جديد)"
-
-msgid "AI is not configured; copying the ordered original still works."
-msgstr "الذكاء الاصطناعي غير مُعدّ؛ ما زال نسخ الأصل المرتب متاحاً."
-
 msgid "Goal and variables"
 msgstr "الهدف والمتغيرات"
 
@@ -611,6 +548,78 @@ msgstr "اسم متغير جديد"
 
 msgid "Save goal and variables"
 msgstr "حفظ الهدف والمتغيرات"
+
+msgid "Conflicting requirements"
+msgstr "متطلبات متعارضة"
+
+msgid "Output format conflict"
+msgstr "تعارض في تنسيق الإخراج"
+
+msgid "Apply my choice and fuse"
+msgstr "تطبيق اختياري والدمج"
+
+msgid "Result"
+msgstr "النتيجة"
+
+msgid "Ordered original"
+msgstr "الأصل مرتباً"
+
+msgid "Fuse with AI"
+msgstr "دمج بالذكاء الاصطناعي"
+
+msgid "Always available — no AI needed."
+msgstr "متاح دائماً دون حاجة إلى الذكاء الاصطناعي."
+
+msgid "Preview with your values"
+msgstr "معاينة بقيمك"
+
+msgid "Copy ordered original"
+msgstr "نسخ الأصل مرتباً"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "جارٍ الدمج… يبقى الأصل المرتب متاحاً أعلاه."
+
+msgid "Fusion did not complete:"
+msgstr "لم يكتمل الدمج:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "انسخ الأصل المرتب أو عدّله بدلاً من ذلك."
+
+msgid "All protected text and locked passages are present."
+msgstr "جميع النصوص المحمية والمقاطع المقفلة موجودة."
+
+msgid "Check before confirming:"
+msgstr "راجع قبل التأكيد:"
+
+msgid "locked passage missing"
+msgstr "مقطع مقفل مفقود"
+
+msgid "English version missing"
+msgstr "النسخة الإنجليزية مفقودة"
+
+msgid "Your conflict decisions were applied."
+msgstr "تم تطبيق قراراتك بشأن التعارضات."
+
+msgid "Fused draft (editable)"
+msgstr "المسودة المدمجة (قابلة للتحرير)"
+
+msgid "Copy fused prompt"
+msgstr "نسخ التعليمات المدمجة"
+
+msgid "Accept edits"
+msgstr "قبول التعديلات"
+
+msgid "AI merges the ordered fragments into one coherent prompt. Protected terms, numbers and locked passages are checked afterwards."
+msgstr "يدمج الذكاء الاصطناعي الأجزاء المرتّبة في مطالبة واحدة متماسكة، ثم يتم التحقق من المصطلحات المحمية والأرقام والمقاطع المقفلة."
+
+msgid "Fuse again (same request)"
+msgstr "دمج مجدداً (الطلب نفسه)"
+
+msgid "Regenerate (new request)"
+msgstr "إعادة التوليد (طلب جديد)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "الذكاء الاصطناعي غير مُعدّ؛ ما زال نسخ الأصل المرتب متاحاً."
 
 msgid "Your values (this device only)"
 msgstr "قيمك (على هذا الجهاز فقط)"
@@ -636,23 +645,23 @@ msgstr "سجّل الدخول للحفظ. سيتم الاحتفاظ باختيا
 msgid "Start a new composition"
 msgstr "بدء تركيب جديد"
 
-msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
-msgstr "اجمع المقاطع من فئات مختلفة ورتّبها وأضف نصك، ثم انسخ الأصل المرتب أو ادمجه بالذكاء الاصطناعي في تعليمات متماسكة."
-
 msgid "Fuser"
 msgstr "المُدمِج"
 
 msgid "Untitled fuser"
 msgstr "مُدمِج بلا عنوان"
 
-msgid "New fuser"
-msgstr "مُدمِج جديد"
-
 msgid "My fusers"
 msgstr "مُدمِجاتي"
 
+msgid "New fuser"
+msgstr "مُدمِج جديد"
+
 msgid "Sign in to keep several fusers."
 msgstr "سجّل الدخول للاحتفاظ بعدة مُدمِجات."
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "اجمع المقاطع من فئات مختلفة ورتّبها وأضف نصك، ثم انسخ الأصل المرتب أو ادمجه بالذكاء الاصطناعي في تعليمات متماسكة."
 
 msgid "Quick find"
 msgstr "بحث سريع"
@@ -693,8 +702,8 @@ msgstr "نقل"
 msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
 msgstr "لا توجد مفضلة بعد. استخدم ☆ إضافة إلى المفضلة على أي بطاقة أو صفحة تفاصيل."
 
-msgid "%(n)s favorite is no longer available (withdrawn or made private)."
-msgstr "%(n)s من المفضلة لم يعد متاحاً (مسحوب أو أصبح خاصاً)."
+msgid "No longer available (withdrawn or made private): %(n)s"
+msgstr "لم تعد متاحة (سُحبت أو أصبحت خاصة): %(n)s"
 
 msgid "Folders"
 msgstr "المجلدات"
@@ -783,8 +792,8 @@ msgstr "عوامل التصفية النشطة"
 msgid "Category"
 msgstr "الفئة"
 
-msgid "%(n)s result"
-msgstr "%(n)s نتيجة"
+msgid "Results: %(n)s"
+msgstr "النتائج: %(n)s"
 
 msgid "No clipboard entries match."
 msgstr "لا توجد إدخالات حافظة مطابقة."
@@ -1038,6 +1047,9 @@ msgstr "بحث"
 msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
 msgstr "تعمل المعرّفات الدقيقة والأسماء المستعارة والكلمات الجزئية والأخطاء الإملائية. البحث لا يستخدم الذكاء الاصطناعي أبداً."
 
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "ابحث في تعليماتك الخاصة من المكتبة بنطاق «تعليماتي الخاصة»."
+
 msgid "All types"
 msgstr "كل الأنواع"
 
@@ -1058,9 +1070,6 @@ msgstr "سلة المهملات"
 
 msgid "Filter"
 msgstr "تصفية"
-
-msgid "Search your private prompts from the Library with the scope “My private prompts”."
-msgstr "ابحث في تعليماتك الخاصة من المكتبة بنطاق «تعليماتي الخاصة»."
 
 msgid "translations pending"
 msgstr "الترجمات قيد الانتظار"
@@ -1407,9 +1416,6 @@ msgstr "ماذا"
 msgid "Target"
 msgstr "الهدف"
 
-msgid "Result"
-msgstr "النتيجة"
-
 msgid "Management"
 msgstr "الإدارة"
 
@@ -1445,6 +1451,9 @@ msgstr "استيراد / تصدير"
 
 msgid "Usage"
 msgstr "الاستخدام"
+
+msgid "Sessions"
+msgstr "الجلسات"
 
 msgid "Capacity"
 msgstr "السعة"
@@ -1592,6 +1601,69 @@ msgstr "يُعرض المصطلح المقترح فقط ولا يظهر نص ا�
 
 msgid "Nothing to review."
 msgstr "لا شيء للمراجعة."
+
+msgid "Session"
+msgstr "الجلسة"
+
+msgid "Visitor"
+msgstr "الزائر"
+
+msgid "User"
+msgstr "المستخدم"
+
+msgid "Started"
+msgstr "البدء"
+
+msgid "Last seen"
+msgstr "آخر نشاط"
+
+msgid "Referrer"
+msgstr "المُحيل"
+
+msgid "Browser"
+msgstr "المتصفح"
+
+msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
+msgstr "كل طلب وتغيير في السجلات، مجمّعة حسب جلسة التصفح. لا يُخزَّن المحتوى: فقط المسارات ومعاملات الاستعلام والمعرّفات والأحجام."
+
+msgid "Sessions (24 h)"
+msgstr "الجلسات (24 ساعة)"
+
+msgid "Requests (24 h)"
+msgstr "الطلبات (24 ساعة)"
+
+msgid "Copies (24 h)"
+msgstr "النسخ (24 ساعة)"
+
+msgid "Record changes (24 h)"
+msgstr "تغييرات السجلات (24 ساعة)"
+
+msgid "session, visitor, user or path"
+msgstr "جلسة أو زائر أو مستخدم أو مسار"
+
+msgid "Include bots"
+msgstr "تضمين الروبوتات"
+
+msgid "Export 7 days (JSONL)"
+msgstr "تصدير 7 أيام (JSONL)"
+
+msgid "Export 30 days (JSONL)"
+msgstr "تصدير 30 يومًا (JSONL)"
+
+msgid "Landing page"
+msgstr "صفحة الدخول"
+
+msgid "Requests"
+msgstr "الطلبات"
+
+msgid "Events"
+msgstr "الأحداث"
+
+msgid "Duration"
+msgstr "المدة"
+
+msgid "No sessions yet."
+msgstr "لا توجد جلسات بعد."
 
 msgid "Import sources"
 msgstr "مصادر الاستيراد"

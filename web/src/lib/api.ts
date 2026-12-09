@@ -1,5 +1,5 @@
 import "server-only";
-import { cookies } from "next/headers";
+import { cookies, headers as reqHeaders } from "next/headers";
 import type { Locale } from "./i18n";
 
 const ORIGIN = process.env.API_ORIGIN ?? "http://127.0.0.1:8001";
@@ -28,9 +28,13 @@ export async function api<T>(path: string, params: Record<string, string | numbe
   for (const [k, v] of Object.entries(params)) if (v !== undefined && v !== "") qs.set(k, String(v));
   const jar = await cookies();
   const cookie = jar.getAll().map((c) => `${c.name}=${c.value}`).join("; ");
+  const h = await reqHeaders();
+  const ip = h.get("x-real-ip") ?? h.get("x-forwarded-for")?.split(",")[0] ?? "";
   const res = await fetch(`${ORIGIN}/api/v1${path}${qs.size ? `?${qs}` : ""}`, {
     headers: { cookie, accept: "application/json", host: process.env.API_HOST ?? "www.prthub.com",
-               "x-forwarded-proto": "https" },
+               "x-forwarded-proto": "https", "x-prthub-ssr": "1", "x-prthub-page": h.get("x-prthub-page") ?? "",
+               "user-agent": h.get("user-agent") ?? "", "accept-language": h.get("accept-language") ?? "",
+               ...(ip ? { "x-real-ip": ip } : {}) },
     cache: "no-store",
   });
   if (res.status === 404) throw new NotFound(path);

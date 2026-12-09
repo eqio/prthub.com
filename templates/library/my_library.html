@@ -1,8 +1,10 @@
 {% extends "base.html" %}{% load i18n %}
 {% block title %}{% translate "My Library" %} · PRTHub{% endblock %}
 {% block content %}
-<h1>{% translate "My Library" %}</h1>
-<form class="actions" method="get">
+<div class="page-head"><div><h1>{% translate "My Library" %}</h1>
+<p class="lead">{% translate "Search your private prompts from the Library with the scope “My private prompts”." %}</p></div>
+<a class="btn primary" href="{% url 'editor:new' %}">＋ {% translate "New or Import" %}</a></div>
+<form class="toolbar" method="get">
   <label class="visually-hidden" for="kind">{% translate "Type" %}</label>
   <select id="kind" name="kind"><option value="">{% translate "All types" %}</option>
     <option value="prompt" {% if kind == "prompt" %}selected{% endif %}>{% translate "Complete prompts" %}</option>
@@ -15,9 +17,7 @@
     <option value="withdrawn" {% if state == "withdrawn" %}selected{% endif %}>{% translate "Withdrawn" %}</option></select>
   <label><input type="checkbox" name="trash" value="1" {% if show_trash %}checked{% endif %}> {% translate "Trash" %}</label>
   <button class="btn" type="submit">{% translate "Filter" %}</button>
-  <a class="btn primary" href="{% url 'editor:new' %}">＋ {% translate "New or Import" %}</a>
 </form>
-<p class="help">{% translate "Search your private prompts from the Library with the scope “My private prompts”." %}</p>
 <div class="results">
 {% for it in items %}
   <article class="card">

@@ -4,7 +4,7 @@
   {% for tid, tname in active_tags %}<span class="chip">#{{ tname }}<button type="button" data-remove-filter="tag:{{ tid }}" aria-label="{% translate 'Remove filter' %} {{ tname }}">×</button></span>{% endfor %}
 </div>
 <p class="status-line" id="results-status" role="status">
-  {% blocktranslate count n=page.paginator.count %}{{ n }} result{% plural %}{{ n }} results{% endblocktranslate %}{% if q %} · “{{ q }}”{% endif %}{% if elapsed_ms is not None %} · {{ elapsed_ms|floatformat:0 }} ms{% endif %}
+  {% blocktranslate with n=page.paginator.count %}Results: {{ n }}{% endblocktranslate %}{% if q %} · “{{ q }}”{% endif %}{% if elapsed_ms is not None %} · {{ elapsed_ms|floatformat:0 }} ms{% endif %}
 </p>
 {% if clips %}
   <div class="results">{% for e in results %}{% include "clipboard/_entry.html" %}{% empty %}<p class="empty">{% translate "No clipboard entries match." %}</p>{% endfor %}</div>

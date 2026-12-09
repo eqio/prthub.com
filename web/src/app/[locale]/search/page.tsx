@@ -43,7 +43,7 @@ export default async function SearchPage({ params, searchParams }: { params: Pro
   const kinds: [string, string][] = [["", t("All types")], ["prompt", t("Complete prompts")], ["fragment", t("Fragments")], ["composition", t("Compositions")]];
   const sorts: [string, string][] = sp.q ? [["", t("Relevance")], ["new", t("Newest")], ["popular", t("Most favorited")]] : [["", t("Newest")], ["popular", t("Most favorited")]];
   const chip = (active: boolean) => `rounded-full border px-3 py-1.5 text-[13px] font-medium transition ${active ? "border-brand bg-brand text-white" : "border-line bg-surface text-ink-2 hover:border-brand/40 hover:bg-brand-50"}`;
-  const resultLabel = locale === "en" && data.count !== 1 ? `${data.count} results` : t("%(n)s result", { n: data.count });
+  const resultLabel = t("Results: %(n)s", { n: data.count });
 
   return (
     <div className="container-page grid gap-8 py-8 lg:grid-cols-[240px_minmax(0,1fr)]">

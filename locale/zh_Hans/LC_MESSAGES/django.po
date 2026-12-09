@@ -399,6 +399,12 @@ msgstr "退出登录"
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "AI 功能只会把任务所需的文本发送给已配置的服务商（默认 OpenAI）。浏览、搜索、收藏、复制和阅读译文从不调用模型。"
 
+msgid "To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard)."
+msgstr "为改进 PRTHub，我们按浏览会话记录页面请求和操作（路径、ID 和耗时——绝不记录您的提示词或剪贴板文本）。"
+
+msgid "Pinned"
+msgstr "已置顶"
+
 msgid "converted to fragment"
 msgstr "已转换为片段"
 
@@ -522,75 +528,6 @@ msgstr "有更新的修订版"
 msgid "Upgrade this composition"
 msgstr "升级此组合"
 
-msgid "Ordered original"
-msgstr "按顺序的原文"
-
-msgid "Always available — no AI needed."
-msgstr "始终可用，无需 AI。"
-
-msgid "Preview with your values"
-msgstr "使用您的值预览"
-
-msgid "Copy ordered original"
-msgstr "复制按顺序的原文"
-
-msgid "Conflicting requirements"
-msgstr "要求冲突"
-
-msgid "Output format conflict"
-msgstr "输出格式冲突"
-
-msgid "Apply my choice and fuse"
-msgstr "应用我的选择并融合"
-
-msgid "Fuse with AI"
-msgstr "用 AI 融合"
-
-msgid "Fusing… the ordered original stays available above."
-msgstr "正在融合…按顺序的原文仍可在上方使用。"
-
-msgid "Fusion did not complete:"
-msgstr "融合未完成："
-
-msgid "Copy or edit the ordered original instead."
-msgstr "请改为复制或编辑按顺序的原文。"
-
-msgid "All protected text and locked passages are present."
-msgstr "所有受保护文本和锁定段落均完整保留。"
-
-msgid "Check before confirming:"
-msgstr "确认前请检查："
-
-msgid "locked passage missing"
-msgstr "锁定段落缺失"
-
-msgid "Your conflict decisions were applied."
-msgstr "已应用您的冲突决定。"
-
-msgid "Fused draft (editable)"
-msgstr "融合草稿（可编辑）"
-
-msgid "Fused draft"
-msgstr "融合草稿"
-
-msgid "Accept edits"
-msgstr "接受修改"
-
-msgid "Copy fused prompt"
-msgstr "复制融合后的提示词"
-
-msgid "Source fragments"
-msgstr "来源片段"
-
-msgid "Fuse again (same request)"
-msgstr "再次融合（相同请求）"
-
-msgid "Regenerate (new request)"
-msgstr "重新生成（新请求）"
-
-msgid "AI is not configured; copying the ordered original still works."
-msgstr "AI 尚未配置；仍可复制按顺序的原文。"
-
 msgid "Goal and variables"
 msgstr "目标与变量"
 
@@ -611,6 +548,78 @@ msgstr "新变量名"
 
 msgid "Save goal and variables"
 msgstr "保存目标与变量"
+
+msgid "Conflicting requirements"
+msgstr "要求冲突"
+
+msgid "Output format conflict"
+msgstr "输出格式冲突"
+
+msgid "Apply my choice and fuse"
+msgstr "应用我的选择并融合"
+
+msgid "Result"
+msgstr "结果"
+
+msgid "Ordered original"
+msgstr "按顺序的原文"
+
+msgid "Fuse with AI"
+msgstr "用 AI 融合"
+
+msgid "Always available — no AI needed."
+msgstr "始终可用，无需 AI。"
+
+msgid "Preview with your values"
+msgstr "使用您的值预览"
+
+msgid "Copy ordered original"
+msgstr "复制按顺序的原文"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "正在融合…按顺序的原文仍可在上方使用。"
+
+msgid "Fusion did not complete:"
+msgstr "融合未完成："
+
+msgid "Copy or edit the ordered original instead."
+msgstr "请改为复制或编辑按顺序的原文。"
+
+msgid "All protected text and locked passages are present."
+msgstr "所有受保护文本和锁定段落均完整保留。"
+
+msgid "Check before confirming:"
+msgstr "确认前请检查："
+
+msgid "locked passage missing"
+msgstr "锁定段落缺失"
+
+msgid "English version missing"
+msgstr "缺少英文版本"
+
+msgid "Your conflict decisions were applied."
+msgstr "已应用您的冲突决定。"
+
+msgid "Fused draft (editable)"
+msgstr "融合草稿（可编辑）"
+
+msgid "Copy fused prompt"
+msgstr "复制融合后的提示词"
+
+msgid "Accept edits"
+msgstr "接受修改"
+
+msgid "AI merges the ordered fragments into one coherent prompt. Protected terms, numbers and locked passages are checked afterwards."
+msgstr "AI 会把排好序的片段融合成一个连贯的提示词，之后会检查受保护的术语、数字和锁定段落。"
+
+msgid "Fuse again (same request)"
+msgstr "再次融合（相同请求）"
+
+msgid "Regenerate (new request)"
+msgstr "重新生成（新请求）"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "AI 尚未配置；仍可复制按顺序的原文。"
 
 msgid "Your values (this device only)"
 msgstr "您的值（仅限此设备）"
@@ -636,23 +645,23 @@ msgstr "登录后即可保存，您的选择会保留。"
 msgid "Start a new composition"
 msgstr "开始新的组合"
 
-msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
-msgstr "跨分类收集片段、排序、加入您自己的文本，然后复制按顺序的原文，或用 AI 融合成一个连贯的提示词。"
-
 msgid "Fuser"
 msgstr "融合器"
 
 msgid "Untitled fuser"
 msgstr "未命名融合器"
 
-msgid "New fuser"
-msgstr "新建融合器"
-
 msgid "My fusers"
 msgstr "我的融合器"
 
+msgid "New fuser"
+msgstr "新建融合器"
+
 msgid "Sign in to keep several fusers."
 msgstr "登录后可保留多个融合器。"
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "跨分类收集片段、排序、加入您自己的文本，然后复制按顺序的原文，或用 AI 融合成一个连贯的提示词。"
 
 msgid "Quick find"
 msgstr "快速查找"
@@ -693,8 +702,8 @@ msgstr "移动"
 msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
 msgstr "还没有收藏。请在任意卡片或详情页使用 ☆ 收藏。"
 
-msgid "%(n)s favorite is no longer available (withdrawn or made private)."
-msgstr "%(n)s 个收藏已不可用（已撤回或改为私有）。"
+msgid "No longer available (withdrawn or made private): %(n)s"
+msgstr "已不可用（已撤回或设为私密）：%(n)s"
 
 msgid "Folders"
 msgstr "文件夹"
@@ -783,8 +792,8 @@ msgstr "当前筛选"
 msgid "Category"
 msgstr "分类"
 
-msgid "%(n)s result"
-msgstr "%(n)s 个结果"
+msgid "Results: %(n)s"
+msgstr "结果：%(n)s"
 
 msgid "No clipboard entries match."
 msgstr "没有匹配的剪贴板条目。"
@@ -1038,6 +1047,9 @@ msgstr "搜索"
 msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
 msgstr "精确标识符、别名、部分词和拼写错误都能搜到。搜索从不使用 AI。"
 
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "请在资料库中使用“我的私有提示词”范围搜索您的私有提示词。"
+
 msgid "All types"
 msgstr "所有类型"
 
@@ -1058,9 +1070,6 @@ msgstr "回收站"
 
 msgid "Filter"
 msgstr "筛选"
-
-msgid "Search your private prompts from the Library with the scope “My private prompts”."
-msgstr "请在资料库中使用“我的私有提示词”范围搜索您的私有提示词。"
 
 msgid "translations pending"
 msgstr "翻译待处理"
@@ -1407,9 +1416,6 @@ msgstr "操作"
 msgid "Target"
 msgstr "对象"
 
-msgid "Result"
-msgstr "结果"
-
 msgid "Management"
 msgstr "管理"
 
@@ -1445,6 +1451,9 @@ msgstr "导入 / 导出"
 
 msgid "Usage"
 msgstr "用量"
+
+msgid "Sessions"
+msgstr "会话"
 
 msgid "Capacity"
 msgstr "容量"
@@ -1592,6 +1601,69 @@ msgstr "此处只显示被提议的术语，不显示私有提示词文本。"
 
 msgid "Nothing to review."
 msgstr "没有需要审核的内容。"
+
+msgid "Session"
+msgstr "会话"
+
+msgid "Visitor"
+msgstr "访客"
+
+msgid "User"
+msgstr "用户"
+
+msgid "Started"
+msgstr "开始时间"
+
+msgid "Last seen"
+msgstr "最后活动"
+
+msgid "Referrer"
+msgstr "来源页"
+
+msgid "Browser"
+msgstr "浏览器"
+
+msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
+msgstr "按浏览会话分组的每个请求和记录变更。不存储内容：只有路径、查询参数、ID 和大小。"
+
+msgid "Sessions (24 h)"
+msgstr "会话（24 小时）"
+
+msgid "Requests (24 h)"
+msgstr "请求（24 小时）"
+
+msgid "Copies (24 h)"
+msgstr "复制（24 小时）"
+
+msgid "Record changes (24 h)"
+msgstr "记录变更（24 小时）"
+
+msgid "session, visitor, user or path"
+msgstr "会话、访客、用户或路径"
+
+msgid "Include bots"
+msgstr "包括机器人"
+
+msgid "Export 7 days (JSONL)"
+msgstr "导出 7 天（JSONL）"
+
+msgid "Export 30 days (JSONL)"
+msgstr "导出 30 天（JSONL）"
+
+msgid "Landing page"
+msgstr "落地页"
+
+msgid "Requests"
+msgstr "请求"
+
+msgid "Events"
+msgstr "事件"
+
+msgid "Duration"
+msgstr "时长"
+
+msgid "No sessions yet."
+msgstr "暂无会话。"
 
 msgid "Import sources"
 msgstr "导入来源"

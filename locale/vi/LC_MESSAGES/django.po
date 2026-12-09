@@ -399,6 +399,12 @@ msgstr "Đăng xuất"
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "Tính năng AI chỉ gửi văn bản cần thiết cho tác vụ tới nhà cung cấp đã cấu hình (mặc định OpenAI). Duyệt, tìm kiếm, yêu thích, sao chép và đọc bản dịch không bao giờ gọi mô hình."
 
+msgid "To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard)."
+msgstr "Để cải thiện PRTHub, chúng tôi ghi lại các yêu cầu trang và thao tác theo từng phiên duyệt (đường dẫn, ID và thời gian — không bao giờ ghi nội dung prompt hay bảng nhớ tạm của bạn)."
+
+msgid "Pinned"
+msgstr "Đã ghim"
+
 msgid "converted to fragment"
 msgstr "đã chuyển thành đoạn"
 
@@ -522,75 +528,6 @@ msgstr "Có bản sửa đổi mới hơn"
 msgid "Upgrade this composition"
 msgstr "Nâng cấp bản tổng hợp này"
 
-msgid "Ordered original"
-msgstr "Bản gốc theo thứ tự"
-
-msgid "Always available — no AI needed."
-msgstr "Luôn có sẵn, không cần AI."
-
-msgid "Preview with your values"
-msgstr "Xem trước với giá trị của bạn"
-
-msgid "Copy ordered original"
-msgstr "Sao chép bản gốc theo thứ tự"
-
-msgid "Conflicting requirements"
-msgstr "Yêu cầu mâu thuẫn"
-
-msgid "Output format conflict"
-msgstr "Xung đột định dạng đầu ra"
-
-msgid "Apply my choice and fuse"
-msgstr "Áp dụng lựa chọn và hợp nhất"
-
-msgid "Fuse with AI"
-msgstr "Hợp nhất bằng AI"
-
-msgid "Fusing… the ordered original stays available above."
-msgstr "Đang hợp nhất… bản gốc theo thứ tự vẫn có ở trên."
-
-msgid "Fusion did not complete:"
-msgstr "Hợp nhất không hoàn tất:"
-
-msgid "Copy or edit the ordered original instead."
-msgstr "Hãy sao chép hoặc sửa bản gốc theo thứ tự."
-
-msgid "All protected text and locked passages are present."
-msgstr "Mọi văn bản được bảo vệ và đoạn bị khóa đều có mặt."
-
-msgid "Check before confirming:"
-msgstr "Kiểm tra trước khi xác nhận:"
-
-msgid "locked passage missing"
-msgstr "thiếu đoạn bị khóa"
-
-msgid "Your conflict decisions were applied."
-msgstr "Đã áp dụng các quyết định xử lý xung đột của bạn."
-
-msgid "Fused draft (editable)"
-msgstr "Bản nháp hợp nhất (có thể sửa)"
-
-msgid "Fused draft"
-msgstr "Bản nháp hợp nhất"
-
-msgid "Accept edits"
-msgstr "Chấp nhận chỉnh sửa"
-
-msgid "Copy fused prompt"
-msgstr "Sao chép prompt hợp nhất"
-
-msgid "Source fragments"
-msgstr "Các đoạn nguồn"
-
-msgid "Fuse again (same request)"
-msgstr "Hợp nhất lại (cùng yêu cầu)"
-
-msgid "Regenerate (new request)"
-msgstr "Tạo lại (yêu cầu mới)"
-
-msgid "AI is not configured; copying the ordered original still works."
-msgstr "Chưa cấu hình AI; vẫn có thể sao chép bản gốc theo thứ tự."
-
 msgid "Goal and variables"
 msgstr "Mục tiêu và biến"
 
@@ -611,6 +548,78 @@ msgstr "Tên biến mới"
 
 msgid "Save goal and variables"
 msgstr "Lưu mục tiêu và biến"
+
+msgid "Conflicting requirements"
+msgstr "Yêu cầu mâu thuẫn"
+
+msgid "Output format conflict"
+msgstr "Xung đột định dạng đầu ra"
+
+msgid "Apply my choice and fuse"
+msgstr "Áp dụng lựa chọn và hợp nhất"
+
+msgid "Result"
+msgstr "Kết quả"
+
+msgid "Ordered original"
+msgstr "Bản gốc theo thứ tự"
+
+msgid "Fuse with AI"
+msgstr "Hợp nhất bằng AI"
+
+msgid "Always available — no AI needed."
+msgstr "Luôn có sẵn, không cần AI."
+
+msgid "Preview with your values"
+msgstr "Xem trước với giá trị của bạn"
+
+msgid "Copy ordered original"
+msgstr "Sao chép bản gốc theo thứ tự"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "Đang hợp nhất… bản gốc theo thứ tự vẫn có ở trên."
+
+msgid "Fusion did not complete:"
+msgstr "Hợp nhất không hoàn tất:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "Hãy sao chép hoặc sửa bản gốc theo thứ tự."
+
+msgid "All protected text and locked passages are present."
+msgstr "Mọi văn bản được bảo vệ và đoạn bị khóa đều có mặt."
+
+msgid "Check before confirming:"
+msgstr "Kiểm tra trước khi xác nhận:"
+
+msgid "locked passage missing"
+msgstr "thiếu đoạn bị khóa"
+
+msgid "English version missing"
+msgstr "Thiếu bản tiếng Anh"
+
+msgid "Your conflict decisions were applied."
+msgstr "Đã áp dụng các quyết định xử lý xung đột của bạn."
+
+msgid "Fused draft (editable)"
+msgstr "Bản nháp hợp nhất (có thể sửa)"
+
+msgid "Copy fused prompt"
+msgstr "Sao chép prompt hợp nhất"
+
+msgid "Accept edits"
+msgstr "Chấp nhận chỉnh sửa"
+
+msgid "AI merges the ordered fragments into one coherent prompt. Protected terms, numbers and locked passages are checked afterwards."
+msgstr "AI hợp nhất các đoạn đã sắp xếp thành một prompt mạch lạc. Sau đó các thuật ngữ được bảo vệ, con số và đoạn bị khóa sẽ được kiểm tra."
+
+msgid "Fuse again (same request)"
+msgstr "Hợp nhất lại (cùng yêu cầu)"
+
+msgid "Regenerate (new request)"
+msgstr "Tạo lại (yêu cầu mới)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "Chưa cấu hình AI; vẫn có thể sao chép bản gốc theo thứ tự."
 
 msgid "Your values (this device only)"
 msgstr "Giá trị của bạn (chỉ trên thiết bị này)"
@@ -636,23 +645,23 @@ msgstr "Đăng nhập để lưu. Lựa chọn của bạn được giữ lại.
 msgid "Start a new composition"
 msgstr "Bắt đầu bản tổng hợp mới"
 
-msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
-msgstr "Thu thập các đoạn từ nhiều danh mục, sắp thứ tự, thêm văn bản của bạn rồi sao chép bản gốc theo thứ tự hoặc dùng AI hợp nhất thành một prompt mạch lạc."
-
 msgid "Fuser"
 msgstr "Fuser"
 
 msgid "Untitled fuser"
 msgstr "Fuser chưa đặt tên"
 
-msgid "New fuser"
-msgstr "Fuser mới"
-
 msgid "My fusers"
 msgstr "Fuser của tôi"
 
+msgid "New fuser"
+msgstr "Fuser mới"
+
 msgid "Sign in to keep several fusers."
 msgstr "Đăng nhập để giữ nhiều fuser."
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "Thu thập các đoạn từ nhiều danh mục, sắp thứ tự, thêm văn bản của bạn rồi sao chép bản gốc theo thứ tự hoặc dùng AI hợp nhất thành một prompt mạch lạc."
 
 msgid "Quick find"
 msgstr "Tìm nhanh"
@@ -693,8 +702,8 @@ msgstr "Di chuyển"
 msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
 msgstr "Chưa có mục yêu thích. Hãy dùng ☆ Yêu thích trên thẻ hoặc trang chi tiết bất kỳ."
 
-msgid "%(n)s favorite is no longer available (withdrawn or made private)."
-msgstr "%(n)s mục yêu thích không còn khả dụng (đã gỡ hoặc chuyển riêng tư)."
+msgid "No longer available (withdrawn or made private): %(n)s"
+msgstr "Không còn khả dụng (đã rút hoặc chuyển sang riêng tư): %(n)s"
 
 msgid "Folders"
 msgstr "Thư mục"
@@ -783,8 +792,8 @@ msgstr "Bộ lọc đang dùng"
 msgid "Category"
 msgstr "Danh mục"
 
-msgid "%(n)s result"
-msgstr "%(n)s kết quả"
+msgid "Results: %(n)s"
+msgstr "Kết quả: %(n)s"
 
 msgid "No clipboard entries match."
 msgstr "Không có mục bảng nhớ tạm nào khớp."
@@ -1038,6 +1047,9 @@ msgstr "Tìm kiếm"
 msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
 msgstr "Mã định danh chính xác, bí danh, từ một phần và lỗi chính tả đều tìm được. Tìm kiếm không bao giờ dùng AI."
 
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "Hãy tìm prompt riêng tư từ Thư viện với phạm vi “Prompt riêng của tôi”."
+
 msgid "All types"
 msgstr "Mọi loại"
 
@@ -1058,9 +1070,6 @@ msgstr "Thùng rác"
 
 msgid "Filter"
 msgstr "Lọc"
-
-msgid "Search your private prompts from the Library with the scope “My private prompts”."
-msgstr "Hãy tìm prompt riêng tư từ Thư viện với phạm vi “Prompt riêng của tôi”."
 
 msgid "translations pending"
 msgstr "bản dịch đang chờ"
@@ -1407,9 +1416,6 @@ msgstr "Cái gì"
 msgid "Target"
 msgstr "Đối tượng"
 
-msgid "Result"
-msgstr "Kết quả"
-
 msgid "Management"
 msgstr "Quản lý"
 
@@ -1445,6 +1451,9 @@ msgstr "Nhập / xuất"
 
 msgid "Usage"
 msgstr "Mức dùng"
+
+msgid "Sessions"
+msgstr "Phiên"
 
 msgid "Capacity"
 msgstr "Dung lượng"
@@ -1592,6 +1601,69 @@ msgstr "Chỉ hiển thị thuật ngữ được đề xuất; văn bản promp
 
 msgid "Nothing to review."
 msgstr "Không có gì cần duyệt."
+
+msgid "Session"
+msgstr "Phiên"
+
+msgid "Visitor"
+msgstr "Khách truy cập"
+
+msgid "User"
+msgstr "Người dùng"
+
+msgid "Started"
+msgstr "Bắt đầu"
+
+msgid "Last seen"
+msgstr "Hoạt động gần nhất"
+
+msgid "Referrer"
+msgstr "Trang giới thiệu"
+
+msgid "Browser"
+msgstr "Trình duyệt"
+
+msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
+msgstr "Mọi yêu cầu và thay đổi bản ghi, nhóm theo phiên duyệt. Không lưu nội dung: chỉ đường dẫn, tham số truy vấn, ID và kích thước."
+
+msgid "Sessions (24 h)"
+msgstr "Phiên (24 giờ)"
+
+msgid "Requests (24 h)"
+msgstr "Yêu cầu (24 giờ)"
+
+msgid "Copies (24 h)"
+msgstr "Lượt sao chép (24 giờ)"
+
+msgid "Record changes (24 h)"
+msgstr "Thay đổi bản ghi (24 giờ)"
+
+msgid "session, visitor, user or path"
+msgstr "phiên, khách, người dùng hoặc đường dẫn"
+
+msgid "Include bots"
+msgstr "Bao gồm bot"
+
+msgid "Export 7 days (JSONL)"
+msgstr "Xuất 7 ngày (JSONL)"
+
+msgid "Export 30 days (JSONL)"
+msgstr "Xuất 30 ngày (JSONL)"
+
+msgid "Landing page"
+msgstr "Trang đích"
+
+msgid "Requests"
+msgstr "Yêu cầu"
+
+msgid "Events"
+msgstr "Sự kiện"
+
+msgid "Duration"
+msgstr "Thời lượng"
+
+msgid "No sessions yet."
+msgstr "Chưa có phiên nào."
 
 msgid "Import sources"
 msgstr "Nguồn nhập"

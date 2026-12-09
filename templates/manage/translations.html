@@ -8,7 +8,7 @@
 <table><thead><tr><th>{% translate "Item" %}</th><th>{% translate "Language" %}</th><th>{% translate "State" %}</th><th></th></tr></thead><tbody>
 {% for t in page %}<tr><td><a href="{% url 'library:detail' t.revision.item_id %}">{{ t.revision.item_id }}</a></td><td>{{ t.locale }}</td><td>{{ t.state }}{% if t.needs_review %} ⚑{% endif %}{% if t.locked %} 🔒{% endif %}</td>
 <td><a href="{% url 'manage:translation_edit' t.pk %}">{% translate "Edit" %}</a>
-<form method="post" style="display:inline">{% csrf_token %}<input type="hidden" name="id" value="{{ t.pk }}"><button class="btn small" name="action" value="retry">{% translate "Retry" %}</button><button class="btn small" name="action" value="approve">{% translate "Approve" %}</button></form></td></tr>{% endfor %}
+<form method="post" class="inline-form">{% csrf_token %}<input type="hidden" name="id" value="{{ t.pk }}"><button class="btn small" name="action" value="retry">{% translate "Retry" %}</button><button class="btn small" name="action" value="approve">{% translate "Approve" %}</button></form></td></tr>{% endfor %}
 </tbody></table>
 <form method="post">{% csrf_token %}<button class="btn" name="action" value="retry_all_failed">{% translate "Retry all failed (this filter)" %}</button></form>
 {% include "manage/_pager.html" with params=request.GET %}

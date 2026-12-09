@@ -399,6 +399,12 @@ msgstr "ออกจากระบบ"
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "ฟีเจอร์ AI ส่งเฉพาะข้อความที่จำเป็นต่องานไปยังผู้ให้บริการที่ตั้งค่าไว้ (ค่าเริ่มต้น OpenAI) การเรียกดู ค้นหา รายการโปรด คัดลอก และอ่านคำแปลไม่เรียกใช้โมเดลเลย"
 
+msgid "To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard)."
+msgstr "เพื่อปรับปรุง PRTHub เราบันทึกคำขอหน้าเว็บและการดำเนินการตามเซสชันการใช้งาน (เส้นทาง ID และเวลา — ไม่บันทึกข้อความพรอมต์หรือคลิปบอร์ดของคุณ)"
+
+msgid "Pinned"
+msgstr "ปักหมุดแล้ว"
+
 msgid "converted to fragment"
 msgstr "แปลงเป็นส่วนย่อยแล้ว"
 
@@ -522,75 +528,6 @@ msgstr "มีรุ่นที่ใหม่กว่า"
 msgid "Upgrade this composition"
 msgstr "อัปเกรดการประกอบนี้"
 
-msgid "Ordered original"
-msgstr "ต้นฉบับตามลำดับ"
-
-msgid "Always available — no AI needed."
-msgstr "ใช้ได้เสมอ ไม่ต้องใช้ AI"
-
-msgid "Preview with your values"
-msgstr "ดูตัวอย่างด้วยค่าของคุณ"
-
-msgid "Copy ordered original"
-msgstr "คัดลอกต้นฉบับตามลำดับ"
-
-msgid "Conflicting requirements"
-msgstr "ข้อกำหนดขัดแย้งกัน"
-
-msgid "Output format conflict"
-msgstr "รูปแบบเอาต์พุตขัดแย้งกัน"
-
-msgid "Apply my choice and fuse"
-msgstr "ใช้ตัวเลือกของฉันและผสาน"
-
-msgid "Fuse with AI"
-msgstr "ผสานด้วย AI"
-
-msgid "Fusing… the ordered original stays available above."
-msgstr "กำลังผสาน… ต้นฉบับตามลำดับยังใช้ได้ด้านบน"
-
-msgid "Fusion did not complete:"
-msgstr "การผสานไม่สำเร็จ:"
-
-msgid "Copy or edit the ordered original instead."
-msgstr "คัดลอกหรือแก้ไขต้นฉบับตามลำดับแทน"
-
-msgid "All protected text and locked passages are present."
-msgstr "ข้อความที่ป้องกันและข้อความที่ล็อกอยู่ครบ"
-
-msgid "Check before confirming:"
-msgstr "ตรวจสอบก่อนยืนยัน:"
-
-msgid "locked passage missing"
-msgstr "ข้อความที่ล็อกหายไป"
-
-msgid "Your conflict decisions were applied."
-msgstr "ใช้การตัดสินใจเรื่องความขัดแย้งของคุณแล้ว"
-
-msgid "Fused draft (editable)"
-msgstr "ฉบับร่างที่ผสาน (แก้ไขได้)"
-
-msgid "Fused draft"
-msgstr "ฉบับร่างที่ผสาน"
-
-msgid "Accept edits"
-msgstr "ยอมรับการแก้ไข"
-
-msgid "Copy fused prompt"
-msgstr "คัดลอกพรอมต์ที่ผสาน"
-
-msgid "Source fragments"
-msgstr "ส่วนย่อยต้นทาง"
-
-msgid "Fuse again (same request)"
-msgstr "ผสานอีกครั้ง (คำขอเดิม)"
-
-msgid "Regenerate (new request)"
-msgstr "สร้างใหม่ (คำขอใหม่)"
-
-msgid "AI is not configured; copying the ordered original still works."
-msgstr "ยังไม่ได้ตั้งค่า AI แต่ยังคัดลอกต้นฉบับตามลำดับได้"
-
 msgid "Goal and variables"
 msgstr "เป้าหมายและตัวแปร"
 
@@ -611,6 +548,78 @@ msgstr "ชื่อตัวแปรใหม่"
 
 msgid "Save goal and variables"
 msgstr "บันทึกเป้าหมายและตัวแปร"
+
+msgid "Conflicting requirements"
+msgstr "ข้อกำหนดขัดแย้งกัน"
+
+msgid "Output format conflict"
+msgstr "รูปแบบเอาต์พุตขัดแย้งกัน"
+
+msgid "Apply my choice and fuse"
+msgstr "ใช้ตัวเลือกของฉันและผสาน"
+
+msgid "Result"
+msgstr "ผลลัพธ์"
+
+msgid "Ordered original"
+msgstr "ต้นฉบับตามลำดับ"
+
+msgid "Fuse with AI"
+msgstr "ผสานด้วย AI"
+
+msgid "Always available — no AI needed."
+msgstr "ใช้ได้เสมอ ไม่ต้องใช้ AI"
+
+msgid "Preview with your values"
+msgstr "ดูตัวอย่างด้วยค่าของคุณ"
+
+msgid "Copy ordered original"
+msgstr "คัดลอกต้นฉบับตามลำดับ"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "กำลังผสาน… ต้นฉบับตามลำดับยังใช้ได้ด้านบน"
+
+msgid "Fusion did not complete:"
+msgstr "การผสานไม่สำเร็จ:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "คัดลอกหรือแก้ไขต้นฉบับตามลำดับแทน"
+
+msgid "All protected text and locked passages are present."
+msgstr "ข้อความที่ป้องกันและข้อความที่ล็อกอยู่ครบ"
+
+msgid "Check before confirming:"
+msgstr "ตรวจสอบก่อนยืนยัน:"
+
+msgid "locked passage missing"
+msgstr "ข้อความที่ล็อกหายไป"
+
+msgid "English version missing"
+msgstr "ไม่มีฉบับภาษาอังกฤษ"
+
+msgid "Your conflict decisions were applied."
+msgstr "ใช้การตัดสินใจเรื่องความขัดแย้งของคุณแล้ว"
+
+msgid "Fused draft (editable)"
+msgstr "ฉบับร่างที่ผสาน (แก้ไขได้)"
+
+msgid "Copy fused prompt"
+msgstr "คัดลอกพรอมต์ที่ผสาน"
+
+msgid "Accept edits"
+msgstr "ยอมรับการแก้ไข"
+
+msgid "AI merges the ordered fragments into one coherent prompt. Protected terms, numbers and locked passages are checked afterwards."
+msgstr "AI จะรวมส่วนที่เรียงลำดับแล้วเป็นพรอมต์เดียวที่สอดคล้องกัน จากนั้นจะตรวจคำที่ป้องกันไว้ ตัวเลข และข้อความที่ล็อกไว้"
+
+msgid "Fuse again (same request)"
+msgstr "ผสานอีกครั้ง (คำขอเดิม)"
+
+msgid "Regenerate (new request)"
+msgstr "สร้างใหม่ (คำขอใหม่)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "ยังไม่ได้ตั้งค่า AI แต่ยังคัดลอกต้นฉบับตามลำดับได้"
 
 msgid "Your values (this device only)"
 msgstr "ค่าของคุณ (เฉพาะอุปกรณ์นี้)"
@@ -636,23 +645,23 @@ msgstr "เข้าสู่ระบบเพื่อบันทึก ก�
 msgid "Start a new composition"
 msgstr "เริ่มการประกอบใหม่"
 
-msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
-msgstr "รวบรวมส่วนย่อยจากหลายหมวดหมู่ เรียงลำดับ เพิ่มข้อความของคุณ แล้วคัดลอกต้นฉบับตามลำดับ หรือผสานด้วย AI เป็นพรอมต์เดียวที่สอดคล้องกัน"
-
 msgid "Fuser"
 msgstr "ฟิวเซอร์"
 
 msgid "Untitled fuser"
 msgstr "ฟิวเซอร์ไม่มีชื่อ"
 
-msgid "New fuser"
-msgstr "ฟิวเซอร์ใหม่"
-
 msgid "My fusers"
 msgstr "ฟิวเซอร์ของฉัน"
 
+msgid "New fuser"
+msgstr "ฟิวเซอร์ใหม่"
+
 msgid "Sign in to keep several fusers."
 msgstr "ลงชื่อเข้าใช้เพื่อเก็บฟิวเซอร์ได้หลายรายการ"
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "รวบรวมส่วนย่อยจากหลายหมวดหมู่ เรียงลำดับ เพิ่มข้อความของคุณ แล้วคัดลอกต้นฉบับตามลำดับ หรือผสานด้วย AI เป็นพรอมต์เดียวที่สอดคล้องกัน"
 
 msgid "Quick find"
 msgstr "ค้นหาด่วน"
@@ -693,8 +702,8 @@ msgstr "ย้าย"
 msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
 msgstr "ยังไม่มีรายการโปรด ใช้ ☆ เพิ่มในรายการโปรดบนการ์ดหรือหน้ารายละเอียดใดก็ได้"
 
-msgid "%(n)s favorite is no longer available (withdrawn or made private)."
-msgstr "รายการโปรด %(n)s รายการไม่พร้อมใช้งานอีกต่อไป (ถูกถอนหรือเปลี่ยนเป็นส่วนตัว)"
+msgid "No longer available (withdrawn or made private): %(n)s"
+msgstr "ไม่พร้อมใช้งานแล้ว (ถูกถอนหรือตั้งเป็นส่วนตัว): %(n)s"
 
 msgid "Folders"
 msgstr "โฟลเดอร์"
@@ -783,8 +792,8 @@ msgstr "ตัวกรองที่ใช้อยู่"
 msgid "Category"
 msgstr "หมวดหมู่"
 
-msgid "%(n)s result"
-msgstr "%(n)s ผลลัพธ์"
+msgid "Results: %(n)s"
+msgstr "ผลลัพธ์: %(n)s"
 
 msgid "No clipboard entries match."
 msgstr "ไม่พบรายการคลิปบอร์ดที่ตรงกัน"
@@ -1038,6 +1047,9 @@ msgstr "ค้นหา"
 msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
 msgstr "ตัวระบุที่ตรงเป๊ะ นามแฝง คำบางส่วน และคำสะกดผิดล้วนค้นเจอ การค้นหาไม่ใช้ AI เลย"
 
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "ค้นหาพรอมต์ส่วนตัวของคุณจากคลังด้วยขอบเขต “พรอมต์ส่วนตัวของฉัน”"
+
 msgid "All types"
 msgstr "ทุกประเภท"
 
@@ -1058,9 +1070,6 @@ msgstr "ถังขยะ"
 
 msgid "Filter"
 msgstr "กรอง"
-
-msgid "Search your private prompts from the Library with the scope “My private prompts”."
-msgstr "ค้นหาพรอมต์ส่วนตัวของคุณจากคลังด้วยขอบเขต “พรอมต์ส่วนตัวของฉัน”"
 
 msgid "translations pending"
 msgstr "คำแปลที่รอดำเนินการ"
@@ -1407,9 +1416,6 @@ msgstr "อะไร"
 msgid "Target"
 msgstr "เป้าหมาย"
 
-msgid "Result"
-msgstr "ผลลัพธ์"
-
 msgid "Management"
 msgstr "การจัดการ"
 
@@ -1445,6 +1451,9 @@ msgstr "นำเข้า / ส่งออก"
 
 msgid "Usage"
 msgstr "การใช้งาน"
+
+msgid "Sessions"
+msgstr "เซสชัน"
 
 msgid "Capacity"
 msgstr "ความจุ"
@@ -1592,6 +1601,69 @@ msgstr "แสดงเฉพาะศัพท์ที่เสนอ ไม�
 
 msgid "Nothing to review."
 msgstr "ไม่มีอะไรให้ตรวจสอบ"
+
+msgid "Session"
+msgstr "เซสชัน"
+
+msgid "Visitor"
+msgstr "ผู้เยี่ยมชม"
+
+msgid "User"
+msgstr "ผู้ใช้"
+
+msgid "Started"
+msgstr "เริ่มต้น"
+
+msgid "Last seen"
+msgstr "ใช้งานล่าสุด"
+
+msgid "Referrer"
+msgstr "ผู้อ้างอิง"
+
+msgid "Browser"
+msgstr "เบราว์เซอร์"
+
+msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
+msgstr "ทุกคำขอและการเปลี่ยนแปลงระเบียน จัดกลุ่มตามเซสชัน ไม่เก็บเนื้อหา: เก็บเฉพาะเส้นทาง พารามิเตอร์ ID และขนาด"
+
+msgid "Sessions (24 h)"
+msgstr "เซสชัน (24 ชม.)"
+
+msgid "Requests (24 h)"
+msgstr "คำขอ (24 ชม.)"
+
+msgid "Copies (24 h)"
+msgstr "การคัดลอก (24 ชม.)"
+
+msgid "Record changes (24 h)"
+msgstr "การเปลี่ยนแปลงระเบียน (24 ชม.)"
+
+msgid "session, visitor, user or path"
+msgstr "เซสชัน ผู้เยี่ยมชม ผู้ใช้ หรือเส้นทาง"
+
+msgid "Include bots"
+msgstr "รวมบอท"
+
+msgid "Export 7 days (JSONL)"
+msgstr "ส่งออก 7 วัน (JSONL)"
+
+msgid "Export 30 days (JSONL)"
+msgstr "ส่งออก 30 วัน (JSONL)"
+
+msgid "Landing page"
+msgstr "หน้าแรกที่เข้า"
+
+msgid "Requests"
+msgstr "คำขอ"
+
+msgid "Events"
+msgstr "เหตุการณ์"
+
+msgid "Duration"
+msgstr "ระยะเวลา"
+
+msgid "No sessions yet."
+msgstr "ยังไม่มีเซสชัน"
 
 msgid "Import sources"
 msgstr "แหล่งนำเข้า"

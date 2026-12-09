@@ -399,6 +399,12 @@ msgstr "Keluar"
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "Fitur AI hanya mengirim teks yang diperlukan untuk tugas ke penyedia yang dikonfigurasi (default OpenAI). Menjelajah, mencari, favorit, menyalin, dan membaca terjemahan tidak pernah memanggil model."
 
+msgid "To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard)."
+msgstr "Untuk meningkatkan PRTHub, kami mencatat permintaan halaman dan tindakan per sesi penjelajahan (jalur, ID, dan waktu — tidak pernah teks prompt atau papan klip Anda)."
+
+msgid "Pinned"
+msgstr "Disematkan"
+
 msgid "converted to fragment"
 msgstr "dikonversi ke fragmen"
 
@@ -522,75 +528,6 @@ msgstr "Tersedia revisi yang lebih baru"
 msgid "Upgrade this composition"
 msgstr "Tingkatkan komposisi ini"
 
-msgid "Ordered original"
-msgstr "Asli berurutan"
-
-msgid "Always available — no AI needed."
-msgstr "Selalu tersedia, tanpa AI."
-
-msgid "Preview with your values"
-msgstr "Pratinjau dengan nilai Anda"
-
-msgid "Copy ordered original"
-msgstr "Salin asli berurutan"
-
-msgid "Conflicting requirements"
-msgstr "Persyaratan bertentangan"
-
-msgid "Output format conflict"
-msgstr "Konflik format keluaran"
-
-msgid "Apply my choice and fuse"
-msgstr "Terapkan pilihan saya dan gabungkan"
-
-msgid "Fuse with AI"
-msgstr "Gabungkan dengan AI"
-
-msgid "Fusing… the ordered original stays available above."
-msgstr "Menggabungkan… asli berurutan tetap tersedia di atas."
-
-msgid "Fusion did not complete:"
-msgstr "Penggabungan tidak selesai:"
-
-msgid "Copy or edit the ordered original instead."
-msgstr "Salin atau ubah asli berurutan sebagai gantinya."
-
-msgid "All protected text and locked passages are present."
-msgstr "Semua teks terlindungi dan bagian terkunci ada."
-
-msgid "Check before confirming:"
-msgstr "Periksa sebelum mengonfirmasi:"
-
-msgid "locked passage missing"
-msgstr "bagian terkunci hilang"
-
-msgid "Your conflict decisions were applied."
-msgstr "Keputusan konflik Anda telah diterapkan."
-
-msgid "Fused draft (editable)"
-msgstr "Draf gabungan (dapat diubah)"
-
-msgid "Fused draft"
-msgstr "Draf gabungan"
-
-msgid "Accept edits"
-msgstr "Terima perubahan"
-
-msgid "Copy fused prompt"
-msgstr "Salin prompt gabungan"
-
-msgid "Source fragments"
-msgstr "Fragmen sumber"
-
-msgid "Fuse again (same request)"
-msgstr "Gabungkan lagi (permintaan sama)"
-
-msgid "Regenerate (new request)"
-msgstr "Buat ulang (permintaan baru)"
-
-msgid "AI is not configured; copying the ordered original still works."
-msgstr "AI belum dikonfigurasi; menyalin asli berurutan tetap berfungsi."
-
 msgid "Goal and variables"
 msgstr "Tujuan dan variabel"
 
@@ -611,6 +548,78 @@ msgstr "Nama variabel baru"
 
 msgid "Save goal and variables"
 msgstr "Simpan tujuan dan variabel"
+
+msgid "Conflicting requirements"
+msgstr "Persyaratan bertentangan"
+
+msgid "Output format conflict"
+msgstr "Konflik format keluaran"
+
+msgid "Apply my choice and fuse"
+msgstr "Terapkan pilihan saya dan gabungkan"
+
+msgid "Result"
+msgstr "Hasil"
+
+msgid "Ordered original"
+msgstr "Asli berurutan"
+
+msgid "Fuse with AI"
+msgstr "Gabungkan dengan AI"
+
+msgid "Always available — no AI needed."
+msgstr "Selalu tersedia, tanpa AI."
+
+msgid "Preview with your values"
+msgstr "Pratinjau dengan nilai Anda"
+
+msgid "Copy ordered original"
+msgstr "Salin asli berurutan"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "Menggabungkan… asli berurutan tetap tersedia di atas."
+
+msgid "Fusion did not complete:"
+msgstr "Penggabungan tidak selesai:"
+
+msgid "Copy or edit the ordered original instead."
+msgstr "Salin atau ubah asli berurutan sebagai gantinya."
+
+msgid "All protected text and locked passages are present."
+msgstr "Semua teks terlindungi dan bagian terkunci ada."
+
+msgid "Check before confirming:"
+msgstr "Periksa sebelum mengonfirmasi:"
+
+msgid "locked passage missing"
+msgstr "bagian terkunci hilang"
+
+msgid "English version missing"
+msgstr "Versi bahasa Inggris tidak ada"
+
+msgid "Your conflict decisions were applied."
+msgstr "Keputusan konflik Anda telah diterapkan."
+
+msgid "Fused draft (editable)"
+msgstr "Draf gabungan (dapat diubah)"
+
+msgid "Copy fused prompt"
+msgstr "Salin prompt gabungan"
+
+msgid "Accept edits"
+msgstr "Terima perubahan"
+
+msgid "AI merges the ordered fragments into one coherent prompt. Protected terms, numbers and locked passages are checked afterwards."
+msgstr "AI menggabungkan fragmen yang telah diurutkan menjadi satu prompt yang utuh. Istilah yang dilindungi, angka, dan bagian terkunci diperiksa setelahnya."
+
+msgid "Fuse again (same request)"
+msgstr "Gabungkan lagi (permintaan sama)"
+
+msgid "Regenerate (new request)"
+msgstr "Buat ulang (permintaan baru)"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "AI belum dikonfigurasi; menyalin asli berurutan tetap berfungsi."
 
 msgid "Your values (this device only)"
 msgstr "Nilai Anda (hanya di perangkat ini)"
@@ -636,23 +645,23 @@ msgstr "Masuk untuk menyimpan. Pilihan Anda dipertahankan."
 msgid "Start a new composition"
 msgstr "Mulai komposisi baru"
 
-msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
-msgstr "Kumpulkan fragmen lintas kategori, urutkan, tambahkan teks Anda, lalu salin asli berurutan atau gabungkan dengan AI menjadi satu prompt yang koheren."
-
 msgid "Fuser"
 msgstr "Fuser"
 
 msgid "Untitled fuser"
 msgstr "Fuser tanpa judul"
 
-msgid "New fuser"
-msgstr "Fuser baru"
-
 msgid "My fusers"
 msgstr "Fuser saya"
 
+msgid "New fuser"
+msgstr "Fuser baru"
+
 msgid "Sign in to keep several fusers."
 msgstr "Masuk untuk menyimpan beberapa fuser."
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "Kumpulkan fragmen lintas kategori, urutkan, tambahkan teks Anda, lalu salin asli berurutan atau gabungkan dengan AI menjadi satu prompt yang koheren."
 
 msgid "Quick find"
 msgstr "Cari cepat"
@@ -693,8 +702,8 @@ msgstr "Pindahkan"
 msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
 msgstr "Belum ada favorit. Gunakan ☆ Favoritkan pada kartu atau halaman detail mana pun."
 
-msgid "%(n)s favorite is no longer available (withdrawn or made private)."
-msgstr "%(n)s favorit tidak lagi tersedia (ditarik atau dijadikan pribadi)."
+msgid "No longer available (withdrawn or made private): %(n)s"
+msgstr "Tidak lagi tersedia (ditarik atau dijadikan privat): %(n)s"
 
 msgid "Folders"
 msgstr "Folder"
@@ -783,8 +792,8 @@ msgstr "Filter aktif"
 msgid "Category"
 msgstr "Kategori"
 
-msgid "%(n)s result"
-msgstr "%(n)s hasil"
+msgid "Results: %(n)s"
+msgstr "Hasil: %(n)s"
 
 msgid "No clipboard entries match."
 msgstr "Tidak ada entri papan klip yang cocok."
@@ -1038,6 +1047,9 @@ msgstr "Cari"
 msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
 msgstr "Pengenal tepat, alias, kata sebagian, dan salah ketik semuanya berfungsi. Pencarian tidak pernah memakai AI."
 
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "Cari prompt pribadi Anda dari Pustaka dengan cakupan “Prompt pribadi saya”."
+
 msgid "All types"
 msgstr "Semua jenis"
 
@@ -1058,9 +1070,6 @@ msgstr "Tempat sampah"
 
 msgid "Filter"
 msgstr "Saring"
-
-msgid "Search your private prompts from the Library with the scope “My private prompts”."
-msgstr "Cari prompt pribadi Anda dari Pustaka dengan cakupan “Prompt pribadi saya”."
 
 msgid "translations pending"
 msgstr "terjemahan tertunda"
@@ -1407,9 +1416,6 @@ msgstr "Apa"
 msgid "Target"
 msgstr "Target"
 
-msgid "Result"
-msgstr "Hasil"
-
 msgid "Management"
 msgstr "Manajemen"
 
@@ -1445,6 +1451,9 @@ msgstr "Impor / ekspor"
 
 msgid "Usage"
 msgstr "Penggunaan"
+
+msgid "Sessions"
+msgstr "Sesi"
 
 msgid "Capacity"
 msgstr "Kapasitas"
@@ -1592,6 +1601,69 @@ msgstr "Hanya istilah yang diusulkan yang ditampilkan; teks prompt pribadi tidak
 
 msgid "Nothing to review."
 msgstr "Tidak ada yang perlu ditinjau."
+
+msgid "Session"
+msgstr "Sesi"
+
+msgid "Visitor"
+msgstr "Pengunjung"
+
+msgid "User"
+msgstr "Pengguna"
+
+msgid "Started"
+msgstr "Dimulai"
+
+msgid "Last seen"
+msgstr "Terakhir terlihat"
+
+msgid "Referrer"
+msgstr "Perujuk"
+
+msgid "Browser"
+msgstr "Peramban"
+
+msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
+msgstr "Setiap permintaan dan perubahan data, dikelompokkan per sesi penjelajahan. Konten tidak disimpan: hanya jalur, parameter kueri, ID, dan ukuran."
+
+msgid "Sessions (24 h)"
+msgstr "Sesi (24 jam)"
+
+msgid "Requests (24 h)"
+msgstr "Permintaan (24 jam)"
+
+msgid "Copies (24 h)"
+msgstr "Salinan (24 jam)"
+
+msgid "Record changes (24 h)"
+msgstr "Perubahan data (24 jam)"
+
+msgid "session, visitor, user or path"
+msgstr "sesi, pengunjung, pengguna, atau jalur"
+
+msgid "Include bots"
+msgstr "Sertakan bot"
+
+msgid "Export 7 days (JSONL)"
+msgstr "Ekspor 7 hari (JSONL)"
+
+msgid "Export 30 days (JSONL)"
+msgstr "Ekspor 30 hari (JSONL)"
+
+msgid "Landing page"
+msgstr "Halaman masuk"
+
+msgid "Requests"
+msgstr "Permintaan"
+
+msgid "Events"
+msgstr "Peristiwa"
+
+msgid "Duration"
+msgstr "Durasi"
+
+msgid "No sessions yet."
+msgstr "Belum ada sesi."
 
 msgid "Import sources"
 msgstr "Sumber impor"

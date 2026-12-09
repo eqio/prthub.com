@@ -1,120 +1,134 @@
 {% load i18n prthub_tags %}<div id="workspace-inner">
+<div class="stack build-col">
 {% if notice %}<p class="notice" role="status">{{ notice }}</p>{% endif %}
 {% if not draft or not parts %}
-  <p class="empty">{% translate "Your composition is empty. Use “Add to Composer” on any prompt or fragment." %} <a href="{% url 'library:home' %}">{% translate "Browse the library" %}</a></p>
+  <p class="empty">{% translate "Your composition is empty. Use “Add to Composer” on any prompt or fragment." %}<br><a href="{% url 'library:home' %}">{% translate "Browse the library" %}</a></p>
 {% endif %}
 {% if draft %}
-<div class="two-col">
-<div>
-  <ol class="parts" aria-label="{% translate 'Ordered fragments' %}">
-  {% for p in parts %}
-    <li class="part {% if p.keep_verbatim %}locked{% endif %}" id="part-{{ p.pk }}">
-      <header>
-        <strong>#{{ forloop.counter }} {% if p.kind == "fragment" %}<a href="{% url 'library:detail' p.revision.item_id %}">{{ p.revision.title }}</a> <small class="muted">r{{ p.revision.number }} · {{ p.revision.item.owner.username }}</small>{% else %}{% translate "Own text" %}{% endif %}</strong>
-        <span class="actions">
-          <button class="btn small" hx-post="{% url 'composer:move' p.pk 'up' %}" hx-target="#workspace" {% if forloop.first %}disabled{% endif %} aria-label="{% translate 'Move up' %}">↑</button>
-          <button class="btn small" hx-post="{% url 'composer:move' p.pk 'down' %}" hx-target="#workspace" {% if forloop.last %}disabled{% endif %} aria-label="{% translate 'Move down' %}">↓</button>
-          <button class="btn small" hx-post="{% url 'composer:verbatim' p.pk %}" hx-target="#workspace" aria-pressed="{% if p.keep_verbatim %}true{% else %}false{% endif %}">🔒 {% translate "Keep verbatim" %}</button>
-          <button class="btn small danger" hx-post="{% url 'composer:remove' p.pk %}" hx-target="#workspace">{% translate "Remove" %}</button>
-        </span>
-      </header>
-      {% if p.kind == "fragment" %}<pre class="prompt">
+  {% if parts %}<section class="panel" aria-labelledby="parts-h">
+    <div class="panel-head"><h2 id="parts-h">{% translate "Ordered fragments" %}<span class="count-pill">{{ parts|length }}</span></h2></div>
+    <ol class="parts" aria-labelledby="parts-h">
+    {% for p in parts %}
+      <li class="part {% if p.keep_verbatim %}locked{% endif %}" id="part-{{ p.pk }}">
+        <header>
+          <span class="num">{{ forloop.counter }}</span>
+          <span class="title">{% if p.kind == "fragment" %}<a href="{% url 'library:detail' p.revision.item_id %}">{{ p.revision.title }}</a><small class="muted">r{{ p.revision.number }} · {{ p.revision.item.owner.username }}</small>{% else %}{% translate "Own text" %}{% endif %}</span>
+          <span class="tools">
+            <button class="btn small icon" hx-post="{% url 'composer:move' p.pk 'up' %}" hx-target="#workspace" {% if forloop.first %}disabled{% endif %} aria-label="{% translate 'Move up' %}" title="{% translate 'Move up' %}">↑</button>
+            <button class="btn small icon" hx-post="{% url 'composer:move' p.pk 'down' %}" hx-target="#workspace" {% if forloop.last %}disabled{% endif %} aria-label="{% translate 'Move down' %}" title="{% translate 'Move down' %}">↓</button>
+            <button class="btn small lock" hx-post="{% url 'composer:verbatim' p.pk %}" hx-target="#workspace" aria-pressed="{% if p.keep_verbatim %}true{% else %}false{% endif %}" title="{% translate 'Keep verbatim' %}"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span class="lock-text">{% translate "Keep verbatim" %}</span></button>
+            <button class="btn small icon danger" hx-post="{% url 'composer:remove' p.pk %}" hx-target="#workspace" aria-label="{% translate 'Remove' %}" title="{% translate 'Remove' %}">✕</button>
+          </span>
+        </header>
+        {% if p.kind == "fragment" %}<pre class="prompt">
 {{ p.revision.body }}</pre>
-      {% else %}<form hx-post="{% url 'composer:edit_text' p.pk %}" hx-target="#workspace"><label class="visually-hidden" for="pt-{{ p.pk }}">{% translate "Own text" %}</label><textarea id="pt-{{ p.pk }}" name="text" rows="3">
-{{ p.text }}</textarea><button class="btn small" type="submit">{% translate "Update" %}</button></form>{% endif %}
-    </li>
-  {% endfor %}
-  </ol>
-  <form class="panel" hx-post="{% url 'composer:add_text' %}" hx-target="#workspace">
+        {% else %}<form hx-post="{% url 'composer:edit_text' p.pk %}" hx-target="#workspace"><label class="visually-hidden" for="pt-{{ p.pk }}">{% translate "Own text" %}</label><textarea id="pt-{{ p.pk }}" name="text" rows="3">
+{{ p.text }}</textarea><div class="row-end"><button class="btn small" type="submit">{% translate "Update" %}</button></div></form>{% endif %}
+      </li>
+    {% endfor %}
+    </ol>
+    <form class="add-own" hx-post="{% url 'composer:add_text' %}" hx-target="#workspace">
+      <label for="own-text">{% translate "Add your own text" %}</label><textarea id="own-text" name="text" rows="2"></textarea>
+      <div class="row-end"><button class="btn small" type="submit">＋ {% translate "Add" %}</button></div>
+    </form>
+  </section>
+  {% else %}
+  <form class="panel add-own" hx-post="{% url 'composer:add_text' %}" hx-target="#workspace">
     <label for="own-text">{% translate "Add your own text" %}</label><textarea id="own-text" name="text" rows="2"></textarea>
-    <button class="btn small" type="submit">{% translate "Add" %}</button>
+    <div class="row-end"><button class="btn small" type="submit">＋ {% translate "Add" %}</button></div>
   </form>
+  {% endif %}
 
   {% for u in upgrades %}<div class="conflict"><strong>{% translate "Newer revision available" %}:</strong> {{ u.part.revision.title }} r{{ u.part.revision.number }} → r{{ u.latest.number }}
     <pre class="diff">
 {{ u.diff }}</pre>
-    <button class="btn small" hx-post="{% url 'composer:upgrade' u.part.pk %}" hx-target="#workspace">{% translate "Upgrade this composition" %}</button></div>{% endfor %}
+    <div class="actions"><button class="btn small" hx-post="{% url 'composer:upgrade' u.part.pk %}" hx-target="#workspace">{% translate "Upgrade this composition" %}</button></div></div>{% endfor %}
 
-  <section class="panel">
-    <h2>{% translate "Ordered original" %}</h2>
-    <p class="help">{% translate "Always available — no AI needed." %}</p>
-    <pre class="prompt" id="assembled">
-{{ assembled }}</pre>
-    {% if variables %}<h3>{% translate "Preview with your values" %}</h3><pre class="prompt" data-var-preview="draft-{{ draft.pk }}" data-var-source="assembled"></pre>{% endif %}
-    <div class="actions">
-      <button class="btn primary" type="button" data-copy="assembled" {% if variables %}data-copy-vars="draft-{{ draft.pk }}"{% endif %}><span class="label">{% translate "Copy ordered original" %}</span></button>
+  <form class="panel" hx-post="{% url 'composer:settings' %}" hx-target="#workspace">
+    <h2>{% translate "Goal and variables" %}</h2>
+    <div class="form-grid">
+      <div><label for="ctitle">{% translate "Title" %}</label><input id="ctitle" type="text" name="title" value="{{ draft.title }}"></div>
+      <div class="wide"><label for="goal">{% translate "Task goal (optional)" %}</label><textarea id="goal" name="goal" rows="2">
+{{ draft.goal }}</textarea></div>
     </div>
-  </section>
+    <label>{% translate "Named variables" %}</label>
+    <div class="stack tight">
+    {% for v in variables %}<div class="form-grid"><input type="text" name="var_name" value="{{ v.name }}" aria-label="{% translate 'Variable name' %}"><input type="text" name="var_desc" value="{{ v.description }}" aria-label="{% translate 'Description' %}"></div>{% endfor %}
+    <div class="form-grid"><input type="text" name="var_name" placeholder="project_name" aria-label="{% translate 'New variable name' %}"><input type="text" name="var_desc" placeholder="{% translate 'Description' %}" aria-label="{% translate 'Description' %}"></div>
+    </div>
+    <div class="actions"><button class="btn small" type="submit">{% translate "Save goal and variables" %}</button></div>
+  </form>
+{% endif %}
+</div>
 
+{% if draft and parts %}
+<div class="result-col">
   {% if conflicts and not run or run.state == "needs_choice" %}{% with cs=run.conflicts|default:conflicts %}
   {% if cs %}<form class="conflict" hx-post="{% url 'composer:fuse' %}" hx-target="#workspace" role="alert">
     <h2>{% translate "Conflicting requirements" %}</h2>
     {% for c in cs %}<fieldset><legend>{% if c.kind == "output_format" %}{% translate "Output format conflict" %}{% else %}{{ c.description }}{% endif %}</legend>
       <label><input type="radio" name="choice:{{ c.id }}" value="a" required> {% if c.a.label %}{{ c.a.label }}{% else %}{{ part_labels|get_item:c.a.part }}{% endif %} — “{{ c.a.text }}”</label>
       <label><input type="radio" name="choice:{{ c.id }}" value="b"> {% if c.b.label %}{{ c.b.label }}{% else %}{{ part_labels|get_item:c.b.part }}{% endif %} — “{{ c.b.text }}”</label></fieldset>{% endfor %}
-    <button class="btn primary" type="submit">{% translate "Apply my choice and fuse" %}</button>
+    <div class="actions"><button class="btn primary" type="submit">{% translate "Apply my choice and fuse" %}</button></div>
   </form>{% endif %}{% endwith %}{% endif %}
 
-  <section class="panel" id="fusion">
-    <h2>{% translate "Fuse with AI" %}</h2>
-    {% if run %}
-      <div {% if run.state == "queued" or run.state == "running" %}hx-get="{% url 'composer:run_status' run.pk %}" hx-trigger="every 2s" hx-target="#workspace"{% endif %} role="status">
-        {% if run.state == "queued" or run.state == "running" %}<p class="muted">{% translate "Fusing… the ordered original stays available above." %}</p>
-        {% elif run.state == "failed" %}<p class="flag">{% translate "Fusion did not complete:" %} {{ run.error }}</p><p>{% translate "Copy or edit the ordered original instead." %}</p>
-        {% elif run.state == "ready" %}
-          {% if run.validation.ok %}<p class="okflag">✓ {% translate "All protected text and locked passages are present." %}</p>
-          {% else %}<p class="flag">⚠ {% translate "Check before confirming:" %}
-            {% for m in run.validation.missing_literals %}<code>{{ m }}</code> {% endfor %}{% if run.validation.missing_locks %}{% translate "locked passage missing" %}{% endif %}</p>{% endif %}
-          {% if run.conflict_choices %}<p class="help">{% translate "Your conflict decisions were applied." %}</p>{% endif %}
-          <div class="compare">
-            <div><h3>{% translate "Fused draft (editable)" %}</h3>
-              <form hx-post="{% url 'composer:accept' %}" hx-target="#workspace"><label class="visually-hidden" for="fused">{% translate "Fused draft" %}</label>
-              <textarea id="fused" name="text" rows="16">
-{% if draft.fused_text %}{{ draft.fused_text }}{% else %}{{ run.result_text }}{% endif %}</textarea>
-              <div class="actions"><button class="btn" type="submit">{% translate "Accept edits" %}</button>
-              <button class="btn primary" type="button" data-copy="fused" {% if variables %}data-copy-vars="draft-{{ draft.pk }}"{% endif %}><span class="label">{% translate "Copy fused prompt" %}</span></button></div></form></div>
-            <div><h3>{% translate "Source fragments" %}</h3><pre class="prompt">
-{{ assembled }}</pre></div>
-          </div>
-        {% endif %}
+  <section class="panel result-panel" aria-label="{% translate 'Result' %}">
+    <div class="result-tabs" role="radiogroup" aria-label="{% translate 'Result' %}">
+      <input type="radio" name="result-tab" id="tab-original" {% if not run or run.state == "needs_choice" or run.state == "failed" or run.state == "cancelled" %}checked{% endif %}><label for="tab-original">{% translate "Ordered original" %}</label>
+      <input type="radio" name="result-tab" id="tab-fusion" {% if run and run.state != "needs_choice" and run.state != "failed" and run.state != "cancelled" %}checked{% endif %}><label for="tab-fusion"><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5l1.4 3.6 3.6 1.4-3.6 1.4L8 11.5 6.6 7.9 3 6.5l3.6-1.4zM12.5 10.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z" fill="currentColor"/></svg>{% translate "Fuse with AI" %}</label>
       </div>
-    {% endif %}
-    {% if parts %}
-    <form class="actions" hx-post="{% url 'composer:fuse' %}" hx-target="#workspace">
-      <button class="btn primary" type="submit" {% if not ai_available %}disabled{% endif %}>✨ {% if run and run.state == "ready" %}{% translate "Fuse again (same request)" %}{% else %}{% translate "Fuse with AI" %}{% endif %}</button>
-      {% if run and run.state == "ready" %}<button class="btn" type="submit" name="regenerate" value="1">{% translate "Regenerate (new request)" %}</button>{% endif %}
-      {% if not ai_available %}<span class="help">{% translate "AI is not configured; copying the ordered original still works." %}</span>{% endif %}
-    </form>{% endif %}
+      <div class="tabpane pane-original">
+        <p class="help">{% translate "Always available — no AI needed." %}</p>
+        <pre class="prompt" id="assembled">
+{{ assembled }}</pre>
+        {% if variables %}<h3>{% translate "Preview with your values" %}</h3><pre class="prompt" data-var-preview="draft-{{ draft.pk }}" data-var-source="assembled"></pre>{% endif %}
+        <div class="actions"><button class="btn primary" type="button" data-copy="assembled" {% if variables %}data-copy-vars="draft-{{ draft.pk }}"{% endif %}><span class="label">{% translate "Copy ordered original" %}</span></button></div>
+      </div>
+      <div class="tabpane pane-fusion" id="fusion">
+        {% if run %}
+          <div {% if run.state == "queued" or run.state == "running" %}hx-get="{% url 'composer:run_status' run.pk %}" hx-trigger="every 2s" hx-target="#workspace"{% endif %} role="status">
+            {% if run.state == "queued" or run.state == "running" %}<p class="status"><span class="spinner" aria-hidden="true"></span><span class="muted">{% translate "Fusing… the ordered original stays available above." %}</span></p>
+            {% elif run.state == "failed" %}<p class="flag">{% translate "Fusion did not complete:" %} {{ run.error }}</p><p class="help">{% translate "Copy or edit the ordered original instead." %}</p>
+            {% elif run.state == "ready" %}
+              {% if run.validation.ok %}<p class="okflag">✓ {% translate "All protected text and locked passages are present." %}</p>
+              {% else %}<p class="flag">⚠ {% translate "Check before confirming:" %}
+                {% for m in run.validation.missing_literals %}<code>{{ m }}</code> {% endfor %}{% if run.validation.missing_locks %}{% translate "locked passage missing" %}{% endif %}{% if run.validation.missing_english %} {% translate "English version missing" %}{% endif %}</p>{% endif %}
+              {% if run.conflict_choices %}<p class="help">{% translate "Your conflict decisions were applied." %}</p>{% endif %}
+              <form hx-post="{% url 'composer:accept' %}" hx-target="#workspace"><label for="fused">{% translate "Fused draft (editable)" %}</label>
+                <textarea id="fused" name="text" rows="16">
+{% if draft.fused_text %}{{ draft.fused_text }}{% else %}{{ run.result_text }}{% endif %}</textarea>
+                <div class="actions"><button class="btn primary" type="button" data-copy="fused" {% if variables %}data-copy-vars="draft-{{ draft.pk }}"{% endif %}><span class="label">{% translate "Copy fused prompt" %}</span></button>
+                <button class="btn" type="submit">{% translate "Accept edits" %}</button></div></form>
+            {% endif %}
+          </div>
+        {% else %}<p class="help">{% translate "AI merges the ordered fragments into one coherent prompt. Protected terms, numbers and locked passages are checked afterwards." %}</p>{% endif %}
+        <form class="actions" hx-post="{% url 'composer:fuse' %}" hx-target="#workspace">
+          <button class="btn {% if run and run.state == 'ready' %}{% else %}primary{% endif %}" type="submit" {% if not ai_available %}disabled{% endif %}><svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5l1.4 3.6 3.6 1.4-3.6 1.4L8 11.5 6.6 7.9 3 6.5l3.6-1.4zM12.5 10.5l.6 1.4 1.4.6-1.4.6-.6 1.4-.6-1.4-1.4-.6 1.4-.6z" fill="currentColor"/></svg>{% if run and run.state == "ready" %}{% translate "Fuse again (same request)" %}{% else %}{% translate "Fuse with AI" %}{% endif %}</button>
+          {% if run and run.state == "ready" %}<button class="btn ghost" type="submit" name="regenerate" value="1">{% translate "Regenerate (new request)" %}</button>{% endif %}
+          {% if not ai_available %}<span class="help">{% translate "AI is not configured; copying the ordered original still works." %}</span>{% endif %}
+        </form>
+      </div>
   </section>
-</div>
-<aside>
-  <form class="panel" hx-post="{% url 'composer:settings' %}" hx-target="#workspace">
-    <h2>{% translate "Goal and variables" %}</h2>
-    <label for="ctitle">{% translate "Title" %}</label><input id="ctitle" type="text" name="title" value="{{ draft.title }}">
-    <label for="goal">{% translate "Task goal (optional)" %}</label><textarea id="goal" name="goal" rows="3">
-{{ draft.goal }}</textarea>
-    <h3>{% translate "Named variables" %}</h3>
-    {% for v in variables %}<div class="form-grid"><input type="text" name="var_name" value="{{ v.name }}" aria-label="{% translate 'Variable name' %}"><input type="text" name="var_desc" value="{{ v.description }}" aria-label="{% translate 'Description' %}"></div>{% endfor %}
-    <div class="form-grid"><input type="text" name="var_name" placeholder="project_name" aria-label="{% translate 'New variable name' %}"><input type="text" name="var_desc" placeholder="{% translate 'Description' %}" aria-label="{% translate 'Description' %}"></div>
-    <button class="btn small" type="submit">{% translate "Save goal and variables" %}</button>
-  </form>
+
   {% if variables %}<section class="panel"><h2>{% translate "Your values (this device only)" %}</h2>
     <p class="help">{% translate "Values such as customer names stay in this browser. They are used only for preview and copy, never saved or published." %}</p>
     <div class="varlist">{% for v in variables %}<div><label for="dv-{{ v.name }}">{{ v.name }}</label><input id="dv-{{ v.name }}" type="text" data-var="{{ v.name }}" data-var-scope="draft-{{ draft.pk }}" autocomplete="off"></div>{% endfor %}</div>
-    <button class="btn small" type="button" data-clear-vars="draft-{{ draft.pk }}">{% translate "Clear values" %}</button></section>{% endif %}
+    <div class="actions"><button class="btn small ghost" type="button" data-clear-vars="draft-{{ draft.pk }}">{% translate "Clear values" %}</button></div></section>{% endif %}
+
   <section class="panel">
     <h2>{% translate "Save" %}</h2>
     {% if user.is_authenticated %}
     <form method="post" action="{% url 'composer:save' %}">{% csrf_token %}
       <input type="hidden" name="title" value="{{ draft.title }}">
-      <label><input type="radio" name="use" value="assembly" {% if not run or run.state != "ready" %}checked{% endif %}> {% translate "Ordered original" %}</label>
-      <label><input type="radio" name="use" value="fused" {% if run and run.state == "ready" %}checked{% else %}disabled{% endif %}> {% translate "Accepted fused prompt" %}</label>
+      <div class="seg">
+        <label><input type="radio" name="use" value="assembly" {% if not run or run.state != "ready" %}checked{% endif %}> {% translate "Ordered original" %}</label>
+        <label><input type="radio" name="use" value="fused" {% if run and run.state == "ready" %}checked{% else %}disabled{% endif %}> {% translate "Accepted fused prompt" %}</label>
+      </div>
       {% if run and run.state == "ready" and not run.validation.ok %}<label><input type="checkbox" name="confirm_flagged" value="1"> {% translate "Save even though the draft is flagged" %}</label>{% endif %}
-      <button class="btn primary" type="submit">{% translate "Save composition privately" %}</button></form>
-    {% else %}<p>{% translate "Sign in to save. Your selection is kept." %}</p><a class="btn primary" href="{% url 'accounts:login' %}?next={% url 'composer:index' %}">{% translate "Sign in" %}</a> <a class="btn" href="{% url 'accounts:register' %}?next={% url 'composer:index' %}">{% translate "Register" %}</a>{% endif %}
-    <form method="post" action="{% url 'composer:clear' %}">{% csrf_token %}<button class="btn small" type="submit">{% translate "Start a new composition" %}</button></form>
+      <div class="actions"><button class="btn primary" type="submit">{% translate "Save composition privately" %}</button></div></form>
+    {% else %}<p class="help">{% translate "Sign in to save. Your selection is kept." %}</p><div class="actions"><a class="btn primary" href="{% url 'accounts:login' %}?next={% url 'composer:index' %}">{% translate "Sign in" %}</a> <a class="btn" href="{% url 'accounts:register' %}?next={% url 'composer:index' %}">{% translate "Register" %}</a></div>{% endif %}
+    <form method="post" action="{% url 'composer:clear' %}" class="actions">{% csrf_token %}<button class="btn small ghost" type="submit">{% translate "Start a new composition" %}</button></form>
   </section>
-</aside>
 </div>
 {% endif %}
 </div>

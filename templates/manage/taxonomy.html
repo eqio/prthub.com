@@ -6,7 +6,7 @@
 <table><thead><tr><th>ID</th><th>{% translate "Name" %}</th><th>{% translate "Parent" %}</th><th>{% translate "Order" %}</th><th>{% translate "Move" %}</th></tr></thead><tbody>
 {% for c in flat %}<tr><td>{{ c.id }}</td><td>{{ c.name|default:c.display }}</td><td>{{ c.parent_id|default:"—" }}</td><td>{{ c.sort_order }}</td>
 <td><form method="post">{% csrf_token %}<input type="hidden" name="action" value="move_category"><input type="hidden" name="id" value="{{ c.id }}">
-<input name="parent" aria-label="{% translate 'New parent ID' %}" placeholder="{% translate 'parent id' %}" value="{{ c.parent_id|default:'' }}"><input name="sort_order" type="number" value="{{ c.sort_order }}" aria-label="{% translate 'Order' %}" style="width:5em"><button class="btn small">{% translate "Move" %}</button></form></td></tr>{% endfor %}
+<input name="parent" aria-label="{% translate 'New parent ID' %}" placeholder="{% translate 'parent id' %}" value="{{ c.parent_id|default:'' }}"><input name="sort_order" type="number" value="{{ c.sort_order }}" aria-label="{% translate 'Order' %}" class="narrow"><button class="btn small">{% translate "Move" %}</button></form></td></tr>{% endfor %}
 </tbody></table>
 <h3>{% translate "Add category" %}</h3>
 <form method="post">{% csrf_token %}<input type="hidden" name="action" value="add_category">

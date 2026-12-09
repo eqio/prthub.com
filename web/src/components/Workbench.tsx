@@ -42,8 +42,8 @@ export function Workbench({ id, body, variables }: { id: string; body: string; v
       )}
       <pre className="prompt-text max-h-[65vh] overflow-auto">{renderHighlighted(filled)}</pre>
       <div className="flex flex-wrap gap-2">
-        <CopyButton text={() => filled} label={names.length ? t("Copy with values") : t("Copy")} size="md" />
-        {names.length > 0 && <CopyButton text={() => body} label={t("Copy template")} variant="secondary" size="md" />}
+        <CopyButton text={() => filled} label={names.length ? t("Copy with values") : t("Copy")} size="md" event={{ kind: names.length ? "copy_with_values" : "copy", id }} />
+        {names.length > 0 && <CopyButton text={() => body} label={t("Copy template")} variant="secondary" size="md" event={{ kind: "copy_template", id }} />}
       </div>
     </div>
   );

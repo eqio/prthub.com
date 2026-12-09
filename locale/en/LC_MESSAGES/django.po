@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 17:58+0000\n"
+"POT-Creation-Date: 2026-12-09 18:19+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -205,7 +205,8 @@ msgstr ""
 msgid "Translation saved and marked human-reviewed."
 msgstr ""
 
-#: apps/library/forms.py:35 templates/library/my_library.html:6
+#: apps/library/forms.py:35 templates/library/my_library.html:8
+#: templates/manage/session_detail.html:14
 msgid "Type"
 msgstr ""
 
@@ -219,7 +220,7 @@ msgstr ""
 msgid "Fragment"
 msgstr ""
 
-#: apps/library/forms.py:36 templates/composer/_workspace.html:93
+#: apps/library/forms.py:36 templates/composer/_workspace.html:50
 #: templates/library/publish.html:20 templates/library/revisions.html:5
 #: templates/library/translation_edit.html:8 templates/manage/content.html:10
 msgid "Title"
@@ -434,7 +435,7 @@ msgstr ""
 
 #: templates/accounts/login.html:2 templates/accounts/login.html:5
 #: templates/accounts/login.html:9 templates/accounts/register.html:10
-#: templates/base.html:49 templates/composer/_workspace.html:114
+#: templates/base.html:49 templates/composer/_workspace.html:129
 msgid "Sign in"
 msgstr ""
 
@@ -448,7 +449,7 @@ msgstr ""
 
 #: templates/accounts/login.html:10 templates/accounts/register.html:2
 #: templates/accounts/register.html:9 templates/base.html:50
-#: templates/composer/_workspace.html:114
+#: templates/composer/_workspace.html:129
 msgid "Register"
 msgstr ""
 
@@ -470,7 +471,7 @@ msgstr ""
 
 #: templates/accounts/password_reset_confirm.html:3
 #: templates/accounts/preferences.html:9 templates/clipboard/edit.html:11
-#: templates/composer/_workspace.html:106 templates/manage/_source_form.html:12
+#: templates/composer/_workspace.html:119 templates/manage/_source_form.html:12
 #: templates/manage/ai.html:23 templates/manage/ai.html:40
 #: templates/manage/sources.html:14
 msgid "Save"
@@ -560,7 +561,7 @@ msgid "Favorites"
 msgstr ""
 
 #: templates/base.html:31 templates/composer/composer.html:2
-#: templates/composer/composer.html:4
+#: templates/composer/composer.html:5 templates/composer/drafts.html:5
 msgid "Composer"
 msgstr ""
 
@@ -571,7 +572,7 @@ msgstr ""
 msgid "My Clipboard"
 msgstr ""
 
-#: templates/base.html:33 templates/library/my_library.html:18
+#: templates/base.html:33 templates/library/my_library.html:6
 #: templates/library/new.html:2 templates/library/new.html:4
 msgid "New or Import"
 msgstr ""
@@ -593,6 +594,16 @@ msgid ""
 "AI features send only the text needed for the task to the configured "
 "provider (OpenAI by default). Browsing, searching, favorites, copying and "
 "reading translations never call a model."
+msgstr ""
+
+#: templates/base.html:64
+msgid ""
+"To improve PRTHub we log page requests and actions per browsing session "
+"(paths, ids and timings — never the text of your prompts or clipboard)."
+msgstr ""
+
+#: templates/clipboard/_entry.html:2 templates/clipboard/_panel.html:4
+msgid "Pinned"
 msgstr ""
 
 #: templates/clipboard/_entry.html:3
@@ -634,8 +645,8 @@ msgstr ""
 msgid "Your clipboard is empty or nothing matches."
 msgstr ""
 
-#: templates/clipboard/_panel.html:2 templates/clipboard/index.html:8
-#: templates/clipboard/index.html:9
+#: templates/clipboard/_panel.html:2 templates/clipboard/index.html:9
+#: templates/clipboard/index.html:10
 msgid "Search clipboard"
 msgstr ""
 
@@ -652,7 +663,7 @@ msgstr ""
 msgid "No entries."
 msgstr ""
 
-#: templates/clipboard/_panel.html:8 templates/clipboard/index.html:11
+#: templates/clipboard/_panel.html:8 templates/clipboard/index.html:6
 msgid "New entry"
 msgstr ""
 
@@ -713,8 +724,9 @@ msgid "From the library"
 msgstr ""
 
 #: templates/composer/_find.html:6 templates/composer/_find.html:11
-#: templates/composer/_workspace.html:30 templates/manage/sources.html:17
-#: templates/manage/taxonomy.html:14 templates/manage/taxonomy.html:22
+#: templates/composer/_workspace.html:32 templates/composer/_workspace.html:38
+#: templates/manage/sources.html:17 templates/manage/taxonomy.html:14
+#: templates/manage/taxonomy.html:22
 msgid "Add"
 msgstr ""
 
@@ -726,12 +738,12 @@ msgstr ""
 msgid "Stop sharing"
 msgstr ""
 
-#: templates/composer/_workspace.html:4 templates/composer/drafts.html:18
+#: templates/composer/_workspace.html:5 templates/composer/drafts.html:18
 msgid ""
 "Your composition is empty. Use “Add to Composer” on any prompt or fragment."
 msgstr ""
 
-#: templates/composer/_workspace.html:4
+#: templates/composer/_workspace.html:5
 msgid "Browse the library"
 msgstr ""
 
@@ -739,214 +751,211 @@ msgstr ""
 msgid "Ordered fragments"
 msgstr ""
 
-#: templates/composer/_workspace.html:13 templates/composer/_workspace.html:23
+#: templates/composer/_workspace.html:15 templates/composer/_workspace.html:25
 #: templates/composer/shared.html:8
 msgid "Own text"
 msgstr ""
 
-#: templates/composer/_workspace.html:15
+#: templates/composer/_workspace.html:17
 msgid "Move up"
 msgstr ""
 
-#: templates/composer/_workspace.html:16
+#: templates/composer/_workspace.html:18
 msgid "Move down"
 msgstr ""
 
-#: templates/composer/_workspace.html:17
+#: templates/composer/_workspace.html:19
 msgid "Keep verbatim"
 msgstr ""
 
-#: templates/composer/_workspace.html:18
+#: templates/composer/_workspace.html:20
 msgid "Remove"
 msgstr ""
 
-#: templates/composer/_workspace.html:24
+#: templates/composer/_workspace.html:26
 msgid "Update"
 msgstr ""
 
-#: templates/composer/_workspace.html:29
+#: templates/composer/_workspace.html:31 templates/composer/_workspace.html:37
 msgid "Add your own text"
 msgstr ""
 
-#: templates/composer/_workspace.html:33
+#: templates/composer/_workspace.html:42
 msgid "Newer revision available"
 msgstr ""
 
-#: templates/composer/_workspace.html:36
+#: templates/composer/_workspace.html:45
 msgid "Upgrade this composition"
 msgstr ""
 
-#: templates/composer/_workspace.html:39 templates/composer/_workspace.html:110
-msgid "Ordered original"
-msgstr ""
-
-#: templates/composer/_workspace.html:40
-msgid "Always available — no AI needed."
-msgstr ""
-
-#: templates/composer/_workspace.html:43 templates/library/_rendition.html:12
-msgid "Preview with your values"
-msgstr ""
-
-#: templates/composer/_workspace.html:45 templates/composer/shared.html:12
-msgid "Copy ordered original"
-msgstr ""
-
-#: templates/composer/_workspace.html:51
-msgid "Conflicting requirements"
-msgstr ""
-
-#: templates/composer/_workspace.html:52
-msgid "Output format conflict"
-msgstr ""
-
-#: templates/composer/_workspace.html:55
-msgid "Apply my choice and fuse"
-msgstr ""
-
-#: templates/composer/_workspace.html:59 templates/composer/_workspace.html:84
-msgid "Fuse with AI"
-msgstr ""
-
-#: templates/composer/_workspace.html:62
-msgid "Fusing… the ordered original stays available above."
-msgstr ""
-
-#: templates/composer/_workspace.html:63
-msgid "Fusion did not complete:"
-msgstr ""
-
-#: templates/composer/_workspace.html:63
-msgid "Copy or edit the ordered original instead."
-msgstr ""
-
-#: templates/composer/_workspace.html:65
-msgid "All protected text and locked passages are present."
-msgstr ""
-
-#: templates/composer/_workspace.html:66
-msgid "Check before confirming:"
-msgstr ""
-
-#: templates/composer/_workspace.html:67
-msgid "locked passage missing"
-msgstr ""
-
-#: templates/composer/_workspace.html:68
-msgid "Your conflict decisions were applied."
-msgstr ""
-
-#: templates/composer/_workspace.html:70
-msgid "Fused draft (editable)"
-msgstr ""
-
-#: templates/composer/_workspace.html:71
-msgid "Fused draft"
-msgstr ""
-
-#: templates/composer/_workspace.html:74
-msgid "Accept edits"
-msgstr ""
-
-#: templates/composer/_workspace.html:75
-msgid "Copy fused prompt"
-msgstr ""
-
-#: templates/composer/_workspace.html:76
-msgid "Source fragments"
-msgstr ""
-
-#: templates/composer/_workspace.html:84
-msgid "Fuse again (same request)"
-msgstr ""
-
-#: templates/composer/_workspace.html:85
-msgid "Regenerate (new request)"
-msgstr ""
-
-#: templates/composer/_workspace.html:86
-msgid "AI is not configured; copying the ordered original still works."
-msgstr ""
-
-#: templates/composer/_workspace.html:92
+#: templates/composer/_workspace.html:48
 msgid "Goal and variables"
 msgstr ""
 
-#: templates/composer/_workspace.html:94
+#: templates/composer/_workspace.html:51
 msgid "Task goal (optional)"
 msgstr ""
 
-#: templates/composer/_workspace.html:96
+#: templates/composer/_workspace.html:54
 msgid "Named variables"
 msgstr ""
 
-#: templates/composer/_workspace.html:97
+#: templates/composer/_workspace.html:56
 msgid "Variable name"
 msgstr ""
 
-#: templates/composer/_workspace.html:97 templates/composer/_workspace.html:98
+#: templates/composer/_workspace.html:56 templates/composer/_workspace.html:57
 msgid "Description"
 msgstr ""
 
-#: templates/composer/_workspace.html:98
+#: templates/composer/_workspace.html:57
 msgid "New variable name"
 msgstr ""
 
-#: templates/composer/_workspace.html:99
+#: templates/composer/_workspace.html:59
 msgid "Save goal and variables"
 msgstr ""
 
-#: templates/composer/_workspace.html:101
+#: templates/composer/_workspace.html:68
+msgid "Conflicting requirements"
+msgstr ""
+
+#: templates/composer/_workspace.html:69
+msgid "Output format conflict"
+msgstr ""
+
+#: templates/composer/_workspace.html:72
+msgid "Apply my choice and fuse"
+msgstr ""
+
+#: templates/composer/_workspace.html:75 templates/composer/_workspace.html:76
+#: templates/manage/audit.html:5
+msgid "Result"
+msgstr ""
+
+#: templates/composer/_workspace.html:77 templates/composer/_workspace.html:124
+msgid "Ordered original"
+msgstr ""
+
+#: templates/composer/_workspace.html:78 templates/composer/_workspace.html:105
+msgid "Fuse with AI"
+msgstr ""
+
+#: templates/composer/_workspace.html:80
+msgid "Always available — no AI needed."
+msgstr ""
+
+#: templates/composer/_workspace.html:83 templates/library/_rendition.html:12
+msgid "Preview with your values"
+msgstr ""
+
+#: templates/composer/_workspace.html:84 templates/composer/shared.html:12
+msgid "Copy ordered original"
+msgstr ""
+
+#: templates/composer/_workspace.html:89
+msgid "Fusing… the ordered original stays available above."
+msgstr ""
+
+#: templates/composer/_workspace.html:90
+msgid "Fusion did not complete:"
+msgstr ""
+
+#: templates/composer/_workspace.html:90
+msgid "Copy or edit the ordered original instead."
+msgstr ""
+
+#: templates/composer/_workspace.html:92
+msgid "All protected text and locked passages are present."
+msgstr ""
+
+#: templates/composer/_workspace.html:93
+msgid "Check before confirming:"
+msgstr ""
+
+#: templates/composer/_workspace.html:94
+msgid "locked passage missing"
+msgstr ""
+
+#: templates/composer/_workspace.html:94
+msgid "English version missing"
+msgstr ""
+
+#: templates/composer/_workspace.html:95
+msgid "Your conflict decisions were applied."
+msgstr ""
+
+#: templates/composer/_workspace.html:96
+msgid "Fused draft (editable)"
+msgstr ""
+
+#: templates/composer/_workspace.html:99
+msgid "Copy fused prompt"
+msgstr ""
+
+#: templates/composer/_workspace.html:100
+msgid "Accept edits"
+msgstr ""
+
+#: templates/composer/_workspace.html:103
+msgid ""
+"AI merges the ordered fragments into one coherent prompt. Protected terms, "
+"numbers and locked passages are checked afterwards."
+msgstr ""
+
+#: templates/composer/_workspace.html:105
+msgid "Fuse again (same request)"
+msgstr ""
+
+#: templates/composer/_workspace.html:106
+msgid "Regenerate (new request)"
+msgstr ""
+
+#: templates/composer/_workspace.html:107
+msgid "AI is not configured; copying the ordered original still works."
+msgstr ""
+
+#: templates/composer/_workspace.html:113
 msgid "Your values (this device only)"
 msgstr ""
 
-#: templates/composer/_workspace.html:102
+#: templates/composer/_workspace.html:114
 msgid ""
 "Values such as customer names stay in this browser. They are used only for "
 "preview and copy, never saved or published."
 msgstr ""
 
-#: templates/composer/_workspace.html:104 templates/library/_rendition.html:16
+#: templates/composer/_workspace.html:116 templates/library/_rendition.html:16
 msgid "Clear values"
 msgstr ""
 
-#: templates/composer/_workspace.html:111
+#: templates/composer/_workspace.html:125
 msgid "Accepted fused prompt"
 msgstr ""
 
-#: templates/composer/_workspace.html:112
+#: templates/composer/_workspace.html:127
 msgid "Save even though the draft is flagged"
 msgstr ""
 
-#: templates/composer/_workspace.html:113
+#: templates/composer/_workspace.html:128
 msgid "Save composition privately"
 msgstr ""
 
-#: templates/composer/_workspace.html:114
+#: templates/composer/_workspace.html:129
 msgid "Sign in to save. Your selection is kept."
 msgstr ""
 
-#: templates/composer/_workspace.html:115
+#: templates/composer/_workspace.html:130
 msgid "Start a new composition"
 msgstr ""
 
-#: templates/composer/composer.html:5
-msgid ""
-"Collect fragments across categories, order them, add your own text, then "
-"copy the ordered original or fuse it with AI into one coherent prompt."
-msgstr ""
-
-#: templates/composer/composer.html:9
+#: templates/composer/composer.html:8
 msgid "Fuser"
 msgstr ""
 
-#: templates/composer/composer.html:11 templates/composer/composer.html:12
+#: templates/composer/composer.html:10 templates/composer/composer.html:11
 #: templates/composer/drafts.html:9
 msgid "Untitled fuser"
-msgstr ""
-
-#: templates/composer/composer.html:15 templates/composer/drafts.html:5
-msgid "New fuser"
 msgstr ""
 
 #: templates/composer/composer.html:16 templates/composer/drafts.html:2
@@ -954,16 +963,25 @@ msgstr ""
 msgid "My fusers"
 msgstr ""
 
+#: templates/composer/composer.html:17 templates/composer/drafts.html:5
+msgid "New fuser"
+msgstr ""
+
 #: templates/composer/composer.html:18
 msgid "Sign in to keep several fusers."
 msgstr ""
 
-#: templates/composer/composer.html:21
+#: templates/composer/composer.html:20
+msgid ""
+"Collect fragments across categories, order them, add your own text, then "
+"copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr ""
+
+#: templates/composer/composer.html:24
 msgid "Quick find"
 msgstr ""
 
-#: templates/composer/composer.html:22 templates/composer/composer.html:23
-#: templates/library/new.html:22
+#: templates/composer/composer.html:25 templates/library/new.html:22
 msgid "Search terms"
 msgstr ""
 
@@ -1017,11 +1035,8 @@ msgstr ""
 
 #: templates/favorites/index.html:26
 #, python-format
-msgid "%(n)s favorite is no longer available (withdrawn or made private)."
-msgid_plural ""
-"%(n)s favorites are no longer available (withdrawn or made private)."
-msgstr[0] ""
-msgstr[1] ""
+msgid "No longer available (withdrawn or made private): %(n)s"
+msgstr ""
 
 #: templates/favorites/index.html:29
 msgid "Folders"
@@ -1062,17 +1077,17 @@ msgid "original"
 msgstr ""
 
 #: templates/library/_card.html:7 templates/library/detail.html:20
-#: templates/library/my_library.html:14 templates/manage/content.html:5
+#: templates/library/my_library.html:16 templates/manage/content.html:5
 msgid "Published"
 msgstr ""
 
 #: templates/library/_card.html:7 templates/library/detail.html:20
-#: templates/library/my_library.html:15 templates/manage/content.html:5
+#: templates/library/my_library.html:17 templates/manage/content.html:5
 msgid "Withdrawn"
 msgstr ""
 
 #: templates/library/_card.html:7 templates/library/detail.html:20
-#: templates/library/my_library.html:13
+#: templates/library/my_library.html:15
 msgid "Private"
 msgstr ""
 
@@ -1102,8 +1117,9 @@ msgstr ""
 msgid "Optional — the first line is used if empty."
 msgstr ""
 
-#: templates/library/_import_status.html:2 templates/library/my_library.html:11
-#: templates/library/translations.html:5 templates/manage/user_detail.html:4
+#: templates/library/_import_status.html:2 templates/library/my_library.html:13
+#: templates/library/translations.html:5
+#: templates/manage/session_detail.html:14 templates/manage/user_detail.html:4
 #: templates/manage/users.html:5
 msgid "Status"
 msgstr ""
@@ -1153,10 +1169,8 @@ msgstr ""
 
 #: templates/library/_results.html:7
 #, python-format
-msgid "%(n)s result"
-msgid_plural "%(n)s results"
-msgstr[0] ""
-msgstr[1] ""
+msgid "Results: %(n)s"
+msgstr ""
 
 #: templates/library/_results.html:10
 msgid "No clipboard entries match."
@@ -1500,7 +1514,8 @@ msgstr ""
 
 #: templates/library/home.html:48 templates/library/new.html:23
 #: templates/manage/audit.html:4 templates/manage/content.html:4
-#: templates/manage/jobs.html:5 templates/manage/users.html:4
+#: templates/manage/jobs.html:5 templates/manage/sessions.html:12
+#: templates/manage/sessions.html:14 templates/manage/users.html:4
 msgid "Search"
 msgstr ""
 
@@ -1510,39 +1525,39 @@ msgid ""
 "never uses AI."
 msgstr ""
 
-#: templates/library/my_library.html:7
-msgid "All types"
-msgstr ""
-
-#: templates/library/my_library.html:8
-msgid "Complete prompts"
-msgstr ""
-
-#: templates/library/my_library.html:9
-msgid "Fragments"
-msgstr ""
-
-#: templates/library/my_library.html:10
-msgid "Compositions"
-msgstr ""
-
-#: templates/library/my_library.html:12
-msgid "Any status"
-msgstr ""
-
-#: templates/library/my_library.html:16 templates/manage/content.html:7
-msgid "Trash"
-msgstr ""
-
-#: templates/library/my_library.html:17 templates/manage/content.html:8
-#: templates/manage/jobs.html:8 templates/manage/translations.html:7
-msgid "Filter"
-msgstr ""
-
-#: templates/library/my_library.html:20
+#: templates/library/my_library.html:5
 msgid ""
 "Search your private prompts from the Library with the scope “My private "
 "prompts”."
+msgstr ""
+
+#: templates/library/my_library.html:9
+msgid "All types"
+msgstr ""
+
+#: templates/library/my_library.html:10
+msgid "Complete prompts"
+msgstr ""
+
+#: templates/library/my_library.html:11
+msgid "Fragments"
+msgstr ""
+
+#: templates/library/my_library.html:12
+msgid "Compositions"
+msgstr ""
+
+#: templates/library/my_library.html:14
+msgid "Any status"
+msgstr ""
+
+#: templates/library/my_library.html:18 templates/manage/content.html:7
+msgid "Trash"
+msgstr ""
+
+#: templates/library/my_library.html:19 templates/manage/content.html:8
+#: templates/manage/jobs.html:8 templates/manage/translations.html:7
+msgid "Filter"
 msgstr ""
 
 #: templates/library/my_library.html:27
@@ -1732,7 +1747,8 @@ msgid "Original language"
 msgstr ""
 
 #: templates/library/translations.html:5 templates/manage/glossary.html:9
-#: templates/manage/jobs.html:9 templates/manage/translations.html:5
+#: templates/manage/jobs.html:9 templates/manage/session_detail.html:10
+#: templates/manage/sessions.html:18 templates/manage/translations.html:5
 #: templates/manage/translations.html:8
 msgid "Language"
 msgstr ""
@@ -2020,7 +2036,7 @@ msgstr ""
 msgid "Audit log"
 msgstr ""
 
-#: templates/manage/audit.html:5
+#: templates/manage/audit.html:5 templates/manage/session_detail.html:14
 msgid "When"
 msgstr ""
 
@@ -2028,16 +2044,12 @@ msgstr ""
 msgid "Who"
 msgstr ""
 
-#: templates/manage/audit.html:5
+#: templates/manage/audit.html:5 templates/manage/session_detail.html:14
 msgid "What"
 msgstr ""
 
 #: templates/manage/audit.html:5
 msgid "Target"
-msgstr ""
-
-#: templates/manage/audit.html:5
-msgid "Result"
 msgstr ""
 
 #: templates/manage/base.html:2 templates/manage/base.html:6
@@ -2090,7 +2102,12 @@ msgstr ""
 msgid "Usage"
 msgstr ""
 
-#: templates/manage/base.html:22
+#: templates/manage/base.html:22 templates/manage/session_detail.html:3
+#: templates/manage/sessions.html:3
+msgid "Sessions"
+msgstr ""
+
+#: templates/manage/base.html:23
 msgid "Capacity"
 msgstr ""
 
@@ -2292,6 +2309,92 @@ msgstr ""
 
 #: templates/manage/review_taxonomy.html:8
 msgid "Nothing to review."
+msgstr ""
+
+#: templates/manage/session_detail.html:4
+msgid "Session"
+msgstr ""
+
+#: templates/manage/session_detail.html:6
+msgid "Visitor"
+msgstr ""
+
+#: templates/manage/session_detail.html:7 templates/manage/sessions.html:18
+msgid "User"
+msgstr ""
+
+#: templates/manage/session_detail.html:8 templates/manage/sessions.html:18
+msgid "Started"
+msgstr ""
+
+#: templates/manage/session_detail.html:9
+msgid "Last seen"
+msgstr ""
+
+#: templates/manage/session_detail.html:11
+msgid "Referrer"
+msgstr ""
+
+#: templates/manage/session_detail.html:12
+msgid "Browser"
+msgstr ""
+
+#: templates/manage/sessions.html:4
+msgid ""
+"Every request and record change, grouped by browsing session. Content is not "
+"stored: only paths, query parameters, ids and sizes."
+msgstr ""
+
+#: templates/manage/sessions.html:6
+msgid "Sessions (24 h)"
+msgstr ""
+
+#: templates/manage/sessions.html:7
+msgid "Requests (24 h)"
+msgstr ""
+
+#: templates/manage/sessions.html:8
+msgid "Copies (24 h)"
+msgstr ""
+
+#: templates/manage/sessions.html:9
+msgid "Record changes (24 h)"
+msgstr ""
+
+#: templates/manage/sessions.html:12
+msgid "session, visitor, user or path"
+msgstr ""
+
+#: templates/manage/sessions.html:13
+msgid "Include bots"
+msgstr ""
+
+#: templates/manage/sessions.html:15
+msgid "Export 7 days (JSONL)"
+msgstr ""
+
+#: templates/manage/sessions.html:16
+msgid "Export 30 days (JSONL)"
+msgstr ""
+
+#: templates/manage/sessions.html:18
+msgid "Landing page"
+msgstr ""
+
+#: templates/manage/sessions.html:18
+msgid "Requests"
+msgstr ""
+
+#: templates/manage/sessions.html:18
+msgid "Events"
+msgstr ""
+
+#: templates/manage/sessions.html:18
+msgid "Duration"
+msgstr ""
+
+#: templates/manage/sessions.html:23
+msgid "No sessions yet."
 msgstr ""
 
 #: templates/manage/sources.html:3

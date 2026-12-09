@@ -1,41 +1,41 @@
 {% extends "base.html" %}{% load i18n %}
 {% block title %}{% translate "Favorites" %} · PRTHub{% endblock %}
 {% block content %}
-<h1>{% translate "Favorites" %}{% if current %}: {{ current.name }}{% endif %}</h1>
+<div class="page-head"><div><h1>{% translate "Favorites" %}{% if current %}: {{ current.name }}{% endif %}</h1></div></div>
 <div class="two-col">
 <div>
   <div class="results">
   {% for it in items %}
     <article class="card">
       <h3><a href="{% url 'library:detail' it.pk %}">{{ it.r.title }}</a></h3>
-      <div class="meta"><span class="tag">{{ it.get_kind_display }}</span><span>{% translate "by" %} {{ it.owner.username }}</span><span class="lang">{{ it.r.lang_name }}</span></div>
+      <div class="meta"><span class="kind">{{ it.get_kind_display }}</span><span>{% translate "by" %} {{ it.owner.username }}</span><span class="lang">{{ it.r.lang_name }}</span></div>
       <template id="copy-{{ it.pk }}">{{ it.r.body }}</template>
-      <div class="actions">
+      <div class="actions fav-row">
         <button class="btn small primary" type="button" data-copy="copy-{{ it.pk }}"><span class="label">{% translate "Copy" %}</span></button>
         {% include "library/_fav_button.html" with is_favorite=True %}
         <form method="post" action="{% url 'composer:add' it.pk %}">{% csrf_token %}<button class="btn small" type="submit">＋ {% translate "Add to Composer" %}</button></form>
-        <form method="post" action="{% url 'favorites:move' it.fav.pk %}" class="actions">{% csrf_token %}
+        <span class="spacer"></span><form method="post" action="{% url 'favorites:move' it.fav.pk %}" class="fav-form">{% csrf_token %}
           <input type="hidden" name="next" value="{{ request.get_full_path }}">
           <label class="visually-hidden" for="mv-{{ it.fav.pk }}">{% translate "Folder" %}</label>
           <select id="mv-{{ it.fav.pk }}" name="folder"><option value="">{% translate "No folder" %}</option>{% for f in folders %}<option value="{{ f.pk }}" {% if f.pk == it.folder_id %}selected{% endif %}>{{ f.name }}</option>{% endfor %}</select>
-          <button class="btn small" type="submit">{% translate "Move" %}</button></form>
+          <button class="btn small ghost" type="submit">{% translate "Move" %}</button></form>
       </div>
     </article>
   {% empty %}<p class="empty">{% translate "No favorites yet. Use ☆ Favorite on any card or detail page." %}</p>{% endfor %}
   </div>
-  {% if unavailable %}<p class="muted">{% blocktranslate count n=unavailable|length %}{{ n }} favorite is no longer available (withdrawn or made private).{% plural %}{{ n }} favorites are no longer available (withdrawn or made private).{% endblocktranslate %}</p>{% endif %}
+  {% if unavailable %}<p class="muted">{% blocktranslate with n=unavailable|length %}No longer available (withdrawn or made private): {{ n }}{% endblocktranslate %}</p>{% endif %}
 </div>
-<aside class="panel">
+<aside><section class="panel">
   <h2>{% translate "Folders" %}</h2>
-  <ul>
+  <ul class="folder-list">
     <li><a href="{% url 'favorites:index' %}" {% if not current %}aria-current="true"{% endif %}>{% translate "All favorites (default list)" %}</a></li>
     {% for f in folders %}<li><a href="?folder={{ f.pk }}" {% if current and current.pk == f.pk %}aria-current="true"{% endif %}>{{ f.name }}</a></li>{% endfor %}
   </ul>
-  <form method="post" action="{% url 'favorites:folder_create' %}">{% csrf_token %}<label for="fname">{% translate "New folder" %}</label><input id="fname" name="name" type="text" maxlength="80"><button class="btn small" type="submit">{% translate "Create" %}</button></form>
+  <form method="post" action="{% url 'favorites:folder_create' %}">{% csrf_token %}<label for="fname">{% translate "New folder" %}</label><input id="fname" name="name" type="text" maxlength="80"><div class="actions"><button class="btn small" type="submit">{% translate "Create" %}</button></div></form>
   {% if current %}
-  <form method="post" action="{% url 'favorites:folder_rename' current.pk %}">{% csrf_token %}<label for="rname">{% translate "Rename folder" %}</label><input id="rname" name="name" type="text" value="{{ current.name }}"><button class="btn small" type="submit">{% translate "Rename" %}</button></form>
-  <form method="post" action="{% url 'favorites:folder_delete' current.pk %}">{% csrf_token %}<button class="btn small danger" type="submit">{% translate "Delete folder" %}</button></form>
+  <form method="post" action="{% url 'favorites:folder_rename' current.pk %}">{% csrf_token %}<label for="rname">{% translate "Rename folder" %}</label><input id="rname" name="name" type="text" value="{{ current.name }}"><div class="actions"><button class="btn small" type="submit">{% translate "Rename" %}</button></div></form>
+  <form method="post" action="{% url 'favorites:folder_delete' current.pk %}" class="actions">{% csrf_token %}<button class="btn small danger" type="submit">{% translate "Delete folder" %}</button></form>
   {% endif %}
-</aside>
+</section></aside>
 </div>
 {% endblock %}

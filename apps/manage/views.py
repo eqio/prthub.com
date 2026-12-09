@@ -740,3 +740,47 @@ def release_reservation(request, pk):
     budget.release(r)
     audit(request.user, "reservation.release", r, request=request, amount=str(r.estimated_usd))
     return redirect("manage:usage")
+
+
+# ---------- usage sessions (apps.analytics) ----------
+@admin_required
+def sessions(request):
+    from apps.analytics.models import EventLog, RequestLog, VisitSession
+    qs = VisitSession.objects.select_related("user")
+    if request.GET.get("bots") != "1":
+        qs = qs.filter(is_bot=False)
+    q = request.GET.get("q", "").strip()
+    if q:
+        qs = qs.filter(Q(pk=q) | Q(visitor_id=q) | Q(user__username__iexact=q) | Q(landing_path__icontains=q))
+    since = timezone.now() - timezone.timedelta(days=1)
+    stats = {
+        "sessions_24h": VisitSession.objects.filter(started_at__gte=since, is_bot=False).count(),
+        "requests_24h": RequestLog.objects.filter(at__gte=since).count(),
+        "copies_24h": EventLog.objects.filter(at__gte=since, kind__startswith="copy").count(),
+        "records_24h": EventLog.objects.filter(at__gte=since, kind__startswith="record.").count(),
+    }
+    page = Paginator(qs, 50).get_page(request.GET.get("page"))
+    return _r(request, "manage/sessions.html", {"page": page, "q": q, "stats": stats})
+
+
+@admin_required
+def session_detail(request, sid):
+    from apps.analytics.models import VisitSession
+    s = get_object_or_404(VisitSession.objects.select_related("user"), pk=sid)
+    rows = [("request", r.at, r) for r in s.requests.all()] + [("event", e.at, e) for e in s.events.all()]
+    rows.sort(key=lambda x: x[1])
+    return _r(request, "manage/session_detail.html", {"s": s, "rows": rows, "section": "sessions"})
+
+
+@admin_required
+def sessions_export(request):
+    from django.http import StreamingHttpResponse
+
+    from apps.analytics.services import export_rows
+    days = max(1, min(int(request.GET.get("days", "7") or 7), 366))
+    since = timezone.now() - timezone.timedelta(days=days)
+    audit(request.user, "analytics.export", None, request=request, days=days)
+    resp = StreamingHttpResponse((json.dumps(r, ensure_ascii=False) + "\n" for r in export_rows(since)),
+                                 content_type="application/x-ndjson")
+    resp["Content-Disposition"] = f'attachment; filename="prthub-sessions-{days}d.jsonl"'
+    return mark_private(resp)

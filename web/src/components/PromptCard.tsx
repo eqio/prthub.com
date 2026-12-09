@@ -29,7 +29,7 @@ export function PromptCard({ it, locale, t }: { it: CardT; locale: Locale; t: T 
         </div>
         <div className="relative z-10 flex shrink-0 items-center gap-2">
           <span className="text-xs tabular-nums text-muted" title={t("Favorites")}>★ {it.favorite_count}</span>
-          <CopyText text={it.body} />
+          <CopyText text={it.body} id={it.id} />
         </div>
       </div>
     </article>

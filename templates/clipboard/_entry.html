@@ -1,5 +1,5 @@
 {% load i18n %}<article class="card clip-entry">
-  <h3>{% if e.pinned %}📌 {% endif %}<a href="{% url 'clipboard:edit' e.pk %}">{{ e.title }}</a></h3>
+  <h3>{% if e.pinned %}<span class="pin">{% translate "Pinned" %}</span> {% endif %}<a href="{% url 'clipboard:edit' e.pk %}">{{ e.title }}</a></h3>
   <div class="meta">{% for t in e.tags %}<a class="tag" href="{% url 'clipboard:index' %}?tag={{ t|urlencode }}">#{{ t }}</a>{% endfor %}<span>{{ e.updated_at|date:"Y-m-d H:i" }}</span>{% if e.converted_item_id %}<a href="{% url 'editor:edit' e.converted_item_id %}">{% translate "converted to fragment" %}</a>{% endif %}</div>
   <pre class="prompt" id="clip-{{ e.pk }}">
 {{ e.body }}</pre>

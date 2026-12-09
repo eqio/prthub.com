@@ -1,12 +1,12 @@
 {% extends "base.html" %}{% load i18n %}
 {% block title %}{% translate "My fusers" %} · PRTHub{% endblock %}
 {% block content %}
-<h1>{% translate "My fusers" %}</h1>
-<div class="actions"><form method="post" action="{% url 'composer:new' %}">{% csrf_token %}<button class="btn primary" type="submit">＋ {% translate "New fuser" %}</button></form></div>
+<div class="page-head"><div><h1>{% translate "My fusers" %}</h1></div>
+<div class="actions"><a class="btn ghost" href="{% url 'composer:index' %}">{% translate "Composer" %}</a><form method="post" action="{% url 'composer:new' %}">{% csrf_token %}<button class="btn primary" type="submit">＋ {% translate "New fuser" %}</button></form></div></div>
 <ul class="fuser-list">
 {% for d in my_drafts %}
   <li class="panel {% if current and current.pk == d.pk %}current{% endif %}">
-    <div class="fuser-main"><strong>{{ d.title|default:_("Untitled fuser") }}</strong>
+    <div class="fuser-main"><strong>{% if d.favorite %}★ {% endif %}{{ d.title|default:_("Untitled fuser") }}</strong>
       <small class="muted">{% blocktranslate with n=d.n_parts %}{{ n }} parts{% endblocktranslate %} · {% translate "Updated" %} {{ d.updated_at|date:"Y-m-d H:i" }}</small></div>
     <div class="actions">
       <form method="post" action="{% url 'composer:switch_to' d.pk %}">{% csrf_token %}<button class="btn small primary" type="submit">{% translate "Open" %}</button></form>

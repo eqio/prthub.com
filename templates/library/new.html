@@ -1,4 +1,4 @@
-{% extends "base.html" %}{% load i18n %}
+{% extends "base.html" %}{% load i18n prthub_tags %}
 {% block title %}{% translate "New or Import" %} · PRTHub{% endblock %}
 {% block content %}
 <h1>{% translate "New or Import" %}</h1>
@@ -11,7 +11,7 @@
   <section class="panel">
     <h2>{% translate "Import by URL" %}</h2>
     <p class="help">{% translate "Supported sources:" %} {% for s in sources %}{% if s.connector != "manual" %}{{ s.name }} ({{ s.allowed_hosts|join:", " }}){% if not forloop.last %}, {% endif %}{% endif %}{% endfor %}. {% translate "The request is saved first and fetched in the background." %}</p>
-    <form method="post" action="{% url 'editor:import_url' %}">{% csrf_token %}{{ import_form.url.label_tag }}{{ import_form.url }}<p><button class="btn primary" type="submit">{% translate "Import" %}</button></p></form>
+    <form method="post" action="{% url 'editor:import_url' %}">{% csrf_token %}{{ import_form.url|label }}{{ import_form.url }}<p class="actions"><button class="btn primary" type="submit">{% translate "Import" %}</button></p></form>
   </section>
   {% for s in sources %}{% if s.connector == "prompts_chat" %}
   <section class="panel">
@@ -20,7 +20,7 @@
     <form hx-get="{% url 'editor:connector_search' %}" hx-target="#connector-results" hx-sync="this:replace" method="get" action="{% url 'editor:connector_search' %}">
       <input type="hidden" name="platform" value="{{ s.platform }}">
       <label for="cq">{% translate "Search terms" %}</label><input id="cq" type="search" name="q">
-      <p><button class="btn" type="submit">{% translate "Search" %}</button></p>
+      <p class="actions"><button class="btn" type="submit">{% translate "Search" %}</button></p>
     </form>
     <div id="connector-results"></div>
   </section>{% endif %}{% endfor %}
@@ -29,8 +29,8 @@
   <form method="post" class="panel">{% csrf_token %}
     {% if mode == "paste" %}<p class="help">{% translate "Paste only material you have the right to process. Record the source and licence; unknown sharing rights keep it private." %}</p>{% endif %}
     {% include "library/_form_fields.html" %}
-    <p class="actions"><button class="btn primary" type="submit">{% translate "Save privately" %}</button>
-      <span class="help">{% translate "The original is saved immediately; AI organisation runs in the background." %}</span></p>
+    <div class="form-actions"><button class="btn primary" type="submit">{% translate "Save privately" %}</button>
+      <span class="help">{% translate "The original is saved immediately; AI organisation runs in the background." %}</span></div>
   </form>
   <aside class="side-panel" hx-get="{% url 'clipboard:panel' %}" hx-trigger="load" hx-swap="innerHTML" aria-label="{% translate 'My Clipboard' %}"><p class="muted">{% translate "Loading clipboard…" %}</p></aside>
 </div>

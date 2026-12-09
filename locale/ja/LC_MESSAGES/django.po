@@ -399,6 +399,12 @@ msgstr "ログアウト"
 msgid "AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model."
 msgstr "AI 機能は、作業に必要なテキストだけを設定済みのプロバイダ（既定は OpenAI）に送信します。閲覧・検索・お気に入り・コピー・翻訳の閲覧ではモデルを呼び出しません。"
 
+msgid "To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard)."
+msgstr "PRTHub の改善のため、閲覧セッションごとにページのリクエストと操作を記録します（パス、ID、所要時間のみ。プロンプトやクリップボードの本文は記録しません）。"
+
+msgid "Pinned"
+msgstr "固定済み"
+
 msgid "converted to fragment"
 msgstr "フラグメントに変換済み"
 
@@ -522,75 +528,6 @@ msgstr "新しいリビジョンがあります"
 msgid "Upgrade this composition"
 msgstr "このコンポジションを更新"
 
-msgid "Ordered original"
-msgstr "順序どおりの原文"
-
-msgid "Always available — no AI needed."
-msgstr "常に利用可能です。AI は不要です。"
-
-msgid "Preview with your values"
-msgstr "入力した値でプレビュー"
-
-msgid "Copy ordered original"
-msgstr "順序どおりの原文をコピー"
-
-msgid "Conflicting requirements"
-msgstr "要件の競合"
-
-msgid "Output format conflict"
-msgstr "出力形式の競合"
-
-msgid "Apply my choice and fuse"
-msgstr "選択を適用して統合"
-
-msgid "Fuse with AI"
-msgstr "AI で統合"
-
-msgid "Fusing… the ordered original stays available above."
-msgstr "統合中…順序どおりの原文は上で引き続き使えます。"
-
-msgid "Fusion did not complete:"
-msgstr "統合は完了しませんでした："
-
-msgid "Copy or edit the ordered original instead."
-msgstr "代わりに、順序どおりの原文をコピーまたは編集してください。"
-
-msgid "All protected text and locked passages are present."
-msgstr "保護されたテキストとロックした箇所はすべて残っています。"
-
-msgid "Check before confirming:"
-msgstr "確認前にチェックしてください："
-
-msgid "locked passage missing"
-msgstr "ロックした箇所が欠けています"
-
-msgid "Your conflict decisions were applied."
-msgstr "競合に対するあなたの判断を適用しました。"
-
-msgid "Fused draft (editable)"
-msgstr "統合した下書き（編集可）"
-
-msgid "Fused draft"
-msgstr "統合した下書き"
-
-msgid "Accept edits"
-msgstr "編集内容を承認"
-
-msgid "Copy fused prompt"
-msgstr "統合したプロンプトをコピー"
-
-msgid "Source fragments"
-msgstr "元のフラグメント"
-
-msgid "Fuse again (same request)"
-msgstr "もう一度統合（同じリクエスト）"
-
-msgid "Regenerate (new request)"
-msgstr "再生成（新しいリクエスト）"
-
-msgid "AI is not configured; copying the ordered original still works."
-msgstr "AI が未設定です。順序どおりの原文のコピーは引き続き利用できます。"
-
 msgid "Goal and variables"
 msgstr "目標と変数"
 
@@ -611,6 +548,78 @@ msgstr "新しい変数名"
 
 msgid "Save goal and variables"
 msgstr "目標と変数を保存"
+
+msgid "Conflicting requirements"
+msgstr "要件の競合"
+
+msgid "Output format conflict"
+msgstr "出力形式の競合"
+
+msgid "Apply my choice and fuse"
+msgstr "選択を適用して統合"
+
+msgid "Result"
+msgstr "結果"
+
+msgid "Ordered original"
+msgstr "順序どおりの原文"
+
+msgid "Fuse with AI"
+msgstr "AI で統合"
+
+msgid "Always available — no AI needed."
+msgstr "常に利用可能です。AI は不要です。"
+
+msgid "Preview with your values"
+msgstr "入力した値でプレビュー"
+
+msgid "Copy ordered original"
+msgstr "順序どおりの原文をコピー"
+
+msgid "Fusing… the ordered original stays available above."
+msgstr "統合中…順序どおりの原文は上で引き続き使えます。"
+
+msgid "Fusion did not complete:"
+msgstr "統合は完了しませんでした："
+
+msgid "Copy or edit the ordered original instead."
+msgstr "代わりに、順序どおりの原文をコピーまたは編集してください。"
+
+msgid "All protected text and locked passages are present."
+msgstr "保護されたテキストとロックした箇所はすべて残っています。"
+
+msgid "Check before confirming:"
+msgstr "確認前にチェックしてください："
+
+msgid "locked passage missing"
+msgstr "ロックした箇所が欠けています"
+
+msgid "English version missing"
+msgstr "英語版がありません"
+
+msgid "Your conflict decisions were applied."
+msgstr "競合に対するあなたの判断を適用しました。"
+
+msgid "Fused draft (editable)"
+msgstr "統合した下書き（編集可）"
+
+msgid "Copy fused prompt"
+msgstr "統合したプロンプトをコピー"
+
+msgid "Accept edits"
+msgstr "編集内容を承認"
+
+msgid "AI merges the ordered fragments into one coherent prompt. Protected terms, numbers and locked passages are checked afterwards."
+msgstr "AI が並べた断片を一つのまとまったプロンプトに統合します。その後、保護された用語・数値・固定段落を検証します。"
+
+msgid "Fuse again (same request)"
+msgstr "もう一度統合（同じリクエスト）"
+
+msgid "Regenerate (new request)"
+msgstr "再生成（新しいリクエスト）"
+
+msgid "AI is not configured; copying the ordered original still works."
+msgstr "AI が未設定です。順序どおりの原文のコピーは引き続き利用できます。"
 
 msgid "Your values (this device only)"
 msgstr "あなたの値（この端末のみ）"
@@ -636,23 +645,23 @@ msgstr "保存するにはログインしてください。選択内容は保持
 msgid "Start a new composition"
 msgstr "新しいコンポジションを開始"
 
-msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
-msgstr "カテゴリをまたいでフラグメントを集めて並べ替え、独自のテキストを加えて、順序どおりの原文をコピーするか AI で一貫したプロンプトに統合します。"
-
 msgid "Fuser"
 msgstr "融合器"
 
 msgid "Untitled fuser"
 msgstr "無題の融合器"
 
-msgid "New fuser"
-msgstr "新しい融合器"
-
 msgid "My fusers"
 msgstr "自分の融合器"
 
+msgid "New fuser"
+msgstr "新しい融合器"
+
 msgid "Sign in to keep several fusers."
 msgstr "サインインすると複数の融合器を保持できます。"
+
+msgid "Collect fragments across categories, order them, add your own text, then copy the ordered original or fuse it with AI into one coherent prompt."
+msgstr "カテゴリをまたいでフラグメントを集めて並べ替え、独自のテキストを加えて、順序どおりの原文をコピーするか AI で一貫したプロンプトに統合します。"
 
 msgid "Quick find"
 msgstr "クイック検索"
@@ -693,8 +702,8 @@ msgstr "移動"
 msgid "No favorites yet. Use ☆ Favorite on any card or detail page."
 msgstr "お気に入りはまだありません。カードや詳細ページの ☆ お気に入りを使ってください。"
 
-msgid "%(n)s favorite is no longer available (withdrawn or made private)."
-msgstr "%(n)s 件のお気に入りは利用できなくなりました（公開停止または非公開）。"
+msgid "No longer available (withdrawn or made private): %(n)s"
+msgstr "利用できなくなりました（取り下げまたは非公開）：%(n)s"
 
 msgid "Folders"
 msgstr "フォルダ"
@@ -783,8 +792,8 @@ msgstr "適用中のフィルタ"
 msgid "Category"
 msgstr "カテゴリ"
 
-msgid "%(n)s result"
-msgstr "%(n)s 件の結果"
+msgid "Results: %(n)s"
+msgstr "結果：%(n)s 件"
 
 msgid "No clipboard entries match."
 msgstr "一致するクリップボードのエントリはありません。"
@@ -1038,6 +1047,9 @@ msgstr "検索"
 msgid "Exact identifiers, aliases, partial words and typos all work. Searching never uses AI."
 msgstr "正確な識別子、エイリアス、部分一致、綴りの誤りでも検索できます。検索で AI は使いません。"
 
+msgid "Search your private prompts from the Library with the scope “My private prompts”."
+msgstr "非公開プロンプトは、ライブラリの範囲「自分の非公開プロンプト」で検索してください。"
+
 msgid "All types"
 msgstr "すべての種類"
 
@@ -1058,9 +1070,6 @@ msgstr "ごみ箱"
 
 msgid "Filter"
 msgstr "絞り込み"
-
-msgid "Search your private prompts from the Library with the scope “My private prompts”."
-msgstr "非公開プロンプトは、ライブラリの範囲「自分の非公開プロンプト」で検索してください。"
 
 msgid "translations pending"
 msgstr "翻訳は保留中"
@@ -1407,9 +1416,6 @@ msgstr "内容"
 msgid "Target"
 msgstr "対象"
 
-msgid "Result"
-msgstr "結果"
-
 msgid "Management"
 msgstr "管理"
 
@@ -1445,6 +1451,9 @@ msgstr "インポート / エクスポート"
 
 msgid "Usage"
 msgstr "使用状況"
+
+msgid "Sessions"
+msgstr "セッション"
 
 msgid "Capacity"
 msgstr "キャパシティ"
@@ -1592,6 +1601,69 @@ msgstr "ここには提案された用語のみが表示され、非公開のプ
 
 msgid "Nothing to review."
 msgstr "レビューするものはありません。"
+
+msgid "Session"
+msgstr "セッション"
+
+msgid "Visitor"
+msgstr "訪問者"
+
+msgid "User"
+msgstr "ユーザー"
+
+msgid "Started"
+msgstr "開始"
+
+msgid "Last seen"
+msgstr "最終アクセス"
+
+msgid "Referrer"
+msgstr "参照元"
+
+msgid "Browser"
+msgstr "ブラウザ"
+
+msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
+msgstr "閲覧セッションごとにまとめた全リクエストとレコード変更。内容は保存せず、パス・クエリパラメーター・ID・サイズのみです。"
+
+msgid "Sessions (24 h)"
+msgstr "セッション（24 時間）"
+
+msgid "Requests (24 h)"
+msgstr "リクエスト（24 時間）"
+
+msgid "Copies (24 h)"
+msgstr "コピー（24 時間）"
+
+msgid "Record changes (24 h)"
+msgstr "レコード変更（24 時間）"
+
+msgid "session, visitor, user or path"
+msgstr "セッション、訪問者、ユーザー、パス"
+
+msgid "Include bots"
+msgstr "ボットを含める"
+
+msgid "Export 7 days (JSONL)"
+msgstr "7 日分をエクスポート（JSONL）"
+
+msgid "Export 30 days (JSONL)"
+msgstr "30 日分をエクスポート（JSONL）"
+
+msgid "Landing page"
+msgstr "ランディングページ"
+
+msgid "Requests"
+msgstr "リクエスト"
+
+msgid "Events"
+msgstr "イベント"
+
+msgid "Duration"
+msgstr "継続時間"
+
+msgid "No sessions yet."
+msgstr "まだセッションはありません。"
 
 msgid "Import sources"
 msgstr "インポートソース"

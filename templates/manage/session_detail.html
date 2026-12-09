@@ -1,0 +1,21 @@
+{% extends "manage/base.html" %}{% load i18n %}
+{% block manage %}
+<p><a href="{% url 'manage:sessions' %}">← {% translate "Sessions" %}</a></p>
+<h1>{% translate "Session" %} <span class="mono">{{ s.pk }}</span></h1>
+<dl class="meta-grid">
+  <dt>{% translate "Visitor" %}</dt><dd class="mono">{{ s.visitor_id }}</dd>
+  <dt>{% translate "User" %}</dt><dd>{{ s.user.username|default:"—" }}</dd>
+  <dt>{% translate "Started" %}</dt><dd>{{ s.started_at|date:"Y-m-d H:i:s" }}</dd>
+  <dt>{% translate "Last seen" %}</dt><dd>{{ s.last_seen_at|date:"Y-m-d H:i:s" }}</dd>
+  <dt>{% translate "Language" %}</dt><dd>{{ s.locale }}</dd>
+  <dt>{% translate "Referrer" %}</dt><dd class="mono">{{ s.referrer|default:"—" }}</dd>
+  <dt>{% translate "Browser" %}</dt><dd class="mono">{{ s.user_agent|truncatechars:120 }}</dd>
+</dl>
+<table><thead><tr><th>{% translate "When" %}</th><th>{% translate "Type" %}</th><th>{% translate "What" %}</th><th>{% translate "Status" %}</th><th>ms</th></tr></thead><tbody>
+{% for kind, at, r in rows %}<tr>
+  <td>{{ at|date:"H:i:s" }}</td>
+  {% if kind == "request" %}<td>{{ r.source }}</td><td class="mono">{{ r.method }} {{ r.path }}{% if r.query %} {{ r.query }}{% endif %}{% if r.page %} ← {{ r.page }}{% endif %}</td><td>{{ r.status }}</td><td>{{ r.duration_ms }}</td>
+  {% else %}<td>{{ r.kind }}</td><td class="mono">{{ r.model }} {{ r.object_id }}{% if r.data %} {{ r.data }}{% endif %}</td><td></td><td></td>{% endif %}
+</tr>{% endfor %}
+</tbody></table>
+{% endblock %}

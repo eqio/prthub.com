@@ -115,7 +115,12 @@ def _fuse(data):
     text = "\n".join(lines).strip()
     if fake_state().get("drop_literal"):
         text = text.replace(fake_state()["drop_literal"], "")
-    return {"fused_prompt": text, "conflicts": [], "notes": "fake fusion"}
+    langs = data.get("OUTPUT_LANGUAGES") or []
+    if fake_state().get("drop_english"):
+        en = ""
+    else:
+        en = text if len(langs) > 1 else ""  # the double does not translate: same text stands in for English
+    return {"fused_prompt": text, "fused_prompt_en": en, "conflicts": [], "notes": "fake fusion"}
 
 
 class FakeProvider:

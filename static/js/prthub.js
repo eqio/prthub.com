@@ -53,7 +53,24 @@
     btn.classList.toggle("ok", ok);
     announce(label.textContent);
     window.setTimeout(() => { label.textContent = old; btn.classList.remove("ok"); }, 1600);
+    if (ok) {
+      const src = btn.dataset.copy;
+      const kind = src === "assembled" || src === "shared-all" ? "copy_ordered" : src === "fused" ? "copy_fused"
+        : btn.dataset.copyVars !== undefined ? "copy_with_values" : "copy";
+      track(kind, (src.match(/-([a-z0-9]+)$/) || [])[1] || "", { chars: text.length });
+    }
   });
+
+  /* ---------- usage events (ids and sizes only; the copied text is never sent) ---------- */
+  function track(kind, objectId, data) {
+    try {
+      const body = new Blob([JSON.stringify({ kind: kind, object_id: objectId, data: data || {} })],
+                            { type: "application/json" });
+      if (!(navigator.sendBeacon && navigator.sendBeacon("/api/v1/events", body))) {
+        fetch("/api/v1/events", { method: "POST", body: body, credentials: "same-origin", keepalive: true });
+      }
+    } catch (e) { /* never block the UI */ }
+  }
 
   /* ---------- per-use variable values: browser-local only, never submitted ---------- */
   function varsKey(scope) { return "prthub:vars:" + (scope || "default"); }
