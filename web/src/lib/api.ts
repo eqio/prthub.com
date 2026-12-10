@@ -38,6 +38,8 @@ export async function api<T>(path: string, params: Record<string, string | numbe
     headers: { cookie, accept: "application/json", "x-forwarded-host": process.env.API_HOST ?? "www.prthub.com",
                "x-forwarded-proto": "https", "x-prthub-ssr": "1", "x-prthub-page": h.get("x-prthub-page") ?? "",
                "user-agent": h.get("user-agent") ?? "", "accept-language": h.get("accept-language") ?? "",
+               // measurement choices and the synthetic-check marker must reach Django for server-render calls too
+               ...Object.fromEntries(["sec-gpc", "dnt", "x-prthub-synthetic"].flatMap((k) => (h.get(k) ? [[k, h.get(k)!]] : []))),
                ...(ip ? { "x-real-ip": ip } : {}) },
     cache: "no-store",
   });

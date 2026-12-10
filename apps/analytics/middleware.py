@@ -73,6 +73,13 @@ class AnalyticsMiddleware:
             import logging
             logging.getLogger("prthub.analytics").exception("session setup failed")
             return self.get_response(request)
+        try:  # non-human is sticky: a crawler, synthetic check or staff sign-in reclassifies a human session
+            cls = schema.traffic_class(request, request.META.get("HTTP_USER_AGENT", ""))
+            if sess.traffic == schema.HUMAN and cls != schema.HUMAN:
+                VisitSession.objects.filter(pk=sess.pk).update(traffic=cls)
+                sess.traffic = cls
+        except Exception:
+            pass
         request.analytics_session = sess
         token = current.set((sess.pk, None))
         try:

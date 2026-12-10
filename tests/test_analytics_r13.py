@@ -327,3 +327,20 @@ def test_a28_d7_retention_online_window_and_consistency():
     p = metrics.Period(d0, t)
     assert metrics.totals(p)["pageviews"] == sum(r["pageviews"] for r in metrics.series(p, "day"))
     assert metrics.totals(p)["pageviews"] == sum(r["pageviews"] for r in metrics.series(p, "week"))
+
+
+def test_server_render_calls_carry_opt_out_and_synthetic_marker():
+    """The web app's server render forwards Sec-GPC / DNT / X-Prthub-Synthetic: an opted-out render records no
+    session, and a synthetic check reclassifies the session the render created."""
+    g = browser()
+    g.get("/api/v1/meta", HTTP_X_PRTHUB_SSR="1", HTTP_SEC_GPC="1")
+    g.get("/api/v1/meta", HTTP_X_PRTHUB_SSR="1", HTTP_DNT="1")
+    assert not VisitSession.objects.exists()
+    s = browser()
+    s.cookies["prt_sid"] = "e" * 32
+    s.get("/api/v1/meta", HTTP_X_PRTHUB_SSR="1")
+    assert VisitSession.objects.get(pk="e" * 32).traffic == "human"
+    s.get("/api/v1/meta", HTTP_X_PRTHUB_SSR="1", HTTP_X_PRTHUB_SYNTHETIC="1")
+    send(s, ev("page_view", path="/en/"))
+    assert VisitSession.objects.get(pk="e" * 32).traffic == "synthetic"
+    assert EventLog.objects.get(kind="page_view").traffic == "synthetic"
