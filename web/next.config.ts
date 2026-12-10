@@ -18,10 +18,20 @@ const config: NextConfig = {
       { source: `${prefix}/:path+/`, destination: `${API_ORIGIN}${prefix}/:path+/` },
       { source: `${prefix}/:path*`, destination: `${API_ORIGIN}${prefix}/:path*` },
     ];
+    // Only the sub-paths below a prefix (the prefix page itself is a Next page).
+    const below = (prefix: string) => [
+      { source: `${prefix}/:path+/`, destination: `${API_ORIGIN}${prefix}/:path+/` },
+      { source: `${prefix}/:path+`, destination: `${API_ORIGIN}${prefix}/:path+` },
+    ];
     return {
       beforeFiles: [
         ...pass("/api"), ...pass("/static"), ...pass("/sitemaps"), ...pass("/p"), ...pass("/i18n"),
         ...pass("/:locale/manage"),
+        // Django endpoints under areas rebuilt here (HTMX panels and form posts from Django pages). Must match nginx:
+        // only /<locale>/composer, /<locale>/favorites, /<locale>/clipboard[/new|/<id>] are Next pages.
+        ...below("/:locale/composer"), ...below("/:locale/favorites"),
+        { source: "/:locale/clipboard/:sub(panel|save)/", destination: `${API_ORIGIN}/:locale/clipboard/:sub/` },
+        { source: "/:locale/clipboard/:id(\\d+)/:action(delete|pin|convert)/", destination: `${API_ORIGIN}/:locale/clipboard/:id/:action/` },
         { source: "/robots.txt", destination: `${API_ORIGIN}/robots.txt` },
         { source: "/sitemap.xml", destination: `${API_ORIGIN}/sitemap.xml` },
       ],

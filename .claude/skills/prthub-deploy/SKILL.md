@@ -32,5 +32,6 @@ Live since 2026-12-10 (`prthub-next`, include `/etc/nginx/snippets/prthub-next.c
 Build on the server as `prthub` after the pull: `cd /srv/prthub/app/web && npm ci && npm run build && npm run audit:assets`
 (prod build uses the default `API_ORIGIN=http://127.0.0.1:8001`), then `pip install -r requirements.txt` for django-ninja,
 `sudo systemctl restart prthub-web prthub-next`, `sudo nginx -t && sudo systemctl reload nginx`.
-Verify `/en/`, `/ar/`, `/en/search?q=rs-485`, a `/en/p/<id>/` page and `/en/composer/` (still Django) over HTTPS.
+Verify `/en/`, `/ar/`, `/en/search?q=rs-485`, a `/en/p/<id>/` page `/en/composer/`, `/en/favorites/` and `/en/clipboard/` over HTTPS
+(after nginx reload: the include must be reinstalled from `deploy/nginx-prthub-next.conf` when its routes change).
 

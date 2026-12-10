@@ -21,6 +21,7 @@ export type Detail = Card & {
 export type Meta = { user: { id: number; username: string; role: string } | null; csrf_token: string };
 
 export class NotFound extends Error {}
+export class Unauthorized extends Error {}
 
 /** Server-side call to Django, forwarding the visitor's session cookie so private access rules apply. */
 export async function api<T>(path: string, params: Record<string, string | number | undefined> = {}): Promise<T> {
@@ -38,6 +39,7 @@ export async function api<T>(path: string, params: Record<string, string | numbe
     cache: "no-store",
   });
   if (res.status === 404) throw new NotFound(path);
+  if (res.status === 401) throw new Unauthorized(path);
   if (!res.ok) throw new Error(`API ${path} -> ${res.status}`);
   return (await res.json()) as T;
 }

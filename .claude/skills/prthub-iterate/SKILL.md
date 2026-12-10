@@ -8,12 +8,12 @@ description: Entry point for any change to PRTHub (prthub.com). Use at the start
 1. **Understand** — read `README.md` and `docs/HANDOVER.md` (requirements R01–R12, scenarios A01–A16, known gaps).
 2. **Change** — two front ends during the revamp (see the plan in `docs/REVAMP.md`):
    - **web/** — Next.js 16 (App Router, TS, Tailwind 4). Owns `/<locale>`, `/<locale>/search`, `/<locale>/p/<id>`,
-     `/<locale>/login`, `/<locale>/composer/` (routes listed in `deploy/nginx-prthub-next.conf`). Reads Django through the JSON API (`apps/api/api.py`, `/api/v1`, docs at `/api/v1/docs`).
+     `/<locale>/login`, `/<locale>/composer/`, `/<locale>/favorites/`, `/<locale>/clipboard/[new|<id>]` (routes listed in `deploy/nginx-prthub-next.conf`). Reads Django through the JSON API (`apps/api/api.py`, `/api/v1`, docs at `/api/v1/docs`).
      Node: `export PATH=/opt/node-v24.21.0-linux-x64/bin:$PATH` (npm registry is the Tencent mirror).
      Strings: `t("English msgid")` from `useI18n()` / `makeT()` — same msgids as Django. Web-only strings go in
      `apps/api/web_strings.py`, then `/prthub-translate` and `scripts/export_web_messages.py`.
      No external URLs in source or build (fonts via `@fontsource-variable`, icons via `lucide-react`).
-   - **Django 5.2 / HTMX / Procrastinate** — everything not yet rebuilt (fuser list + shared-fuser pages, favorites, clipboard, accounts,
+   - **Django 5.2 / HTMX / Procrastinate** — everything not yet rebuilt (fuser list + shared-fuser pages, clipboard panel + quick save, accounts,
      editor, /manage). Retire an HTMX page only once its web/ replacement reaches parity.
    Conventions for both:
    - UI strings: `{% translate %}` / `gettext`; never hard-code English. After adding any, run `/prthub-translate`.

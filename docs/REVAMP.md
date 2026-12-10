@@ -140,6 +140,19 @@ Done (local, not deployed):
   protected text skipped the "flagged" confirmation (`services.fused_ok`, Django view too).
 - Still on Django: the fuser list (`/composer/fusers/`, rename/delete) and shared-fuser pages (`/composer/s/<token>/`).
 
+## Status — Phase 2: favorites and clipboard (2026-12-10, local)
+- API: `GET /api/v1/favorites/overview?folder=` (folders with counts, the folder's favorites as cards with
+  `fav_id`/`folder_id`, count of favorites no longer viewable); `POST /favorites/folders`, `PATCH|DELETE
+  /favorites/folders/{id}`, `POST /favorites/{fav_id}/move`. Clipboard: `GET /clipboard?q=&tag=` (same search as
+  Django), `GET|PUT|DELETE /clipboard/{id}`, `POST /clipboard/{id}/pin`, `POST /clipboard/{id}/convert` (private
+  fragment, returns the editor URL). All owner-only (others get 404), CSRF on writes, bodies stored byte-exact.
+  Tests: `tests/test_api_favorites_clipboard.py`.
+- Web: `/<locale>/favorites/` (folder sidebar, create/rename/delete, move per favorite, copy / favorite / add to
+  composer) and `/<locale>/clipboard/` (instant search, tag filter, pin, copy, edit, convert, delete) with
+  `/clipboard/new` and `/clipboard/<id>` editors. Signed-out visitors are sent to sign-in and back.
+- Still on Django: the clipboard side panel in the prompt editor and quick "Save to My Clipboard" (`/clipboard/panel/`,
+  `/clipboard/save/`), and the old form endpoints under `/favorites/folders/…` and `/clipboard/<id>/…/`.
+
 Still open in Phase 1: personal access tokens personal access tokens (needed by the extension in Phase 6),
 the written UX review. Found during the smoke test: listings in locales with no translated content (e.g. `ar`)
 are empty and category names there fall back to English — Phase 2/7 should add an "also show originals" option

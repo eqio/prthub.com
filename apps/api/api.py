@@ -122,6 +122,8 @@ class ClipOut(Schema):
     body: str
     tags: list[str]
     pinned: bool
+    updated_at: str = ""
+    converted_item_id: Optional[str] = None
 
 
 def _card(it) -> dict:
@@ -280,27 +282,169 @@ def favorites(request, locale: str = "en", page: int = 1):
 
 
 # ---------- clipboard (private) ----------
+def _clip(c) -> dict:
+    return {"id": c.pk, "title": c.title, "body": c.body, "tags": c.tags, "pinned": c.pinned,
+            "updated_at": c.updated_at.isoformat(), "converted_item_id": c.converted_item_id}
+
+
+def _clip_tags(tags) -> list[str]:
+    return sorted({t.strip()[:40] for t in tags if t.strip()})[:12]
+
+
+def _own_clip(request, clip_id):
+    c = ClipEntry.objects.filter(owner=request.user, pk=clip_id).first()
+    if c is None:
+        raise Http404
+    return c
+
+
 @api.get("/clipboard", response=list[ClipOut], auth=django_auth)
-def clipboard(request, q: str = ""):
-    rows = search_clipboard(request.user, q) if q else ClipEntry.objects.filter(owner=request.user)
-    return [{"id": c.pk, "title": c.title, "body": c.body, "tags": c.tags, "pinned": c.pinned} for c in rows]
+def clipboard(request, q: str = "", tag: str = ""):
+    rows = search_clipboard(request.user, q) if q else list(ClipEntry.objects.filter(owner=request.user))
+    if tag:
+        rows = [c for c in rows if tag in c.tags]
+    return [_clip(c) for c in rows]
 
 
 @api.post("/clipboard", response=ClipOut, auth=django_auth)
 def clipboard_add(request, data: ClipIn):
-    if not data.body.strip():
+    body = data.body.replace("\r\n", "\n")  # never strip: whitespace is part of the entry
+    if not body.strip():
         raise HttpError(400, "empty")
-    c = ClipEntry.objects.create(owner=request.user, title=(data.title or data.body.strip().splitlines()[0])[:200],
-                                 body=data.body, tags=[t.strip()[:40] for t in data.tags if t.strip()][:12])
-    return {"id": c.pk, "title": c.title, "body": c.body, "tags": c.tags, "pinned": c.pinned}
+    c = ClipEntry.objects.create(owner=request.user, title=data.title.strip()[:200], body=body,
+                                 tags=_clip_tags(data.tags))
+    return _clip(c)
+
+
+@api.get("/clipboard/{clip_id}", response=ClipOut, auth=django_auth)
+def clipboard_get(request, clip_id: int):
+    return _clip(_own_clip(request, clip_id))
+
+
+@api.put("/clipboard/{clip_id}", response=ClipOut, auth=django_auth)
+def clipboard_update(request, clip_id: int, data: ClipIn):
+    c = _own_clip(request, clip_id)
+    body = data.body.replace("\r\n", "\n")
+    if not body.strip():
+        raise HttpError(400, "empty")
+    c.title, c.body, c.tags = data.title.strip()[:200], body, _clip_tags(data.tags)
+    c.save()
+    return _clip(c)
+
+
+@api.post("/clipboard/{clip_id}/pin", response=ClipOut, auth=django_auth)
+def clipboard_pin(request, clip_id: int):
+    c = _own_clip(request, clip_id)
+    c.pinned = not c.pinned
+    c.save(update_fields=["pinned", "updated_at"])
+    return _clip(c)
+
+
+@api.post("/clipboard/{clip_id}/convert", auth=django_auth)
+def clipboard_convert(request, clip_id: int, locale: str = "en"):
+    """A separate private fragment (the usual extraction + translation workflow starts); the entry is unchanged."""
+    from django.db import transaction
+    from django.urls import reverse
+    from apps.core.audit import audit
+    c = _own_clip(request, clip_id)
+    with transaction.atomic():
+        item = lib.create_item(request.user, "fragment", c.title, c.body, origin="clipboard", request=request)
+        c.converted_item = item
+        c.save(update_fields=["converted_item"])
+    audit(request.user, "clipboard.convert", item, request=request, clip=c.pk)
+    with translation.override(_ui(locale)):
+        return {"item_id": item.pk, "edit_url": reverse("editor:edit", args=[item.pk])}
 
 
 @api.delete("/clipboard/{clip_id}", auth=django_auth)
 def clipboard_delete(request, clip_id: int):
-    n, _ = ClipEntry.objects.filter(owner=request.user, pk=clip_id).delete()
-    if not n:
-        raise Http404
+    _own_clip(request, clip_id).delete()
     return {"ok": True}
+
+
+# ---------- favorites: folders ----------
+class FolderIn(Schema):
+    name: str
+
+
+class MoveFavIn(Schema):
+    folder: Optional[int] = None
+
+
+def _own_folder(request, folder_id):
+    from apps.favorites.models import Folder
+    f = Folder.objects.filter(owner=request.user, pk=folder_id).first()
+    if f is None:
+        raise Http404
+    return f
+
+
+@api.get("/favorites/overview", auth=django_auth)
+def favorites_overview(request, locale: str = "en", folder: Optional[int] = None):
+    """Everything the favorites page shows: folders (with counts), the selected folder's favorites as cards
+    (each with its favorite id and folder), and how many favorites are no longer viewable."""
+    from django.db.models import Count
+    from apps.favorites.models import Folder, FolderMembership
+    user, loc = request.user, _loc(locale)
+    folders = list(Folder.objects.filter(owner=user).annotate(n=Count("memberships")))
+    current = _own_folder(request, folder) if folder else None
+    favs = Favorite.objects.filter(user=user).select_related("item")
+    total = favs.count()
+    if current:
+        favs = favs.filter(memberships__folder=current)
+    favs = list(favs)
+    visible = set(Item.objects.visible_to(user).filter(pk__in=[f.item_id for f in favs]).values_list("pk", flat=True))
+    member = dict(FolderMembership.objects.filter(favorite__in=favs).values_list("favorite_id", "folder_id"))
+    by_item = {f.item_id: f for f in favs}
+    with translation.override(_ui(locale)):
+        rows = decorate([f.item for f in favs if f.item_id in visible], user, loc)
+        cards = []
+        for it in rows:
+            if not it.r:
+                continue
+            fav = by_item[it.pk]
+            cards.append({**_card(it), "fav_id": fav.pk, "folder_id": member.get(fav.pk),
+                          "author": it.owner.username})
+    return {"folders": [{"id": f.pk, "name": f.name, "count": f.n} for f in folders], "total": total,
+            "current": {"id": current.pk, "name": current.name} if current else None, "items": cards,
+            "unavailable": sum(1 for f in favs if f.item_id not in visible)}
+
+
+@api.post("/favorites/folders", auth=django_auth)
+def favorites_folder_create(request, data: FolderIn):
+    from apps.favorites import services as favs
+    try:
+        f = favs.create_folder(request.user, data.name)
+    except ValueError:
+        raise HttpError(400, "empty")
+    return {"id": f.pk, "name": f.name}
+
+
+@api.patch("/favorites/folders/{folder_id}", auth=django_auth)
+def favorites_folder_rename(request, folder_id: int, data: FolderIn):
+    f = _own_folder(request, folder_id)
+    name = data.name.strip()[:80]
+    if not name:
+        raise HttpError(400, "empty")
+    f.name = name
+    f.save(update_fields=["name"])
+    return {"id": f.pk, "name": f.name}
+
+
+@api.delete("/favorites/folders/{folder_id}", auth=django_auth)
+def favorites_folder_delete(request, folder_id: int):
+    _own_folder(request, folder_id).delete()  # memberships go; the favorites stay in the default list
+    return {"ok": True}
+
+
+@api.post("/favorites/{fav_id}/move", auth=django_auth)
+def favorites_move(request, fav_id: int, data: MoveFavIn):
+    fav = Favorite.objects.filter(user=request.user, pk=fav_id).first()
+    if fav is None:
+        raise Http404
+    folder = _own_folder(request, data.folder) if data.folder else None
+    fav_services.move_to_folder(request.user, fav, folder)
+    return {"ok": True, "folder": folder.pk if folder else None}
 
 
 # ---------- composer ----------
