@@ -75,6 +75,48 @@ msgstr "Nome de utilizador ou palavra-passe incorretos."
 msgid "Something went wrong. Please try again."
 msgstr "Algo correu mal. Tente novamente."
 
+msgid "Add template to Composer"
+msgstr "Adicionar o modelo ao compositor"
+
+msgid "Add with current values"
+msgstr "Adicionar com os valores atuais"
+
+msgid "All languages"
+msgstr "Todos os idiomas"
+
+msgid "Also show prompts not yet translated"
+msgstr "Mostrar também prompts ainda não traduzidos"
+
+msgid "Browse all"
+msgstr "Ver tudo"
+
+msgid "Clear all"
+msgstr "Limpar tudo"
+
+msgid "Filters"
+msgstr "Filtros"
+
+msgid "Preview"
+msgstr "Pré-visualizar"
+
+msgid "The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview."
+msgstr "O modelo mantém os marcadores. Os valores levados ficam neste dispositivo e preenchem a pré-visualização do compositor."
+
+msgid "Try one now"
+msgstr "Experimente agora"
+
+msgid "Try:"
+msgstr "Experimente:"
+
+msgid "View other languages"
+msgstr "Ver outros idiomas"
+
+msgid "Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders."
+msgstr "Os favoritos guardam um link para o modelo original, assim você sempre obtém a versão publicada mais recente. Organize-os em pastas."
+
+msgid "Sign in to use it on every device. You come back here afterwards."
+msgstr "Entre para usar em todos os seus dispositivos. Depois você volta para cá."
+
 msgid "The entry is empty."
 msgstr "A entrada está vazia."
 

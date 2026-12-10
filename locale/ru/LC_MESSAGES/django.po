@@ -75,6 +75,48 @@ msgstr "Неверное имя пользователя или пароль."
 msgid "Something went wrong. Please try again."
 msgstr "Что-то пошло не так. Попробуйте ещё раз."
 
+msgid "Add template to Composer"
+msgstr "Добавить шаблон в конструктор"
+
+msgid "Add with current values"
+msgstr "Добавить с текущими значениями"
+
+msgid "All languages"
+msgstr "Все языки"
+
+msgid "Also show prompts not yet translated"
+msgstr "Показать и ещё не переведённые промпты"
+
+msgid "Browse all"
+msgstr "Смотреть всё"
+
+msgid "Clear all"
+msgstr "Сбросить всё"
+
+msgid "Filters"
+msgstr "Фильтры"
+
+msgid "Preview"
+msgstr "Предпросмотр"
+
+msgid "The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview."
+msgstr "Шаблон сохраняет заполнители. Перенесённые значения остаются на этом устройстве и подставляются в предпросмотр конструктора."
+
+msgid "Try one now"
+msgstr "Попробуйте сейчас"
+
+msgid "Try:"
+msgstr "Например:"
+
+msgid "View other languages"
+msgstr "Показать другие языки"
+
+msgid "Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders."
+msgstr "Избранное хранит ссылку на исходный шаблон, поэтому вы всегда получаете его последнюю опубликованную версию. Раскладывайте его по папкам."
+
+msgid "Sign in to use it on every device. You come back here afterwards."
+msgstr "Войдите, чтобы пользоваться этим на всех устройствах. После входа вы вернётесь сюда."
+
 msgid "The entry is empty."
 msgstr "Запись пуста."
 

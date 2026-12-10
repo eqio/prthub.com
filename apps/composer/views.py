@@ -3,6 +3,7 @@ from django.contrib.auth.decorators import login_required
 from django.http import Http404, HttpResponse
 from django.shortcuts import redirect, render
 from django.urls import reverse
+from django.utils import translation
 from django.utils.translation import gettext as _
 from django.utils.translation import gettext_noop
 from django.views.decorators.http import require_POST
@@ -56,7 +57,8 @@ def composer(request):
 def add(request, item_id):
     draft = services.get_draft(request, create=True)
     item = get_viewable_item(request.user, item_id)
-    services.add_item(draft, request.user, item)
+    # the content language the visitor was reading: listings and detail pages show the interface language when ready
+    services.add_item(draft, request.user, item, lang=request.POST.get("lang") or translation.get_language())
     if request.htmx and request.POST.get("from") == "card":
         resp = HttpResponse(f'<span class="added" role="status">{_("Added to Composer")} '
                             f'({draft.parts.count()})</span>')
@@ -241,7 +243,7 @@ def shared(request, token):
     parts = [p for p in services.parts_of(d) if p.kind != "fragment" or
              Item.objects.public().filter(pk=p.revision.item_id).exists()]
     resp = render(request, "composer/shared.html", {"d": d, "parts": parts, "noindex": True,
-                  "assembled": "\n\n".join((p.revision.body if p.kind == "fragment" else p.text) for p in parts)})
+                  "assembled": "\n\n".join(services.part_text(p) for p in parts)})
     resp["X-Robots-Tag"] = "noindex"
     return resp
 

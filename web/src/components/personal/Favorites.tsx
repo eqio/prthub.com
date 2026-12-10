@@ -130,13 +130,13 @@ function FavRow({ it, folders, busy, onMove }: {
         <span className="text-[12.5px] text-muted">{t("by")} {it.author}</span>
       </div>
       <h2 className="mt-2 text-[16px] font-semibold leading-snug">
-        <Link href={`/${locale}/p/${it.id}`} className="text-ink hover:text-brand-700 hover:underline">{it.title}</Link>
+        <Link href={`/${locale}/p/${it.id}/`} className="text-ink hover:text-brand-700 hover:underline">{it.title}</Link>
       </h2>
       {it.snippet && <p className="mt-1 line-clamp-2 text-[13.5px] leading-relaxed text-ink-2">{it.snippet}</p>}
       <div className="mt-3 flex flex-wrap items-center gap-2">
         <CopyText text={it.body} id={it.id} />
         <FavoriteButton id={it.id} initial={it.is_favorite} count={it.favorite_count} signedIn />
-        <AddToComposer id={it.id} />
+        <AddToComposer id={it.id} lang={it.lang} />
         <span className="hidden flex-1 sm:block" />
         <label htmlFor={`mv-${it.fav_id}`} className="sr-only">{t("Folder")}</label>
         <select id={`mv-${it.fav_id}`} value={it.folder_id ?? ""} disabled={busy}

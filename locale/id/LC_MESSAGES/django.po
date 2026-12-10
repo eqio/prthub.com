@@ -75,6 +75,48 @@ msgstr "Nama pengguna atau kata sandi salah."
 msgid "Something went wrong. Please try again."
 msgstr "Terjadi kesalahan. Silakan coba lagi."
 
+msgid "Add template to Composer"
+msgstr "Tambahkan templat ke Komposer"
+
+msgid "Add with current values"
+msgstr "Tambah dengan nilai saat ini"
+
+msgid "All languages"
+msgstr "Semua bahasa"
+
+msgid "Also show prompts not yet translated"
+msgstr "Tampilkan juga prompt yang belum diterjemahkan"
+
+msgid "Browse all"
+msgstr "Jelajahi semua"
+
+msgid "Clear all"
+msgstr "Hapus semua"
+
+msgid "Filters"
+msgstr "Filter"
+
+msgid "Preview"
+msgstr "Pratinjau"
+
+msgid "The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview."
+msgstr "Templat mempertahankan placeholder-nya. Nilai yang Anda bawa tetap di perangkat ini dan mengisi pratinjau Komposer."
+
+msgid "Try one now"
+msgstr "Coba sekarang"
+
+msgid "Try:"
+msgstr "Coba:"
+
+msgid "View other languages"
+msgstr "Lihat bahasa lain"
+
+msgid "Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders."
+msgstr "Favorit menyimpan tautan ke templat asli, jadi Anda selalu mendapat versi terbit terbarunya. Atur dalam folder."
+
+msgid "Sign in to use it on every device. You come back here afterwards."
+msgstr "Masuk untuk menggunakannya di semua perangkat. Setelah itu Anda kembali ke sini."
+
 msgid "The entry is empty."
 msgstr "Entri kosong."
 

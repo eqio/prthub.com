@@ -75,6 +75,48 @@ msgstr "ชื่อผู้ใช้หรือรหัสผ่านไม
 msgid "Something went wrong. Please try again."
 msgstr "เกิดข้อผิดพลาด โปรดลองอีกครั้ง"
 
+msgid "Add template to Composer"
+msgstr "เพิ่มแม่แบบในตัวประกอบ"
+
+msgid "Add with current values"
+msgstr "เพิ่มพร้อมค่าปัจจุบัน"
+
+msgid "All languages"
+msgstr "ทุกภาษา"
+
+msgid "Also show prompts not yet translated"
+msgstr "แสดงพรอมต์ที่ยังไม่ได้แปลด้วย"
+
+msgid "Browse all"
+msgstr "ดูทั้งหมด"
+
+msgid "Clear all"
+msgstr "ล้างทั้งหมด"
+
+msgid "Filters"
+msgstr "ตัวกรอง"
+
+msgid "Preview"
+msgstr "ดูตัวอย่าง"
+
+msgid "The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview."
+msgstr "แม่แบบยังคงตัวยึดตำแหน่งไว้ ค่าที่คุณนำไปจะอยู่ในอุปกรณ์นี้เท่านั้นและใช้เติมตัวอย่างในตัวประกอบ"
+
+msgid "Try one now"
+msgstr "ลองใช้เลย"
+
+msgid "Try:"
+msgstr "ลอง:"
+
+msgid "View other languages"
+msgstr "ดูภาษาอื่น"
+
+msgid "Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders."
+msgstr "รายการโปรดเก็บลิงก์ไปยังแม่แบบต้นฉบับ คุณจึงได้เวอร์ชันที่เผยแพร่ล่าสุดเสมอ จัดเก็บเป็นโฟลเดอร์ได้"
+
+msgid "Sign in to use it on every device. You come back here afterwards."
+msgstr "ลงชื่อเข้าใช้เพื่อใช้งานได้ทุกอุปกรณ์ จากนั้นคุณจะกลับมาที่หน้านี้"
+
 msgid "The entry is empty."
 msgstr "รายการว่างเปล่า"
 

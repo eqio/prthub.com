@@ -75,6 +75,48 @@ msgstr "Benutzername oder Passwort ist falsch."
 msgid "Something went wrong. Please try again."
 msgstr "Etwas ist schiefgelaufen. Bitte versuche es erneut."
 
+msgid "Add template to Composer"
+msgstr "Vorlage zum Composer hinzufügen"
+
+msgid "Add with current values"
+msgstr "Mit aktuellen Werten hinzufügen"
+
+msgid "All languages"
+msgstr "Alle Sprachen"
+
+msgid "Also show prompts not yet translated"
+msgstr "Auch noch nicht übersetzte Prompts anzeigen"
+
+msgid "Browse all"
+msgstr "Alle durchsuchen"
+
+msgid "Clear all"
+msgstr "Alle entfernen"
+
+msgid "Filters"
+msgstr "Filter"
+
+msgid "Preview"
+msgstr "Vorschau"
+
+msgid "The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview."
+msgstr "Die Vorlage behält ihre Platzhalter. Übernommene Werte bleiben auf diesem Gerät und füllen die Composer-Vorschau."
+
+msgid "Try one now"
+msgstr "Gleich ausprobieren"
+
+msgid "Try:"
+msgstr "Beispiele:"
+
+msgid "View other languages"
+msgstr "Andere Sprachen ansehen"
+
+msgid "Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders."
+msgstr "Favoriten speichern einen Link auf die Originalvorlage – Sie erhalten also immer die neueste veröffentlichte Version. Ordnen Sie sie in Ordnern."
+
+msgid "Sign in to use it on every device. You come back here afterwards."
+msgstr "Melden Sie sich an, um es auf allen Geräten zu nutzen. Danach kommen Sie hierher zurück."
+
 msgid "The entry is empty."
 msgstr "Der Eintrag ist leer."
 

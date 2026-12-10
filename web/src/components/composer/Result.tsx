@@ -5,6 +5,7 @@ import { useEffect, useMemo, useState } from "react";
 import { call } from "@/lib/client";
 import { fusionShown, pending, type ComposerState, type Conflict } from "@/lib/composer";
 import { fill, namesIn } from "@/lib/vars";
+import { draftValuesKey } from "../AddToComposer";
 import { CopyButton } from "../CopyButton";
 import { useI18n } from "../I18nProvider";
 import { useToast } from "../Toaster";
@@ -43,7 +44,7 @@ export function Conflicts({ s, act, busy }: { s: ComposerState; act: Act; busy: 
 
 // ---------- values for {{variables}}: this browser only ----------
 function useValues(draftId: number) {
-  const key = `prthub:vars:draft-${draftId}`;
+  const key = draftValuesKey(draftId);
   const [values, setValues] = useState<Record<string, string>>({});
   useEffect(() => { try { setValues(JSON.parse(localStorage.getItem(key) || "{}")); } catch { setValues({}); } }, [key]);
   const update = (v: Record<string, string>) => { setValues(v); try { localStorage.setItem(key, JSON.stringify(v)); } catch { /* private mode */ } };

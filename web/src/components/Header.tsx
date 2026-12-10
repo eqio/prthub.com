@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Meta } from "@/lib/api";
 import { LOCALES, type Locale, type T } from "@/lib/i18n";
 import { LanguageSelect } from "./LanguageSelect";
-import { SearchBox } from "./SearchBox";
+import { HeaderSearch } from "./HeaderSearch";
 import { buttonClass } from "./ui";
 
 export function Header({ locale, t, user, names }: { locale: Locale; t: T; user: Meta["user"]; names: Record<string, string> }) {
@@ -30,8 +30,8 @@ export function Header({ locale, t, user, names }: { locale: Locale; t: T; user:
             <Nav key={href} href={href} next={next} className="whitespace-nowrap rounded-lg px-3 py-2 text-[14px] font-medium text-ink-2 hover:bg-brand-50 hover:text-brand-700">{label}</Nav>
           ))}
         </nav>
-        <div className="ms-auto hidden min-w-0 max-w-xs flex-1 xl:block"><SearchBox /></div>
-        <div className="ms-auto flex shrink-0 items-center gap-2 xl:ms-0">
+        <HeaderSearch />
+        <div className="ms-auto flex shrink-0 items-center gap-2">
           <LanguageSelect names={names} />
           {user ? (
             <a href={`/${locale}/accounts/preferences/`} className={buttonClass("ghost", "sm")}>{user.username}</a>

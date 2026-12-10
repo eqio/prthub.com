@@ -75,6 +75,48 @@ msgstr "Sai tên người dùng hoặc mật khẩu."
 msgid "Something went wrong. Please try again."
 msgstr "Đã xảy ra lỗi. Vui lòng thử lại."
 
+msgid "Add template to Composer"
+msgstr "Thêm mẫu vào trình soạn"
+
+msgid "Add with current values"
+msgstr "Thêm kèm giá trị hiện tại"
+
+msgid "All languages"
+msgstr "Tất cả ngôn ngữ"
+
+msgid "Also show prompts not yet translated"
+msgstr "Hiện cả các prompt chưa được dịch"
+
+msgid "Browse all"
+msgstr "Xem tất cả"
+
+msgid "Clear all"
+msgstr "Xóa tất cả"
+
+msgid "Filters"
+msgstr "Bộ lọc"
+
+msgid "Preview"
+msgstr "Xem trước"
+
+msgid "The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview."
+msgstr "Mẫu giữ nguyên các chỗ giữ chỗ. Giá trị bạn mang theo chỉ lưu trên thiết bị này và điền vào bản xem trước của trình soạn."
+
+msgid "Try one now"
+msgstr "Thử ngay"
+
+msgid "Try:"
+msgstr "Thử:"
+
+msgid "View other languages"
+msgstr "Xem ngôn ngữ khác"
+
+msgid "Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders."
+msgstr "Mục yêu thích lưu liên kết tới mẫu gốc nên bạn luôn có phiên bản đã xuất bản mới nhất. Sắp xếp chúng vào thư mục."
+
+msgid "Sign in to use it on every device. You come back here afterwards."
+msgstr "Đăng nhập để dùng trên mọi thiết bị. Sau đó bạn sẽ quay lại trang này."
+
 msgid "The entry is empty."
 msgstr "Mục nhập trống."
 

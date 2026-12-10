@@ -75,6 +75,48 @@ msgstr "ユーザー名またはパスワードが正しくありません。"
 msgid "Something went wrong. Please try again."
 msgstr "問題が発生しました。もう一度お試しください。"
 
+msgid "Add template to Composer"
+msgstr "テンプレートをコンポーザーに追加"
+
+msgid "Add with current values"
+msgstr "現在の値で追加"
+
+msgid "All languages"
+msgstr "すべての言語"
+
+msgid "Also show prompts not yet translated"
+msgstr "未翻訳のプロンプトも表示"
+
+msgid "Browse all"
+msgstr "すべて見る"
+
+msgid "Clear all"
+msgstr "すべてクリア"
+
+msgid "Filters"
+msgstr "フィルタ"
+
+msgid "Preview"
+msgstr "プレビュー"
+
+msgid "The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview."
+msgstr "テンプレートのプレースホルダーはそのまま残ります。引き継いだ値はこの端末にのみ保存され、コンポーザーのプレビューに入ります。"
+
+msgid "Try one now"
+msgstr "今すぐ試す"
+
+msgid "Try:"
+msgstr "例："
+
+msgid "View other languages"
+msgstr "他の言語を見る"
+
+msgid "Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders."
+msgstr "お気に入りは元のテンプレートへのリンクを保存するため、常に最新の公開版を使えます。フォルダで整理できます。"
+
+msgid "Sign in to use it on every device. You come back here afterwards."
+msgstr "サインインするとすべての端末で使えます。サインイン後はこのページに戻ります。"
+
 msgid "The entry is empty."
 msgstr "エントリが空です。"
 

@@ -12,7 +12,7 @@
       <li class="part {% if p.keep_verbatim %}locked{% endif %}" id="part-{{ p.pk }}">
         <header>
           <span class="num">{{ forloop.counter }}</span>
-          <span class="title">{% if p.kind == "fragment" %}<a href="{% url 'library:detail' p.revision.item_id %}">{{ p.revision.title }}</a><small class="muted">r{{ p.revision.number }} · {{ p.revision.item.owner.username }}</small>{% else %}{% translate "Own text" %}{% endif %}</span>
+          <span class="title">{% if p.kind == "fragment" %}<a href="{% url 'library:detail' p.revision.item_id %}">{{ p.display_title }}</a><small class="muted">r{{ p.revision.number }} · {{ p.revision.item.owner.username }}</small>{% else %}{% translate "Own text" %}{% endif %}</span>
           <span class="tools">
             <button class="btn small icon" hx-post="{% url 'composer:move' p.pk 'up' %}" hx-target="#workspace" {% if forloop.first %}disabled{% endif %} aria-label="{% translate 'Move up' %}" title="{% translate 'Move up' %}">↑</button>
             <button class="btn small icon" hx-post="{% url 'composer:move' p.pk 'down' %}" hx-target="#workspace" {% if forloop.last %}disabled{% endif %} aria-label="{% translate 'Move down' %}" title="{% translate 'Move down' %}">↓</button>
@@ -21,7 +21,7 @@
           </span>
         </header>
         {% if p.kind == "fragment" %}<pre class="prompt">
-{{ p.revision.body }}</pre>
+{{ p.display_body }}</pre>
         {% else %}<form hx-post="{% url 'composer:edit_text' p.pk %}" hx-target="#workspace"><label class="visually-hidden" for="pt-{{ p.pk }}">{% translate "Own text" %}</label><textarea id="pt-{{ p.pk }}" name="text" rows="3">
 {{ p.text }}</textarea><div class="row-end"><button class="btn small" type="submit">{% translate "Update" %}</button></div></form>{% endif %}
       </li>
@@ -39,7 +39,7 @@
   </form>
   {% endif %}
 
-  {% for u in upgrades %}<div class="conflict"><strong>{% translate "Newer revision available" %}:</strong> {{ u.part.revision.title }} r{{ u.part.revision.number }} → r{{ u.latest.number }}
+  {% for u in upgrades %}<div class="conflict"><strong>{% translate "Newer revision available" %}:</strong> {{ u.part.display_title }} r{{ u.part.revision.number }} → r{{ u.latest.number }}
     <pre class="diff">
 {{ u.diff }}</pre>
     <div class="actions"><button class="btn small" hx-post="{% url 'composer:upgrade' u.part.pk %}" hx-target="#workspace">{% translate "Upgrade this composition" %}</button></div></div>{% endfor %}

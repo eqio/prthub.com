@@ -18,6 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
     title: { default: t("PRTHub — industry prompts to copy, save and combine"), template: "%s · PRTHub" },
     description: t("Find industry-specific AI prompts, copy them instantly, save fragments and combine them into complete prompts."),
     icons: { icon: "/logo-mark.svg" },
+    metadataBase: new URL(process.env.SITE_ORIGIN ?? "https://www.prthub.com"),
   };
 }
 

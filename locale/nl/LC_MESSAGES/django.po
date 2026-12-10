@@ -75,6 +75,48 @@ msgstr "Onjuiste gebruikersnaam of wachtwoord."
 msgid "Something went wrong. Please try again."
 msgstr "Er ging iets mis. Probeer het opnieuw."
 
+msgid "Add template to Composer"
+msgstr "Sjabloon aan Composer toevoegen"
+
+msgid "Add with current values"
+msgstr "Toevoegen met huidige waarden"
+
+msgid "All languages"
+msgstr "Alle talen"
+
+msgid "Also show prompts not yet translated"
+msgstr "Ook nog niet vertaalde prompts tonen"
+
+msgid "Browse all"
+msgstr "Alles bekijken"
+
+msgid "Clear all"
+msgstr "Alles wissen"
+
+msgid "Filters"
+msgstr "Filters"
+
+msgid "Preview"
+msgstr "Voorbeeld"
+
+msgid "The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview."
+msgstr "Het sjabloon behoudt zijn plaatshouders. Meegenomen waarden blijven op dit apparaat en vullen het Composer-voorbeeld."
+
+msgid "Try one now"
+msgstr "Probeer er nu een"
+
+msgid "Try:"
+msgstr "Probeer:"
+
+msgid "View other languages"
+msgstr "Andere talen bekijken"
+
+msgid "Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders."
+msgstr "Favorieten bewaren een link naar het originele sjabloon, dus je krijgt altijd de nieuwste gepubliceerde versie. Orden ze in mappen."
+
+msgid "Sign in to use it on every device. You come back here afterwards."
+msgstr "Log in om het op al je apparaten te gebruiken. Daarna kom je hier terug."
+
 msgid "The entry is empty."
 msgstr "De invoer is leeg."
 

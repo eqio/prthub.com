@@ -153,6 +153,11 @@ Done (local, not deployed):
 - Still on Django: the clipboard side panel in the prompt editor and quick "Save to My Clipboard" (`/clipboard/panel/`,
   `/clipboard/save/`), and the old form endpoints under `/favorites/folders/…` and `/clipboard/<id>/…/`.
 
+## Status — UX review fixes (2026-12-10, local)
+See `docs/R13-R14-INVENTORY.md` for the full list and the R13/R14 inventory. Deploy notes: migration
+`composer/0005_part_lang` (has a database default, so the running code keeps working during the deploy), then
+`manage.py seed_public_prompts --repair --dry-run` followed by `--repair` (fixes two imported items; no model calls).
+
 Still open in Phase 1: personal access tokens personal access tokens (needed by the extension in Phase 6),
 the written UX review. Found during the smoke test: listings in locales with no translated content (e.g. `ar`)
 are empty and category names there fall back to English — Phase 2/7 should add an "also show originals" option

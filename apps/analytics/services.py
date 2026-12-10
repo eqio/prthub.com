@@ -2,7 +2,7 @@ from django.utils import timezone
 
 from .models import EventLog, VisitSession
 
-CLIENT_EVENTS = {"copy", "copy_with_values", "copy_template", "copy_ordered", "copy_fused", "insert",
+CLIENT_EVENTS = {"copy", "copy_with_values", "copy_template", "copy_preview", "copy_ordered", "copy_fused", "insert",
                  "search_select", "share_open", "language_switch"}
 
 

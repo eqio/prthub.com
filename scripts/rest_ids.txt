@@ -492,3 +492,17 @@ The guest AI-fusion trial is used up. Sign in to continue; your selection is kep
 Today's guest AI quota is used up. Sign in to continue; your selection is kept.
 Too many guest requests from this network. Try again later or sign in.
 You reached your daily AI limit. The ordered original remains available.
+Add template to Composer
+Add with current values
+All languages
+Also show prompts not yet translated
+Browse all
+Clear all
+Filters
+Preview
+The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview.
+Try one now
+Try:
+View other languages
+Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders.
+Sign in to use it on every device. You come back here afterwards.

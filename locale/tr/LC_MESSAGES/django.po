@@ -75,6 +75,48 @@ msgstr "Kullanıcı adı veya parola hatalı."
 msgid "Something went wrong. Please try again."
 msgstr "Bir şeyler ters gitti. Lütfen tekrar deneyin."
 
+msgid "Add template to Composer"
+msgstr "Şablonu birleştiriciye ekle"
+
+msgid "Add with current values"
+msgstr "Mevcut değerlerle ekle"
+
+msgid "All languages"
+msgstr "Tüm diller"
+
+msgid "Also show prompts not yet translated"
+msgstr "Henüz çevrilmemiş istemleri de göster"
+
+msgid "Browse all"
+msgstr "Tümüne göz at"
+
+msgid "Clear all"
+msgstr "Tümünü temizle"
+
+msgid "Filters"
+msgstr "Filtreler"
+
+msgid "Preview"
+msgstr "Önizleme"
+
+msgid "The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview."
+msgstr "Şablon yer tutucularını korur. Aktardığınız değerler bu cihazda kalır ve birleştirici önizlemesini doldurur."
+
+msgid "Try one now"
+msgstr "Hemen deneyin"
+
+msgid "Try:"
+msgstr "Deneyin:"
+
+msgid "View other languages"
+msgstr "Diğer dilleri görüntüle"
+
+msgid "Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders."
+msgstr "Favoriler özgün şablona bağlantı tutar; böylece her zaman en son yayımlanan sürümü alırsınız. Klasörlere ayırın."
+
+msgid "Sign in to use it on every device. You come back here afterwards."
+msgstr "Tüm cihazlarınızda kullanmak için oturum açın. Ardından buraya dönersiniz."
+
 msgid "The entry is empty."
 msgstr "Girdi boş."
 

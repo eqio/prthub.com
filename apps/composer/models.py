@@ -30,9 +30,21 @@ class ComposerPart(models.Model):
                                  related_name="+")
     text = models.TextField(blank=True)
     keep_verbatim = models.BooleanField(default=False)
+    # Content language the visitor added it in (a ready translation of the revision, or its original). Empty = original.
+    lang = models.CharField(max_length=16, blank=True, default="", db_default="")  # db_default: old code can still insert
 
     class Meta:
         ordering = ["position", "id"]
+
+    @property
+    def display_title(self):
+        from .services import part_title
+        return part_title(self)
+
+    @property
+    def display_body(self):
+        from .services import part_text
+        return part_text(self)
 
 
 class FusionRun(models.Model):

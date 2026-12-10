@@ -75,6 +75,48 @@ msgstr "사용자 이름 또는 비밀번호가 올바르지 않습니다."
 msgid "Something went wrong. Please try again."
 msgstr "문제가 발생했습니다. 다시 시도해 주세요."
 
+msgid "Add template to Composer"
+msgstr "템플릿을 컴포저에 추가"
+
+msgid "Add with current values"
+msgstr "현재 값으로 추가"
+
+msgid "All languages"
+msgstr "모든 언어"
+
+msgid "Also show prompts not yet translated"
+msgstr "아직 번역되지 않은 프롬프트도 표시"
+
+msgid "Browse all"
+msgstr "전체 보기"
+
+msgid "Clear all"
+msgstr "모두 지우기"
+
+msgid "Filters"
+msgstr "필터"
+
+msgid "Preview"
+msgstr "미리보기"
+
+msgid "The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview."
+msgstr "템플릿의 자리 표시자는 그대로 유지됩니다. 가져온 값은 이 기기에만 저장되며 컴포저 미리보기를 채웁니다."
+
+msgid "Try one now"
+msgstr "지금 사용해 보기"
+
+msgid "Try:"
+msgstr "예:"
+
+msgid "View other languages"
+msgstr "다른 언어 보기"
+
+msgid "Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders."
+msgstr "즐겨찾기는 원본 템플릿에 대한 링크를 저장하므로 항상 최신 게시 버전을 사용할 수 있습니다. 폴더로 정리할 수 있습니다."
+
+msgid "Sign in to use it on every device. You come back here afterwards."
+msgstr "로그인하면 모든 기기에서 사용할 수 있습니다. 로그인 후 이 페이지로 돌아옵니다."
+
 msgid "The entry is empty."
 msgstr "항목이 비어 있습니다."
 

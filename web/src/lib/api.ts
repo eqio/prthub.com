@@ -10,8 +10,11 @@ export type Card = {
   lang: string; lang_name: string; fallback: boolean; category: Tag | null; tags: Tag[]; favorite_count: number;
   is_favorite: boolean; is_owner: boolean; state: string;
 };
-export type Page = { results: Card[]; count: number; page: number; pages: number; elapsed_ms: number | null };
-export type CategoryNode = { id: string; name: string; children: CategoryNode[] };
+export type Page = {
+  results: Card[]; count: number; page: number; pages: number; elapsed_ms: number | null; all_langs: boolean;
+  filters: { category: Tag | null; tags: Tag[] };
+};
+export type CategoryNode = { id: string; name: string; count: number; children: CategoryNode[] };
 export type Variable = { name: string; description?: string; default?: string };
 export type Detail = Card & {
   revision: number; variables: Variable[]; languages: { code: string; name: string; status: string }[];

@@ -3,12 +3,13 @@ import { RotateCcw } from "lucide-react";
 import { useEffect, useMemo, useState } from "react";
 import type { Variable } from "@/lib/api";
 import { fill, namesIn } from "@/lib/vars";
+import { AddToComposer } from "./AddToComposer";
 import { CopyButton } from "./CopyButton";
 import { useI18n } from "./I18nProvider";
 import { Button, inputClass } from "./ui";
 
 // Fill {{variables}} and see the result live. Values stay in this browser (localStorage), never on the server.
-export function Workbench({ id, body, variables }: { id: string; body: string; variables: Variable[] }) {
+export function Workbench({ id, body, variables, lang }: { id: string; body: string; variables: Variable[]; lang: string }) {
   const { t } = useI18n();
   const names = useMemo(() => {
     const declared = variables.map((v) => v.name);
@@ -44,6 +45,15 @@ export function Workbench({ id, body, variables }: { id: string; body: string; v
       <div className="flex flex-wrap gap-2">
         <CopyButton text={() => filled} label={names.length ? t("Copy with values") : t("Copy")} size="md" event={{ kind: names.length ? "copy_with_values" : "copy", id }} />
         {names.length > 0 && <CopyButton text={() => body} label={t("Copy template")} variant="secondary" size="md" event={{ kind: "copy_template", id }} />}
+      </div>
+      <div className="flex flex-wrap items-center gap-2 border-t border-line pt-4">
+        {names.length > 0 ? (
+          <>
+            <AddToComposer id={id} lang={lang} label={t("Add template to Composer")} />
+            <AddToComposer id={id} lang={lang} label={t("Add with current values")} values={() => values} />
+            <p className="w-full text-[12.5px] text-muted">{t("The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview.")}</p>
+          </>
+        ) : <AddToComposer id={id} lang={lang} />}
       </div>
     </div>
   );

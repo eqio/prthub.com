@@ -1,21 +1,35 @@
 "use client";
 import { Star } from "lucide-react";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { call } from "@/lib/client";
 import { useI18n } from "./I18nProvider";
 import { useToast } from "./Toaster";
 import { Button } from "./ui";
 
-export function FavoriteButton({ id, initial, count, signedIn }: { id: string; initial: boolean; count: number; signedIn: boolean }) {
+export function FavoriteButton({ id, initial, count, signedIn, compact = false }: { id: string; initial: boolean; count: number; signedIn: boolean; compact?: boolean }) {
   const { locale, t } = useI18n();
   const router = useRouter();
   const toast = useToast();
   const [on, setOn] = useState(initial);
   const [n, setN] = useState(count);
   const [busy, setBusy] = useState(false);
+  // Signed out: remember the intent, sign in, come back and finish it (only ever adds, never removes).
+  const PENDING = "prthub:pending-favorite";
+  useEffect(() => {
+    if (!signedIn) return;
+    try {
+      if (sessionStorage.getItem(PENDING) !== id) return;
+      sessionStorage.removeItem(PENDING);
+    } catch { return; }
+    if (!initial) void toggle();
+  }, [signedIn, id]);  // eslint-disable-line react-hooks/exhaustive-deps
   async function toggle() {
-    if (!signedIn) { router.push(`/${locale}/login?next=${encodeURIComponent(window.location.pathname)}`); return; }
+    if (!signedIn) {
+      try { sessionStorage.setItem(PENDING, id); } catch { /* private mode: the visitor just signs in */ }
+      router.push(`/${locale}/login?next=${encodeURIComponent(window.location.pathname + window.location.search)}`);
+      return;
+    }
     setBusy(true);
     const prev = on;
     setOn(!prev); setN((x) => x + (prev ? -1 : 1));  // optimistic
@@ -28,9 +42,11 @@ export function FavoriteButton({ id, initial, count, signedIn }: { id: string; i
     } finally { setBusy(false); }
   }
   return (
-    <Button size="sm" onClick={toggle} disabled={busy} aria-pressed={on} className={on ? "border-amber-300 bg-amber-50 text-amber-800" : ""}>
+    <Button size="sm" variant={compact ? "ghost" : "secondary"} onClick={toggle} disabled={busy} aria-pressed={on}
+            aria-label={compact ? `${on ? t("Favorited") : t("Favorite")} (${n})` : undefined} title={compact ? t("Favorite") : undefined}
+            className={on ? "border-amber-300 bg-amber-50 text-amber-800" : ""}>
       <Star size={15} aria-hidden className={on ? "fill-amber-400 stroke-amber-500" : ""} />
-      {on ? t("Favorited") : t("Favorite")}
+      {!compact && (on ? t("Favorited") : t("Favorite"))}
       <span className="tabular-nums text-muted">{n}</span>
     </Button>
   );

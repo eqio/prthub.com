@@ -75,6 +75,48 @@ msgstr "اسم المستخدم أو كلمة المرور غير صحيحة."
 msgid "Something went wrong. Please try again."
 msgstr "حدث خطأ ما. يُرجى المحاولة مرة أخرى."
 
+msgid "Add template to Composer"
+msgstr "إضافة القالب إلى المُركِّب"
+
+msgid "Add with current values"
+msgstr "إضافة مع القيم الحالية"
+
+msgid "All languages"
+msgstr "كل اللغات"
+
+msgid "Also show prompts not yet translated"
+msgstr "إظهار التعليمات غير المترجمة بعد أيضاً"
+
+msgid "Browse all"
+msgstr "تصفح الكل"
+
+msgid "Clear all"
+msgstr "مسح الكل"
+
+msgid "Filters"
+msgstr "عوامل التصفية"
+
+msgid "Preview"
+msgstr "معاينة"
+
+msgid "The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview."
+msgstr "يحتفظ القالب بالعناصر النائبة. تبقى القيم التي تنقلها على هذا الجهاز وتملأ معاينة المُركِّب."
+
+msgid "Try one now"
+msgstr "جرّب واحداً الآن"
+
+msgid "Try:"
+msgstr "جرّب:"
+
+msgid "View other languages"
+msgstr "عرض اللغات الأخرى"
+
+msgid "Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders."
+msgstr "تحتفظ المفضلة برابط إلى القالب الأصلي، فتحصل دائماً على أحدث نسخة منشورة منه. نظّمها في مجلدات."
+
+msgid "Sign in to use it on every device. You come back here afterwards."
+msgstr "سجّل الدخول لاستخدامه على كل أجهزتك. ستعود إلى هنا بعد ذلك."
+
 msgid "The entry is empty."
 msgstr "الإدخال فارغ."
 

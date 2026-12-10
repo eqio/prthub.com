@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 01:25+0000\n"
+"POT-Creation-Date: 2026-12-10 02:17+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -62,50 +62,50 @@ msgstr ""
 msgid "This verification link is invalid or has expired."
 msgstr ""
 
-#: apps/api/api.py:316 apps/composer/views.py:19
+#: apps/api/api.py:507 apps/composer/views.py:20
 msgid "Add at least one fragment first."
 msgstr ""
 
-#: apps/api/api.py:317 apps/composer/views.py:20
+#: apps/api/api.py:508 apps/composer/views.py:21
 msgid ""
 "AI fusion is unavailable right now. The ordered original below is ready to "
 "edit and copy."
 msgstr ""
 
-#: apps/api/api.py:318 apps/composer/views.py:21
+#: apps/api/api.py:509 apps/composer/views.py:22
 msgid ""
 "The guest AI-fusion trial is used up. Sign in to continue; your selection is "
 "kept."
 msgstr ""
 
-#: apps/api/api.py:319 apps/composer/views.py:22
+#: apps/api/api.py:510 apps/composer/views.py:23
 msgid ""
 "Today's guest AI quota is used up. Sign in to continue; your selection is "
 "kept."
 msgstr ""
 
-#: apps/api/api.py:320 apps/composer/views.py:23
+#: apps/api/api.py:511 apps/composer/views.py:24
 msgid "Too many guest requests from this network. Try again later or sign in."
 msgstr ""
 
-#: apps/api/api.py:321 apps/composer/views.py:24
+#: apps/api/api.py:512 apps/composer/views.py:25
 msgid ""
 "You reached your daily AI limit. The ordered original remains available."
 msgstr ""
 
-#: apps/api/api.py:495 apps/composer/views.py:180
+#: apps/api/api.py:688 apps/composer/views.py:182
 msgid "Fragment upgraded to the newer revision."
 msgstr ""
 
-#: apps/api/api.py:527 apps/composer/views.py:153
+#: apps/api/api.py:720 apps/composer/views.py:155
 msgid "Same request as before: showing the existing result."
 msgstr ""
 
-#: apps/api/api.py:540 apps/composer/views.py:171
+#: apps/api/api.py:733 apps/composer/views.py:173
 msgid "Fused prompt accepted. You can still edit, copy or save it."
 msgstr ""
 
-#: apps/api/api.py:593 apps/composer/views.py:228
+#: apps/api/api.py:785 apps/composer/views.py:230
 msgid ""
 "This fuser contains fragments that are not public, so it cannot be shared."
 msgstr ""
@@ -120,6 +120,66 @@ msgstr ""
 
 #: apps/api/web_strings.py:8
 msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: apps/api/web_strings.py:10
+msgid "Add template to Composer"
+msgstr ""
+
+#: apps/api/web_strings.py:11
+msgid "Add with current values"
+msgstr ""
+
+#: apps/api/web_strings.py:12
+msgid "All languages"
+msgstr ""
+
+#: apps/api/web_strings.py:13
+msgid "Also show prompts not yet translated"
+msgstr ""
+
+#: apps/api/web_strings.py:14
+msgid "Browse all"
+msgstr ""
+
+#: apps/api/web_strings.py:15
+msgid "Clear all"
+msgstr ""
+
+#: apps/api/web_strings.py:16
+msgid "Filters"
+msgstr ""
+
+#: apps/api/web_strings.py:17
+msgid "Preview"
+msgstr ""
+
+#: apps/api/web_strings.py:18
+msgid ""
+"The template keeps its placeholders. Values you carry over stay on this "
+"device and fill the Composer preview."
+msgstr ""
+
+#: apps/api/web_strings.py:19
+msgid "Try one now"
+msgstr ""
+
+#: apps/api/web_strings.py:20
+msgid "Try:"
+msgstr ""
+
+#: apps/api/web_strings.py:21
+msgid "View other languages"
+msgstr ""
+
+#: apps/api/web_strings.py:22
+msgid ""
+"Favorites keep a link to the original template, so you always get its latest "
+"published version. Sort them into folders."
+msgstr ""
+
+#: apps/api/web_strings.py:23
+msgid "Sign in to use it on every device. You come back here afterwards."
 msgstr ""
 
 #: apps/clipboard/views.py:46
@@ -139,25 +199,25 @@ msgstr ""
 msgid "Converted to a private fragment. Your clipboard entry is unchanged."
 msgstr ""
 
-#: apps/composer/views.py:61
+#: apps/composer/views.py:63
 msgid "Added to Composer"
 msgstr ""
 
-#: apps/composer/views.py:169
+#: apps/composer/views.py:171
 msgid ""
 "Check the flagged items before saving: some protected text is missing or a "
 "locked passage changed."
 msgstr ""
 
-#: apps/composer/views.py:252
+#: apps/composer/views.py:254
 msgid "Shared fuser copied to your composer."
 msgstr ""
 
-#: apps/composer/views.py:277
+#: apps/composer/views.py:278
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr ""
 
-#: apps/composer/views.py:279
+#: apps/composer/views.py:280
 msgid "Composition saved privately."
 msgstr ""
 

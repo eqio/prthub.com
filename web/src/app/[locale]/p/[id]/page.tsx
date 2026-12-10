@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { AddToComposer } from "@/components/AddToComposer";
 import { FavoriteButton } from "@/components/FavoriteButton";
 import { kindLabel } from "@/components/PromptCard";
 import { Workbench } from "@/components/Workbench";
@@ -20,7 +19,11 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
   return {
     title: d.title, description: (d.summary || d.body).slice(0, 155),
     robots: d.state === "published" && !d.fallback ? undefined : { index: false, follow: true },
-    alternates: { languages: Object.fromEntries(d.languages.filter((l) => isLocale(l.code)).map((l) => [l.code, `/${l.code}/p/${d.id}`])) },
+    // One public URL per template and language — the trailing-slash form the sitemaps list.
+    alternates: {
+      canonical: `/${locale}/p/${d.id}/`,
+      languages: Object.fromEntries(d.languages.filter((l) => isLocale(l.code)).map((l) => [l.code, `/${l.code}/p/${d.id}/`])),
+    },
   };
 }
 
@@ -51,10 +54,9 @@ export default async function Detail({ params }: { params: Promise<{ locale: str
           )}
           <div className="mt-4 flex flex-wrap gap-2">
             <FavoriteButton id={d.id} initial={d.is_favorite} count={d.favorite_count} signedIn={!!meta.user} />
-            <AddToComposer id={d.id} />
             <a className={buttonClass("secondary", "sm")} href={`/${locale}/p/${d.id}/raw/?lang=${d.lang}`}>{t("Plain text")}</a>
           </div>
-          <div className="mt-6"><Workbench id={d.id} body={d.body} variables={d.variables} /></div>
+          <div className="mt-6"><Workbench id={d.id} body={d.body} variables={d.variables} lang={d.lang} /></div>
         </article>
         <aside className="space-y-4">
           <section className="rounded-xl border border-line bg-surface p-4 shadow-card">
@@ -62,7 +64,7 @@ export default async function Detail({ params }: { params: Promise<{ locale: str
             <ul className="mt-2 flex flex-wrap gap-1.5">
               {d.languages.map((l) => (
                 <li key={l.code}>{isLocale(l.code)
-                  ? <Link href={`/${l.code}/p/${d.id}`} aria-current={l.code === d.lang ? "true" : undefined} className={`inline-block rounded-md px-2 py-1 text-[13px] ${l.code === d.lang ? "bg-brand text-white" : "bg-canvas text-ink-2 hover:bg-brand-50"}`}>{l.name}</Link>
+                  ? <Link href={`/${l.code}/p/${d.id}/`} aria-current={l.code === d.lang ? "true" : undefined} className={`inline-block rounded-md px-2 py-1 text-[13px] ${l.code === d.lang ? "bg-brand text-white" : "bg-canvas text-ink-2 hover:bg-brand-50"}`}>{l.name}</Link>
                   : <span className="inline-block rounded-md bg-canvas px-2 py-1 text-[13px] text-muted">{l.name}</span>}</li>
               ))}
             </ul>

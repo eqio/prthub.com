@@ -75,6 +75,48 @@ msgstr "用户名或密码错误。"
 msgid "Something went wrong. Please try again."
 msgstr "出了点问题，请重试。"
 
+msgid "Add template to Composer"
+msgstr "将模板加入组合器"
+
+msgid "Add with current values"
+msgstr "带当前值加入"
+
+msgid "All languages"
+msgstr "所有语言"
+
+msgid "Also show prompts not yet translated"
+msgstr "同时显示尚未翻译的提示词"
+
+msgid "Browse all"
+msgstr "浏览全部"
+
+msgid "Clear all"
+msgstr "全部清除"
+
+msgid "Filters"
+msgstr "筛选"
+
+msgid "Preview"
+msgstr "预览"
+
+msgid "The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview."
+msgstr "模板保留占位符。带入的值只保存在本设备上，用于填充组合器预览。"
+
+msgid "Try one now"
+msgstr "立即试用"
+
+msgid "Try:"
+msgstr "试试："
+
+msgid "View other languages"
+msgstr "查看其他语言"
+
+msgid "Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders."
+msgstr "收藏保存的是原始模板的链接，因此您总能获得其最新发布版本。可以把收藏整理到文件夹中。"
+
+msgid "Sign in to use it on every device. You come back here afterwards."
+msgstr "登录后即可在所有设备上使用，登录完成后会回到此页。"
+
 msgid "The entry is empty."
 msgstr "条目为空。"
 

@@ -82,14 +82,23 @@ def _next_pos(draft):
     return (draft.parts.aggregate(m=Max("position"))["m"] or 0) + 1
 
 
-def add_item(draft, user, item):
+def add_item(draft, user, item, lang=""):
+    """Adds the revision the visitor sees, in the content language they saw it in (`lang`), so the composer, copy,
+    fusion and save use that text. An unknown or not-ready language keeps the original."""
     if not can_view(user, item):
         raise Http404
     rev = display_revision(user, item)
     if rev is None:
         raise Http404
     return ComposerPart.objects.create(draft=draft, position=_next_pos(draft), kind=ComposerPart.FRAGMENT,
-                                       revision=rev)
+                                       revision=rev, lang=_ready_lang(rev, lang))
+
+
+def _ready_lang(rev, lang):
+    from apps.library.services import rendition
+    if not lang or lang == rev.language:
+        return rev.language
+    return lang if not rendition(rev, lang)["fallback"] else rev.language
 
 
 def add_text(draft, text):
@@ -118,13 +127,30 @@ def reorder(draft, ordered_ids):
         ComposerPart.objects.filter(pk=pk).update(position=i)
 
 
+def part_rendition(part, revision=None):
+    """Title/body/lang of a fragment part in the language it was added in (cached on the instance)."""
+    rev = revision or part.revision
+    cache = part.__dict__.setdefault("_rend", {})
+    if rev.pk not in cache:
+        from apps.library.services import rendition
+        r = rendition(rev, part.lang) if part.lang and part.lang != rev.language else None
+        if r is None or r["fallback"]:
+            r = {"lang": rev.language, "title": rev.title, "body": rev.body}
+        cache[rev.pk] = r
+    return cache[rev.pk]
+
+
 def part_text(part):
-    return part.revision.body if part.kind == ComposerPart.FRAGMENT else part.text
+    return part_rendition(part)["body"] if part.kind == ComposerPart.FRAGMENT else part.text
+
+
+def part_title(part):
+    return part_rendition(part)["title"] if part.kind == ComposerPart.FRAGMENT else ""
 
 
 def part_label(part, index):
     if part.kind == ComposerPart.FRAGMENT:
-        return f"#{index} {part.revision.title}"
+        return f"#{index} {part_title(part)}"
     return f"#{index} (own text)"
 
 
@@ -154,7 +180,8 @@ def upgrades_for(draft, user):
             continue
         latest = display_revision(user, p.revision.item)
         if latest is not None and latest.pk != p.revision_id and latest.number > p.revision.number:
-            diff = "\n".join(difflib.unified_diff(p.revision.body.splitlines(), latest.body.splitlines(),
+            diff = "\n".join(difflib.unified_diff(part_text(p).splitlines(),
+                                                  part_rendition(p, latest)["body"].splitlines(),
                                                   f"r{p.revision.number}", f"r{latest.number}", lineterm=""))
             out.append({"part": p, "latest": latest, "diff": diff})
     return out
@@ -223,7 +250,7 @@ def build_fusion_payload(draft, decisions):
             text = token
         fid = f"p{p.pk}"
         fragments.append({"id": fid, "label": part_label(p, i), "text": text})
-        authored.append({"id": fid, "kind": p.kind, "revision": p.revision_id,
+        authored.append({"id": fid, "kind": p.kind, "revision": p.revision_id, "lang": p.lang,
                          "text": p.text if p.kind == ComposerPart.TEXT else ""})
         if p.revision_id:
             ordered.append(p.revision_id)

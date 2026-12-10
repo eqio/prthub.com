@@ -72,17 +72,30 @@ class CardOut(Schema):
     state: str
 
 
+class FilterLabel(Schema):
+    id: str
+    name: str
+
+
+class FiltersOut(Schema):
+    category: Optional[FilterLabel] = None
+    tags: list[FilterLabel] = []
+
+
 class PageOut(Schema):
     results: list[CardOut]
     count: int
     page: int
     pages: int
     elapsed_ms: Optional[float] = None
+    filters: FiltersOut = FiltersOut()
+    all_langs: bool = False
 
 
 class CategoryNode(Schema):
     id: str
     name: str
+    count: int = 0  # public items readable in the requested language, this category and below
     children: list["CategoryNode"] = []
 
 
@@ -167,14 +180,30 @@ def do_logout(request):
 
 
 # ---------- taxonomy ----------
-def _node(c) -> dict:
-    return {"id": c.pk, "name": c.display, "children": [_node(k) for k in c.kids]}
+def _node(c, counts) -> dict:
+    return {"id": c.pk, "name": c.display, "count": counts.get(c.pk, 0), "children": [_node(k, counts) for k in c.kids]}
+
+
+def _category_counts(loc, by_id) -> dict:
+    """Distinct public items readable in `loc`, per category including its descendants."""
+    items = Item.objects.public().filter(lib.in_locale_q(loc)).values("pk")
+    direct = {}
+    for item_id, cat_id in ItemCategory.objects.filter(item_id__in=items).values_list("item_id", "category_id"):
+        direct.setdefault(cat_id, set()).add(item_id)
+    seen = {}
+    for cat_id, ids in direct.items():
+        c = by_id.get(cat_id)
+        for anc in (c.path.strip("/").split("/") if c else []):
+            seen.setdefault(anc, set()).update(ids)
+    return {k: len(v) for k, v in seen.items()}
 
 
 @api.get("/categories", response=list[CategoryNode])
 def categories(request, locale: str = "en"):
-    roots, _ = category_tree(_loc(locale))
-    return [_node(c) for c in roots]
+    loc = _loc(locale)
+    roots, by_id = category_tree(loc)
+    counts = _category_counts(loc, by_id)
+    return [_node(c, counts) for c in roots]
 
 
 @api.get("/tags/popular", response=list[dict])
@@ -187,15 +216,17 @@ def popular_tags(request, locale: str = "en"):
 # ---------- items ----------
 @api.get("/items", response=PageOut)
 def items(request, locale: str = "en", q: str = "", category: str = "", tag: str = "", kind: str = "",
-          sort: str = "", page: int = 1):
-    """Browse or search public items in one language (no cross-language fallback in listings)."""
+          sort: str = "", page: int = 1, langs: str = ""):
+    """Browse or search public items. Listings are in one language (`locale`); `langs=all` also lists items not yet
+    readable in it (cards then show the original). Several tags (comma-separated) must all match."""
     user, loc = request.user, _loc(locale)
+    all_langs = langs == "all"
     q = q.strip()[:200]
     elapsed = None
-    tags = [t for t in tag.split(",") if t][:5]
+    tags = list(dict.fromkeys(t for t in tag.split(",") if t))[:5]
     if q:
         hits, elapsed = search(user, q, scope="public", category_id=category or None, tag_ids=tags, locale=loc)
-        ok = lib.ready_item_ids({h.item_id for h in hits}, loc)
+        ok = {h.item_id for h in hits} if all_langs else lib.ready_item_ids({h.item_id for h in hits}, loc)
         ids = [h.item_id for h in hits if h.item_id in ok]
         if kind:
             kinds = dict(Item.objects.filter(pk__in=ids).values_list("pk", "kind"))
@@ -206,7 +237,7 @@ def items(request, locale: str = "en", q: str = "", category: str = "", tag: str
                 .select_related("current_revision", "published_revision")}
         rows = [objs[i] for i in pg.object_list if i in objs]
     else:
-        qs = Item.objects.public().filter(lib.in_locale_q(loc))
+        qs = Item.objects.public() if all_langs else Item.objects.public().filter(lib.in_locale_q(loc))
         if category:
             from apps.taxonomy.services import resolve_category
             cat = resolve_category(category)
@@ -227,7 +258,23 @@ def items(request, locale: str = "en", q: str = "", category: str = "", tag: str
     with translation.override(loc if loc in launch.LOCALE_CODES else launch.DEFAULT_LOCALE):
         cards = [_card(it) for it in decorate(rows, user, loc, q) if it.r]
     return {"results": cards, "count": pager.count, "page": pg.number, "pages": pager.num_pages,
-            "elapsed_ms": round(elapsed, 1) if elapsed is not None else None}
+            "elapsed_ms": round(elapsed, 1) if elapsed is not None else None, "all_langs": all_langs,
+            "filters": _filter_labels(loc, category, tags)}
+
+
+def _filter_labels(loc, category, tags) -> dict:
+    """Display names for the active category and tags (so the page can show and remove them)."""
+    from apps.taxonomy.models import Tag
+    from apps.taxonomy.services import names_map, resolve_category
+    cat = resolve_category(category) if category else None
+    out = {"category": None, "tags": []}
+    if cat is not None:
+        out["category"] = {"id": cat.pk, "name": names_map("category", [cat.pk], loc).get(cat.pk, cat.pk)}
+    if tags:
+        known = set(Tag.objects.filter(pk__in=tags).values_list("pk", flat=True))
+        names = names_map("tag", list(known), loc)
+        out["tags"] = [{"id": t, "name": names.get(t, t)} for t in tags if t in known]
+    return out
 
 
 @api.get("/items/{item_id}", response=DetailOut)
@@ -538,8 +585,8 @@ def _state(request, loc, notice="", draft=None):
                   "fused_text": draft.fused_text, "fused_ok": composer.fused_ok(draft),
                   "owned": draft.owner_id is not None},
         "parts": [{"id": p.pk, "kind": p.kind, "keep_verbatim": p.keep_verbatim,
-                   "text": p.text if p.kind == ComposerPart.TEXT else p.revision.body,
-                   "title": p.revision.title if p.revision_id else "",
+                   "text": composer.part_text(p), "title": composer.part_title(p),
+                   "lang": composer.part_rendition(p)["lang"] if p.revision_id else "",
                    "item_id": p.revision.item_id if p.revision_id else None,
                    "revision": p.revision.number if p.revision_id else None,
                    "author": p.revision.item.owner.username if p.revision_id else ""} for p in parts],
@@ -574,12 +621,13 @@ def composer_state(request, locale: str = "en"):
 
 @api.post("/composer/add/{item_id}")
 @decorate_view(csrf_protect)
-def composer_add(request, item_id: str, locale: str = "en"):
-    """Add a viewable item to the visitor's current fuser (works signed out too: the draft lives in the session)."""
+def composer_add(request, item_id: str, locale: str = "en", lang: str = ""):
+    """Add a viewable item to the visitor's current fuser (works signed out too: the draft lives in the session).
+    `lang` is the content language the visitor was reading; the part keeps it (if that translation is ready)."""
     item = lib.get_viewable_item(request.user, item_id)
     draft = composer.get_draft(request, create=True)
-    composer.add_item(draft, request.user, item)
-    return {"ok": True, "parts": draft.parts.count()}
+    part = composer.add_item(draft, request.user, item, lang=_loc(lang or locale))
+    return {"ok": True, "parts": draft.parts.count(), "draft": draft.pk, "lang": part.lang}
 
 
 @api.post("/composer/text")

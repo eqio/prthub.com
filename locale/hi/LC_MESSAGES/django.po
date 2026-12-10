@@ -75,6 +75,48 @@ msgstr "उपयोगकर्ता नाम या पासवर्ड �
 msgid "Something went wrong. Please try again."
 msgstr "कुछ गलत हो गया। कृपया फिर से प्रयास करें।"
 
+msgid "Add template to Composer"
+msgstr "टेम्पलेट को कंपोज़र में जोड़ें"
+
+msgid "Add with current values"
+msgstr "वर्तमान मानों के साथ जोड़ें"
+
+msgid "All languages"
+msgstr "सभी भाषाएं"
+
+msgid "Also show prompts not yet translated"
+msgstr "अभी अनूदित न हुए प्रॉम्प्ट भी दिखाएं"
+
+msgid "Browse all"
+msgstr "सभी देखें"
+
+msgid "Clear all"
+msgstr "सभी हटाएं"
+
+msgid "Filters"
+msgstr "फ़िल्टर"
+
+msgid "Preview"
+msgstr "पूर्वावलोकन"
+
+msgid "The template keeps its placeholders. Values you carry over stay on this device and fill the Composer preview."
+msgstr "टेम्पलेट अपने प्लेसहोल्डर रखता है। आपके लाए गए मान इसी डिवाइस पर रहते हैं और कंपोज़र पूर्वावलोकन भरते हैं।"
+
+msgid "Try one now"
+msgstr "अभी आज़माएं"
+
+msgid "Try:"
+msgstr "आज़माएं:"
+
+msgid "View other languages"
+msgstr "अन्य भाषाएं देखें"
+
+msgid "Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders."
+msgstr "पसंदीदा मूल टेम्पलेट का लिंक रखते हैं, इसलिए आपको हमेशा उसका नवीनतम प्रकाशित संस्करण मिलता है। इन्हें फ़ोल्डरों में व्यवस्थित करें।"
+
+msgid "Sign in to use it on every device. You come back here afterwards."
+msgstr "हर डिवाइस पर उपयोग करने के लिए साइन इन करें। उसके बाद आप यहीं लौटेंगे।"
+
 msgid "The entry is empty."
 msgstr "प्रविष्टि खाली है।"
 

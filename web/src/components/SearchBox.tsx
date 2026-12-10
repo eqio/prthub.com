@@ -7,7 +7,10 @@ import { useI18n } from "./I18nProvider";
 type Suggestion = { id: string; title: string };
 
 // Instant suggestions while typing; Enter searches; "/" or Ctrl/⌘+K focuses from anywhere.
-export function SearchBox({ initial = "", size = "md", autoFocus = false }: { initial?: string; size?: "md" | "lg"; autoFocus?: boolean }) {
+/** `keep`: filters to keep when a new query is submitted (the library passes its active industry, tags, type, …). */
+export function SearchBox({ initial = "", size = "md", autoFocus = false, keep }: {
+  initial?: string; size?: "md" | "lg"; autoFocus?: boolean; keep?: Record<string, string | undefined>;
+}) {
   const { locale, t } = useI18n();
   const router = useRouter();
   const [q, setQ] = useState(initial);
@@ -41,10 +44,16 @@ export function SearchBox({ initial = "", size = "md", autoFocus = false }: { in
     return () => { ctl.abort(); window.clearTimeout(h); };
   }, [q, locale]);
 
-  const go = (term: string) => { setOpen(false); router.push(`/${locale}/search?q=${encodeURIComponent(term.trim())}`); };
+  const go = (term: string) => {
+    setOpen(false);
+    const qs = new URLSearchParams();
+    for (const [k, v] of Object.entries(keep ?? {})) if (v && k !== "q" && k !== "page") qs.set(k, v);
+    if (term.trim()) qs.set("q", term.trim());
+    router.push(`/${locale}/search${qs.size ? `?${qs}` : ""}`);
+  };
   const big = size === "lg";
   return (
-    <form role="search" className="relative w-full" onSubmit={(e) => { e.preventDefault(); if (active >= 0 && items[active]) router.push(`/${locale}/p/${items[active].id}`); else if (q.trim()) go(q); }}>
+    <form role="search" className="relative w-full" onSubmit={(e) => { e.preventDefault(); if (active >= 0 && items[active]) router.push(`/${locale}/p/${items[active].id}/`); else if (q.trim() || keep) go(q); }}>
       <label htmlFor={`${listId}-q`} className="sr-only">{t("Search prompts")}</label>
       <Search aria-hidden className={`pointer-events-none absolute start-3.5 top-1/2 -translate-y-1/2 text-muted ${big ? "size-5" : "size-4"}`} />
       <input
@@ -66,7 +75,7 @@ export function SearchBox({ initial = "", size = "md", autoFocus = false }: { in
         <ul id={listId} role="listbox" className="absolute inset-x-0 top-full z-30 mt-1.5 overflow-hidden rounded-xl border border-line bg-surface py-1 shadow-lift">
           {items.map((s, i) => (
             <li key={s.id} id={`${listId}-${i}`} role="option" aria-selected={i === active}>
-              <a href={`/${locale}/p/${s.id}`} onMouseDown={(e) => { e.preventDefault(); router.push(`/${locale}/p/${s.id}`); }}
+              <a href={`/${locale}/p/${s.id}/`} onMouseDown={(e) => { e.preventDefault(); router.push(`/${locale}/p/${s.id}/`); }}
                  className={`block truncate px-4 py-2 text-[14px] ${i === active ? "bg-brand-50 text-brand-700" : "text-ink hover:bg-canvas"}`}>{s.title}</a>
             </li>
           ))}
