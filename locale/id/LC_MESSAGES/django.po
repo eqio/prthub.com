@@ -36,6 +36,36 @@ msgstr "Email terverifikasi. Kini dapat dipakai untuk pemulihan kata sandi."
 msgid "This verification link is invalid or has expired."
 msgstr "Tautan verifikasi ini tidak valid atau telah kedaluwarsa."
 
+msgid "Add at least one fragment first."
+msgstr "Tambahkan setidaknya satu fragmen terlebih dahulu."
+
+msgid "AI fusion is unavailable right now. The ordered original below is ready to edit and copy."
+msgstr "Penggabungan AI sedang tidak tersedia. Teks asli berurutan di bawah siap diedit dan disalin."
+
+msgid "The guest AI-fusion trial is used up. Sign in to continue; your selection is kept."
+msgstr "Uji coba penggabungan AI untuk tamu sudah habis. Masuk untuk melanjutkan; pilihan Anda tetap tersimpan."
+
+msgid "Today's guest AI quota is used up. Sign in to continue; your selection is kept."
+msgstr "Kuota AI tamu hari ini sudah habis. Masuk untuk melanjutkan; pilihan Anda tetap tersimpan."
+
+msgid "Too many guest requests from this network. Try again later or sign in."
+msgstr "Terlalu banyak permintaan tamu dari jaringan ini. Coba lagi nanti atau masuk."
+
+msgid "You reached your daily AI limit. The ordered original remains available."
+msgstr "Anda telah mencapai batas AI harian. Teks asli berurutan tetap tersedia."
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "Fragmen ditingkatkan ke revisi yang lebih baru."
+
+msgid "Same request as before: showing the existing result."
+msgstr "Permintaan sama seperti sebelumnya: menampilkan hasil yang ada."
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "Prompt gabungan diterima. Anda masih dapat mengubah, menyalin, atau menyimpannya."
+
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "Fuser ini berisi fragmen yang tidak publik sehingga tidak dapat dibagikan."
+
 msgid "Password"
 msgstr "Kata sandi"
 
@@ -60,20 +90,8 @@ msgstr "Dikonversi menjadi fragmen pribadi. Entri papan klip tidak berubah."
 msgid "Added to Composer"
 msgstr "Ditambahkan ke Komposer"
 
-msgid "Same request as before: showing the existing result."
-msgstr "Permintaan sama seperti sebelumnya: menampilkan hasil yang ada."
-
 msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
 msgstr "Periksa item yang ditandai sebelum menyimpan: teks terlindungi hilang atau bagian terkunci berubah."
-
-msgid "Fused prompt accepted. You can still edit, copy or save it."
-msgstr "Prompt gabungan diterima. Anda masih dapat mengubah, menyalin, atau menyimpannya."
-
-msgid "Fragment upgraded to the newer revision."
-msgstr "Fragmen ditingkatkan ke revisi yang lebih baru."
-
-msgid "This fuser contains fragments that are not public, so it cannot be shared."
-msgstr "Fuser ini berisi fragmen yang tidak publik sehingga tidak dapat dibagikan."
 
 msgid "Shared fuser copied to your composer."
 msgstr "Fuser bersama disalin ke Komposer Anda."

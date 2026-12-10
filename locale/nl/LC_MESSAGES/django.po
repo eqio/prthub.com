@@ -36,6 +36,36 @@ msgstr "E-mail geverifieerd. Je kunt hem nu gebruiken voor wachtwoordherstel."
 msgid "This verification link is invalid or has expired."
 msgstr "Deze verificatielink is ongeldig of verlopen."
 
+msgid "Add at least one fragment first."
+msgstr "Voeg eerst minstens één fragment toe."
+
+msgid "AI fusion is unavailable right now. The ordered original below is ready to edit and copy."
+msgstr "AI-samenvoegen is nu niet beschikbaar. Het geordende origineel hieronder kun je bewerken en kopiëren."
+
+msgid "The guest AI-fusion trial is used up. Sign in to continue; your selection is kept."
+msgstr "De AI-samenvoegproef voor gasten is opgebruikt. Log in om verder te gaan; je selectie blijft bewaard."
+
+msgid "Today's guest AI quota is used up. Sign in to continue; your selection is kept."
+msgstr "Het AI-quotum voor gasten is vandaag op. Log in om verder te gaan; je selectie blijft bewaard."
+
+msgid "Too many guest requests from this network. Try again later or sign in."
+msgstr "Te veel gastverzoeken vanaf dit netwerk. Probeer het later opnieuw of log in."
+
+msgid "You reached your daily AI limit. The ordered original remains available."
+msgstr "Je hebt je dagelijkse AI-limiet bereikt. Het geordende origineel blijft beschikbaar."
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "Fragment bijgewerkt naar de nieuwere revisie."
+
+msgid "Same request as before: showing the existing result."
+msgstr "Zelfde verzoek als eerder: het bestaande resultaat wordt getoond."
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "Samengevoegde prompt geaccepteerd. Je kunt hem nog bewerken, kopiëren of opslaan."
+
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "Deze fuser bevat niet-openbare fragmenten en kan daarom niet worden gedeeld."
+
 msgid "Password"
 msgstr "Wachtwoord"
 
@@ -60,20 +90,8 @@ msgstr "Omgezet naar privéfragment. Je klembordinvoer blijft ongewijzigd."
 msgid "Added to Composer"
 msgstr "Toegevoegd aan Composer"
 
-msgid "Same request as before: showing the existing result."
-msgstr "Zelfde verzoek als eerder: het bestaande resultaat wordt getoond."
-
 msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
 msgstr "Controleer de gemarkeerde punten voor het opslaan: beschermde tekst ontbreekt of een vergrendelde passage is gewijzigd."
-
-msgid "Fused prompt accepted. You can still edit, copy or save it."
-msgstr "Samengevoegde prompt geaccepteerd. Je kunt hem nog bewerken, kopiëren of opslaan."
-
-msgid "Fragment upgraded to the newer revision."
-msgstr "Fragment bijgewerkt naar de nieuwere revisie."
-
-msgid "This fuser contains fragments that are not public, so it cannot be shared."
-msgstr "Deze fuser bevat niet-openbare fragmenten en kan daarom niet worden gedeeld."
 
 msgid "Shared fuser copied to your composer."
 msgstr "De gedeelde fuser is naar je Composer gekopieerd."

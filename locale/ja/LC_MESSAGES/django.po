@@ -36,6 +36,36 @@ msgstr "メールを確認しました。パスワード再設定に使用でき
 msgid "This verification link is invalid or has expired."
 msgstr "この確認リンクは無効か、期限切れです。"
 
+msgid "Add at least one fragment first."
+msgstr "まず断片を 1 つ以上追加してください。"
+
+msgid "AI fusion is unavailable right now. The ordered original below is ready to edit and copy."
+msgstr "AI 融合は現在利用できません。下の並べた原文はそのまま編集・コピーできます。"
+
+msgid "The guest AI-fusion trial is used up. Sign in to continue; your selection is kept."
+msgstr "ゲスト向け AI 融合のお試し回数を使い切りました。続けるにはサインインしてください。選択内容は保持されます。"
+
+msgid "Today's guest AI quota is used up. Sign in to continue; your selection is kept."
+msgstr "本日のゲスト向け AI 枠を使い切りました。続けるにはサインインしてください。選択内容は保持されます。"
+
+msgid "Too many guest requests from this network. Try again later or sign in."
+msgstr "このネットワークからのゲストリクエストが多すぎます。しばらくしてから再試行するか、サインインしてください。"
+
+msgid "You reached your daily AI limit. The ordered original remains available."
+msgstr "本日の AI 利用上限に達しました。並べた原文は引き続き使えます。"
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "フラグメントを新しいリビジョンに更新しました。"
+
+msgid "Same request as before: showing the existing result."
+msgstr "前回と同じリクエストです。既存の結果を表示します。"
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "統合したプロンプトを承認しました。編集・コピー・保存は引き続き可能です。"
+
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "この融合器には非公開のフラグメントが含まれているため、共有できません。"
+
 msgid "Password"
 msgstr "パスワード"
 
@@ -60,20 +90,8 @@ msgstr "非公開フラグメントに変換しました。クリップボード
 msgid "Added to Composer"
 msgstr "コンポーザーに追加しました"
 
-msgid "Same request as before: showing the existing result."
-msgstr "前回と同じリクエストです。既存の結果を表示します。"
-
 msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
 msgstr "保存前に警告を確認してください。保護されたテキストが欠けているか、ロックした箇所が変更されています。"
-
-msgid "Fused prompt accepted. You can still edit, copy or save it."
-msgstr "統合したプロンプトを承認しました。編集・コピー・保存は引き続き可能です。"
-
-msgid "Fragment upgraded to the newer revision."
-msgstr "フラグメントを新しいリビジョンに更新しました。"
-
-msgid "This fuser contains fragments that are not public, so it cannot be shared."
-msgstr "この融合器には非公開のフラグメントが含まれているため、共有できません。"
 
 msgid "Shared fuser copied to your composer."
 msgstr "共有された融合器をあなたのコンポーザーにコピーしました。"

@@ -17,7 +17,7 @@ const sizes: Record<Size, string> = {
 };
 export const buttonClass = (variant: Variant = "secondary", size: Size = "md", extra?: string) =>
   clsx("inline-flex select-none items-center justify-center whitespace-nowrap font-semibold transition-colors",
-       "disabled:cursor-not-allowed disabled:opacity-50", variants[variant], sizes[size], extra);
+       "disabled:cursor-not-allowed disabled:opacity-50 [&_svg]:shrink-0", variants[variant], sizes[size], extra);
 
 export function Button({ variant, size, className, ...p }: ComponentProps<"button"> & { variant?: Variant; size?: Size }) {
   return <button type="button" {...p} className={buttonClass(variant, size, className)} />;

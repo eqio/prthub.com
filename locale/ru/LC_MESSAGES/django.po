@@ -36,6 +36,36 @@ msgstr "Почта подтверждена. Теперь её можно исп
 msgid "This verification link is invalid or has expired."
 msgstr "Ссылка для подтверждения недействительна или устарела."
 
+msgid "Add at least one fragment first."
+msgstr "Сначала добавьте хотя бы один фрагмент."
+
+msgid "AI fusion is unavailable right now. The ordered original below is ready to edit and copy."
+msgstr "Объединение с помощью ИИ сейчас недоступно. Упорядоченный оригинал ниже можно редактировать и копировать."
+
+msgid "The guest AI-fusion trial is used up. Sign in to continue; your selection is kept."
+msgstr "Гостевая пробная версия объединения с ИИ исчерпана. Войдите, чтобы продолжить; ваш выбор сохранится."
+
+msgid "Today's guest AI quota is used up. Sign in to continue; your selection is kept."
+msgstr "Дневная гостевая квота ИИ исчерпана. Войдите, чтобы продолжить; ваш выбор сохранится."
+
+msgid "Too many guest requests from this network. Try again later or sign in."
+msgstr "Слишком много гостевых запросов из этой сети. Повторите попытку позже или войдите."
+
+msgid "You reached your daily AI limit. The ordered original remains available."
+msgstr "Вы достигли дневного лимита ИИ. Упорядоченный оригинал по-прежнему доступен."
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "Фрагмент обновлён до более новой ревизии."
+
+msgid "Same request as before: showing the existing result."
+msgstr "Тот же запрос: показан существующий результат."
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "Объединённый промпт принят. Его по-прежнему можно изменить, скопировать или сохранить."
+
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "В этом фьюзере есть непубличные фрагменты, поэтому им нельзя поделиться."
+
 msgid "Password"
 msgstr "Пароль"
 
@@ -60,20 +90,8 @@ msgstr "Преобразовано в личный фрагмент. Запис�
 msgid "Added to Composer"
 msgstr "Добавлено в конструктор"
 
-msgid "Same request as before: showing the existing result."
-msgstr "Тот же запрос: показан существующий результат."
-
 msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
 msgstr "Проверьте отмеченные пункты перед сохранением: отсутствует защищённый текст или изменён заблокированный фрагмент."
-
-msgid "Fused prompt accepted. You can still edit, copy or save it."
-msgstr "Объединённый промпт принят. Его по-прежнему можно изменить, скопировать или сохранить."
-
-msgid "Fragment upgraded to the newer revision."
-msgstr "Фрагмент обновлён до более новой ревизии."
-
-msgid "This fuser contains fragments that are not public, so it cannot be shared."
-msgstr "В этом фьюзере есть непубличные фрагменты, поэтому им нельзя поделиться."
 
 msgid "Shared fuser copied to your composer."
 msgstr "Общий фьюзер скопирован в ваш конструктор."

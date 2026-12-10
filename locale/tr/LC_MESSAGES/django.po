@@ -36,6 +36,36 @@ msgstr "E-posta doğrulandı. Artık şifre kurtarma için kullanılabilir."
 msgid "This verification link is invalid or has expired."
 msgstr "Bu doğrulama bağlantısı geçersiz veya süresi dolmuş."
 
+msgid "Add at least one fragment first."
+msgstr "Önce en az bir parça ekleyin."
+
+msgid "AI fusion is unavailable right now. The ordered original below is ready to edit and copy."
+msgstr "Yapay zekâ birleştirme şu anda kullanılamıyor. Aşağıdaki sıralı orijinal düzenlenip kopyalanabilir."
+
+msgid "The guest AI-fusion trial is used up. Sign in to continue; your selection is kept."
+msgstr "Misafir yapay zekâ birleştirme denemesi bitti. Devam etmek için oturum açın; seçiminiz korunur."
+
+msgid "Today's guest AI quota is used up. Sign in to continue; your selection is kept."
+msgstr "Bugünkü misafir yapay zekâ kotası doldu. Devam etmek için oturum açın; seçiminiz korunur."
+
+msgid "Too many guest requests from this network. Try again later or sign in."
+msgstr "Bu ağdan çok fazla misafir isteği geldi. Daha sonra yeniden deneyin veya oturum açın."
+
+msgid "You reached your daily AI limit. The ordered original remains available."
+msgstr "Günlük yapay zekâ sınırınıza ulaştınız. Sıralı orijinal kullanılabilir olmaya devam ediyor."
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "Parça daha yeni revizyona yükseltildi."
+
+msgid "Same request as before: showing the existing result."
+msgstr "Önceki istekle aynı: mevcut sonuç gösteriliyor."
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "Birleştirilmiş istem kabul edildi. Hâlâ düzenleyebilir, kopyalayabilir veya kaydedebilirsiniz."
+
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "Bu birleştirici herkese açık olmayan parçalar içeriyor, bu yüzden paylaşılamaz."
+
 msgid "Password"
 msgstr "Parola"
 
@@ -60,20 +90,8 @@ msgstr "Özel parçaya dönüştürüldü. Pano girdiniz değişmedi."
 msgid "Added to Composer"
 msgstr "Birleştiriciye eklendi"
 
-msgid "Same request as before: showing the existing result."
-msgstr "Önceki istekle aynı: mevcut sonuç gösteriliyor."
-
 msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
 msgstr "Kaydetmeden önce işaretli öğeleri kontrol edin: korumalı metin eksik veya kilitli bir bölüm değişmiş."
-
-msgid "Fused prompt accepted. You can still edit, copy or save it."
-msgstr "Birleştirilmiş istem kabul edildi. Hâlâ düzenleyebilir, kopyalayabilir veya kaydedebilirsiniz."
-
-msgid "Fragment upgraded to the newer revision."
-msgstr "Parça daha yeni revizyona yükseltildi."
-
-msgid "This fuser contains fragments that are not public, so it cannot be shared."
-msgstr "Bu birleştirici herkese açık olmayan parçalar içeriyor, bu yüzden paylaşılamaz."
 
 msgid "Shared fuser copied to your composer."
 msgstr "Paylaşılan birleştirici birleştiricinize kopyalandı."

@@ -7,10 +7,10 @@ import { SearchBox } from "./SearchBox";
 import { buttonClass } from "./ui";
 
 export function Header({ locale, t, user, names }: { locale: Locale; t: T; user: Meta["user"]; names: Record<string, string> }) {
-  // Composer, favorites and clipboard are still Django pages: plain <a> (no client routing or RSC prefetch).
+  // Favorites and clipboard are still Django pages: plain <a> (no client routing or RSC prefetch).
   const nav: [string, string, boolean][] = [
     [t("Library"), `/${locale}/search`, true],
-    [t("Composer"), `/${locale}/composer/`, false],
+    [t("Composer"), `/${locale}/composer/`, true],
     [t("Favorites"), `/${locale}/favorites/`, false],
     [t("My Clipboard"), `/${locale}/clipboard/`, false],
   ];

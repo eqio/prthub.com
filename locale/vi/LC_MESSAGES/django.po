@@ -36,6 +36,36 @@ msgstr "Đã xác minh email. Bạn có thể dùng nó để khôi phục mật
 msgid "This verification link is invalid or has expired."
 msgstr "Liên kết xác minh không hợp lệ hoặc đã hết hạn."
 
+msgid "Add at least one fragment first."
+msgstr "Hãy thêm ít nhất một đoạn trước."
+
+msgid "AI fusion is unavailable right now. The ordered original below is ready to edit and copy."
+msgstr "Hợp nhất bằng AI hiện không khả dụng. Bản gốc đã sắp xếp bên dưới có thể chỉnh sửa và sao chép."
+
+msgid "The guest AI-fusion trial is used up. Sign in to continue; your selection is kept."
+msgstr "Lượt dùng thử hợp nhất AI cho khách đã hết. Hãy đăng nhập để tiếp tục; lựa chọn của bạn được giữ lại."
+
+msgid "Today's guest AI quota is used up. Sign in to continue; your selection is kept."
+msgstr "Hạn mức AI cho khách hôm nay đã hết. Hãy đăng nhập để tiếp tục; lựa chọn của bạn được giữ lại."
+
+msgid "Too many guest requests from this network. Try again later or sign in."
+msgstr "Có quá nhiều yêu cầu của khách từ mạng này. Hãy thử lại sau hoặc đăng nhập."
+
+msgid "You reached your daily AI limit. The ordered original remains available."
+msgstr "Bạn đã đạt giới hạn AI hằng ngày. Bản gốc đã sắp xếp vẫn dùng được."
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "Đã nâng cấp đoạn lên bản sửa đổi mới hơn."
+
+msgid "Same request as before: showing the existing result."
+msgstr "Yêu cầu giống lần trước: hiển thị kết quả hiện có."
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "Đã chấp nhận prompt hợp nhất. Bạn vẫn có thể sửa, sao chép hoặc lưu."
+
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "Fuser này chứa các đoạn không công khai nên không thể chia sẻ."
+
 msgid "Password"
 msgstr "Mật khẩu"
 
@@ -60,20 +90,8 @@ msgstr "Đã chuyển thành đoạn riêng tư. Mục trong bảng nhớ tạm 
 msgid "Added to Composer"
 msgstr "Đã thêm vào trình soạn"
 
-msgid "Same request as before: showing the existing result."
-msgstr "Yêu cầu giống lần trước: hiển thị kết quả hiện có."
-
 msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
 msgstr "Hãy kiểm tra các mục được đánh dấu trước khi lưu: thiếu văn bản được bảo vệ hoặc đoạn bị khóa đã thay đổi."
-
-msgid "Fused prompt accepted. You can still edit, copy or save it."
-msgstr "Đã chấp nhận prompt hợp nhất. Bạn vẫn có thể sửa, sao chép hoặc lưu."
-
-msgid "Fragment upgraded to the newer revision."
-msgstr "Đã nâng cấp đoạn lên bản sửa đổi mới hơn."
-
-msgid "This fuser contains fragments that are not public, so it cannot be shared."
-msgstr "Fuser này chứa các đoạn không công khai nên không thể chia sẻ."
 
 msgid "Shared fuser copied to your composer."
 msgstr "Đã sao chép fuser được chia sẻ vào trình soạn của bạn."

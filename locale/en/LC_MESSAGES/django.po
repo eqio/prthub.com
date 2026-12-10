@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-09 18:19+0000\n"
+"POT-Creation-Date: 2026-12-10 01:25+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -62,6 +62,54 @@ msgstr ""
 msgid "This verification link is invalid or has expired."
 msgstr ""
 
+#: apps/api/api.py:316 apps/composer/views.py:19
+msgid "Add at least one fragment first."
+msgstr ""
+
+#: apps/api/api.py:317 apps/composer/views.py:20
+msgid ""
+"AI fusion is unavailable right now. The ordered original below is ready to "
+"edit and copy."
+msgstr ""
+
+#: apps/api/api.py:318 apps/composer/views.py:21
+msgid ""
+"The guest AI-fusion trial is used up. Sign in to continue; your selection is "
+"kept."
+msgstr ""
+
+#: apps/api/api.py:319 apps/composer/views.py:22
+msgid ""
+"Today's guest AI quota is used up. Sign in to continue; your selection is "
+"kept."
+msgstr ""
+
+#: apps/api/api.py:320 apps/composer/views.py:23
+msgid "Too many guest requests from this network. Try again later or sign in."
+msgstr ""
+
+#: apps/api/api.py:321 apps/composer/views.py:24
+msgid ""
+"You reached your daily AI limit. The ordered original remains available."
+msgstr ""
+
+#: apps/api/api.py:495 apps/composer/views.py:180
+msgid "Fragment upgraded to the newer revision."
+msgstr ""
+
+#: apps/api/api.py:527 apps/composer/views.py:153
+msgid "Same request as before: showing the existing result."
+msgstr ""
+
+#: apps/api/api.py:540 apps/composer/views.py:171
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr ""
+
+#: apps/api/api.py:593 apps/composer/views.py:228
+msgid ""
+"This fuser contains fragments that are not public, so it cannot be shared."
+msgstr ""
+
 #: apps/api/web_strings.py:6
 msgid "Password"
 msgstr ""
@@ -91,42 +139,25 @@ msgstr ""
 msgid "Converted to a private fragment. Your clipboard entry is unchanged."
 msgstr ""
 
-#: apps/composer/views.py:60
+#: apps/composer/views.py:61
 msgid "Added to Composer"
 msgstr ""
 
-#: apps/composer/views.py:152
-msgid "Same request as before: showing the existing result."
-msgstr ""
-
-#: apps/composer/views.py:168
+#: apps/composer/views.py:169
 msgid ""
 "Check the flagged items before saving: some protected text is missing or a "
 "locked passage changed."
 msgstr ""
 
-#: apps/composer/views.py:170
-msgid "Fused prompt accepted. You can still edit, copy or save it."
-msgstr ""
-
-#: apps/composer/views.py:179
-msgid "Fragment upgraded to the newer revision."
-msgstr ""
-
-#: apps/composer/views.py:227
-msgid ""
-"This fuser contains fragments that are not public, so it cannot be shared."
-msgstr ""
-
-#: apps/composer/views.py:251
+#: apps/composer/views.py:252
 msgid "Shared fuser copied to your composer."
 msgstr ""
 
-#: apps/composer/views.py:276
+#: apps/composer/views.py:277
 msgid "The fused draft is flagged. Fix it, or confirm saving anyway."
 msgstr ""
 
-#: apps/composer/views.py:278
+#: apps/composer/views.py:279
 msgid "Composition saved privately."
 msgstr ""
 
@@ -837,81 +868,81 @@ msgstr ""
 msgid "Ordered original"
 msgstr ""
 
-#: templates/composer/_workspace.html:78 templates/composer/_workspace.html:105
+#: templates/composer/_workspace.html:78 templates/composer/_workspace.html:106
 msgid "Fuse with AI"
 msgstr ""
 
-#: templates/composer/_workspace.html:80
+#: templates/composer/_workspace.html:81
 msgid "Always available — no AI needed."
 msgstr ""
 
-#: templates/composer/_workspace.html:83 templates/library/_rendition.html:12
+#: templates/composer/_workspace.html:84 templates/library/_rendition.html:12
 msgid "Preview with your values"
 msgstr ""
 
-#: templates/composer/_workspace.html:84 templates/composer/shared.html:12
+#: templates/composer/_workspace.html:85 templates/composer/shared.html:12
 msgid "Copy ordered original"
 msgstr ""
 
-#: templates/composer/_workspace.html:89
+#: templates/composer/_workspace.html:90
 msgid "Fusing… the ordered original stays available above."
 msgstr ""
 
-#: templates/composer/_workspace.html:90
+#: templates/composer/_workspace.html:91
 msgid "Fusion did not complete:"
 msgstr ""
 
-#: templates/composer/_workspace.html:90
+#: templates/composer/_workspace.html:91
 msgid "Copy or edit the ordered original instead."
 msgstr ""
 
-#: templates/composer/_workspace.html:92
+#: templates/composer/_workspace.html:93
 msgid "All protected text and locked passages are present."
 msgstr ""
 
-#: templates/composer/_workspace.html:93
+#: templates/composer/_workspace.html:94
 msgid "Check before confirming:"
 msgstr ""
 
-#: templates/composer/_workspace.html:94
+#: templates/composer/_workspace.html:95
 msgid "locked passage missing"
 msgstr ""
 
-#: templates/composer/_workspace.html:94
+#: templates/composer/_workspace.html:95
 msgid "English version missing"
 msgstr ""
 
-#: templates/composer/_workspace.html:95
+#: templates/composer/_workspace.html:96
 msgid "Your conflict decisions were applied."
 msgstr ""
 
-#: templates/composer/_workspace.html:96
+#: templates/composer/_workspace.html:97
 msgid "Fused draft (editable)"
 msgstr ""
 
-#: templates/composer/_workspace.html:99
+#: templates/composer/_workspace.html:100
 msgid "Copy fused prompt"
 msgstr ""
 
-#: templates/composer/_workspace.html:100
+#: templates/composer/_workspace.html:101
 msgid "Accept edits"
 msgstr ""
 
-#: templates/composer/_workspace.html:103
+#: templates/composer/_workspace.html:104
 msgid ""
 "AI merges the ordered fragments into one coherent prompt. Protected terms, "
 "numbers and locked passages are checked afterwards."
 msgstr ""
 
-#: templates/composer/_workspace.html:105
+#: templates/composer/_workspace.html:106
 msgid "Fuse again (same request)"
 msgstr ""
 
-#: templates/composer/_workspace.html:106
+#: templates/composer/_workspace.html:107
 msgid "Regenerate (new request)"
 msgstr ""
 
-#: templates/composer/_workspace.html:107
+#: templates/composer/_workspace.html:108
 msgid "AI is not configured; copying the ordered original still works."
 msgstr ""
 

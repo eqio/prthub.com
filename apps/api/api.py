@@ -9,6 +9,7 @@ from django.contrib.auth import authenticate, login, logout
 from django.core.paginator import Paginator
 from django.http import Http404
 from django.middleware.csrf import get_token
+from django.utils import translation
 from django.views.decorators.csrf import csrf_exempt, csrf_protect, ensure_csrf_cookie
 from ninja import NinjaAPI, Router, Schema
 from ninja.decorators import decorate_view
@@ -303,15 +304,302 @@ def clipboard_delete(request, clip_id: int):
 
 
 # ---------- composer ----------
+# The visitor's current fuser lives in the Django session (guests too). Every call returns the whole composer state,
+# so the web app never has to merge partial updates. Text of private fragments is only returned to someone who can
+# view them (parts are pinned to revisions the visitor could see when adding them).
+from django.utils.translation import gettext_noop  # noqa: E402
+
+from apps.composer import services as composer  # noqa: E402
+from apps.composer.models import ComposerPart, FusionRun  # noqa: E402
+
+REFUSALS = {
+    "empty": gettext_noop("Add at least one fragment first."),
+    "unavailable": gettext_noop("AI fusion is unavailable right now. The ordered original below is ready to edit and copy."),
+    "guest_allowance": gettext_noop("The guest AI-fusion trial is used up. Sign in to continue; your selection is kept."),
+    "guest_daily_quota": gettext_noop("Today's guest AI quota is used up. Sign in to continue; your selection is kept."),
+    "guest_rate": gettext_noop("Too many guest requests from this network. Try again later or sign in."),
+    "user_quota": gettext_noop("You reached your daily AI limit. The ordered original remains available."),
+}
+
+
+class TextIn(Schema):
+    text: str
+
+
+class PartPatch(Schema):
+    text: Optional[str] = None
+    keep_verbatim: Optional[bool] = None
+
+
+class MoveIn(Schema):
+    direction: str
+
+
+class ReorderIn(Schema):
+    ids: list[int]
+
+
+class SettingsIn(Schema):
+    title: str = ""
+    goal: str = ""
+    variables: list[VariableOut] = []
+
+
+class FuseIn(Schema):
+    decisions: dict[str, str] = {}
+    regenerate: bool = False
+
+
+class SaveIn(Schema):
+    use: str = "assembly"
+    title: str = ""
+    confirm_flagged: bool = False
+
+
+class ShareIn(Schema):
+    on: bool
+
+
+def _ui(locale: Optional[str]) -> str:
+    return locale if locale in launch.LOCALE_CODES else launch.DEFAULT_LOCALE
+
+
+def _run_out(run):
+    if run is None:
+        return None
+    return {"id": run.pk, "state": run.state, "result_text": run.result_text, "error": run.error,
+            "validation": run.validation or {}, "conflicts": run.conflicts or [],
+            "conflict_choices": run.conflict_choices or {}, "languages": run.languages or []}
+
+
+def _state(request, loc, notice="", draft=None):
+    from django.urls import reverse
+    from apps.ai.providers import provider_available
+    user = request.user
+    draft = draft if draft is not None else composer.get_draft(request)
+    out = {"signed_in": user.is_authenticated, "ai_available": provider_available(), "notice": notice,
+           "draft": None, "parts": [], "assembled": "", "conflicts": [], "upgrades": [], "run": None, "fusers": []}
+    if user.is_authenticated:
+        out["fusers"] = [{"id": d.pk, "title": d.title, "favorite": d.favorite, "parts": d.n_parts}
+                         for d in composer.list_drafts(user)[:50]]
+    if draft is None:
+        return out
+    parts = composer.parts_of(draft)
+    with translation.override(loc):
+        share_url = reverse("composer:shared", args=[draft.share_token]) if draft.share_token else ""
+    run = draft.fusion_run
+    out.update({
+        "draft": {"id": draft.pk, "title": draft.title, "goal": draft.goal, "variables": draft.variables or [],
+                  "favorite": draft.favorite, "share_url": share_url, "item_id": draft.item_id,
+                  "fused_text": draft.fused_text, "fused_ok": composer.fused_ok(draft),
+                  "owned": draft.owner_id is not None},
+        "parts": [{"id": p.pk, "kind": p.kind, "keep_verbatim": p.keep_verbatim,
+                   "text": p.text if p.kind == ComposerPart.TEXT else p.revision.body,
+                   "title": p.revision.title if p.revision_id else "",
+                   "item_id": p.revision.item_id if p.revision_id else None,
+                   "revision": p.revision.number if p.revision_id else None,
+                   "author": p.revision.item.owner.username if p.revision_id else ""} for p in parts],
+        "assembled": composer.assemble(draft),
+        "conflicts": composer.conflicts_for(draft),
+        "upgrades": [{"part": u["part"].pk, "title": u["part"].revision.title, "from": u["part"].revision.number,
+                      "to": u["latest"].number, "diff": u["diff"]}
+                     for u in (composer.upgrades_for(draft, user) if user.is_authenticated else [])],
+        "run": _run_out(run),
+    })
+    return out
+
+
+def _draft(request):
+    d = composer.get_draft(request)
+    if d is None:
+        raise Http404
+    return d
+
+
+def _part(draft, part_id):
+    p = draft.parts.filter(pk=part_id).first()
+    if p is None:
+        raise Http404
+    return p
+
+
+@api.get("/composer")
+def composer_state(request, locale: str = "en"):
+    return _state(request, _ui(locale))
+
+
 @api.post("/composer/add/{item_id}")
 @decorate_view(csrf_protect)
-def composer_add(request, item_id: str):
+def composer_add(request, item_id: str, locale: str = "en"):
     """Add a viewable item to the visitor's current fuser (works signed out too: the draft lives in the session)."""
-    from apps.composer import services as composer
     item = lib.get_viewable_item(request.user, item_id)
     draft = composer.get_draft(request, create=True)
     composer.add_item(draft, request.user, item)
     return {"ok": True, "parts": draft.parts.count()}
+
+
+@api.post("/composer/text")
+@decorate_view(csrf_protect)
+def composer_text(request, data: TextIn, locale: str = "en"):
+    draft = composer.get_draft(request, create=True)
+    if data.text.strip():
+        composer.add_text(draft, data.text[:20000])
+    return _state(request, _ui(locale), draft=draft)
+
+
+@api.patch("/composer/parts/{part_id}")
+@decorate_view(csrf_protect)
+def composer_part_update(request, part_id: int, data: PartPatch, locale: str = "en"):
+    draft = _draft(request)
+    p = _part(draft, part_id)
+    upd = {}
+    if data.text is not None and p.kind == ComposerPart.TEXT:
+        upd["text"] = data.text[:20000]
+    if data.keep_verbatim is not None:
+        upd["keep_verbatim"] = data.keep_verbatim
+    if upd:
+        ComposerPart.objects.filter(pk=p.pk).update(**upd)
+    return _state(request, _ui(locale), draft=draft)
+
+
+@api.delete("/composer/parts/{part_id}")
+@decorate_view(csrf_protect)
+def composer_part_delete(request, part_id: int, locale: str = "en"):
+    draft = _draft(request)
+    _part(draft, part_id).delete()
+    return _state(request, _ui(locale), draft=draft)
+
+
+@api.post("/composer/parts/{part_id}/move")
+@decorate_view(csrf_protect)
+def composer_move(request, part_id: int, data: MoveIn, locale: str = "en"):
+    draft = _draft(request)
+    if data.direction not in ("up", "down"):
+        raise HttpError(400, "direction")
+    composer.move(draft, part_id, data.direction)
+    return _state(request, _ui(locale), draft=draft)
+
+
+@api.post("/composer/reorder")
+@decorate_view(csrf_protect)
+def composer_reorder(request, data: ReorderIn, locale: str = "en"):
+    draft = _draft(request)
+    composer.reorder(draft, data.ids)
+    return _state(request, _ui(locale), draft=draft)
+
+
+@api.post("/composer/parts/{part_id}/upgrade", auth=django_auth)
+def composer_upgrade(request, part_id: int, locale: str = "en"):
+    draft = _draft(request)
+    composer.upgrade_part(draft, request.user, part_id)
+    with translation.override(_ui(locale)):
+        notice = translation.gettext("Fragment upgraded to the newer revision.")
+    return _state(request, _ui(locale), notice=notice, draft=draft)
+
+
+@api.put("/composer/settings")
+@decorate_view(csrf_protect)
+def composer_settings(request, data: SettingsIn, locale: str = "en"):
+    draft = composer.get_draft(request, create=True)
+    seen, variables = set(), []
+    for v in data.variables:
+        n = v.name.strip().strip("{} ")[:60]
+        if n and n not in seen:
+            seen.add(n)
+            variables.append({"name": n, "description": v.description.strip()[:200]})
+    draft.title, draft.goal, draft.variables = data.title[:300], data.goal[:4000], variables
+    draft.save()
+    return _state(request, _ui(locale), draft=draft)
+
+
+@api.post("/composer/fuse")
+@decorate_view(csrf_protect)
+def composer_fuse(request, data: FuseIn, locale: str = "en"):
+    """Queue an AI fusion (budget-checked). Output is the UI language plus English; English alone for English."""
+    loc = _ui(locale)
+    draft = _draft(request)
+    decisions = {k: v for k, v in data.decisions.items() if v in ("a", "b")}
+    with translation.override(loc):
+        try:
+            run, created = composer.request_fusion(request, draft, decisions=decisions, regenerate=data.regenerate)
+        except composer.FusionRefused as e:
+            return _state(request, loc, notice=translation.gettext(REFUSALS.get(str(e), "AI fusion is unavailable.")),
+                          draft=draft)
+        notice = (translation.gettext("Same request as before: showing the existing result.")
+                  if not created and run.state == FusionRun.READY else "")
+    return _state(request, loc, notice=notice, draft=draft)
+
+
+@api.post("/composer/accept")
+@decorate_view(csrf_protect)
+def composer_accept(request, data: TextIn, locale: str = "en"):
+    loc = _ui(locale)
+    draft = _draft(request)
+    report = composer.accept_text(draft, data.text[:60000])
+    with translation.override(loc):
+        notice = translation.gettext(
+            "Fused prompt accepted. You can still edit, copy or save it." if report["ok"] else
+            "Check the flagged items before saving: some protected text is missing or a locked passage changed.")
+    return _state(request, loc, notice=notice, draft=draft)
+
+
+@api.post("/composer/save", auth=django_auth)
+def composer_save(request, data: SaveIn, locale: str = "en"):
+    draft = _draft(request)
+    use_fused = data.use == "fused"
+    if use_fused and not composer.fused_ok(draft) and not data.confirm_flagged:
+        raise HttpError(409, "flagged")
+    item = composer.save_composition(draft, request.user, use_fused, data.title)
+    return {"id": item.pk}
+
+
+@api.post("/composer/new")
+@decorate_view(csrf_protect)
+def composer_new(request, locale: str = "en"):
+    return _state(request, _ui(locale), draft=composer.new_draft(request))
+
+
+@api.post("/composer/clear")
+@decorate_view(csrf_protect)
+def composer_clear(request, locale: str = "en"):
+    request.session.pop(composer.SESSION_KEY, None)
+    return _state(request, _ui(locale))
+
+
+@api.post("/composer/fusers/{draft_id}/switch", auth=django_auth)
+def composer_switch(request, draft_id: int, locale: str = "en"):
+    d = composer.own_draft_or_404(request, draft_id)
+    request.session[composer.SESSION_KEY] = d.pk
+    return _state(request, _ui(locale), draft=d)
+
+
+@api.post("/composer/fusers/{draft_id}/favorite", auth=django_auth)
+def composer_favorite(request, draft_id: int, locale: str = "en"):
+    d = composer.own_draft_or_404(request, draft_id)
+    d.favorite = not d.favorite
+    d.save(update_fields=["favorite"])
+    return _state(request, _ui(locale))
+
+
+@api.post("/composer/fusers/{draft_id}/share", auth=django_auth)
+def composer_share(request, draft_id: int, data: ShareIn, locale: str = "en"):
+    loc = _ui(locale)
+    d = composer.own_draft_or_404(request, draft_id)
+    try:
+        composer.set_shared(d, data.on)
+    except composer.FusionRefused:
+        with translation.override(loc):
+            return _state(request, loc, notice=translation.gettext(
+                "This fuser contains fragments that are not public, so it cannot be shared."))
+    return _state(request, loc)
+
+
+@api.get("/composer/find")
+def composer_find(request, q: str = "", locale: str = "en"):
+    """Quick find for the composer: library items (public + own) and clipboard entries. No model calls."""
+    hits, clips = composer.quick_find(request.user, q, _loc(locale))
+    return {"items": [{"id": h["item"].pk, "title": h["title"], "body": h["body"], "kind": h["kind"]} for h in hits],
+            "clips": [{"id": c.pk, "title": c.title, "body": c.body} for c in clips]}
 
 
 # ---------- analytics ----------

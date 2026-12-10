@@ -36,6 +36,36 @@ msgstr "E-mail verificado. Já pode usá-lo para recuperar a palavra-passe."
 msgid "This verification link is invalid or has expired."
 msgstr "Esta ligação de verificação é inválida ou expirou."
 
+msgid "Add at least one fragment first."
+msgstr "Adicione primeiro pelo menos um fragmento."
+
+msgid "AI fusion is unavailable right now. The ordered original below is ready to edit and copy."
+msgstr "A fusão com IA não está disponível de momento. O original ordenado abaixo pode ser editado e copiado."
+
+msgid "The guest AI-fusion trial is used up. Sign in to continue; your selection is kept."
+msgstr "O teste de fusão com IA para convidados esgotou-se. Inicie sessão para continuar; a sua seleção é mantida."
+
+msgid "Today's guest AI quota is used up. Sign in to continue; your selection is kept."
+msgstr "A quota diária de IA para convidados esgotou-se. Inicie sessão para continuar; a sua seleção é mantida."
+
+msgid "Too many guest requests from this network. Try again later or sign in."
+msgstr "Demasiados pedidos de convidados a partir desta rede. Tente mais tarde ou inicie sessão."
+
+msgid "You reached your daily AI limit. The ordered original remains available."
+msgstr "Atingiu o seu limite diário de IA. O original ordenado continua disponível."
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "Fragmento atualizado para a revisão mais recente."
+
+msgid "Same request as before: showing the existing result."
+msgstr "Mesmo pedido de antes: a mostrar o resultado existente."
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "Prompt fundido aceite. Ainda pode editá-lo, copiá-lo ou guardá-lo."
+
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "Este fusor contém fragmentos não públicos, por isso não pode ser partilhado."
+
 msgid "Password"
 msgstr "Palavra-passe"
 
@@ -60,20 +90,8 @@ msgstr "Convertido em fragmento privado. A entrada da área de transferência n�
 msgid "Added to Composer"
 msgstr "Adicionado ao compositor"
 
-msgid "Same request as before: showing the existing result."
-msgstr "Mesmo pedido de antes: a mostrar o resultado existente."
-
 msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
 msgstr "Verifique os itens assinalados antes de guardar: falta texto protegido ou uma passagem bloqueada foi alterada."
-
-msgid "Fused prompt accepted. You can still edit, copy or save it."
-msgstr "Prompt fundido aceite. Ainda pode editá-lo, copiá-lo ou guardá-lo."
-
-msgid "Fragment upgraded to the newer revision."
-msgstr "Fragmento atualizado para a revisão mais recente."
-
-msgid "This fuser contains fragments that are not public, so it cannot be shared."
-msgstr "Este fusor contém fragmentos não públicos, por isso não pode ser partilhado."
 
 msgid "Shared fuser copied to your composer."
 msgstr "O fusor partilhado foi copiado para o seu compositor."

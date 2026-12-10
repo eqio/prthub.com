@@ -36,6 +36,36 @@ msgstr "تم التحقق من البريد. يمكنك الآن استخدام�
 msgid "This verification link is invalid or has expired."
 msgstr "رابط التحقق غير صالح أو منتهي الصلاحية."
 
+msgid "Add at least one fragment first."
+msgstr "أضف جزءًا واحدًا على الأقل أولًا."
+
+msgid "AI fusion is unavailable right now. The ordered original below is ready to edit and copy."
+msgstr "الدمج بالذكاء الاصطناعي غير متاح حاليًا. النص الأصلي المرتّب أدناه جاهز للتحرير والنسخ."
+
+msgid "The guest AI-fusion trial is used up. Sign in to continue; your selection is kept."
+msgstr "انتهت تجربة الدمج بالذكاء الاصطناعي للضيوف. سجّل الدخول للمتابعة؛ سيُحتفظ باختيارك."
+
+msgid "Today's guest AI quota is used up. Sign in to continue; your selection is kept."
+msgstr "نفدت حصة الذكاء الاصطناعي للضيوف لهذا اليوم. سجّل الدخول للمتابعة؛ سيُحتفظ باختيارك."
+
+msgid "Too many guest requests from this network. Try again later or sign in."
+msgstr "طلبات ضيوف كثيرة جدًا من هذه الشبكة. حاول لاحقًا أو سجّل الدخول."
+
+msgid "You reached your daily AI limit. The ordered original remains available."
+msgstr "لقد بلغت حدّك اليومي للذكاء الاصطناعي. يبقى النص الأصلي المرتّب متاحًا."
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "تمت ترقية المقطع إلى المراجعة الأحدث."
+
+msgid "Same request as before: showing the existing result."
+msgstr "الطلب نفسه كما سبق: يتم عرض النتيجة الموجودة."
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "تم قبول التعليمات المدمجة. يمكنك مواصلة تحريرها أو نسخها أو حفظها."
+
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "يحتوي هذا المُدمِج على مقاطع غير عامة، لذا لا يمكن مشاركته."
+
 msgid "Password"
 msgstr "كلمة المرور"
 
@@ -60,20 +90,8 @@ msgstr "تم التحويل إلى مقطع خاص. لم يتغير إدخال �
 msgid "Added to Composer"
 msgstr "تمت الإضافة إلى المُركِّب"
 
-msgid "Same request as before: showing the existing result."
-msgstr "الطلب نفسه كما سبق: يتم عرض النتيجة الموجودة."
-
 msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
 msgstr "راجع العناصر المعلَّمة قبل الحفظ: هناك نص محمي مفقود أو تم تغيير مقطع مقفل."
-
-msgid "Fused prompt accepted. You can still edit, copy or save it."
-msgstr "تم قبول التعليمات المدمجة. يمكنك مواصلة تحريرها أو نسخها أو حفظها."
-
-msgid "Fragment upgraded to the newer revision."
-msgstr "تمت ترقية المقطع إلى المراجعة الأحدث."
-
-msgid "This fuser contains fragments that are not public, so it cannot be shared."
-msgstr "يحتوي هذا المُدمِج على مقاطع غير عامة، لذا لا يمكن مشاركته."
 
 msgid "Shared fuser copied to your composer."
 msgstr "تم نسخ المُدمِج المشترك إلى مُركِّبك."

@@ -127,7 +127,20 @@ Done (local, not deployed):
   en/ar/zh-hans × 1280/375 — no console errors, no external requests, no horizontal overflow.
 - Deploy templates: `deploy/prthub-next.service`, `deploy/nginx-prthub-next.conf` (route-level feature flag).
 
-Still open in Phase 1: fuser endpoints in the API, personal access tokens (needed by the extension in Phase 6),
+## Status — Phase 2: composer (2026-12-10, local)
+- API: `GET /api/v1/composer` returns the whole composer state (current fuser, parts, ordered original, conflicts,
+  newer revisions, fusion run, the user's fusers); every mutation returns the new state. Writes: add item / own text,
+  edit / lock / remove / move / reorder parts, upgrade, goal+variables, fuse (UI locale → native + English),
+  accept edits, save, new / clear / switch / favorite / share fuser, quick find. CSRF on all writes (guests too);
+  fuser operations need sign-in and ownership. Tests: `tests/test_api_composer.py`.
+- Web: `/<locale>/composer/` (`web/src/components/composer/*`): build column (quick find with Add/Insert, ordered
+  parts with drag-and-drop plus move buttons, keep verbatim, own text, goal and named variables) and result column
+  (Original / AI fusion tabs, polling while a fusion runs, conflict choices, local-only variable values, save).
+- Fixed on the way: refusal notices were never translated (now `gettext_noop`); saving accepted edits that lost
+  protected text skipped the "flagged" confirmation (`services.fused_ok`, Django view too).
+- Still on Django: the fuser list (`/composer/fusers/`, rename/delete) and shared-fuser pages (`/composer/s/<token>/`).
+
+Still open in Phase 1: personal access tokens personal access tokens (needed by the extension in Phase 6),
 the written UX review. Found during the smoke test: listings in locales with no translated content (e.g. `ar`)
 are empty and category names there fall back to English — Phase 2/7 should add an "also show originals" option
 and translate taxonomy names.

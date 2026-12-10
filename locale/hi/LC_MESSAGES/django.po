@@ -36,6 +36,36 @@ msgstr "ईमेल सत्यापित हो गया। अब इस�
 msgid "This verification link is invalid or has expired."
 msgstr "यह सत्यापन लिंक अमान्य है या समाप्त हो चुका है।"
 
+msgid "Add at least one fragment first."
+msgstr "पहले कम से कम एक अंश जोड़ें।"
+
+msgid "AI fusion is unavailable right now. The ordered original below is ready to edit and copy."
+msgstr "AI फ़्यूज़न अभी उपलब्ध नहीं है। नीचे क्रमबद्ध मूल पाठ संपादित और कॉपी किया जा सकता है।"
+
+msgid "The guest AI-fusion trial is used up. Sign in to continue; your selection is kept."
+msgstr "अतिथि AI फ़्यूज़न ट्रायल समाप्त हो गया है। जारी रखने के लिए साइन इन करें; आपका चयन सुरक्षित रहेगा।"
+
+msgid "Today's guest AI quota is used up. Sign in to continue; your selection is kept."
+msgstr "आज का अतिथि AI कोटा समाप्त हो गया है। जारी रखने के लिए साइन इन करें; आपका चयन सुरक्षित रहेगा।"
+
+msgid "Too many guest requests from this network. Try again later or sign in."
+msgstr "इस नेटवर्क से बहुत अधिक अतिथि अनुरोध हैं। बाद में पुनः प्रयास करें या साइन इन करें।"
+
+msgid "You reached your daily AI limit. The ordered original remains available."
+msgstr "आप अपनी दैनिक AI सीमा तक पहुँच गए हैं। क्रमबद्ध मूल पाठ उपलब्ध रहेगा।"
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "अंश को नए संशोधन में अपग्रेड किया गया।"
+
+msgid "Same request as before: showing the existing result."
+msgstr "पहले जैसा ही अनुरोध: मौजूदा परिणाम दिखाया जा रहा है।"
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "संयोजित प्रॉम्प्ट स्वीकार किया गया। आप अब भी इसे संपादित, कॉपी या सहेज सकते हैं।"
+
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "इस फ्यूज़र में गैर-सार्वजनिक अंश हैं, इसलिए इसे साझा नहीं किया जा सकता।"
+
 msgid "Password"
 msgstr "पासवर्ड"
 
@@ -60,20 +90,8 @@ msgstr "निजी अंश में बदला गया। आपकी 
 msgid "Added to Composer"
 msgstr "कंपोज़र में जोड़ा गया"
 
-msgid "Same request as before: showing the existing result."
-msgstr "पहले जैसा ही अनुरोध: मौजूदा परिणाम दिखाया जा रहा है।"
-
 msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
 msgstr "सहेजने से पहले चिह्नित आइटम जाँचें: कुछ सुरक्षित पाठ गायब है या लॉक किया गया अंश बदल गया है।"
-
-msgid "Fused prompt accepted. You can still edit, copy or save it."
-msgstr "संयोजित प्रॉम्प्ट स्वीकार किया गया। आप अब भी इसे संपादित, कॉपी या सहेज सकते हैं।"
-
-msgid "Fragment upgraded to the newer revision."
-msgstr "अंश को नए संशोधन में अपग्रेड किया गया।"
-
-msgid "This fuser contains fragments that are not public, so it cannot be shared."
-msgstr "इस फ्यूज़र में गैर-सार्वजनिक अंश हैं, इसलिए इसे साझा नहीं किया जा सकता।"
 
 msgid "Shared fuser copied to your composer."
 msgstr "साझा फ्यूज़र आपके कंपोज़र में कॉपी किया गया।"

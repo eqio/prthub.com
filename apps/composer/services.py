@@ -316,6 +316,18 @@ def accept_text(draft, text):
     return report
 
 
+def fused_ok(draft):
+    """Is the fused text that would be saved free of validation flags? The unedited run result keeps the run's own
+    report (which also checks the English version); accepted edits are re-checked for protected text and locks."""
+    run = draft.fusion_run
+    if run is None or run.state != FusionRun.READY:
+        return False
+    if not draft.fused_text or draft.fused_text == run.result_text:
+        return bool(run.validation.get("ok", False))
+    _, report = validate_draft(draft.fused_text, run.validation.get("literals", []), run.locked_clauses)
+    return bool(report["ok"])
+
+
 @transaction.atomic
 def save_composition(draft, user, use_fused, title):
     parts = parts_of(draft)

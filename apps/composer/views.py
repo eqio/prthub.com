@@ -4,6 +4,7 @@ from django.http import Http404, HttpResponse
 from django.shortcuts import redirect, render
 from django.urls import reverse
 from django.utils.translation import gettext as _
+from django.utils.translation import gettext_noop
 from django.views.decorators.http import require_POST
 
 from apps.ai.providers import provider_available
@@ -15,12 +16,12 @@ from . import services
 from .models import ComposerPart, FusionRun
 
 REFUSAL_TEXT = {
-    "empty": "Add at least one fragment first.",
-    "unavailable": "AI fusion is unavailable right now. The ordered original below is ready to edit and copy.",
-    "guest_allowance": "The guest AI-fusion trial is used up. Sign in to continue; your selection is kept.",
-    "guest_daily_quota": "Today's guest AI quota is used up. Sign in to continue; your selection is kept.",
-    "guest_rate": "Too many guest requests from this network. Try again later or sign in.",
-    "user_quota": "You reached your daily AI limit. The ordered original remains available.",
+    "empty": gettext_noop("Add at least one fragment first."),
+    "unavailable": gettext_noop("AI fusion is unavailable right now. The ordered original below is ready to edit and copy."),
+    "guest_allowance": gettext_noop("The guest AI-fusion trial is used up. Sign in to continue; your selection is kept."),
+    "guest_daily_quota": gettext_noop("Today's guest AI quota is used up. Sign in to continue; your selection is kept."),
+    "guest_rate": gettext_noop("Too many guest requests from this network. Try again later or sign in."),
+    "user_quota": gettext_noop("You reached your daily AI limit. The ordered original remains available."),
 }
 
 
@@ -271,8 +272,7 @@ def save(request):
     if not request.user.is_authenticated:
         return redirect(reverse("accounts:login") + "?next=" + reverse("composer:index"))
     use_fused = request.POST.get("use") == "fused"
-    run = draft.fusion_run
-    if use_fused and run and not run.validation.get("ok", False) and request.POST.get("confirm_flagged") != "1":
+    if use_fused and not services.fused_ok(draft) and request.POST.get("confirm_flagged") != "1":
         return _render(request, draft, notice=_("The fused draft is flagged. Fix it, or confirm saving anyway."))
     item = services.save_composition(draft, request.user, use_fused, request.POST.get("title", ""))
     messages.success(request, _("Composition saved privately."))

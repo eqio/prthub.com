@@ -486,3 +486,9 @@ Requests
 Events
 Duration
 No sessions yet.
+Add at least one fragment first.
+AI fusion is unavailable right now. The ordered original below is ready to edit and copy.
+The guest AI-fusion trial is used up. Sign in to continue; your selection is kept.
+Today's guest AI quota is used up. Sign in to continue; your selection is kept.
+Too many guest requests from this network. Try again later or sign in.
+You reached your daily AI limit. The ordered original remains available.

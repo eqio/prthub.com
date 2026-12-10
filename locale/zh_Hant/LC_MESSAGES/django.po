@@ -36,6 +36,36 @@ msgstr "電子郵件已驗證，現在可用於找回密碼。"
 msgid "This verification link is invalid or has expired."
 msgstr "此驗證連結無效或已過期。"
 
+msgid "Add at least one fragment first."
+msgstr "請先新增至少一個片段。"
+
+msgid "AI fusion is unavailable right now. The ordered original below is ready to edit and copy."
+msgstr "AI 融合暫時無法使用。下方按順序的原文可直接編輯和複製。"
+
+msgid "The guest AI-fusion trial is used up. Sign in to continue; your selection is kept."
+msgstr "訪客 AI 融合試用次數已用完。請登入後繼續，您的選擇會保留。"
+
+msgid "Today's guest AI quota is used up. Sign in to continue; your selection is kept."
+msgstr "今日訪客 AI 配額已用完。請登入後繼續，您的選擇會保留。"
+
+msgid "Too many guest requests from this network. Try again later or sign in."
+msgstr "來自此網路的訪客請求過多。請稍後再試或登入。"
+
+msgid "You reached your daily AI limit. The ordered original remains available."
+msgstr "您已達到今日 AI 使用上限。按順序的原文仍可使用。"
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "片段已升級到較新的修訂版。"
+
+msgid "Same request as before: showing the existing result."
+msgstr "與先前的請求相同：顯示現有結果。"
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "已接受融合後的提示詞，您仍可編輯、複製或儲存。"
+
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "此融合器包含未公開的片段，因此無法分享。"
+
 msgid "Password"
 msgstr "密碼"
 
@@ -60,20 +90,8 @@ msgstr "已轉換為私有片段，剪貼簿項目保持不變。"
 msgid "Added to Composer"
 msgstr "已加入組合器"
 
-msgid "Same request as before: showing the existing result."
-msgstr "與先前的請求相同：顯示現有結果。"
-
 msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
 msgstr "請先檢查被標記的項目再儲存：部分受保護文字缺失，或鎖定段落已被更改。"
-
-msgid "Fused prompt accepted. You can still edit, copy or save it."
-msgstr "已接受融合後的提示詞，您仍可編輯、複製或儲存。"
-
-msgid "Fragment upgraded to the newer revision."
-msgstr "片段已升級到較新的修訂版。"
-
-msgid "This fuser contains fragments that are not public, so it cannot be shared."
-msgstr "此融合器包含未公開的片段，因此無法分享。"
 
 msgid "Shared fuser copied to your composer."
 msgstr "已將共享的融合器複製到您的組合器。"

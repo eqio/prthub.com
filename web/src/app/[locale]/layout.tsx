@@ -42,6 +42,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
               <div className="container-page flex flex-col gap-2 py-8 text-[13px] leading-relaxed text-muted">
                 <p><span className="font-semibold text-ink-2">PRTHub</span> · {t("Prompts you can copy, save and combine.")}</p>
                 <p className="max-w-3xl">{t("AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model.")}</p>
+                <p className="max-w-3xl">{t("To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard).")}</p>
               </div>
             </footer>
           </Toaster>

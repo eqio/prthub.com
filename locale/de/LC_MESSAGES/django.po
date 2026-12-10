@@ -36,6 +36,36 @@ msgstr "E-Mail bestätigt. Sie kann nun zur Passwortwiederherstellung genutzt we
 msgid "This verification link is invalid or has expired."
 msgstr "Dieser Bestätigungslink ist ungültig oder abgelaufen."
 
+msgid "Add at least one fragment first."
+msgstr "Fügen Sie zuerst mindestens ein Fragment hinzu."
+
+msgid "AI fusion is unavailable right now. The ordered original below is ready to edit and copy."
+msgstr "Die KI-Verschmelzung ist gerade nicht verfügbar. Das geordnete Original unten können Sie bearbeiten und kopieren."
+
+msgid "The guest AI-fusion trial is used up. Sign in to continue; your selection is kept."
+msgstr "Das Gastkontingent für KI-Verschmelzung ist aufgebraucht. Melden Sie sich an, um fortzufahren; Ihre Auswahl bleibt erhalten."
+
+msgid "Today's guest AI quota is used up. Sign in to continue; your selection is kept."
+msgstr "Das heutige KI-Kontingent für Gäste ist aufgebraucht. Melden Sie sich an, um fortzufahren; Ihre Auswahl bleibt erhalten."
+
+msgid "Too many guest requests from this network. Try again later or sign in."
+msgstr "Zu viele Gastanfragen aus diesem Netzwerk. Versuchen Sie es später erneut oder melden Sie sich an."
+
+msgid "You reached your daily AI limit. The ordered original remains available."
+msgstr "Sie haben Ihr tägliches KI-Limit erreicht. Das geordnete Original bleibt verfügbar."
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "Fragment auf die neuere Revision aktualisiert."
+
+msgid "Same request as before: showing the existing result."
+msgstr "Gleiche Anfrage wie zuvor: Das vorhandene Ergebnis wird angezeigt."
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "Zusammengeführter Prompt übernommen. Sie können ihn weiter bearbeiten, kopieren oder speichern."
+
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "Dieser Fuser enthält nicht öffentliche Fragmente und kann daher nicht geteilt werden."
+
 msgid "Password"
 msgstr "Passwort"
 
@@ -60,20 +90,8 @@ msgstr "In privates Fragment umgewandelt. Ihr Zwischenablage-Eintrag bleibt unve
 msgid "Added to Composer"
 msgstr "Zum Composer hinzugefügt"
 
-msgid "Same request as before: showing the existing result."
-msgstr "Gleiche Anfrage wie zuvor: Das vorhandene Ergebnis wird angezeigt."
-
 msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
 msgstr "Prüfen Sie vor dem Speichern die markierten Punkte: Geschützter Text fehlt oder eine gesperrte Passage wurde geändert."
-
-msgid "Fused prompt accepted. You can still edit, copy or save it."
-msgstr "Zusammengeführter Prompt übernommen. Sie können ihn weiter bearbeiten, kopieren oder speichern."
-
-msgid "Fragment upgraded to the newer revision."
-msgstr "Fragment auf die neuere Revision aktualisiert."
-
-msgid "This fuser contains fragments that are not public, so it cannot be shared."
-msgstr "Dieser Fuser enthält nicht öffentliche Fragmente und kann daher nicht geteilt werden."
 
 msgid "Shared fuser copied to your composer."
 msgstr "Der geteilte Fuser wurde in Ihren Composer kopiert."

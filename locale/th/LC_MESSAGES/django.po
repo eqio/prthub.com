@@ -36,6 +36,36 @@ msgstr "ยืนยันอีเมลแล้ว ตอนนี้ใช�
 msgid "This verification link is invalid or has expired."
 msgstr "ลิงก์ยืนยันไม่ถูกต้องหรือหมดอายุแล้ว"
 
+msgid "Add at least one fragment first."
+msgstr "โปรดเพิ่มส่วนย่อยอย่างน้อยหนึ่งรายการก่อน"
+
+msgid "AI fusion is unavailable right now. The ordered original below is ready to edit and copy."
+msgstr "การรวมด้วย AI ไม่พร้อมใช้งานในขณะนี้ ต้นฉบับที่เรียงลำดับด้านล่างพร้อมแก้ไขและคัดลอก"
+
+msgid "The guest AI-fusion trial is used up. Sign in to continue; your selection is kept."
+msgstr "สิทธิ์ทดลองรวมด้วย AI สำหรับผู้เยี่ยมชมหมดแล้ว โปรดลงชื่อเข้าใช้เพื่อดำเนินการต่อ ระบบจะเก็บรายการที่คุณเลือกไว้"
+
+msgid "Today's guest AI quota is used up. Sign in to continue; your selection is kept."
+msgstr "โควตา AI สำหรับผู้เยี่ยมชมของวันนี้หมดแล้ว โปรดลงชื่อเข้าใช้เพื่อดำเนินการต่อ ระบบจะเก็บรายการที่คุณเลือกไว้"
+
+msgid "Too many guest requests from this network. Try again later or sign in."
+msgstr "มีคำขอจากผู้เยี่ยมชมในเครือข่ายนี้มากเกินไป โปรดลองอีกครั้งภายหลังหรือลงชื่อเข้าใช้"
+
+msgid "You reached your daily AI limit. The ordered original remains available."
+msgstr "คุณใช้ AI ครบโควตารายวันแล้ว ต้นฉบับที่เรียงลำดับยังใช้งานได้"
+
+msgid "Fragment upgraded to the newer revision."
+msgstr "อัปเกรดส่วนย่อยเป็นรุ่นที่ใหม่กว่าแล้ว"
+
+msgid "Same request as before: showing the existing result."
+msgstr "คำขอเดิม: แสดงผลลัพธ์ที่มีอยู่"
+
+msgid "Fused prompt accepted. You can still edit, copy or save it."
+msgstr "ยอมรับพรอมต์ที่ผสานแล้ว คุณยังแก้ไข คัดลอก หรือบันทึกได้"
+
+msgid "This fuser contains fragments that are not public, so it cannot be shared."
+msgstr "ฟิวเซอร์นี้มีส่วนย่อยที่ไม่เป็นสาธารณะ จึงแชร์ไม่ได้"
+
 msgid "Password"
 msgstr "รหัสผ่าน"
 
@@ -60,20 +90,8 @@ msgstr "แปลงเป็นส่วนย่อยส่วนตัวแ
 msgid "Added to Composer"
 msgstr "เพิ่มในตัวประกอบแล้ว"
 
-msgid "Same request as before: showing the existing result."
-msgstr "คำขอเดิม: แสดงผลลัพธ์ที่มีอยู่"
-
 msgid "Check the flagged items before saving: some protected text is missing or a locked passage changed."
 msgstr "ตรวจสอบรายการที่ถูกทำเครื่องหมายก่อนบันทึก: ข้อความที่ป้องกันหายไปหรือข้อความที่ล็อกถูกเปลี่ยน"
-
-msgid "Fused prompt accepted. You can still edit, copy or save it."
-msgstr "ยอมรับพรอมต์ที่ผสานแล้ว คุณยังแก้ไข คัดลอก หรือบันทึกได้"
-
-msgid "Fragment upgraded to the newer revision."
-msgstr "อัปเกรดส่วนย่อยเป็นรุ่นที่ใหม่กว่าแล้ว"
-
-msgid "This fuser contains fragments that are not public, so it cannot be shared."
-msgstr "ฟิวเซอร์นี้มีส่วนย่อยที่ไม่เป็นสาธารณะ จึงแชร์ไม่ได้"
 
 msgid "Shared fuser copied to your composer."
 msgstr "คัดลอกฟิวเซอร์ที่แชร์ไปยังตัวประกอบของคุณแล้ว"
