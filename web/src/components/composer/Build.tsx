@@ -2,7 +2,8 @@
 import clsx from "clsx";
 import { ArrowDown, ArrowUp, GripVertical, Lock, Plus, Search, Trash2, X } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
-import { call, track } from "@/lib/client";
+import { emit } from "@/lib/analytics";
+import { call } from "@/lib/client";
 import type { ComposerState, DraftVar, FindResult, Part } from "@/lib/composer";
 import { useI18n } from "../I18nProvider";
 import { Button, inputClass } from "../ui";
@@ -32,7 +33,7 @@ export function QuickFind({ act, addItem, insert }: { act: Act; addItem: (id: st
     }, 220);
     return () => window.clearTimeout(h);
   }, [q, locale]);
-  const doInsert = (text: string, id: string) => { if (insert(text)) track("insert", id, { chars: text.length }); };
+  const doInsert = (text: string, _id: string) => { if (insert(text)) emit("composer_insert", { placement: "composer" }); };
   const empty = res && !res.items.length && !res.clips.length;
   return (
     <section className={panelClass} aria-labelledby="qf-label">

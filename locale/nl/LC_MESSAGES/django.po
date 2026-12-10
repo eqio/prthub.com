@@ -117,6 +117,18 @@ msgstr "Favorieten bewaren een link naar het originele sjabloon, dus je krijgt a
 msgid "Sign in to use it on every device. You come back here afterwards."
 msgstr "Log in om het op al je apparaten te gebruiken. Daarna kom je hier terug."
 
+msgid "Usage analytics is on in this browser."
+msgstr "Gebruiksanalyse staat aan in deze browser."
+
+msgid "Usage analytics is off in this browser."
+msgstr "Gebruiksanalyse staat uit in deze browser."
+
+msgid "Turn on"
+msgstr "Aanzetten"
+
+msgid "Turn off"
+msgstr "Uitzetten"
+
 msgid "The entry is empty."
 msgstr "De invoer is leeg."
 
@@ -275,6 +287,102 @@ msgstr "Privékopie opgeslagen. Het origineel en de auteur blijven ongewijzigd."
 
 msgid "Thank you. An operator will review this report."
 msgstr "Bedankt. Een operator beoordeelt deze melding."
+
+msgid "Direct / unknown"
+msgstr "Direct / onbekend"
+
+msgid "Organic search"
+msgstr "Organisch zoeken"
+
+msgid "Referral"
+msgstr "Verwijzing"
+
+msgid "Campaign"
+msgstr "Campagne"
+
+msgid "Social"
+msgstr "Sociale media"
+
+msgid "Internal"
+msgstr "Intern"
+
+msgid "Guest"
+msgstr "Gast"
+
+msgid "Signed in"
+msgstr "Aangemeld"
+
+msgid "Small groups (suppressed)"
+msgstr "Kleine groepen (verborgen)"
+
+msgid "Human"
+msgstr "Mens"
+
+msgid "Known crawlers"
+msgstr "Bekende crawlers"
+
+msgid "Staff"
+msgstr "Medewerkers"
+
+msgid "Synthetic checks"
+msgstr "Synthetische controles"
+
+msgid "Search → copy from the list"
+msgstr "Zoeken → kopiëren uit de lijst"
+
+msgid "Search → detail → copy"
+msgstr "Zoeken → detail → kopiëren"
+
+msgid "Composer: first input → composed → copied or saved"
+msgstr "Composer: eerste invoer → samengesteld → gekopieerd of opgeslagen"
+
+msgid "Sign-in prompt → sign-in → favorite saved"
+msgstr "Aanmeldverzoek → aanmelding → favoriet opgeslagen"
+
+msgid "Sign-in prompt → sign-in → saved"
+msgstr "Aanmeldverzoek → aanmelding → opgeslagen"
+
+msgid "Sign-in prompt → sign-in → clipboard"
+msgstr "Aanmeldverzoek → aanmelding → klembord"
+
+msgid "Sign-in prompt → sign-in → Composer"
+msgstr "Aanmeldverzoek → aanmelding → Composer"
+
+msgid "Clipboard: saved → used again later"
+msgstr "Klembord: opgeslagen → later opnieuw gebruikt"
+
+msgid "Searches"
+msgstr "Zoekopdrachten"
+
+msgid "Copied from the list"
+msgstr "Gekopieerd uit de lijst"
+
+msgid "Opened a result"
+msgstr "Resultaat geopend"
+
+msgid "Copied in the detail page"
+msgstr "Gekopieerd op de detailpagina"
+
+msgid "Drafts started"
+msgstr "Gestarte concepten"
+
+msgid "Two or more parts"
+msgstr "Twee of meer delen"
+
+msgid "Copied or saved within 24 h"
+msgstr "Binnen 24 uur gekopieerd of opgeslagen"
+
+msgid "Sign-in prompts"
+msgstr "Aanmeldverzoeken"
+
+msgid "Action completed"
+msgstr "Actie voltooid"
+
+msgid "Saved an entry"
+msgstr "Item opgeslagen"
+
+msgid "Used one again"
+msgstr "Opnieuw gebruikt"
 
 msgid "Only site administrators can change roles."
 msgstr "Alleen sitebeheerders kunnen rollen wijzigen."
@@ -1278,6 +1386,12 @@ msgstr "Opnieuw proberen"
 msgid "No translations scheduled for this revision."
 msgstr "Voor deze revisie zijn geen vertalingen gepland."
 
+msgid "browsers"
+msgstr "browsers"
+
+msgid "Zero results"
+msgstr "Geen resultaten"
+
 msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
 msgstr "Schatting in afwachting: nog geen bruikbaar kostenvoorbeeld. Voer voorbeeldtokens in op de capaciteitspagina of draai enkele taken."
 
@@ -1461,11 +1575,353 @@ msgstr "Moderatie voor publicatie"
 msgid "Paid AI enabled"
 msgstr "Betaalde AI ingeschakeld"
 
-msgid "Audit log"
-msgstr "Auditlog"
+msgid "Analytics"
+msgstr "Analyse"
+
+msgid "Overview"
+msgstr "Overzicht"
+
+msgid "Acquisition"
+msgstr "Acquisitie"
+
+msgid "Pages and content"
+msgstr "Pagina’s en inhoud"
+
+msgid "Search quality"
+msgstr "Zoekkwaliteit"
+
+msgid "Funnels and retention"
+msgstr "Trechters en retentie"
+
+msgid "Request health"
+msgstr "Status van verzoeken"
+
+msgid "Period"
+msgstr "Periode"
+
+msgid "Today"
+msgstr "Vandaag"
+
+msgid "Yesterday"
+msgstr "Gisteren"
+
+msgid "Last 7 days"
+msgstr "Afgelopen 7 dagen"
+
+msgid "Last 30 days"
+msgstr "Afgelopen 30 dagen"
+
+msgid "Last 90 days"
+msgstr "Afgelopen 90 dagen"
+
+msgid "Custom dates"
+msgstr "Aangepaste datums"
+
+msgid "From"
+msgstr "Van"
+
+msgid "To"
+msgstr "Tot"
+
+msgid "Granularity"
+msgstr "Granulariteit"
+
+msgid "Hourly"
+msgstr "Per uur"
+
+msgid "Daily"
+msgstr "Per dag"
+
+msgid "Weekly"
+msgstr "Per week"
+
+msgid "Monthly"
+msgstr "Per maand"
+
+msgid "Audience"
+msgstr "Publiek"
+
+msgid "All"
+msgstr "Alle"
+
+msgid "Traffic"
+msgstr "Verkeer"
+
+msgid "Retention by"
+msgstr "Retentie per"
+
+msgid "Browsers"
+msgstr "Browsers"
+
+msgid "Signed-in accounts"
+msgstr "Aangemelde accounts"
+
+msgid "Apply"
+msgstr "Toepassen"
+
+msgid "Export CSV"
+msgstr "CSV exporteren"
+
+msgid "Time zone"
+msgstr "Tijdzone"
+
+msgid "Data available since"
+msgstr "Gegevens beschikbaar sinds"
+
+msgid "Last refresh"
+msgstr "Laatst vernieuwd"
+
+msgid "Definitions"
+msgstr "Definities"
+
+msgid "No coverage"
+msgstr "Geen dekking"
+
+msgid "Nothing was collected for this period (before collection started or after raw data expired)."
+msgstr "In deze periode is niets verzameld (vóór de start van de verzameling of nadat ruwe gegevens zijn verlopen)."
+
+msgid "Unfinished period"
+msgstr "Lopende periode"
+
+msgid "Today is still in progress; numbers will grow."
+msgstr "Vandaag is nog bezig; de cijfers lopen nog op."
+
+msgid "Partial coverage"
+msgstr "Gedeeltelijke dekking"
+
+msgid "Days without data"
+msgstr "Dagen zonder gegevens"
+
+msgid "Data may be stale"
+msgstr "Gegevens zijn mogelijk verouderd"
+
+msgid "Pages are being served but no events have arrived for 30 minutes."
+msgstr "Er worden pagina’s geleverd, maar al 30 minuten komen er geen gebeurtenissen binnen."
+
+msgid "Event storage failed in the last hour; browsers keep their events and retry."
+msgstr "Het opslaan van gebeurtenissen is het afgelopen uur mislukt; browsers bewaren ze en proberen het opnieuw."
+
+msgid "Daily totals have not been refreshed for over 3 hours."
+msgstr "De dagtotalen zijn al meer dan 3 uur niet vernieuwd."
+
+msgid "This period reaches beyond raw-event retention: totals come from daily rollups; unique browsers, retention and exit pages are unavailable."
+msgstr "Deze periode reikt verder dan de bewaartermijn van ruwe gebeurtenissen: totalen komen uit dagaggregaten; unieke browsers, retentie en uitstappagina’s zijn niet beschikbaar."
+
+msgid "Healthy zero"
+msgstr "Echte nul"
+
+msgid "Collection was running; there was no activity."
+msgstr "De verzameling liep; er was geen activiteit."
+
+msgid "Unavailable"
+msgstr "Niet beschikbaar"
+
+msgid "Pageviews"
+msgstr "Paginaweergaven"
+
+msgid "Unique browsers"
+msgstr "Unieke browsers"
+
+msgid "Sessions"
+msgstr "Sessies"
+
+msgid "Successful copies"
+msgstr "Geslaagde kopieën"
+
+msgid "Sign-ups"
+msgstr "Registraties"
+
+msgid "vs previous period"
+msgstr "t.o.v. vorige periode"
+
+msgid "Online now (last 5 minutes)"
+msgstr "Nu online (afgelopen 5 minuten)"
+
+msgid "Bounce rate"
+msgstr "Bouncepercentage"
+
+msgid "Engaged: 10 s visible, 2 pageviews or 1 successful use"
+msgstr "Betrokken: 10 s zichtbaar, 2 paginaweergaven of 1 geslaagd gebruik"
+
+msgid "Copy success"
+msgstr "Kopieersucces"
+
+msgid "max"
+msgstr "max."
 
 msgid "When"
 msgstr "Wanneer"
+
+msgid "Unique browsers (this row only)"
+msgstr "Unieke browsers (alleen deze rij)"
+
+msgid "Popular pages"
+msgstr "Populaire pagina’s"
+
+msgid "Sources"
+msgstr "Bronnen"
+
+msgid "Country"
+msgstr "Land"
+
+msgid "Country is not derived yet (no geolocation database): sessions show as unknown."
+msgstr "Het land wordt nog niet bepaald (geen geolocatiedatabase): sessies staan als onbekend."
+
+msgid "Each session keeps the source of its first page view; later links within the session never change it."
+msgstr "Elke sessie houdt de bron van de eerste paginaweergave; latere links in de sessie veranderen die nooit."
+
+msgid "Channel"
+msgstr "Kanaal"
+
+msgid "Referring domain"
+msgstr "Verwijzend domein"
+
+msgid "Landing page"
+msgstr "Landingspagina"
+
+msgid "Exit page"
+msgstr "Uitstappagina"
+
+msgid "Device"
+msgstr "Apparaat"
+
+msgid "Browser"
+msgstr "Browser"
+
+msgid "Operating system"
+msgstr "Besturingssysteem"
+
+msgid "Page routes"
+msgstr "Paginaroutes"
+
+msgid "Interface vs. content language of copies"
+msgstr "Interfacetaal vs. inhoudstaal bij kopieën"
+
+msgid "Interface"
+msgstr "Interface"
+
+msgid "Content"
+msgstr "Inhoud"
+
+msgid "Public content"
+msgstr "Openbare inhoud"
+
+msgid "Views"
+msgstr "Weergaven"
+
+msgid "Favorites added"
+msgstr "Toegevoegde favorieten"
+
+msgid "Items seen by fewer than %(k)s browsers are not listed"
+msgstr "Items die door minder dan %(k)s browsers zijn gezien, worden niet getoond"
+
+msgid "Personal areas (favorites, clipboard, Composer) are counted per feature only."
+msgstr "Persoonlijke onderdelen (favorieten, klembord, Composer) worden alleen per functie geteld."
+
+msgid "Zero-result rate"
+msgstr "Percentage zonder resultaten"
+
+msgid "Search-to-use rate"
+msgstr "Zoek-naar-gebruik-percentage"
+
+msgid "Results opened"
+msgstr "Geopende resultaten"
+
+msgid "Search text is never stored. Queries are classed as identifier, alias, free text or none."
+msgstr "Zoektekst wordt nooit opgeslagen. Zoekopdrachten worden ingedeeld als identificatie, alias, vrije tekst of geen."
+
+msgid "Taxonomy"
+msgstr "Taxonomie"
+
+msgid "Results opened by rank"
+msgstr "Geopende resultaten per positie"
+
+msgid "Query class"
+msgstr "Soort zoekopdracht"
+
+msgid "Industry"
+msgstr "Branche"
+
+msgid "Step"
+msgstr "Stap"
+
+msgid "Count"
+msgstr "Aantal"
+
+msgid "Conversion from the first step"
+msgstr "Conversie vanaf de eerste stap"
+
+msgid "Drop-off"
+msgstr "Uitval"
+
+msgid "Drafts still inside their 24-hour window (not counted yet)"
+msgstr "Concepten nog binnen hun 24-uursvenster (nog niet geteld)"
+
+msgid "Retention"
+msgstr "Retentie"
+
+msgid "Unavailable for this period."
+msgstr "Niet beschikbaar voor deze periode."
+
+msgid "Cohort: day of the first observed successful use (copy, Composer add, save or favorite). Day N: used again on that calendar day."
+msgstr "Cohort: dag van het eerste waargenomen geslaagde gebruik (kopie, toevoeging aan Composer, opslaan of favoriet). Dag N: opnieuw gebruikt op die kalenderdag."
+
+msgid "Cohort"
+msgstr "Cohort"
+
+msgid "Size"
+msgstr "Grootte"
+
+msgid "Suppressed (small cohort)"
+msgstr "Verborgen (kleine cohort)"
+
+msgid "Immature"
+msgstr "Nog niet rijp"
+
+msgid "Requests"
+msgstr "Verzoeken"
+
+msgid "5xx rate"
+msgstr "5xx-percentage"
+
+msgid "Server latency p50 / p95"
+msgstr "Serverlatentie p50 / p95"
+
+msgid "Event delay p50 / p95"
+msgstr "Vertraging gebeurtenissen p50 / p95"
+
+msgid "Requests are counted once at the origin server (Django), since %(since)s UTC; samples are kept for 7 days."
+msgstr "Verzoeken worden één keer geteld op de originserver (Django), sinds %(since)s UTC; steekproeven worden 7 dagen bewaard."
+
+msgid "Status classes"
+msgstr "Statusklassen"
+
+msgid "Traffic classes"
+msgstr "Verkeersklassen"
+
+msgid "Not measured (opted out)"
+msgstr "Niet gemeten (afgemeld)"
+
+msgid "Event collection"
+msgstr "Verzameling van gebeurtenissen"
+
+msgid "Top 404 routes"
+msgstr "Meeste 404-routes"
+
+msgid "Top 5xx routes"
+msgstr "Meeste 5xx-routes"
+
+msgid "By source"
+msgstr "Per bron"
+
+msgid "Show recent requests"
+msgstr "Recente verzoeken tonen"
+
+msgid "Route"
+msgstr "Route"
+
+msgid "Audit log"
+msgstr "Auditlog"
 
 msgid "Who"
 msgstr "Wie"
@@ -1479,14 +1935,8 @@ msgstr "Doel"
 msgid "Management"
 msgstr "Beheer"
 
-msgid "Overview"
-msgstr "Overzicht"
-
 msgid "Users"
 msgstr "Gebruikers"
-
-msgid "Public content"
-msgstr "Openbare inhoud"
 
 msgid "Moderation"
 msgstr "Moderatie"
@@ -1494,14 +1944,8 @@ msgstr "Moderatie"
 msgid "Reports"
 msgstr "Meldingen"
 
-msgid "Taxonomy"
-msgstr "Taxonomie"
-
 msgid "Glossary"
 msgstr "Woordenlijst"
-
-msgid "Sources"
-msgstr "Bronnen"
 
 msgid "Jobs"
 msgstr "Taken"
@@ -1511,9 +1955,6 @@ msgstr "Import / export"
 
 msgid "Usage"
 msgstr "Gebruik"
-
-msgid "Sessions"
-msgstr "Sessies"
 
 msgid "Capacity"
 msgstr "Capaciteit"
@@ -1605,9 +2046,6 @@ msgstr "Taxonomie- of woordenlijst-JSON importeren"
 msgid "Term"
 msgstr "Term"
 
-msgid "Industry"
-msgstr "Branche"
-
 msgid "Never translate"
 msgstr "Niet vertalen"
 
@@ -1680,11 +2118,8 @@ msgstr "Laatst gezien"
 msgid "Referrer"
 msgstr "Verwijzer"
 
-msgid "Browser"
-msgstr "Browser"
-
-msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
-msgstr "Elk verzoek en elke recordwijziging, gegroepeerd per browsersessie. Inhoud wordt niet opgeslagen: alleen paden, queryparameters, ID's en groottes."
+msgid "Requests and actions grouped by pseudonymous browsing session. Only route patterns, allowlisted fields and ids are stored — never search text, full URLs, user agents or IP addresses. Request samples are kept for 7 days, sessions and events for 90 days."
+msgstr "Verzoeken en acties gegroepeerd per pseudonieme browsersessie. Alleen routepatronen, toegestane velden en id’s worden opgeslagen — nooit zoektekst, volledige URL’s, user agents of IP-adressen. Verzoeksteekproeven worden 7 dagen bewaard, sessies en gebeurtenissen 90 dagen."
 
 msgid "Sessions (24 h)"
 msgstr "Sessies (24 u)"
@@ -1701,20 +2136,14 @@ msgstr "Recordwijzigingen (24 u)"
 msgid "session, visitor, user or path"
 msgstr "sessie, bezoeker, gebruiker of pad"
 
-msgid "Include bots"
-msgstr "Bots meenemen"
+msgid "Include non-human traffic"
+msgstr "Niet-menselijk verkeer meenemen"
 
 msgid "Export 7 days (JSONL)"
 msgstr "7 dagen exporteren (JSONL)"
 
 msgid "Export 30 days (JSONL)"
 msgstr "30 dagen exporteren (JSONL)"
-
-msgid "Landing page"
-msgstr "Landingspagina"
-
-msgid "Requests"
-msgstr "Verzoeken"
 
 msgid "Events"
 msgstr "Gebeurtenissen"
@@ -1767,9 +2196,6 @@ msgstr "Categorie toevoegen"
 msgid "Merge categories"
 msgstr "Categorieën samenvoegen"
 
-msgid "From"
-msgstr "Van"
-
 msgid "Into"
 msgstr "In"
 
@@ -1817,9 +2243,6 @@ msgstr "Alle mislukte opnieuw proberen (dit filter)"
 
 msgid "AI usage"
 msgstr "AI-gebruik"
-
-msgid "Period"
-msgstr "Periode"
 
 msgid "Show"
 msgstr "Tonen"

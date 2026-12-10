@@ -82,6 +82,13 @@ def _finish(job, state, error="", result=None):
     if result is not None:
         fields["result"] = result
     JobRecord.objects.filter(pk=job.pk).exclude(state=JobRecord.CANCELLED).update(**fields)
+    try:  # R13: task type, outcome, duration and a correlation id only (spend stays in the AI ledger)
+        from apps.analytics.services import server_event
+        start = getattr(job, "started_at", None) or job.created_at
+        server_event("ai_task", None, task=job.kind[:64], outcome=state[:64], job=job.pk,
+                     duration_ms=max(0, int((fields["finished_at"] - start).total_seconds() * 1000)))
+    except Exception:
+        pass
 
 
 def finish_ok(job, result=None):

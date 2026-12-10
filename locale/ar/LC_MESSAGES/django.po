@@ -117,6 +117,18 @@ msgstr "تحتفظ المفضلة برابط إلى القالب الأصلي، 
 msgid "Sign in to use it on every device. You come back here afterwards."
 msgstr "سجّل الدخول لاستخدامه على كل أجهزتك. ستعود إلى هنا بعد ذلك."
 
+msgid "Usage analytics is on in this browser."
+msgstr "تحليلات الاستخدام مفعّلة في هذا المتصفح."
+
+msgid "Usage analytics is off in this browser."
+msgstr "تحليلات الاستخدام متوقفة في هذا المتصفح."
+
+msgid "Turn on"
+msgstr "تفعيل"
+
+msgid "Turn off"
+msgstr "إيقاف"
+
 msgid "The entry is empty."
 msgstr "الإدخال فارغ."
 
@@ -275,6 +287,102 @@ msgstr "تم حفظ نسخة خاصة. الأصل ومؤلفه لم يتغيرا
 
 msgid "Thank you. An operator will review this report."
 msgstr "شكراً. سيراجع مشغّل هذا البلاغ."
+
+msgid "Direct / unknown"
+msgstr "مباشر / غير معروف"
+
+msgid "Organic search"
+msgstr "البحث العضوي"
+
+msgid "Referral"
+msgstr "إحالة"
+
+msgid "Campaign"
+msgstr "حملة"
+
+msgid "Social"
+msgstr "وسائل التواصل"
+
+msgid "Internal"
+msgstr "داخلي"
+
+msgid "Guest"
+msgstr "زائر"
+
+msgid "Signed in"
+msgstr "مسجّل الدخول"
+
+msgid "Small groups (suppressed)"
+msgstr "مجموعات صغيرة (مخفية)"
+
+msgid "Human"
+msgstr "بشري"
+
+msgid "Known crawlers"
+msgstr "زواحف معروفة"
+
+msgid "Staff"
+msgstr "الطاقم"
+
+msgid "Synthetic checks"
+msgstr "فحوص اصطناعية"
+
+msgid "Search → copy from the list"
+msgstr "بحث ← نسخ من القائمة"
+
+msgid "Search → detail → copy"
+msgstr "بحث ← التفاصيل ← نسخ"
+
+msgid "Composer: first input → composed → copied or saved"
+msgstr "المُركِّب: أول إدخال ← تركيب ← نسخ أو حفظ"
+
+msgid "Sign-in prompt → sign-in → favorite saved"
+msgstr "طلب تسجيل الدخول ← تسجيل الدخول ← حُفظت المفضلة"
+
+msgid "Sign-in prompt → sign-in → saved"
+msgstr "طلب تسجيل الدخول ← تسجيل الدخول ← حُفظ"
+
+msgid "Sign-in prompt → sign-in → clipboard"
+msgstr "طلب تسجيل الدخول ← تسجيل الدخول ← الحافظة"
+
+msgid "Sign-in prompt → sign-in → Composer"
+msgstr "طلب تسجيل الدخول ← تسجيل الدخول ← المُركِّب"
+
+msgid "Clipboard: saved → used again later"
+msgstr "الحافظة: حُفظ ← استُخدم لاحقًا مرة أخرى"
+
+msgid "Searches"
+msgstr "عمليات البحث"
+
+msgid "Copied from the list"
+msgstr "نُسخ من القائمة"
+
+msgid "Opened a result"
+msgstr "فتح نتيجة"
+
+msgid "Copied in the detail page"
+msgstr "نُسخ في صفحة التفاصيل"
+
+msgid "Drafts started"
+msgstr "المسودات المبدوءة"
+
+msgid "Two or more parts"
+msgstr "جزآن أو أكثر"
+
+msgid "Copied or saved within 24 h"
+msgstr "نُسخ أو حُفظ خلال 24 ساعة"
+
+msgid "Sign-in prompts"
+msgstr "طلبات تسجيل الدخول"
+
+msgid "Action completed"
+msgstr "اكتمل الإجراء"
+
+msgid "Saved an entry"
+msgstr "حفظ إدخالًا"
+
+msgid "Used one again"
+msgstr "استخدمه مرة أخرى"
 
 msgid "Only site administrators can change roles."
 msgstr "يمكن لمسؤولي الموقع فقط تغيير الأدوار."
@@ -1278,6 +1386,12 @@ msgstr "إعادة المحاولة"
 msgid "No translations scheduled for this revision."
 msgstr "لا توجد ترجمات مجدولة لهذه المراجعة."
 
+msgid "browsers"
+msgstr "متصفحات"
+
+msgid "Zero results"
+msgstr "بلا نتائج"
+
 msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
 msgstr "التقدير قيد الانتظار: لا توجد عينة تكلفة صالحة. أدخل أعداد رموز تجريبية في صفحة السعة أو شغّل بعض المهام."
 
@@ -1461,11 +1575,353 @@ msgstr "التدقيق قبل النشر"
 msgid "Paid AI enabled"
 msgstr "الذكاء الاصطناعي المدفوع مفعّل"
 
-msgid "Audit log"
-msgstr "سجل التدقيق"
+msgid "Analytics"
+msgstr "التحليلات"
+
+msgid "Overview"
+msgstr "نظرة عامة"
+
+msgid "Acquisition"
+msgstr "الاستقطاب"
+
+msgid "Pages and content"
+msgstr "الصفحات والمحتوى"
+
+msgid "Search quality"
+msgstr "جودة البحث"
+
+msgid "Funnels and retention"
+msgstr "مسارات التحويل والاحتفاظ"
+
+msgid "Request health"
+msgstr "سلامة الطلبات"
+
+msgid "Period"
+msgstr "الفترة"
+
+msgid "Today"
+msgstr "اليوم"
+
+msgid "Yesterday"
+msgstr "أمس"
+
+msgid "Last 7 days"
+msgstr "آخر 7 أيام"
+
+msgid "Last 30 days"
+msgstr "آخر 30 يومًا"
+
+msgid "Last 90 days"
+msgstr "آخر 90 يومًا"
+
+msgid "Custom dates"
+msgstr "تواريخ مخصصة"
+
+msgid "From"
+msgstr "من"
+
+msgid "To"
+msgstr "إلى"
+
+msgid "Granularity"
+msgstr "الدقة الزمنية"
+
+msgid "Hourly"
+msgstr "كل ساعة"
+
+msgid "Daily"
+msgstr "يوميًا"
+
+msgid "Weekly"
+msgstr "أسبوعيًا"
+
+msgid "Monthly"
+msgstr "شهريًا"
+
+msgid "Audience"
+msgstr "الجمهور"
+
+msgid "All"
+msgstr "الكل"
+
+msgid "Traffic"
+msgstr "حركة الزيارات"
+
+msgid "Retention by"
+msgstr "الاحتفاظ حسب"
+
+msgid "Browsers"
+msgstr "المتصفحات"
+
+msgid "Signed-in accounts"
+msgstr "الحسابات المسجّلة الدخول"
+
+msgid "Apply"
+msgstr "تطبيق"
+
+msgid "Export CSV"
+msgstr "تصدير CSV"
+
+msgid "Time zone"
+msgstr "المنطقة الزمنية"
+
+msgid "Data available since"
+msgstr "البيانات متاحة منذ"
+
+msgid "Last refresh"
+msgstr "آخر تحديث"
+
+msgid "Definitions"
+msgstr "التعريفات"
+
+msgid "No coverage"
+msgstr "لا تغطية"
+
+msgid "Nothing was collected for this period (before collection started or after raw data expired)."
+msgstr "لم يُجمع شيء في هذه الفترة (قبل بدء الجمع أو بعد انتهاء صلاحية البيانات الأولية)."
+
+msgid "Unfinished period"
+msgstr "فترة غير مكتملة"
+
+msgid "Today is still in progress; numbers will grow."
+msgstr "اليوم ما زال جاريًا؛ ستزداد الأرقام."
+
+msgid "Partial coverage"
+msgstr "تغطية جزئية"
+
+msgid "Days without data"
+msgstr "أيام بلا بيانات"
+
+msgid "Data may be stale"
+msgstr "قد تكون البيانات قديمة"
+
+msgid "Pages are being served but no events have arrived for 30 minutes."
+msgstr "يتم تقديم الصفحات لكن لم تصل أي أحداث منذ 30 دقيقة."
+
+msgid "Event storage failed in the last hour; browsers keep their events and retry."
+msgstr "فشل تخزين الأحداث خلال الساعة الماضية؛ تحتفظ المتصفحات بأحداثها وتعيد المحاولة."
+
+msgid "Daily totals have not been refreshed for over 3 hours."
+msgstr "لم تُحدَّث المجاميع اليومية منذ أكثر من 3 ساعات."
+
+msgid "This period reaches beyond raw-event retention: totals come from daily rollups; unique browsers, retention and exit pages are unavailable."
+msgstr "تتجاوز هذه الفترة مدة الاحتفاظ بالأحداث الأولية: المجاميع من التجميعات اليومية؛ المتصفحات الفريدة والاحتفاظ وصفحات الخروج غير متاحة."
+
+msgid "Healthy zero"
+msgstr "صفر فعلي"
+
+msgid "Collection was running; there was no activity."
+msgstr "كان الجمع يعمل؛ لم يكن هناك نشاط."
+
+msgid "Unavailable"
+msgstr "غير متاح"
+
+msgid "Pageviews"
+msgstr "مشاهدات الصفحات"
+
+msgid "Unique browsers"
+msgstr "المتصفحات الفريدة"
+
+msgid "Sessions"
+msgstr "الجلسات"
+
+msgid "Successful copies"
+msgstr "عمليات النسخ الناجحة"
+
+msgid "Sign-ups"
+msgstr "التسجيلات"
+
+msgid "vs previous period"
+msgstr "مقارنة بالفترة السابقة"
+
+msgid "Online now (last 5 minutes)"
+msgstr "متصل الآن (آخر 5 دقائق)"
+
+msgid "Bounce rate"
+msgstr "معدل الارتداد"
+
+msgid "Engaged: 10 s visible, 2 pageviews or 1 successful use"
+msgstr "متفاعلة: 10 ثوانٍ ظاهرة أو مشاهدتا صفحة أو استخدام ناجح واحد"
+
+msgid "Copy success"
+msgstr "نجاح النسخ"
+
+msgid "max"
+msgstr "الحد الأقصى"
 
 msgid "When"
 msgstr "متى"
+
+msgid "Unique browsers (this row only)"
+msgstr "المتصفحات الفريدة (هذا الصف فقط)"
+
+msgid "Popular pages"
+msgstr "الصفحات الشائعة"
+
+msgid "Sources"
+msgstr "المصادر"
+
+msgid "Country"
+msgstr "الدولة"
+
+msgid "Country is not derived yet (no geolocation database): sessions show as unknown."
+msgstr "لا تُحدَّد الدولة بعد (لا توجد قاعدة بيانات للموقع الجغرافي): تظهر الجلسات كغير معروفة."
+
+msgid "Each session keeps the source of its first page view; later links within the session never change it."
+msgstr "تحتفظ كل جلسة بمصدر أول مشاهدة صفحة؛ لا تغيّره الروابط اللاحقة داخل الجلسة."
+
+msgid "Channel"
+msgstr "القناة"
+
+msgid "Referring domain"
+msgstr "النطاق المُحيل"
+
+msgid "Landing page"
+msgstr "صفحة الدخول"
+
+msgid "Exit page"
+msgstr "صفحة الخروج"
+
+msgid "Device"
+msgstr "الجهاز"
+
+msgid "Browser"
+msgstr "المتصفح"
+
+msgid "Operating system"
+msgstr "نظام التشغيل"
+
+msgid "Page routes"
+msgstr "مسارات الصفحات"
+
+msgid "Interface vs. content language of copies"
+msgstr "لغة الواجهة مقابل لغة المحتوى المنسوخ"
+
+msgid "Interface"
+msgstr "الواجهة"
+
+msgid "Content"
+msgstr "المحتوى"
+
+msgid "Public content"
+msgstr "المحتوى العام"
+
+msgid "Views"
+msgstr "المشاهدات"
+
+msgid "Favorites added"
+msgstr "المفضلات المضافة"
+
+msgid "Items seen by fewer than %(k)s browsers are not listed"
+msgstr "لا تُدرج العناصر التي شاهدها أقل من %(k)s متصفحات"
+
+msgid "Personal areas (favorites, clipboard, Composer) are counted per feature only."
+msgstr "تُحتسب المناطق الشخصية (المفضلة، الحافظة، المُركِّب) حسب الميزة فقط."
+
+msgid "Zero-result rate"
+msgstr "نسبة البحث بلا نتائج"
+
+msgid "Search-to-use rate"
+msgstr "معدل البحث المؤدي للاستخدام"
+
+msgid "Results opened"
+msgstr "النتائج المفتوحة"
+
+msgid "Search text is never stored. Queries are classed as identifier, alias, free text or none."
+msgstr "لا يُخزَّن نص البحث أبدًا. تُصنَّف الاستعلامات إلى معرّف أو اسم بديل أو نص حر أو لا شيء."
+
+msgid "Taxonomy"
+msgstr "التصنيف"
+
+msgid "Results opened by rank"
+msgstr "النتائج المفتوحة حسب الترتيب"
+
+msgid "Query class"
+msgstr "فئة الاستعلام"
+
+msgid "Industry"
+msgstr "الصناعة"
+
+msgid "Step"
+msgstr "الخطوة"
+
+msgid "Count"
+msgstr "العدد"
+
+msgid "Conversion from the first step"
+msgstr "التحويل من الخطوة الأولى"
+
+msgid "Drop-off"
+msgstr "التسرّب"
+
+msgid "Drafts still inside their 24-hour window (not counted yet)"
+msgstr "مسودات ما زالت ضمن نافذة 24 ساعة (لم تُحتسب بعد)"
+
+msgid "Retention"
+msgstr "الاحتفاظ"
+
+msgid "Unavailable for this period."
+msgstr "غير متاح لهذه الفترة."
+
+msgid "Cohort: day of the first observed successful use (copy, Composer add, save or favorite). Day N: used again on that calendar day."
+msgstr "الفوج: يوم أول استخدام ناجح مُلاحَظ (نسخ أو إضافة إلى المُركِّب أو حفظ أو تفضيل). اليوم N: استُخدم مجددًا في ذلك اليوم التقويمي."
+
+msgid "Cohort"
+msgstr "الفوج"
+
+msgid "Size"
+msgstr "الحجم"
+
+msgid "Suppressed (small cohort)"
+msgstr "مخفي (فوج صغير)"
+
+msgid "Immature"
+msgstr "غير مكتمل"
+
+msgid "Requests"
+msgstr "الطلبات"
+
+msgid "5xx rate"
+msgstr "نسبة 5xx"
+
+msgid "Server latency p50 / p95"
+msgstr "زمن استجابة الخادم p50 / p95"
+
+msgid "Event delay p50 / p95"
+msgstr "تأخر الأحداث p50 / p95"
+
+msgid "Requests are counted once at the origin server (Django), since %(since)s UTC; samples are kept for 7 days."
+msgstr "تُحتسب الطلبات مرة واحدة على الخادم الأصلي (Django) منذ %(since)s UTC؛ تُحفَظ العينات 7 أيام."
+
+msgid "Status classes"
+msgstr "فئات الحالة"
+
+msgid "Traffic classes"
+msgstr "فئات الزيارات"
+
+msgid "Not measured (opted out)"
+msgstr "غير مُقاس (انسحاب)"
+
+msgid "Event collection"
+msgstr "جمع الأحداث"
+
+msgid "Top 404 routes"
+msgstr "أكثر المسارات بخطأ 404"
+
+msgid "Top 5xx routes"
+msgstr "أكثر المسارات بخطأ 5xx"
+
+msgid "By source"
+msgstr "حسب المصدر"
+
+msgid "Show recent requests"
+msgstr "عرض الطلبات الأخيرة"
+
+msgid "Route"
+msgstr "المسار"
+
+msgid "Audit log"
+msgstr "سجل التدقيق"
 
 msgid "Who"
 msgstr "من"
@@ -1479,14 +1935,8 @@ msgstr "الهدف"
 msgid "Management"
 msgstr "الإدارة"
 
-msgid "Overview"
-msgstr "نظرة عامة"
-
 msgid "Users"
 msgstr "المستخدمون"
-
-msgid "Public content"
-msgstr "المحتوى العام"
 
 msgid "Moderation"
 msgstr "الإشراف"
@@ -1494,14 +1944,8 @@ msgstr "الإشراف"
 msgid "Reports"
 msgstr "البلاغات"
 
-msgid "Taxonomy"
-msgstr "التصنيف"
-
 msgid "Glossary"
 msgstr "المسرد"
-
-msgid "Sources"
-msgstr "المصادر"
 
 msgid "Jobs"
 msgstr "المهام"
@@ -1511,9 +1955,6 @@ msgstr "استيراد / تصدير"
 
 msgid "Usage"
 msgstr "الاستخدام"
-
-msgid "Sessions"
-msgstr "الجلسات"
 
 msgid "Capacity"
 msgstr "السعة"
@@ -1605,9 +2046,6 @@ msgstr "استيراد JSON للتصنيف أو المسرد"
 msgid "Term"
 msgstr "المصطلح"
 
-msgid "Industry"
-msgstr "الصناعة"
-
 msgid "Never translate"
 msgstr "عدم الترجمة"
 
@@ -1680,11 +2118,8 @@ msgstr "آخر نشاط"
 msgid "Referrer"
 msgstr "المُحيل"
 
-msgid "Browser"
-msgstr "المتصفح"
-
-msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
-msgstr "كل طلب وتغيير في السجلات، مجمّعة حسب جلسة التصفح. لا يُخزَّن المحتوى: فقط المسارات ومعاملات الاستعلام والمعرّفات والأحجام."
+msgid "Requests and actions grouped by pseudonymous browsing session. Only route patterns, allowlisted fields and ids are stored — never search text, full URLs, user agents or IP addresses. Request samples are kept for 7 days, sessions and events for 90 days."
+msgstr "الطلبات والإجراءات مجمّعة حسب جلسة تصفح مستعارة. لا يُخزَّن سوى أنماط المسارات والحقول المسموح بها والمعرّفات — لا نص بحث ولا عناوين URL كاملة ولا وكلاء مستخدم ولا عناوين IP. تُحفَظ عينات الطلبات 7 أيام والجلسات والأحداث 90 يومًا."
 
 msgid "Sessions (24 h)"
 msgstr "الجلسات (24 ساعة)"
@@ -1701,20 +2136,14 @@ msgstr "تغييرات السجلات (24 ساعة)"
 msgid "session, visitor, user or path"
 msgstr "جلسة أو زائر أو مستخدم أو مسار"
 
-msgid "Include bots"
-msgstr "تضمين الروبوتات"
+msgid "Include non-human traffic"
+msgstr "تضمين الزيارات غير البشرية"
 
 msgid "Export 7 days (JSONL)"
 msgstr "تصدير 7 أيام (JSONL)"
 
 msgid "Export 30 days (JSONL)"
 msgstr "تصدير 30 يومًا (JSONL)"
-
-msgid "Landing page"
-msgstr "صفحة الدخول"
-
-msgid "Requests"
-msgstr "الطلبات"
 
 msgid "Events"
 msgstr "الأحداث"
@@ -1767,9 +2196,6 @@ msgstr "إضافة فئة"
 msgid "Merge categories"
 msgstr "دمج الفئات"
 
-msgid "From"
-msgstr "من"
-
 msgid "Into"
 msgstr "إلى"
 
@@ -1817,9 +2243,6 @@ msgstr "إعادة محاولة كل الفاشلة (هذا المرشح)"
 
 msgid "AI usage"
 msgstr "استخدام الذكاء الاصطناعي"
-
-msgid "Period"
-msgstr "الفترة"
 
 msgid "Show"
 msgstr "عرض"

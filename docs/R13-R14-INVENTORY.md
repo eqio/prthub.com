@@ -58,6 +58,17 @@ from Sections 1–4 are listed at the end.
 Not done from Sections 1–4: the industry pages (`/<locale>/c/<slug>/`) are still Django pages with their own cards;
 restoring list scroll position on return; a published Chinese three-fragment example; physical-phone testing.
 
+## Status (2026-12-10)
+
+Steps 1–3 below are built and pass locally: the privacy fixes, collection foundation, rollups and reports. They are **not deployed**. See `docs/ANALYTICS.md` for the metric and event dictionary.
+- **Tests:** A17–A22, A26 and A28 are covered in `tests/test_analytics_r13.py`.
+- **Browser check:** A17 was also checked in a browser on a local Next.js + Django stack.
+- **Still open:**
+  - R14 (A23–A25, A27);
+  - country (needs GeoIP);
+  - the optional daily unique-IP estimate;
+  - queued exports with expiring links.
+
 ## Suggested order for R13/R14
 
 1. **Privacy fixes in the existing recorder** (strip raw query text, full UA and referrer; keep only derived

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-10 02:17+0000\n"
+"POT-Creation-Date: 2026-12-10 03:20+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -23,6 +23,7 @@ msgid "Email (optional, for password recovery)"
 msgstr ""
 
 #: apps/accounts/forms.py:23 templates/base.html:39
+#: templates/manage/analytics.html:68 templates/manage/analytics.html:97
 msgid "Interface language"
 msgstr ""
 
@@ -38,74 +39,74 @@ msgstr ""
 msgid "Same as interface"
 msgstr ""
 
-#: apps/accounts/views.py:40
+#: apps/accounts/views.py:42
 msgid "Welcome to PRTHub. Your account is ready."
 msgstr ""
 
-#: apps/accounts/views.py:87
+#: apps/accounts/views.py:89
 msgid "We sent a verification link to your email address."
 msgstr ""
 
-#: apps/accounts/views.py:88
+#: apps/accounts/views.py:90
 msgid "Preferences saved."
 msgstr ""
 
-#: apps/accounts/views.py:98
+#: apps/accounts/views.py:100
 msgid "Verify your PRTHub email"
 msgstr ""
 
-#: apps/accounts/views.py:109
+#: apps/accounts/views.py:111
 msgid "Email verified. You can now use it for password recovery."
 msgstr ""
 
-#: apps/accounts/views.py:111 templates/accounts/password_reset_confirm.html:4
+#: apps/accounts/views.py:113 templates/accounts/password_reset_confirm.html:4
 msgid "This verification link is invalid or has expired."
 msgstr ""
 
-#: apps/api/api.py:507 apps/composer/views.py:20
+#: apps/api/api.py:526 apps/composer/views.py:20
 msgid "Add at least one fragment first."
 msgstr ""
 
-#: apps/api/api.py:508 apps/composer/views.py:21
+#: apps/api/api.py:527 apps/composer/views.py:21
 msgid ""
 "AI fusion is unavailable right now. The ordered original below is ready to "
 "edit and copy."
 msgstr ""
 
-#: apps/api/api.py:509 apps/composer/views.py:22
+#: apps/api/api.py:528 apps/composer/views.py:22
 msgid ""
 "The guest AI-fusion trial is used up. Sign in to continue; your selection is "
 "kept."
 msgstr ""
 
-#: apps/api/api.py:510 apps/composer/views.py:23
+#: apps/api/api.py:529 apps/composer/views.py:23
 msgid ""
 "Today's guest AI quota is used up. Sign in to continue; your selection is "
 "kept."
 msgstr ""
 
-#: apps/api/api.py:511 apps/composer/views.py:24
+#: apps/api/api.py:530 apps/composer/views.py:24
 msgid "Too many guest requests from this network. Try again later or sign in."
 msgstr ""
 
-#: apps/api/api.py:512 apps/composer/views.py:25
+#: apps/api/api.py:531 apps/composer/views.py:25
 msgid ""
 "You reached your daily AI limit. The ordered original remains available."
 msgstr ""
 
-#: apps/api/api.py:688 apps/composer/views.py:182
+#: apps/api/api.py:710 apps/composer/views.py:182
 msgid "Fragment upgraded to the newer revision."
 msgstr ""
 
-#: apps/api/api.py:720 apps/composer/views.py:155
+#: apps/api/api.py:742 apps/composer/views.py:155
 msgid "Same request as before: showing the existing result."
 msgstr ""
 
-#: apps/api/api.py:733 apps/composer/views.py:173
+#: apps/api/api.py:755 apps/composer/views.py:173
 msgid "Fused prompt accepted. You can still edit, copy or save it."
 msgstr ""
 
-#: apps/api/api.py:785 apps/composer/views.py:230
+#: apps/api/api.py:808 apps/composer/views.py:230
 msgid ""
 "This fuser contains fragments that are not public, so it cannot be shared."
 msgstr ""
@@ -182,24 +183,40 @@ msgstr ""
 msgid "Sign in to use it on every device. You come back here afterwards."
 msgstr ""
 
+#: apps/api/web_strings.py:25
+msgid "Usage analytics is on in this browser."
+msgstr ""
+
+#: apps/api/web_strings.py:26
+msgid "Usage analytics is off in this browser."
+msgstr ""
+
+#: apps/api/web_strings.py:27
+msgid "Turn on"
+msgstr ""
+
+#: apps/api/web_strings.py:28
+msgid "Turn off"
+msgstr ""
+
 #: apps/clipboard/views.py:46
 msgid "The entry is empty."
 msgstr ""
 
-#: apps/clipboard/views.py:54 apps/clipboard/views.py:68
+#: apps/clipboard/views.py:54 apps/clipboard/views.py:70
 #: templates/clipboard/_saved.html:1
 msgid "Saved to My Clipboard."
 msgstr ""
 
-#: apps/clipboard/views.py:76
+#: apps/clipboard/views.py:78
 msgid "Deleted."
 msgstr ""
 
-#: apps/clipboard/views.py:99
+#: apps/clipboard/views.py:101
 msgid "Converted to a private fragment. Your clipboard entry is unchanged."
 msgstr ""
 
-#: apps/composer/views.py:63
+#: apps/composer/views.py:63 templates/manage/analytics.html:79
 msgid "Added to Composer"
 msgstr ""
 
@@ -297,7 +314,7 @@ msgid "Translation saved and marked human-reviewed."
 msgstr ""
 
 #: apps/library/forms.py:35 templates/library/my_library.html:8
-#: templates/manage/session_detail.html:14
+#: templates/manage/analytics.html:79 templates/manage/session_detail.html:16
 msgid "Type"
 msgstr ""
 
@@ -313,7 +330,8 @@ msgstr ""
 
 #: apps/library/forms.py:36 templates/composer/_workspace.html:50
 #: templates/library/publish.html:20 templates/library/revisions.html:5
-#: templates/library/translation_edit.html:8 templates/manage/content.html:10
+#: templates/library/translation_edit.html:8 templates/manage/analytics.html:79
+#: templates/manage/content.html:10
 msgid "Title"
 msgstr ""
 
@@ -360,7 +378,7 @@ msgstr ""
 msgid "I may share this publicly"
 msgstr ""
 
-#: apps/library/forms.py:49
+#: apps/library/forms.py:49 apps/manage/analytics_views.py:32
 msgid "Unknown"
 msgstr ""
 
@@ -407,6 +425,135 @@ msgstr ""
 
 #: apps/library/views.py:277
 msgid "Thank you. An operator will review this report."
+msgstr ""
+
+#: apps/manage/analytics_views.py:28
+msgid "Direct / unknown"
+msgstr ""
+
+#: apps/manage/analytics_views.py:28
+msgid "Organic search"
+msgstr ""
+
+#: apps/manage/analytics_views.py:28
+msgid "Referral"
+msgstr ""
+
+#: apps/manage/analytics_views.py:29 templates/manage/analytics.html:68
+msgid "Campaign"
+msgstr ""
+
+#: apps/manage/analytics_views.py:29
+msgid "Social"
+msgstr ""
+
+#: apps/manage/analytics_views.py:29
+msgid "Internal"
+msgstr ""
+
+#: apps/manage/analytics_views.py:30
+msgid "Guest"
+msgstr ""
+
+#: apps/manage/analytics_views.py:30
+msgid "Signed in"
+msgstr ""
+
+#: apps/manage/analytics_views.py:30
+msgid "Small groups (suppressed)"
+msgstr ""
+
+#: apps/manage/analytics_views.py:31
+msgid "Human"
+msgstr ""
+
+#: apps/manage/analytics_views.py:31
+msgid "Known crawlers"
+msgstr ""
+
+#: apps/manage/analytics_views.py:31
+msgid "Staff"
+msgstr ""
+
+#: apps/manage/analytics_views.py:31
+msgid "Synthetic checks"
+msgstr ""
+
+#: apps/manage/analytics_views.py:33
+msgid "Search → copy from the list"
+msgstr ""
+
+#: apps/manage/analytics_views.py:33
+msgid "Search → detail → copy"
+msgstr ""
+
+#: apps/manage/analytics_views.py:34
+msgid "Composer: first input → composed → copied or saved"
+msgstr ""
+
+#: apps/manage/analytics_views.py:35
+msgid "Sign-in prompt → sign-in → favorite saved"
+msgstr ""
+
+#: apps/manage/analytics_views.py:36
+msgid "Sign-in prompt → sign-in → saved"
+msgstr ""
+
+#: apps/manage/analytics_views.py:37
+msgid "Sign-in prompt → sign-in → clipboard"
+msgstr ""
+
+#: apps/manage/analytics_views.py:38
+msgid "Sign-in prompt → sign-in → Composer"
+msgstr ""
+
+#: apps/manage/analytics_views.py:39
+msgid "Clipboard: saved → used again later"
+msgstr ""
+
+#: apps/manage/analytics_views.py:40 templates/manage/_analytics_search.html:1
+#: templates/manage/analytics.html:44 templates/manage/analytics.html:87
+msgid "Searches"
+msgstr ""
+
+#: apps/manage/analytics_views.py:40
+msgid "Copied from the list"
+msgstr ""
+
+#: apps/manage/analytics_views.py:40
+msgid "Opened a result"
+msgstr ""
+
+#: apps/manage/analytics_views.py:41
+msgid "Copied in the detail page"
+msgstr ""
+
+#: apps/manage/analytics_views.py:41
+msgid "Drafts started"
+msgstr ""
+
+#: apps/manage/analytics_views.py:41
+msgid "Two or more parts"
+msgstr ""
+
+#: apps/manage/analytics_views.py:42
+msgid "Copied or saved within 24 h"
+msgstr ""
+
+#: apps/manage/analytics_views.py:42
+msgid "Sign-in prompts"
+msgstr ""
+
+#: apps/manage/analytics_views.py:43
+msgid "Action completed"
+msgstr ""
+
+#: apps/manage/analytics_views.py:43
+msgid "Saved an entry"
+msgstr ""
+
+#: apps/manage/analytics_views.py:44
+msgid "Used one again"
 msgstr ""
 
 #: apps/manage/views.py:80
@@ -719,7 +866,7 @@ msgstr ""
 #: templates/clipboard/_entry.html:9 templates/library/detail.html:31
 #: templates/library/edit.html:2 templates/library/edit.html:4
 #: templates/library/my_library.html:33 templates/library/publish.html:6
-#: templates/manage/translations.html:10
+#: templates/manage/analytics.html:80 templates/manage/translations.html:10
 msgid "Edit"
 msgstr ""
 
@@ -1209,8 +1356,8 @@ msgid "Optional — the first line is used if empty."
 msgstr ""
 
 #: templates/library/_import_status.html:2 templates/library/my_library.html:13
-#: templates/library/translations.html:5
-#: templates/manage/session_detail.html:14 templates/manage/user_detail.html:4
+#: templates/library/translations.html:5 templates/manage/analytics.html:131
+#: templates/manage/session_detail.html:16 templates/manage/user_detail.html:4
 #: templates/manage/users.html:5
 msgid "Status"
 msgstr ""
@@ -1402,6 +1549,7 @@ msgid "Author"
 msgstr ""
 
 #: templates/library/detail.html:46 templates/library/translation_edit.html:5
+#: templates/manage/analytics.html:131
 msgid "Source"
 msgstr ""
 
@@ -1837,10 +1985,10 @@ msgstr ""
 msgid "Original language"
 msgstr ""
 
-#: templates/library/translations.html:5 templates/manage/glossary.html:9
-#: templates/manage/jobs.html:9 templates/manage/session_detail.html:10
-#: templates/manage/sessions.html:18 templates/manage/translations.html:5
-#: templates/manage/translations.html:8
+#: templates/library/translations.html:5 templates/manage/analytics.html:79
+#: templates/manage/glossary.html:9 templates/manage/jobs.html:9
+#: templates/manage/session_detail.html:10 templates/manage/sessions.html:18
+#: templates/manage/translations.html:5 templates/manage/translations.html:8
 msgid "Language"
 msgstr ""
 
@@ -1864,6 +2012,14 @@ msgstr ""
 
 #: templates/library/translations.html:10
 msgid "No translations scheduled for this revision."
+msgstr ""
+
+#: templates/manage/_analytics_rows.html:2
+msgid "browsers"
+msgstr ""
+
+#: templates/manage/_analytics_search.html:1
+msgid "Zero results"
 msgstr ""
 
 #: templates/manage/_estimate.html:1
@@ -1948,7 +2104,7 @@ msgstr ""
 msgid "Enabled"
 msgstr ""
 
-#: templates/manage/ai.html:3 templates/manage/base.html:20
+#: templates/manage/ai.html:3 templates/manage/base.html:21
 msgid "AI settings"
 msgstr ""
 
@@ -2122,20 +2278,505 @@ msgstr ""
 msgid "Paid AI enabled"
 msgstr ""
 
+#: templates/manage/analytics.html:3 templates/manage/analytics.html:4
+#: templates/manage/base.html:18
+msgid "Analytics"
+msgstr ""
+
+#: templates/manage/analytics.html:5 templates/manage/base.html:7
+msgid "Overview"
+msgstr ""
+
+#: templates/manage/analytics.html:5
+msgid "Acquisition"
+msgstr ""
+
+#: templates/manage/analytics.html:5
+msgid "Pages and content"
+msgstr ""
+
+#: templates/manage/analytics.html:5
+msgid "Search quality"
+msgstr ""
+
+#: templates/manage/analytics.html:5
+msgid "Funnels and retention"
+msgstr ""
+
+#: templates/manage/analytics.html:5
+msgid "Request health"
+msgstr ""
+
+#: templates/manage/analytics.html:9 templates/manage/usage.html:4
+msgid "Period"
+msgstr ""
+
+#: templates/manage/analytics.html:10
+msgid "Today"
+msgstr ""
+
+#: templates/manage/analytics.html:10
+msgid "Yesterday"
+msgstr ""
+
+#: templates/manage/analytics.html:10
+msgid "Last 7 days"
+msgstr ""
+
+#: templates/manage/analytics.html:10
+msgid "Last 30 days"
+msgstr ""
+
+#: templates/manage/analytics.html:10
+msgid "Last 90 days"
+msgstr ""
+
+#: templates/manage/analytics.html:10
+msgid "Custom dates"
+msgstr ""
+
+#: templates/manage/analytics.html:11 templates/manage/taxonomy.html:16
+#: templates/manage/taxonomy.html:24
+msgid "From"
+msgstr ""
+
+#: templates/manage/analytics.html:12
+msgid "To"
+msgstr ""
+
+#: templates/manage/analytics.html:13
+msgid "Granularity"
+msgstr ""
+
+#: templates/manage/analytics.html:14
+msgid "Hourly"
+msgstr ""
+
+#: templates/manage/analytics.html:14
+msgid "Daily"
+msgstr ""
+
+#: templates/manage/analytics.html:14
+msgid "Weekly"
+msgstr ""
+
+#: templates/manage/analytics.html:14
+msgid "Monthly"
+msgstr ""
+
+#: templates/manage/analytics.html:15 templates/manage/analytics.html:68
+msgid "Audience"
+msgstr ""
+
+#: templates/manage/analytics.html:16
+msgid "All"
+msgstr ""
+
+#: templates/manage/analytics.html:17 templates/manage/analytics.html:131
+#: templates/manage/session_detail.html:14
+msgid "Traffic"
+msgstr ""
+
+#: templates/manage/analytics.html:19
+msgid "Retention by"
+msgstr ""
+
+#: templates/manage/analytics.html:20 templates/manage/analytics.html:79
+msgid "Browsers"
+msgstr ""
+
+#: templates/manage/analytics.html:20
+msgid "Signed-in accounts"
+msgstr ""
+
+#: templates/manage/analytics.html:21
+msgid "Apply"
+msgstr ""
+
+#: templates/manage/analytics.html:22
+msgid "Export CSV"
+msgstr ""
+
+#: templates/manage/analytics.html:26
+msgid "Time zone"
+msgstr ""
+
+#: templates/manage/analytics.html:27
+msgid "Data available since"
+msgstr ""
+
+#: templates/manage/analytics.html:28
+msgid "Last refresh"
+msgstr ""
+
+#: templates/manage/analytics.html:29
+msgid "Definitions"
+msgstr ""
+
+#: templates/manage/analytics.html:31
+msgid "No coverage"
+msgstr ""
+
+#: templates/manage/analytics.html:31
+msgid ""
+"Nothing was collected for this period (before collection started or after "
+"raw data expired)."
+msgstr ""
+
+#: templates/manage/analytics.html:32
+msgid "Unfinished period"
+msgstr ""
+
+#: templates/manage/analytics.html:32
+msgid "Today is still in progress; numbers will grow."
+msgstr ""
+
+#: templates/manage/analytics.html:33
+msgid "Partial coverage"
+msgstr ""
+
+#: templates/manage/analytics.html:33
+msgid "Days without data"
+msgstr ""
+
+#: templates/manage/analytics.html:34
+msgid "Data may be stale"
+msgstr ""
+
+#: templates/manage/analytics.html:35
+msgid "Pages are being served but no events have arrived for 30 minutes."
+msgstr ""
+
+#: templates/manage/analytics.html:36
+msgid ""
+"Event storage failed in the last hour; browsers keep their events and retry."
+msgstr ""
+
+#: templates/manage/analytics.html:37
+msgid "Daily totals have not been refreshed for over 3 hours."
+msgstr ""
+
+#: templates/manage/analytics.html:38
+msgid ""
+"This period reaches beyond raw-event retention: totals come from daily "
+"rollups; unique browsers, retention and exit pages are unavailable."
+msgstr ""
+
+#: templates/manage/analytics.html:41
+msgid "Healthy zero"
+msgstr ""
+
+#: templates/manage/analytics.html:41
+msgid "Collection was running; there was no activity."
+msgstr ""
+
+#: templates/manage/analytics.html:43
+msgid "Unavailable"
+msgstr ""
+
+#: templates/manage/analytics.html:44 templates/manage/analytics.html:51
+#: templates/manage/analytics.html:54 templates/manage/analytics.html:56
+msgid "Pageviews"
+msgstr ""
+
+#: templates/manage/analytics.html:44
+msgid "Unique browsers"
+msgstr ""
+
+#: templates/manage/analytics.html:44 templates/manage/analytics.html:56
+#: templates/manage/base.html:23 templates/manage/session_detail.html:3
+#: templates/manage/sessions.html:3
+msgid "Sessions"
+msgstr ""
+
+#: templates/manage/analytics.html:44 templates/manage/analytics.html:56
+#: templates/manage/analytics.html:75 templates/manage/analytics.html:79
+msgid "Successful copies"
+msgstr ""
+
+#: templates/manage/analytics.html:44
+msgid "Sign-ups"
+msgstr ""
+
+#: templates/manage/analytics.html:45
+msgid "vs previous period"
+msgstr ""
+
+#: templates/manage/analytics.html:46
+msgid "Online now (last 5 minutes)"
+msgstr ""
+
+#: templates/manage/analytics.html:47
+msgid "Bounce rate"
+msgstr ""
+
+#: templates/manage/analytics.html:47
+msgid "Engaged: 10 s visible, 2 pageviews or 1 successful use"
+msgstr ""
+
+#: templates/manage/analytics.html:48
+msgid "Copy success"
+msgstr ""
+
+#: templates/manage/analytics.html:54
+msgid "max"
+msgstr ""
+
+#: templates/manage/analytics.html:56 templates/manage/analytics.html:131
+#: templates/manage/audit.html:5 templates/manage/session_detail.html:16
+msgid "When"
+msgstr ""
+
+#: templates/manage/analytics.html:56
+msgid "Unique browsers (this row only)"
+msgstr ""
+
+#: templates/manage/analytics.html:60
+msgid "Popular pages"
+msgstr ""
+
+#: templates/manage/analytics.html:61 templates/manage/base.html:14
+msgid "Sources"
+msgstr ""
+
+#: templates/manage/analytics.html:62 templates/manage/analytics.html:68
+msgid "Country"
+msgstr ""
+
+#: templates/manage/analytics.html:63
+msgid ""
+"Country is not derived yet (no geolocation database): sessions show as "
+"unknown."
+msgstr ""
+
+#: templates/manage/analytics.html:67
+msgid ""
+"Each session keeps the source of its first page view; later links within the "
+"session never change it."
+msgstr ""
+
+#: templates/manage/analytics.html:68
+msgid "Channel"
+msgstr ""
+
+#: templates/manage/analytics.html:68
+msgid "Referring domain"
+msgstr ""
+
+#: templates/manage/analytics.html:68 templates/manage/session_detail.html:12
+#: templates/manage/sessions.html:18
+msgid "Landing page"
+msgstr ""
+
+#: templates/manage/analytics.html:68
+msgid "Exit page"
+msgstr ""
+
+#: templates/manage/analytics.html:68
+msgid "Device"
+msgstr ""
+
+#: templates/manage/analytics.html:68 templates/manage/session_detail.html:13
+msgid "Browser"
+msgstr ""
+
+#: templates/manage/analytics.html:68
+msgid "Operating system"
+msgstr ""
+
+#: templates/manage/analytics.html:73
+msgid "Page routes"
+msgstr ""
+
+#: templates/manage/analytics.html:74
+msgid "Interface vs. content language of copies"
+msgstr ""
+
+#: templates/manage/analytics.html:75
+msgid "Interface"
+msgstr ""
+
+#: templates/manage/analytics.html:75
+msgid "Content"
+msgstr ""
+
+#: templates/manage/analytics.html:78 templates/manage/base.html:9
+#: templates/manage/content.html:3
+msgid "Public content"
+msgstr ""
+
+#: templates/manage/analytics.html:79
+msgid "Views"
+msgstr ""
+
+#: templates/manage/analytics.html:79
+msgid "Favorites added"
+msgstr ""
+
+#: templates/manage/analytics.html:82
+#, python-format
+msgid "Items seen by fewer than %(k)s browsers are not listed"
+msgstr ""
+
+#: templates/manage/analytics.html:83
+msgid ""
+"Personal areas (favorites, clipboard, Composer) are counted per feature only."
+msgstr ""
+
+#: templates/manage/analytics.html:88
+msgid "Zero-result rate"
+msgstr ""
+
+#: templates/manage/analytics.html:89
+msgid "Search-to-use rate"
+msgstr ""
+
+#: templates/manage/analytics.html:90
+msgid "Results opened"
+msgstr ""
+
+#: templates/manage/analytics.html:92
+msgid ""
+"Search text is never stored. Queries are classed as identifier, alias, free "
+"text or none."
+msgstr ""
+
+#: templates/manage/analytics.html:92 templates/manage/base.html:12
+#: templates/manage/export.html:5 templates/manage/taxonomy.html:3
+msgid "Taxonomy"
+msgstr ""
+
+#: templates/manage/analytics.html:94
+msgid "Results opened by rank"
+msgstr ""
+
+#: templates/manage/analytics.html:95
+msgid "Query class"
+msgstr ""
+
+#: templates/manage/analytics.html:96 templates/manage/glossary.html:6
+msgid "Industry"
+msgstr ""
+
+#: templates/manage/analytics.html:102
+msgid "Step"
+msgstr ""
+
+#: templates/manage/analytics.html:102
+msgid "Count"
+msgstr ""
+
+#: templates/manage/analytics.html:102
+msgid "Conversion from the first step"
+msgstr ""
+
+#: templates/manage/analytics.html:102
+msgid "Drop-off"
+msgstr ""
+
+#: templates/manage/analytics.html:104
+msgid "Drafts still inside their 24-hour window (not counted yet)"
+msgstr ""
+
+#: templates/manage/analytics.html:105
+msgid "Retention"
+msgstr ""
+
+#: templates/manage/analytics.html:106
+msgid "Unavailable for this period."
+msgstr ""
+
+#: templates/manage/analytics.html:107
+msgid ""
+"Cohort: day of the first observed successful use (copy, Composer add, save "
+"or favorite). Day N: used again on that calendar day."
+msgstr ""
+
+#: templates/manage/analytics.html:108
+msgid "Cohort"
+msgstr ""
+
+#: templates/manage/analytics.html:108
+msgid "Size"
+msgstr ""
+
+#: templates/manage/analytics.html:109
+msgid "Suppressed (small cohort)"
+msgstr ""
+
+#: templates/manage/analytics.html:110
+msgid "Immature"
+msgstr ""
+
+#: templates/manage/analytics.html:115 templates/manage/sessions.html:18
+msgid "Requests"
+msgstr ""
+
+#: templates/manage/analytics.html:116
+msgid "5xx rate"
+msgstr ""
+
+#: templates/manage/analytics.html:117
+msgid "Server latency p50 / p95"
+msgstr ""
+
+#: templates/manage/analytics.html:118
+msgid "Event delay p50 / p95"
+msgstr ""
+
+#: templates/manage/analytics.html:120
+#, python-format
+msgid ""
+"Requests are counted once at the origin server (Django), since %(since)s "
+"UTC; samples are kept for 7 days."
+msgstr ""
+
+#: templates/manage/analytics.html:122
+msgid "Status classes"
+msgstr ""
+
+#: templates/manage/analytics.html:123
+msgid "Traffic classes"
+msgstr ""
+
+#: templates/manage/analytics.html:124
+msgid "Not measured (opted out)"
+msgstr ""
+
+#: templates/manage/analytics.html:125
+msgid "Event collection"
+msgstr ""
+
+#: templates/manage/analytics.html:126
+msgid "Top 404 routes"
+msgstr ""
+
+#: templates/manage/analytics.html:127
+msgid "Top 5xx routes"
+msgstr ""
+
+#: templates/manage/analytics.html:128
+msgid "By source"
+msgstr ""
+
+#: templates/manage/analytics.html:130
+msgid "Show recent requests"
+msgstr ""
+
+#: templates/manage/analytics.html:131
+msgid "Route"
+msgstr ""
+
 #: templates/manage/audit.html:3 templates/manage/base.html:17
 #: templates/manage/export.html:5
 msgid "Audit log"
-msgstr ""
-
-#: templates/manage/audit.html:5 templates/manage/session_detail.html:14
-msgid "When"
 msgstr ""
 
 #: templates/manage/audit.html:5
 msgid "Who"
 msgstr ""
 
-#: templates/manage/audit.html:5 templates/manage/session_detail.html:14
+#: templates/manage/audit.html:5 templates/manage/session_detail.html:16
 msgid "What"
 msgstr ""
 
@@ -2147,16 +2788,8 @@ msgstr ""
 msgid "Management"
 msgstr ""
 
-#: templates/manage/base.html:7
-msgid "Overview"
-msgstr ""
-
 #: templates/manage/base.html:8 templates/manage/users.html:3
 msgid "Users"
-msgstr ""
-
-#: templates/manage/base.html:9 templates/manage/content.html:3
-msgid "Public content"
 msgstr ""
 
 #: templates/manage/base.html:10
@@ -2167,38 +2800,24 @@ msgstr ""
 msgid "Reports"
 msgstr ""
 
-#: templates/manage/base.html:12 templates/manage/export.html:5
-#: templates/manage/taxonomy.html:3
-msgid "Taxonomy"
-msgstr ""
-
 #: templates/manage/base.html:13 templates/manage/export.html:5
 #: templates/manage/glossary.html:3
 msgid "Glossary"
-msgstr ""
-
-#: templates/manage/base.html:14
-msgid "Sources"
 msgstr ""
 
 #: templates/manage/base.html:16 templates/manage/jobs.html:3
 msgid "Jobs"
 msgstr ""
 
-#: templates/manage/base.html:18 templates/manage/export.html:3
+#: templates/manage/base.html:19 templates/manage/export.html:3
 msgid "Import / export"
 msgstr ""
 
-#: templates/manage/base.html:21
+#: templates/manage/base.html:22
 msgid "Usage"
 msgstr ""
 
-#: templates/manage/base.html:22 templates/manage/session_detail.html:3
-#: templates/manage/sessions.html:3
-msgid "Sessions"
-msgstr ""
-
-#: templates/manage/base.html:23
+#: templates/manage/base.html:24
 msgid "Capacity"
 msgstr ""
 
@@ -2325,10 +2944,6 @@ msgid "Term"
 msgstr ""
 
 #: templates/manage/glossary.html:6
-msgid "Industry"
-msgstr ""
-
-#: templates/manage/glossary.html:6
 msgid "Never translate"
 msgstr ""
 
@@ -2426,14 +3041,12 @@ msgstr ""
 msgid "Referrer"
 msgstr ""
 
-#: templates/manage/session_detail.html:12
-msgid "Browser"
-msgstr ""
-
 #: templates/manage/sessions.html:4
 msgid ""
-"Every request and record change, grouped by browsing session. Content is not "
-"stored: only paths, query parameters, ids and sizes."
+"Requests and actions grouped by pseudonymous browsing session. Only route "
+"patterns, allowlisted fields and ids are stored — never search text, full "
+"URLs, user agents or IP addresses. Request samples are kept for 7 days, "
+"sessions and events for 90 days."
 msgstr ""
 
 #: templates/manage/sessions.html:6
@@ -2457,7 +3070,7 @@ msgid "session, visitor, user or path"
 msgstr ""
 
 #: templates/manage/sessions.html:13
-msgid "Include bots"
+msgid "Include non-human traffic"
 msgstr ""
 
 #: templates/manage/sessions.html:15
@@ -2466,14 +3079,6 @@ msgstr ""
 
 #: templates/manage/sessions.html:16
 msgid "Export 30 days (JSONL)"
-msgstr ""
-
-#: templates/manage/sessions.html:18
-msgid "Landing page"
-msgstr ""
-
-#: templates/manage/sessions.html:18
-msgid "Requests"
 msgstr ""
 
 #: templates/manage/sessions.html:18
@@ -2546,10 +3151,6 @@ msgid "Merge categories"
 msgstr ""
 
 #: templates/manage/taxonomy.html:16 templates/manage/taxonomy.html:24
-msgid "From"
-msgstr ""
-
-#: templates/manage/taxonomy.html:16 templates/manage/taxonomy.html:24
 msgid "Into"
 msgstr ""
 
@@ -2611,10 +3212,6 @@ msgstr ""
 
 #: templates/manage/usage.html:3
 msgid "AI usage"
-msgstr ""
-
-#: templates/manage/usage.html:4
-msgid "Period"
 msgstr ""
 
 #: templates/manage/usage.html:4

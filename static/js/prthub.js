@@ -46,31 +46,93 @@
     ev.preventDefault();
     let text = sourceText(document.getElementById(btn.dataset.copy));
     if (btn.dataset.copyVars !== undefined) text = substitute(text, btn.dataset.copyVars);
+    const src = btn.dataset.copy;
+    const copyEv = {
+      placement: src === "assembled" || src === "shared-all" ? "composer" : src === "fused" ? "fused" : btn.closest("article, .card") ? "card" : "detail",
+      mode: src === "assembled" || src === "shared-all" ? "composition" : src === "fused" ? "ai_result"
+        : btn.dataset.copyVars !== undefined ? "values" : "template",
+      content: (src.match(/-([a-z0-9]+)$/) || [])[1] || undefined,
+    };
+    emit("copy_attempt", copyEv);
     const ok = await copyText(text);
+    emit(ok ? "copy_succeeded" : "copy_failed", copyEv);
     const label = btn.querySelector(".label") || btn;
     const old = label.textContent;
     label.textContent = ok ? t("copied", "Copied") : t("copyFailed", "Copy failed");
     btn.classList.toggle("ok", ok);
     announce(label.textContent);
     window.setTimeout(() => { label.textContent = old; btn.classList.remove("ok"); }, 1600);
-    if (ok) {
-      const src = btn.dataset.copy;
-      const kind = src === "assembled" || src === "shared-all" ? "copy_ordered" : src === "fused" ? "copy_fused"
-        : btn.dataset.copyVars !== undefined ? "copy_with_values" : "copy";
-      track(kind, (src.match(/-([a-z0-9]+)$/) || [])[1] || "", { chars: text.length });
-    }
   });
 
-  /* ---------- usage events (ids and sizes only; the copied text is never sent) ---------- */
-  function track(kind, objectId, data) {
-    try {
-      const body = new Blob([JSON.stringify({ kind: kind, object_id: objectId, data: data || {} })],
-                            { type: "application/json" });
-      if (!(navigator.sendBeacon && navigator.sendBeacon("/api/v1/events", body))) {
-        fetch("/api/v1/events", { method: "POST", body: body, credentials: "same-origin", keepalive: true });
-      }
-    } catch (e) { /* never block the UI */ }
+  /* ---------- usage analytics (R13 schema v1: allowlisted names and fields; never text, queries or URLs) ---------- */
+  const EVQ = "prthub:evq";
+  let navId = "";
+  const uid = () => (window.crypto && crypto.randomUUID ? crypto.randomUUID() : Array.from(crypto.getRandomValues(new Uint8Array(16)), (b) => b.toString(16).padStart(2, "0")).join("")).replace(/-/g, "");
+  const optedOut = () => navigator.globalPrivacyControl === true || navigator.doNotTrack === "1" || /(?:^|; )prt_optout=1/.test(document.cookie);
+  const loadQ = () => { try { return JSON.parse(localStorage.getItem(EVQ) || "[]"); } catch (e) { return []; } };
+  const saveQ = (q) => { try { localStorage.setItem(EVQ, JSON.stringify(q.slice(-200))); } catch (e) { /* full */ } };
+  let flushTimer;
+  function emit(name, props) {
+    if (optedOut()) return;
+    const clean = {};
+    Object.keys(props || {}).forEach((k) => { if (props[k] !== undefined && props[k] !== "") clean[k] = props[k]; });
+    const q = loadQ();
+    q.push({ id: uid(), name: name, ts: Date.now(), nav: navId || undefined, props: clean });
+    saveQ(q);
+    clearTimeout(flushTimer);
+    flushTimer = setTimeout(flush, 800);
   }
+  function flush() {
+    const batch = loadQ().slice(0, 25);
+    if (!batch.length || optedOut()) return;
+    fetch("/api/v1/events", { method: "POST", credentials: "same-origin", keepalive: true,
+      headers: { "content-type": "application/json" }, body: JSON.stringify({ events: batch }) })
+      .then((r) => {
+        if (r.ok || r.status === 400 || r.status === 403) {
+          const sent = new Set(batch.map((e) => e.id));
+          saveQ(loadQ().filter((e) => !sent.has(e.id)));
+        }
+      }).catch(() => { /* keep for the next page */ });
+  }
+  let pv = { since: 0, total: 0 };
+  function engagement() {
+    if (pv.since) { pv.total += Date.now() - pv.since; pv.since = 0; }
+    if (pv.total >= 1000) emit("page_engagement", { ms: Math.min(pv.total, 1800000) });
+    pv.total = 0;
+  }
+  function pageView(first) {
+    if (optedOut() || document.querySelector("[data-pv-skip]")) return;
+    engagement();
+    navId = uid();
+    const props = { path: location.pathname };
+    if (first) {
+      try {
+        const r = document.referrer ? new URL(document.referrer) : null;
+        if (r && r.host !== location.host) props.ref = r.host;
+      } catch (e) { /* ignore */ }
+      const sp = new URLSearchParams(location.search);
+      ["utm_source", "utm_medium", "utm_campaign"].forEach((k) => { if (sp.get(k)) props[k] = sp.get(k); });
+    }
+    emit("page_view", props);
+    pv = { since: document.visibilityState === "visible" ? Date.now() : 0, total: 0 };
+  }
+  function beacon() {
+    const q = loadQ();
+    if (q.length && navigator.sendBeacon) navigator.sendBeacon("/api/v1/events", new Blob([JSON.stringify({ events: q.slice(0, 25) })], { type: "application/json" }));
+  }
+  if (document.body && !document.body.dataset.noPv) {
+    pageView(true);
+    flush();
+  }
+  document.addEventListener("htmx:pushedIntoHistory", () => pageView(false));   // a committed list URL
+  document.addEventListener("htmx:historyRestore", () => pageView(false));      // Back/Forward into an HTMX page
+  window.addEventListener("pageshow", (e) => { if (e.persisted) pageView(false); });  // back-forward cache
+  document.addEventListener("visibilitychange", () => {
+    if (document.visibilityState === "visible") pv.since = Date.now();
+    else { engagement(); beacon(); }
+  });
+  window.addEventListener("pagehide", beacon);
+  window.prthubEmit = emit;
 
   /* ---------- per-use variable values: browser-local only, never submitted ---------- */
   function varsKey(scope) { return "prthub:vars:" + (scope || "default"); }
@@ -270,6 +332,7 @@
     target.focus();
     target.dispatchEvent(new Event("input", { bubbles: true }));
     announce(t("inserted", "Inserted"));
+    if (target.id === "fused" || target.id === "own-text") emit("composer_insert", { placement: "composer" });
   });
   document.addEventListener("click", (ev) => {
     const b = ev.target.closest("[data-save-selection]");

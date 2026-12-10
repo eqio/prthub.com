@@ -35,6 +35,8 @@ def register(request):
         user.save()
         login(request, user, backend="django.contrib.auth.backends.ModelBackend")
         audit(user, "account.register", user, request=request)
+        from apps.analytics.services import server_event
+        server_event("signup_completed", request, user=user)
         if user.email:
             _send_verification(request, user)
         messages.success(request, _("Welcome to PRTHub. Your account is ready."))

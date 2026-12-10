@@ -117,6 +117,18 @@ msgstr "Избранное хранит ссылку на исходный ша�
 msgid "Sign in to use it on every device. You come back here afterwards."
 msgstr "Войдите, чтобы пользоваться этим на всех устройствах. После входа вы вернётесь сюда."
 
+msgid "Usage analytics is on in this browser."
+msgstr "Аналитика использования включена в этом браузере."
+
+msgid "Usage analytics is off in this browser."
+msgstr "Аналитика использования отключена в этом браузере."
+
+msgid "Turn on"
+msgstr "Включить"
+
+msgid "Turn off"
+msgstr "Отключить"
+
 msgid "The entry is empty."
 msgstr "Запись пуста."
 
@@ -275,6 +287,102 @@ msgstr "Личная копия сохранена. Оригинал и его �
 
 msgid "Thank you. An operator will review this report."
 msgstr "Спасибо. Оператор рассмотрит эту жалобу."
+
+msgid "Direct / unknown"
+msgstr "Прямые / неизвестно"
+
+msgid "Organic search"
+msgstr "Органический поиск"
+
+msgid "Referral"
+msgstr "Переходы с сайтов"
+
+msgid "Campaign"
+msgstr "Кампания"
+
+msgid "Social"
+msgstr "Соцсети"
+
+msgid "Internal"
+msgstr "Внутренние"
+
+msgid "Guest"
+msgstr "Гость"
+
+msgid "Signed in"
+msgstr "Вошедшие"
+
+msgid "Small groups (suppressed)"
+msgstr "Малые группы (скрыто)"
+
+msgid "Human"
+msgstr "Люди"
+
+msgid "Known crawlers"
+msgstr "Известные роботы"
+
+msgid "Staff"
+msgstr "Сотрудники"
+
+msgid "Synthetic checks"
+msgstr "Синтетические проверки"
+
+msgid "Search → copy from the list"
+msgstr "Поиск → копирование из списка"
+
+msgid "Search → detail → copy"
+msgstr "Поиск → карточка → копирование"
+
+msgid "Composer: first input → composed → copied or saved"
+msgstr "Конструктор: первый ввод → составлено → скопировано или сохранено"
+
+msgid "Sign-in prompt → sign-in → favorite saved"
+msgstr "Предложение войти → вход → добавлено в избранное"
+
+msgid "Sign-in prompt → sign-in → saved"
+msgstr "Предложение войти → вход → сохранено"
+
+msgid "Sign-in prompt → sign-in → clipboard"
+msgstr "Предложение войти → вход → буфер"
+
+msgid "Sign-in prompt → sign-in → Composer"
+msgstr "Предложение войти → вход → Конструктор"
+
+msgid "Clipboard: saved → used again later"
+msgstr "Буфер: сохранено → использовано позже снова"
+
+msgid "Searches"
+msgstr "Поиски"
+
+msgid "Copied from the list"
+msgstr "Скопировано из списка"
+
+msgid "Opened a result"
+msgstr "Открыл результат"
+
+msgid "Copied in the detail page"
+msgstr "Скопировано на странице карточки"
+
+msgid "Drafts started"
+msgstr "Начатые черновики"
+
+msgid "Two or more parts"
+msgstr "Две части и более"
+
+msgid "Copied or saved within 24 h"
+msgstr "Скопировано или сохранено за 24 ч"
+
+msgid "Sign-in prompts"
+msgstr "Предложения войти"
+
+msgid "Action completed"
+msgstr "Действие выполнено"
+
+msgid "Saved an entry"
+msgstr "Сохранил запись"
+
+msgid "Used one again"
+msgstr "Использовал снова"
 
 msgid "Only site administrators can change roles."
 msgstr "Только администраторы сайта могут менять роли."
@@ -1278,6 +1386,12 @@ msgstr "Повторить"
 msgid "No translations scheduled for this revision."
 msgstr "Для этой ревизии переводы не запланированы."
 
+msgid "browsers"
+msgstr "браузеров"
+
+msgid "Zero results"
+msgstr "Без результатов"
+
 msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
 msgstr "Оценка в ожидании: нет пригодного образца стоимости. Введите примерное число токенов на странице ёмкости или выполните несколько задач."
 
@@ -1461,11 +1575,353 @@ msgstr "Премодерация"
 msgid "Paid AI enabled"
 msgstr "Платный ИИ включён"
 
-msgid "Audit log"
-msgstr "Журнал аудита"
+msgid "Analytics"
+msgstr "Аналитика"
+
+msgid "Overview"
+msgstr "Обзор"
+
+msgid "Acquisition"
+msgstr "Источники трафика"
+
+msgid "Pages and content"
+msgstr "Страницы и контент"
+
+msgid "Search quality"
+msgstr "Качество поиска"
+
+msgid "Funnels and retention"
+msgstr "Воронки и удержание"
+
+msgid "Request health"
+msgstr "Состояние запросов"
+
+msgid "Period"
+msgstr "Период"
+
+msgid "Today"
+msgstr "Сегодня"
+
+msgid "Yesterday"
+msgstr "Вчера"
+
+msgid "Last 7 days"
+msgstr "Последние 7 дней"
+
+msgid "Last 30 days"
+msgstr "Последние 30 дней"
+
+msgid "Last 90 days"
+msgstr "Последние 90 дней"
+
+msgid "Custom dates"
+msgstr "Свои даты"
+
+msgid "From"
+msgstr "Из"
+
+msgid "To"
+msgstr "По"
+
+msgid "Granularity"
+msgstr "Детализация"
+
+msgid "Hourly"
+msgstr "По часам"
+
+msgid "Daily"
+msgstr "По дням"
+
+msgid "Weekly"
+msgstr "По неделям"
+
+msgid "Monthly"
+msgstr "По месяцам"
+
+msgid "Audience"
+msgstr "Аудитория"
+
+msgid "All"
+msgstr "Все"
+
+msgid "Traffic"
+msgstr "Трафик"
+
+msgid "Retention by"
+msgstr "Удержание по"
+
+msgid "Browsers"
+msgstr "Браузеры"
+
+msgid "Signed-in accounts"
+msgstr "Аккаунты (вход выполнен)"
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Export CSV"
+msgstr "Экспорт CSV"
+
+msgid "Time zone"
+msgstr "Часовой пояс"
+
+msgid "Data available since"
+msgstr "Данные доступны с"
+
+msgid "Last refresh"
+msgstr "Последнее обновление"
+
+msgid "Definitions"
+msgstr "Определения"
+
+msgid "No coverage"
+msgstr "Нет данных"
+
+msgid "Nothing was collected for this period (before collection started or after raw data expired)."
+msgstr "За этот период ничего не собрано (до начала сбора или после истечения срока хранения исходных данных)."
+
+msgid "Unfinished period"
+msgstr "Незавершённый период"
+
+msgid "Today is still in progress; numbers will grow."
+msgstr "Сегодняшний день ещё идёт, показатели будут расти."
+
+msgid "Partial coverage"
+msgstr "Частичные данные"
+
+msgid "Days without data"
+msgstr "Дней без данных"
+
+msgid "Data may be stale"
+msgstr "Данные могут быть устаревшими"
+
+msgid "Pages are being served but no events have arrived for 30 minutes."
+msgstr "Страницы отдаются, но события не поступали уже 30 минут."
+
+msgid "Event storage failed in the last hour; browsers keep their events and retry."
+msgstr "За последний час не удалось сохранить события; браузеры сохраняют их и повторяют отправку."
+
+msgid "Daily totals have not been refreshed for over 3 hours."
+msgstr "Дневные итоги не обновлялись более 3 часов."
+
+msgid "This period reaches beyond raw-event retention: totals come from daily rollups; unique browsers, retention and exit pages are unavailable."
+msgstr "Период выходит за срок хранения исходных событий: итоги берутся из дневных агрегатов; уникальные браузеры, удержание и страницы выхода недоступны."
+
+msgid "Healthy zero"
+msgstr "Реальный ноль"
+
+msgid "Collection was running; there was no activity."
+msgstr "Сбор работал, активности не было."
+
+msgid "Unavailable"
+msgstr "Недоступно"
+
+msgid "Pageviews"
+msgstr "Просмотры страниц"
+
+msgid "Unique browsers"
+msgstr "Уникальные браузеры"
+
+msgid "Sessions"
+msgstr "Сеансы"
+
+msgid "Successful copies"
+msgstr "Успешные копирования"
+
+msgid "Sign-ups"
+msgstr "Регистрации"
+
+msgid "vs previous period"
+msgstr "к прошлому периоду"
+
+msgid "Online now (last 5 minutes)"
+msgstr "Сейчас на сайте (последние 5 минут)"
+
+msgid "Bounce rate"
+msgstr "Показатель отказов"
+
+msgid "Engaged: 10 s visible, 2 pageviews or 1 successful use"
+msgstr "Вовлечённая: 10 с на экране, 2 просмотра или 1 успешное использование"
+
+msgid "Copy success"
+msgstr "Успешность копирования"
+
+msgid "max"
+msgstr "макс."
 
 msgid "When"
 msgstr "Когда"
+
+msgid "Unique browsers (this row only)"
+msgstr "Уникальные браузеры (только эта строка)"
+
+msgid "Popular pages"
+msgstr "Популярные страницы"
+
+msgid "Sources"
+msgstr "Источники"
+
+msgid "Country"
+msgstr "Страна"
+
+msgid "Country is not derived yet (no geolocation database): sessions show as unknown."
+msgstr "Страна пока не определяется (нет базы геолокации): сеансы отображаются как неизвестные."
+
+msgid "Each session keeps the source of its first page view; later links within the session never change it."
+msgstr "Сеанс сохраняет источник первого просмотра страницы; последующие ссылки в сеансе его не меняют."
+
+msgid "Channel"
+msgstr "Канал"
+
+msgid "Referring domain"
+msgstr "Домен-источник"
+
+msgid "Landing page"
+msgstr "Страница входа"
+
+msgid "Exit page"
+msgstr "Страница выхода"
+
+msgid "Device"
+msgstr "Устройство"
+
+msgid "Browser"
+msgstr "Браузер"
+
+msgid "Operating system"
+msgstr "Операционная система"
+
+msgid "Page routes"
+msgstr "Маршруты страниц"
+
+msgid "Interface vs. content language of copies"
+msgstr "Язык интерфейса и язык скопированного контента"
+
+msgid "Interface"
+msgstr "Интерфейс"
+
+msgid "Content"
+msgstr "Контент"
+
+msgid "Public content"
+msgstr "Публичный контент"
+
+msgid "Views"
+msgstr "Просмотры"
+
+msgid "Favorites added"
+msgstr "Добавлено в избранное"
+
+msgid "Items seen by fewer than %(k)s browsers are not listed"
+msgstr "Материалы, которые видели менее %(k)s браузеров, не показываются"
+
+msgid "Personal areas (favorites, clipboard, Composer) are counted per feature only."
+msgstr "Личные разделы (избранное, буфер, Конструктор) учитываются только по функциям."
+
+msgid "Zero-result rate"
+msgstr "Доля без результатов"
+
+msgid "Search-to-use rate"
+msgstr "Доля поисков с использованием"
+
+msgid "Results opened"
+msgstr "Открытые результаты"
+
+msgid "Search text is never stored. Queries are classed as identifier, alias, free text or none."
+msgstr "Текст поиска никогда не сохраняется. Запросы классифицируются как идентификатор, синоним, свободный текст или пустой."
+
+msgid "Taxonomy"
+msgstr "Таксономия"
+
+msgid "Results opened by rank"
+msgstr "Открытые результаты по позиции"
+
+msgid "Query class"
+msgstr "Тип запроса"
+
+msgid "Industry"
+msgstr "Отрасль"
+
+msgid "Step"
+msgstr "Шаг"
+
+msgid "Count"
+msgstr "Количество"
+
+msgid "Conversion from the first step"
+msgstr "Конверсия от первого шага"
+
+msgid "Drop-off"
+msgstr "Отток"
+
+msgid "Drafts still inside their 24-hour window (not counted yet)"
+msgstr "Черновики в пределах 24-часового окна (пока не учтены)"
+
+msgid "Retention"
+msgstr "Удержание"
+
+msgid "Unavailable for this period."
+msgstr "Недоступно для этого периода."
+
+msgid "Cohort: day of the first observed successful use (copy, Composer add, save or favorite). Day N: used again on that calendar day."
+msgstr "Когорта: день первого замеченного успешного использования (копирование, добавление в Конструктор, сохранение или избранное). День N: повторное использование в этот календарный день."
+
+msgid "Cohort"
+msgstr "Когорта"
+
+msgid "Size"
+msgstr "Размер"
+
+msgid "Suppressed (small cohort)"
+msgstr "Скрыто (малая когорта)"
+
+msgid "Immature"
+msgstr "Не завершено"
+
+msgid "Requests"
+msgstr "Запросы"
+
+msgid "5xx rate"
+msgstr "Доля 5xx"
+
+msgid "Server latency p50 / p95"
+msgstr "Задержка сервера p50 / p95"
+
+msgid "Event delay p50 / p95"
+msgstr "Задержка событий p50 / p95"
+
+msgid "Requests are counted once at the origin server (Django), since %(since)s UTC; samples are kept for 7 days."
+msgstr "Запросы учитываются один раз на исходном сервере (Django) с %(since)s UTC; выборки хранятся 7 дней."
+
+msgid "Status classes"
+msgstr "Классы статусов"
+
+msgid "Traffic classes"
+msgstr "Классы трафика"
+
+msgid "Not measured (opted out)"
+msgstr "Не учитывается (отказ)"
+
+msgid "Event collection"
+msgstr "Сбор событий"
+
+msgid "Top 404 routes"
+msgstr "Маршруты с наибольшим числом 404"
+
+msgid "Top 5xx routes"
+msgstr "Маршруты с наибольшим числом 5xx"
+
+msgid "By source"
+msgstr "По источнику"
+
+msgid "Show recent requests"
+msgstr "Показать последние запросы"
+
+msgid "Route"
+msgstr "Маршрут"
+
+msgid "Audit log"
+msgstr "Журнал аудита"
 
 msgid "Who"
 msgstr "Кто"
@@ -1479,14 +1935,8 @@ msgstr "Объект"
 msgid "Management"
 msgstr "Управление"
 
-msgid "Overview"
-msgstr "Обзор"
-
 msgid "Users"
 msgstr "Пользователи"
-
-msgid "Public content"
-msgstr "Публичный контент"
 
 msgid "Moderation"
 msgstr "Модерация"
@@ -1494,14 +1944,8 @@ msgstr "Модерация"
 msgid "Reports"
 msgstr "Жалобы"
 
-msgid "Taxonomy"
-msgstr "Таксономия"
-
 msgid "Glossary"
 msgstr "Глоссарий"
-
-msgid "Sources"
-msgstr "Источники"
 
 msgid "Jobs"
 msgstr "Задания"
@@ -1511,9 +1955,6 @@ msgstr "Импорт / экспорт"
 
 msgid "Usage"
 msgstr "Использование"
-
-msgid "Sessions"
-msgstr "Сеансы"
 
 msgid "Capacity"
 msgstr "Ёмкость"
@@ -1605,9 +2046,6 @@ msgstr "Импорт JSON таксономии или глоссария"
 msgid "Term"
 msgstr "Термин"
 
-msgid "Industry"
-msgstr "Отрасль"
-
 msgid "Never translate"
 msgstr "Не переводить"
 
@@ -1680,11 +2118,8 @@ msgstr "Последняя активность"
 msgid "Referrer"
 msgstr "Источник перехода"
 
-msgid "Browser"
-msgstr "Браузер"
-
-msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
-msgstr "Каждый запрос и изменение записи, сгруппированные по сеансам. Содержимое не сохраняется: только пути, параметры запроса, идентификаторы и размеры."
+msgid "Requests and actions grouped by pseudonymous browsing session. Only route patterns, allowlisted fields and ids are stored — never search text, full URLs, user agents or IP addresses. Request samples are kept for 7 days, sessions and events for 90 days."
+msgstr "Запросы и действия, сгруппированные по псевдонимным сеансам. Хранятся только шаблоны маршрутов, разрешённые поля и идентификаторы — никогда текст поиска, полные URL, user agent или IP-адреса. Выборки запросов хранятся 7 дней, сеансы и события — 90 дней."
 
 msgid "Sessions (24 h)"
 msgstr "Сеансы (24 ч)"
@@ -1701,20 +2136,14 @@ msgstr "Изменения записей (24 ч)"
 msgid "session, visitor, user or path"
 msgstr "сеанс, посетитель, пользователь или путь"
 
-msgid "Include bots"
-msgstr "Включая ботов"
+msgid "Include non-human traffic"
+msgstr "Включать нечеловеческий трафик"
 
 msgid "Export 7 days (JSONL)"
 msgstr "Экспорт за 7 дней (JSONL)"
 
 msgid "Export 30 days (JSONL)"
 msgstr "Экспорт за 30 дней (JSONL)"
-
-msgid "Landing page"
-msgstr "Страница входа"
-
-msgid "Requests"
-msgstr "Запросы"
 
 msgid "Events"
 msgstr "События"
@@ -1767,9 +2196,6 @@ msgstr "Добавить категорию"
 msgid "Merge categories"
 msgstr "Объединить категории"
 
-msgid "From"
-msgstr "Из"
-
 msgid "Into"
 msgstr "В"
 
@@ -1817,9 +2243,6 @@ msgstr "Повторить все неудавшиеся (этот фильтр)
 
 msgid "AI usage"
 msgstr "Использование ИИ"
-
-msgid "Period"
-msgstr "Период"
 
 msgid "Show"
 msgstr "Показать"

@@ -9,6 +9,8 @@ User=prthub
 Group=prthub
 WorkingDirectory=/srv/prthub/app/web
 Environment=NODE_ENV=production NEXT_TELEMETRY_DISABLED=1 API_ORIGIN=http://127.0.0.1:8001 API_HOST=www.prthub.com
+# Keep equal to Django's PRTHUB_ANALYTICS_MODE (full | aggregate | off): in aggregate/off no analytics ids are set.
+Environment=PRTHUB_ANALYTICS_MODE=full
 ExecStart=/opt/node-v24.21.0-linux-x64/bin/node node_modules/next/dist/bin/next start -p 3100 -H 127.0.0.1
 Restart=on-failure
 RestartSec=5

@@ -117,6 +117,18 @@ msgstr "Mục yêu thích lưu liên kết tới mẫu gốc nên bạn luôn c�
 msgid "Sign in to use it on every device. You come back here afterwards."
 msgstr "Đăng nhập để dùng trên mọi thiết bị. Sau đó bạn sẽ quay lại trang này."
 
+msgid "Usage analytics is on in this browser."
+msgstr "Phân tích sử dụng đang bật trên trình duyệt này."
+
+msgid "Usage analytics is off in this browser."
+msgstr "Phân tích sử dụng đang tắt trên trình duyệt này."
+
+msgid "Turn on"
+msgstr "Bật"
+
+msgid "Turn off"
+msgstr "Tắt"
+
 msgid "The entry is empty."
 msgstr "Mục nhập trống."
 
@@ -275,6 +287,102 @@ msgstr "Đã lưu bản sao riêng tư. Bản gốc và tác giả không thay �
 
 msgid "Thank you. An operator will review this report."
 msgstr "Cảm ơn bạn. Người vận hành sẽ xem xét báo cáo này."
+
+msgid "Direct / unknown"
+msgstr "Trực tiếp / không rõ"
+
+msgid "Organic search"
+msgstr "Tìm kiếm tự nhiên"
+
+msgid "Referral"
+msgstr "Giới thiệu"
+
+msgid "Campaign"
+msgstr "Chiến dịch"
+
+msgid "Social"
+msgstr "Mạng xã hội"
+
+msgid "Internal"
+msgstr "Nội bộ"
+
+msgid "Guest"
+msgstr "Khách"
+
+msgid "Signed in"
+msgstr "Đã đăng nhập"
+
+msgid "Small groups (suppressed)"
+msgstr "Nhóm nhỏ (đã ẩn)"
+
+msgid "Human"
+msgstr "Người dùng thật"
+
+msgid "Known crawlers"
+msgstr "Trình thu thập đã biết"
+
+msgid "Staff"
+msgstr "Nhân viên"
+
+msgid "Synthetic checks"
+msgstr "Kiểm tra tổng hợp"
+
+msgid "Search → copy from the list"
+msgstr "Tìm kiếm → sao chép từ danh sách"
+
+msgid "Search → detail → copy"
+msgstr "Tìm kiếm → chi tiết → sao chép"
+
+msgid "Composer: first input → composed → copied or saved"
+msgstr "Trình ghép: nhập đầu tiên → đã ghép → đã sao chép hoặc lưu"
+
+msgid "Sign-in prompt → sign-in → favorite saved"
+msgstr "Lời nhắc đăng nhập → đăng nhập → đã lưu yêu thích"
+
+msgid "Sign-in prompt → sign-in → saved"
+msgstr "Lời nhắc đăng nhập → đăng nhập → đã lưu"
+
+msgid "Sign-in prompt → sign-in → clipboard"
+msgstr "Lời nhắc đăng nhập → đăng nhập → bảng tạm"
+
+msgid "Sign-in prompt → sign-in → Composer"
+msgstr "Lời nhắc đăng nhập → đăng nhập → Trình ghép"
+
+msgid "Clipboard: saved → used again later"
+msgstr "Bảng tạm: đã lưu → dùng lại sau"
+
+msgid "Searches"
+msgstr "Lượt tìm kiếm"
+
+msgid "Copied from the list"
+msgstr "Đã sao chép từ danh sách"
+
+msgid "Opened a result"
+msgstr "Đã mở một kết quả"
+
+msgid "Copied in the detail page"
+msgstr "Đã sao chép ở trang chi tiết"
+
+msgid "Drafts started"
+msgstr "Bản nháp đã bắt đầu"
+
+msgid "Two or more parts"
+msgstr "Hai phần trở lên"
+
+msgid "Copied or saved within 24 h"
+msgstr "Đã sao chép hoặc lưu trong 24 giờ"
+
+msgid "Sign-in prompts"
+msgstr "Lời nhắc đăng nhập"
+
+msgid "Action completed"
+msgstr "Đã hoàn tất thao tác"
+
+msgid "Saved an entry"
+msgstr "Đã lưu một mục"
+
+msgid "Used one again"
+msgstr "Đã dùng lại"
 
 msgid "Only site administrators can change roles."
 msgstr "Chỉ quản trị viên trang mới đổi được vai trò."
@@ -1278,6 +1386,12 @@ msgstr "Thử lại"
 msgid "No translations scheduled for this revision."
 msgstr "Không có bản dịch nào được lên lịch cho bản sửa đổi này."
 
+msgid "browsers"
+msgstr "trình duyệt"
+
+msgid "Zero results"
+msgstr "Không có kết quả"
+
 msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
 msgstr "Ước tính đang chờ: chưa có mẫu chi phí dùng được. Hãy nhập số token mẫu ở trang dung lượng hoặc chạy vài tác vụ."
 
@@ -1461,11 +1575,353 @@ msgstr "Kiểm duyệt trước khi xuất bản"
 msgid "Paid AI enabled"
 msgstr "Bật AI trả phí"
 
-msgid "Audit log"
-msgstr "Nhật ký kiểm tra"
+msgid "Analytics"
+msgstr "Phân tích"
+
+msgid "Overview"
+msgstr "Tổng quan"
+
+msgid "Acquisition"
+msgstr "Thu hút"
+
+msgid "Pages and content"
+msgstr "Trang và nội dung"
+
+msgid "Search quality"
+msgstr "Chất lượng tìm kiếm"
+
+msgid "Funnels and retention"
+msgstr "Phễu và giữ chân"
+
+msgid "Request health"
+msgstr "Tình trạng yêu cầu"
+
+msgid "Period"
+msgstr "Giai đoạn"
+
+msgid "Today"
+msgstr "Hôm nay"
+
+msgid "Yesterday"
+msgstr "Hôm qua"
+
+msgid "Last 7 days"
+msgstr "7 ngày qua"
+
+msgid "Last 30 days"
+msgstr "30 ngày qua"
+
+msgid "Last 90 days"
+msgstr "90 ngày qua"
+
+msgid "Custom dates"
+msgstr "Ngày tùy chọn"
+
+msgid "From"
+msgstr "Từ"
+
+msgid "To"
+msgstr "Đến"
+
+msgid "Granularity"
+msgstr "Mức chi tiết"
+
+msgid "Hourly"
+msgstr "Theo giờ"
+
+msgid "Daily"
+msgstr "Theo ngày"
+
+msgid "Weekly"
+msgstr "Theo tuần"
+
+msgid "Monthly"
+msgstr "Theo tháng"
+
+msgid "Audience"
+msgstr "Đối tượng"
+
+msgid "All"
+msgstr "Tất cả"
+
+msgid "Traffic"
+msgstr "Lưu lượng"
+
+msgid "Retention by"
+msgstr "Giữ chân theo"
+
+msgid "Browsers"
+msgstr "Trình duyệt"
+
+msgid "Signed-in accounts"
+msgstr "Tài khoản đã đăng nhập"
+
+msgid "Apply"
+msgstr "Áp dụng"
+
+msgid "Export CSV"
+msgstr "Xuất CSV"
+
+msgid "Time zone"
+msgstr "Múi giờ"
+
+msgid "Data available since"
+msgstr "Dữ liệu có từ"
+
+msgid "Last refresh"
+msgstr "Làm mới lần cuối"
+
+msgid "Definitions"
+msgstr "Định nghĩa"
+
+msgid "No coverage"
+msgstr "Không có dữ liệu"
+
+msgid "Nothing was collected for this period (before collection started or after raw data expired)."
+msgstr "Không thu thập dữ liệu nào trong khoảng này (trước khi bắt đầu thu thập hoặc sau khi dữ liệu thô hết hạn)."
+
+msgid "Unfinished period"
+msgstr "Khoảng thời gian chưa kết thúc"
+
+msgid "Today is still in progress; numbers will grow."
+msgstr "Hôm nay vẫn chưa kết thúc; số liệu sẽ tăng thêm."
+
+msgid "Partial coverage"
+msgstr "Dữ liệu một phần"
+
+msgid "Days without data"
+msgstr "Số ngày không có dữ liệu"
+
+msgid "Data may be stale"
+msgstr "Dữ liệu có thể đã cũ"
+
+msgid "Pages are being served but no events have arrived for 30 minutes."
+msgstr "Trang vẫn được phục vụ nhưng 30 phút nay không có sự kiện nào."
+
+msgid "Event storage failed in the last hour; browsers keep their events and retry."
+msgstr "Lưu sự kiện thất bại trong giờ qua; trình duyệt giữ lại sự kiện và gửi lại."
+
+msgid "Daily totals have not been refreshed for over 3 hours."
+msgstr "Tổng hằng ngày chưa được làm mới hơn 3 giờ."
+
+msgid "This period reaches beyond raw-event retention: totals come from daily rollups; unique browsers, retention and exit pages are unavailable."
+msgstr "Khoảng này vượt quá thời hạn lưu sự kiện thô: tổng lấy từ số liệu tổng hợp hằng ngày; không có trình duyệt duy nhất, giữ chân và trang thoát."
+
+msgid "Healthy zero"
+msgstr "Bằng 0 thực sự"
+
+msgid "Collection was running; there was no activity."
+msgstr "Việc thu thập vẫn chạy; không có hoạt động nào."
+
+msgid "Unavailable"
+msgstr "Không có sẵn"
+
+msgid "Pageviews"
+msgstr "Lượt xem trang"
+
+msgid "Unique browsers"
+msgstr "Trình duyệt duy nhất"
+
+msgid "Sessions"
+msgstr "Phiên"
+
+msgid "Successful copies"
+msgstr "Lượt sao chép thành công"
+
+msgid "Sign-ups"
+msgstr "Lượt đăng ký"
+
+msgid "vs previous period"
+msgstr "so với kỳ trước"
+
+msgid "Online now (last 5 minutes)"
+msgstr "Đang trực tuyến (5 phút qua)"
+
+msgid "Bounce rate"
+msgstr "Tỷ lệ thoát"
+
+msgid "Engaged: 10 s visible, 2 pageviews or 1 successful use"
+msgstr "Có tương tác: hiển thị 10 giây, 2 lượt xem trang hoặc 1 lần dùng thành công"
+
+msgid "Copy success"
+msgstr "Tỷ lệ sao chép thành công"
+
+msgid "max"
+msgstr "tối đa"
 
 msgid "When"
 msgstr "Khi nào"
+
+msgid "Unique browsers (this row only)"
+msgstr "Trình duyệt duy nhất (chỉ dòng này)"
+
+msgid "Popular pages"
+msgstr "Trang phổ biến"
+
+msgid "Sources"
+msgstr "Nguồn"
+
+msgid "Country"
+msgstr "Quốc gia"
+
+msgid "Country is not derived yet (no geolocation database): sessions show as unknown."
+msgstr "Chưa xác định quốc gia (không có cơ sở dữ liệu định vị): phiên hiển thị là không rõ."
+
+msgid "Each session keeps the source of its first page view; later links within the session never change it."
+msgstr "Mỗi phiên giữ nguồn của lượt xem trang đầu tiên; các liên kết sau trong phiên không thay đổi nó."
+
+msgid "Channel"
+msgstr "Kênh"
+
+msgid "Referring domain"
+msgstr "Tên miền giới thiệu"
+
+msgid "Landing page"
+msgstr "Trang đích"
+
+msgid "Exit page"
+msgstr "Trang thoát"
+
+msgid "Device"
+msgstr "Thiết bị"
+
+msgid "Browser"
+msgstr "Trình duyệt"
+
+msgid "Operating system"
+msgstr "Hệ điều hành"
+
+msgid "Page routes"
+msgstr "Tuyến trang"
+
+msgid "Interface vs. content language of copies"
+msgstr "Ngôn ngữ giao diện so với ngôn ngữ nội dung đã sao chép"
+
+msgid "Interface"
+msgstr "Giao diện"
+
+msgid "Content"
+msgstr "Nội dung"
+
+msgid "Public content"
+msgstr "Nội dung công khai"
+
+msgid "Views"
+msgstr "Lượt xem"
+
+msgid "Favorites added"
+msgstr "Lượt thêm yêu thích"
+
+msgid "Items seen by fewer than %(k)s browsers are not listed"
+msgstr "Mục được xem bởi ít hơn %(k)s trình duyệt sẽ không được liệt kê"
+
+msgid "Personal areas (favorites, clipboard, Composer) are counted per feature only."
+msgstr "Khu vực cá nhân (yêu thích, bảng tạm, Trình ghép) chỉ được đếm theo tính năng."
+
+msgid "Zero-result rate"
+msgstr "Tỷ lệ không có kết quả"
+
+msgid "Search-to-use rate"
+msgstr "Tỷ lệ tìm kiếm dẫn đến sử dụng"
+
+msgid "Results opened"
+msgstr "Kết quả đã mở"
+
+msgid "Search text is never stored. Queries are classed as identifier, alias, free text or none."
+msgstr "Văn bản tìm kiếm không bao giờ được lưu. Truy vấn được phân loại là mã định danh, bí danh, văn bản tự do hoặc không có."
+
+msgid "Taxonomy"
+msgstr "Phân loại"
+
+msgid "Results opened by rank"
+msgstr "Kết quả đã mở theo thứ hạng"
+
+msgid "Query class"
+msgstr "Loại truy vấn"
+
+msgid "Industry"
+msgstr "Ngành"
+
+msgid "Step"
+msgstr "Bước"
+
+msgid "Count"
+msgstr "Số lượng"
+
+msgid "Conversion from the first step"
+msgstr "Chuyển đổi từ bước đầu"
+
+msgid "Drop-off"
+msgstr "Rời bỏ"
+
+msgid "Drafts still inside their 24-hour window (not counted yet)"
+msgstr "Bản nháp còn trong khung 24 giờ (chưa tính)"
+
+msgid "Retention"
+msgstr "Giữ chân"
+
+msgid "Unavailable for this period."
+msgstr "Không có sẵn cho khoảng này."
+
+msgid "Cohort: day of the first observed successful use (copy, Composer add, save or favorite). Day N: used again on that calendar day."
+msgstr "Nhóm: ngày lần dùng thành công đầu tiên được ghi nhận (sao chép, thêm vào Trình ghép, lưu hoặc yêu thích). Ngày N: dùng lại vào đúng ngày đó."
+
+msgid "Cohort"
+msgstr "Nhóm"
+
+msgid "Size"
+msgstr "Quy mô"
+
+msgid "Suppressed (small cohort)"
+msgstr "Đã ẩn (nhóm nhỏ)"
+
+msgid "Immature"
+msgstr "Chưa đủ thời gian"
+
+msgid "Requests"
+msgstr "Yêu cầu"
+
+msgid "5xx rate"
+msgstr "Tỷ lệ 5xx"
+
+msgid "Server latency p50 / p95"
+msgstr "Độ trễ máy chủ p50 / p95"
+
+msgid "Event delay p50 / p95"
+msgstr "Độ trễ sự kiện p50 / p95"
+
+msgid "Requests are counted once at the origin server (Django), since %(since)s UTC; samples are kept for 7 days."
+msgstr "Yêu cầu được đếm một lần tại máy chủ gốc (Django), từ %(since)s UTC; mẫu được lưu 7 ngày."
+
+msgid "Status classes"
+msgstr "Nhóm trạng thái"
+
+msgid "Traffic classes"
+msgstr "Nhóm lưu lượng"
+
+msgid "Not measured (opted out)"
+msgstr "Không đo (đã từ chối)"
+
+msgid "Event collection"
+msgstr "Thu thập sự kiện"
+
+msgid "Top 404 routes"
+msgstr "Tuyến 404 nhiều nhất"
+
+msgid "Top 5xx routes"
+msgstr "Tuyến 5xx nhiều nhất"
+
+msgid "By source"
+msgstr "Theo nguồn"
+
+msgid "Show recent requests"
+msgstr "Hiển thị yêu cầu gần đây"
+
+msgid "Route"
+msgstr "Tuyến"
+
+msgid "Audit log"
+msgstr "Nhật ký kiểm tra"
 
 msgid "Who"
 msgstr "Ai"
@@ -1479,14 +1935,8 @@ msgstr "Đối tượng"
 msgid "Management"
 msgstr "Quản lý"
 
-msgid "Overview"
-msgstr "Tổng quan"
-
 msgid "Users"
 msgstr "Người dùng"
-
-msgid "Public content"
-msgstr "Nội dung công khai"
 
 msgid "Moderation"
 msgstr "Kiểm duyệt"
@@ -1494,14 +1944,8 @@ msgstr "Kiểm duyệt"
 msgid "Reports"
 msgstr "Báo cáo"
 
-msgid "Taxonomy"
-msgstr "Phân loại"
-
 msgid "Glossary"
 msgstr "Bảng thuật ngữ"
-
-msgid "Sources"
-msgstr "Nguồn"
 
 msgid "Jobs"
 msgstr "Công việc"
@@ -1511,9 +1955,6 @@ msgstr "Nhập / xuất"
 
 msgid "Usage"
 msgstr "Mức dùng"
-
-msgid "Sessions"
-msgstr "Phiên"
 
 msgid "Capacity"
 msgstr "Dung lượng"
@@ -1605,9 +2046,6 @@ msgstr "Nhập JSON phân loại hoặc thuật ngữ"
 msgid "Term"
 msgstr "Thuật ngữ"
 
-msgid "Industry"
-msgstr "Ngành"
-
 msgid "Never translate"
 msgstr "Không dịch"
 
@@ -1680,11 +2118,8 @@ msgstr "Hoạt động gần nhất"
 msgid "Referrer"
 msgstr "Trang giới thiệu"
 
-msgid "Browser"
-msgstr "Trình duyệt"
-
-msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
-msgstr "Mọi yêu cầu và thay đổi bản ghi, nhóm theo phiên duyệt. Không lưu nội dung: chỉ đường dẫn, tham số truy vấn, ID và kích thước."
+msgid "Requests and actions grouped by pseudonymous browsing session. Only route patterns, allowlisted fields and ids are stored — never search text, full URLs, user agents or IP addresses. Request samples are kept for 7 days, sessions and events for 90 days."
+msgstr "Yêu cầu và thao tác được nhóm theo phiên duyệt web ẩn danh. Chỉ lưu mẫu tuyến, trường được cho phép và mã định danh — không bao giờ lưu văn bản tìm kiếm, URL đầy đủ, user agent hay địa chỉ IP. Mẫu yêu cầu được lưu 7 ngày, phiên và sự kiện 90 ngày."
 
 msgid "Sessions (24 h)"
 msgstr "Phiên (24 giờ)"
@@ -1701,20 +2136,14 @@ msgstr "Thay đổi bản ghi (24 giờ)"
 msgid "session, visitor, user or path"
 msgstr "phiên, khách, người dùng hoặc đường dẫn"
 
-msgid "Include bots"
-msgstr "Bao gồm bot"
+msgid "Include non-human traffic"
+msgstr "Bao gồm lưu lượng không phải người"
 
 msgid "Export 7 days (JSONL)"
 msgstr "Xuất 7 ngày (JSONL)"
 
 msgid "Export 30 days (JSONL)"
 msgstr "Xuất 30 ngày (JSONL)"
-
-msgid "Landing page"
-msgstr "Trang đích"
-
-msgid "Requests"
-msgstr "Yêu cầu"
 
 msgid "Events"
 msgstr "Sự kiện"
@@ -1767,9 +2196,6 @@ msgstr "Thêm danh mục"
 msgid "Merge categories"
 msgstr "Gộp danh mục"
 
-msgid "From"
-msgstr "Từ"
-
 msgid "Into"
 msgstr "Vào"
 
@@ -1817,9 +2243,6 @@ msgstr "Thử lại mọi mục lỗi (bộ lọc này)"
 
 msgid "AI usage"
 msgstr "Mức dùng AI"
-
-msgid "Period"
-msgstr "Giai đoạn"
 
 msgid "Show"
 msgstr "Hiển thị"

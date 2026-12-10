@@ -117,6 +117,18 @@ msgstr "お気に入りは元のテンプレートへのリンクを保存する
 msgid "Sign in to use it on every device. You come back here afterwards."
 msgstr "サインインするとすべての端末で使えます。サインイン後はこのページに戻ります。"
 
+msgid "Usage analytics is on in this browser."
+msgstr "このブラウザーでは利用状況の分析がオンです。"
+
+msgid "Usage analytics is off in this browser."
+msgstr "このブラウザーでは利用状況の分析がオフです。"
+
+msgid "Turn on"
+msgstr "オンにする"
+
+msgid "Turn off"
+msgstr "オフにする"
+
 msgid "The entry is empty."
 msgstr "エントリが空です。"
 
@@ -275,6 +287,102 @@ msgstr "非公開のコピーを保存しました。元の項目と作者は変
 
 msgid "Thank you. An operator will review this report."
 msgstr "ありがとうございます。運営担当者が報告を確認します。"
+
+msgid "Direct / unknown"
+msgstr "直接 / 不明"
+
+msgid "Organic search"
+msgstr "自然検索"
+
+msgid "Referral"
+msgstr "参照元サイト"
+
+msgid "Campaign"
+msgstr "キャンペーン"
+
+msgid "Social"
+msgstr "ソーシャル"
+
+msgid "Internal"
+msgstr "サイト内"
+
+msgid "Guest"
+msgstr "ゲスト"
+
+msgid "Signed in"
+msgstr "サインイン済み"
+
+msgid "Small groups (suppressed)"
+msgstr "少数グループ（非表示）"
+
+msgid "Human"
+msgstr "人間"
+
+msgid "Known crawlers"
+msgstr "既知のクローラー"
+
+msgid "Staff"
+msgstr "スタッフ"
+
+msgid "Synthetic checks"
+msgstr "合成監視"
+
+msgid "Search → copy from the list"
+msgstr "検索 → 一覧からコピー"
+
+msgid "Search → detail → copy"
+msgstr "検索 → 詳細 → コピー"
+
+msgid "Composer: first input → composed → copied or saved"
+msgstr "コンポーザー：最初の入力 → 組み立て → コピーまたは保存"
+
+msgid "Sign-in prompt → sign-in → favorite saved"
+msgstr "サインイン案内 → サインイン → お気に入り保存"
+
+msgid "Sign-in prompt → sign-in → saved"
+msgstr "サインイン案内 → サインイン → 保存"
+
+msgid "Sign-in prompt → sign-in → clipboard"
+msgstr "サインイン案内 → サインイン → クリップボード"
+
+msgid "Sign-in prompt → sign-in → Composer"
+msgstr "サインイン案内 → サインイン → コンポーザー"
+
+msgid "Clipboard: saved → used again later"
+msgstr "クリップボード：保存 → 後で再利用"
+
+msgid "Searches"
+msgstr "検索数"
+
+msgid "Copied from the list"
+msgstr "一覧からコピー"
+
+msgid "Opened a result"
+msgstr "結果を開いた"
+
+msgid "Copied in the detail page"
+msgstr "詳細ページでコピー"
+
+msgid "Drafts started"
+msgstr "開始した下書き"
+
+msgid "Two or more parts"
+msgstr "2 つ以上のパーツ"
+
+msgid "Copied or saved within 24 h"
+msgstr "24 時間以内にコピーまたは保存"
+
+msgid "Sign-in prompts"
+msgstr "サインイン案内"
+
+msgid "Action completed"
+msgstr "操作完了"
+
+msgid "Saved an entry"
+msgstr "エントリーを保存"
+
+msgid "Used one again"
+msgstr "再利用した"
 
 msgid "Only site administrators can change roles."
 msgstr "ロールを変更できるのはサイト管理者のみです。"
@@ -1278,6 +1386,12 @@ msgstr "再試行"
 msgid "No translations scheduled for this revision."
 msgstr "このリビジョンには翻訳が予定されていません。"
 
+msgid "browsers"
+msgstr "ブラウザー"
+
+msgid "Zero results"
+msgstr "結果なし"
+
 msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
 msgstr "見積りは保留中：利用できるコストのサンプルがありません。容量ページでサンプルのトークン数を入力するか、いくつかジョブを実行してください。"
 
@@ -1461,11 +1575,353 @@ msgstr "公開前審査"
 msgid "Paid AI enabled"
 msgstr "有料 AI を有効化"
 
-msgid "Audit log"
-msgstr "監査ログ"
+msgid "Analytics"
+msgstr "アナリティクス"
+
+msgid "Overview"
+msgstr "概要"
+
+msgid "Acquisition"
+msgstr "集客"
+
+msgid "Pages and content"
+msgstr "ページとコンテンツ"
+
+msgid "Search quality"
+msgstr "検索品質"
+
+msgid "Funnels and retention"
+msgstr "ファネルとリテンション"
+
+msgid "Request health"
+msgstr "リクエストの健全性"
+
+msgid "Period"
+msgstr "期間"
+
+msgid "Today"
+msgstr "今日"
+
+msgid "Yesterday"
+msgstr "昨日"
+
+msgid "Last 7 days"
+msgstr "過去 7 日間"
+
+msgid "Last 30 days"
+msgstr "過去 30 日間"
+
+msgid "Last 90 days"
+msgstr "過去 90 日間"
+
+msgid "Custom dates"
+msgstr "期間を指定"
+
+msgid "From"
+msgstr "統合元"
+
+msgid "To"
+msgstr "終了日"
+
+msgid "Granularity"
+msgstr "粒度"
+
+msgid "Hourly"
+msgstr "時間別"
+
+msgid "Daily"
+msgstr "日別"
+
+msgid "Weekly"
+msgstr "週別"
+
+msgid "Monthly"
+msgstr "月別"
+
+msgid "Audience"
+msgstr "オーディエンス"
+
+msgid "All"
+msgstr "すべて"
+
+msgid "Traffic"
+msgstr "トラフィック"
+
+msgid "Retention by"
+msgstr "リテンションの単位"
+
+msgid "Browsers"
+msgstr "ブラウザー"
+
+msgid "Signed-in accounts"
+msgstr "サインイン済みアカウント"
+
+msgid "Apply"
+msgstr "適用"
+
+msgid "Export CSV"
+msgstr "CSV をエクスポート"
+
+msgid "Time zone"
+msgstr "タイムゾーン"
+
+msgid "Data available since"
+msgstr "データ取得開始日"
+
+msgid "Last refresh"
+msgstr "最終更新"
+
+msgid "Definitions"
+msgstr "定義"
+
+msgid "No coverage"
+msgstr "データなし"
+
+msgid "Nothing was collected for this period (before collection started or after raw data expired)."
+msgstr "この期間はデータが収集されていません（収集開始前、または生データの保存期間後）。"
+
+msgid "Unfinished period"
+msgstr "未確定の期間"
+
+msgid "Today is still in progress; numbers will grow."
+msgstr "今日はまだ終わっていないため、数値は増えます。"
+
+msgid "Partial coverage"
+msgstr "一部のみ"
+
+msgid "Days without data"
+msgstr "データのない日数"
+
+msgid "Data may be stale"
+msgstr "データが古い可能性があります"
+
+msgid "Pages are being served but no events have arrived for 30 minutes."
+msgstr "ページは配信されていますが、30 分間イベントが届いていません。"
+
+msgid "Event storage failed in the last hour; browsers keep their events and retry."
+msgstr "直近 1 時間にイベントの保存に失敗しました。ブラウザーはイベントを保持して再送します。"
+
+msgid "Daily totals have not been refreshed for over 3 hours."
+msgstr "日次集計が 3 時間以上更新されていません。"
+
+msgid "This period reaches beyond raw-event retention: totals come from daily rollups; unique browsers, retention and exit pages are unavailable."
+msgstr "この期間は生イベントの保存期間を超えています。合計は日次集計によるもので、ユニークブラウザー数・リテンション・離脱ページは利用できません。"
+
+msgid "Healthy zero"
+msgstr "正常なゼロ"
+
+msgid "Collection was running; there was no activity."
+msgstr "収集は稼働していましたが、アクティビティはありませんでした。"
+
+msgid "Unavailable"
+msgstr "利用不可"
+
+msgid "Pageviews"
+msgstr "ページビュー"
+
+msgid "Unique browsers"
+msgstr "ユニークブラウザー"
+
+msgid "Sessions"
+msgstr "セッション"
+
+msgid "Successful copies"
+msgstr "コピー成功"
+
+msgid "Sign-ups"
+msgstr "新規登録"
+
+msgid "vs previous period"
+msgstr "前期間比"
+
+msgid "Online now (last 5 minutes)"
+msgstr "現在オンライン（直近 5 分）"
+
+msgid "Bounce rate"
+msgstr "直帰率"
+
+msgid "Engaged: 10 s visible, 2 pageviews or 1 successful use"
+msgstr "エンゲージ：10 秒表示、2 ページビュー、または 1 回の利用成功"
+
+msgid "Copy success"
+msgstr "コピー成功率"
+
+msgid "max"
+msgstr "最大"
 
 msgid "When"
 msgstr "日時"
+
+msgid "Unique browsers (this row only)"
+msgstr "ユニークブラウザー（この行のみ）"
+
+msgid "Popular pages"
+msgstr "人気のページ"
+
+msgid "Sources"
+msgstr "ソース"
+
+msgid "Country"
+msgstr "国・地域"
+
+msgid "Country is not derived yet (no geolocation database): sessions show as unknown."
+msgstr "国・地域はまだ判定していません（位置情報データベースなし）。セッションは不明と表示されます。"
+
+msgid "Each session keeps the source of its first page view; later links within the session never change it."
+msgstr "各セッションは最初のページビューの流入元を保持し、セッション内の後続リンクで変わることはありません。"
+
+msgid "Channel"
+msgstr "チャネル"
+
+msgid "Referring domain"
+msgstr "参照元ドメイン"
+
+msgid "Landing page"
+msgstr "ランディングページ"
+
+msgid "Exit page"
+msgstr "離脱ページ"
+
+msgid "Device"
+msgstr "デバイス"
+
+msgid "Browser"
+msgstr "ブラウザ"
+
+msgid "Operating system"
+msgstr "OS"
+
+msgid "Page routes"
+msgstr "ページルート"
+
+msgid "Interface vs. content language of copies"
+msgstr "コピー時の UI 言語とコンテンツ言語"
+
+msgid "Interface"
+msgstr "UI"
+
+msgid "Content"
+msgstr "コンテンツ"
+
+msgid "Public content"
+msgstr "公開コンテンツ"
+
+msgid "Views"
+msgstr "表示"
+
+msgid "Favorites added"
+msgstr "お気に入り追加"
+
+msgid "Items seen by fewer than %(k)s browsers are not listed"
+msgstr "%(k)s 未満のブラウザーで表示された項目は一覧に含まれません"
+
+msgid "Personal areas (favorites, clipboard, Composer) are counted per feature only."
+msgstr "個人エリア（お気に入り・クリップボード・コンポーザー）は機能単位でのみ集計します。"
+
+msgid "Zero-result rate"
+msgstr "結果なし率"
+
+msgid "Search-to-use rate"
+msgstr "検索からの利用率"
+
+msgid "Results opened"
+msgstr "開かれた結果"
+
+msgid "Search text is never stored. Queries are classed as identifier, alias, free text or none."
+msgstr "検索テキストは保存しません。クエリは識別子・別名・自由文・なしのいずれかに分類されます。"
+
+msgid "Taxonomy"
+msgstr "分類体系"
+
+msgid "Results opened by rank"
+msgstr "順位別の開かれた結果"
+
+msgid "Query class"
+msgstr "クエリ分類"
+
+msgid "Industry"
+msgstr "業界"
+
+msgid "Step"
+msgstr "ステップ"
+
+msgid "Count"
+msgstr "件数"
+
+msgid "Conversion from the first step"
+msgstr "最初のステップからの転換率"
+
+msgid "Drop-off"
+msgstr "離脱"
+
+msgid "Drafts still inside their 24-hour window (not counted yet)"
+msgstr "24 時間の期間内にある下書き（まだ集計しない）"
+
+msgid "Retention"
+msgstr "リテンション"
+
+msgid "Unavailable for this period."
+msgstr "この期間は利用できません。"
+
+msgid "Cohort: day of the first observed successful use (copy, Composer add, save or favorite). Day N: used again on that calendar day."
+msgstr "コホート：最初に利用成功（コピー、コンポーザー追加、保存、お気に入り）が観測された日。N 日目：その暦日に再び利用。"
+
+msgid "Cohort"
+msgstr "コホート"
+
+msgid "Size"
+msgstr "人数"
+
+msgid "Suppressed (small cohort)"
+msgstr "非表示（少人数のコホート）"
+
+msgid "Immature"
+msgstr "未確定"
+
+msgid "Requests"
+msgstr "リクエスト"
+
+msgid "5xx rate"
+msgstr "5xx 率"
+
+msgid "Server latency p50 / p95"
+msgstr "サーバー遅延 p50 / p95"
+
+msgid "Event delay p50 / p95"
+msgstr "イベント遅延 p50 / p95"
+
+msgid "Requests are counted once at the origin server (Django), since %(since)s UTC; samples are kept for 7 days."
+msgstr "リクエストはオリジンサーバー（Django）で 1 回だけ数えます（%(since)s UTC 以降）。サンプルは 7 日間保存します。"
+
+msgid "Status classes"
+msgstr "ステータス区分"
+
+msgid "Traffic classes"
+msgstr "トラフィック区分"
+
+msgid "Not measured (opted out)"
+msgstr "計測なし（オプトアウト）"
+
+msgid "Event collection"
+msgstr "イベント収集"
+
+msgid "Top 404 routes"
+msgstr "404 の多いルート"
+
+msgid "Top 5xx routes"
+msgstr "5xx の多いルート"
+
+msgid "By source"
+msgstr "発生元別"
+
+msgid "Show recent requests"
+msgstr "最近のリクエストを表示"
+
+msgid "Route"
+msgstr "ルート"
+
+msgid "Audit log"
+msgstr "監査ログ"
 
 msgid "Who"
 msgstr "実行者"
@@ -1479,14 +1935,8 @@ msgstr "対象"
 msgid "Management"
 msgstr "管理"
 
-msgid "Overview"
-msgstr "概要"
-
 msgid "Users"
 msgstr "ユーザー"
-
-msgid "Public content"
-msgstr "公開コンテンツ"
 
 msgid "Moderation"
 msgstr "審査"
@@ -1494,14 +1944,8 @@ msgstr "審査"
 msgid "Reports"
 msgstr "報告"
 
-msgid "Taxonomy"
-msgstr "分類体系"
-
 msgid "Glossary"
 msgstr "用語集"
-
-msgid "Sources"
-msgstr "ソース"
 
 msgid "Jobs"
 msgstr "ジョブ"
@@ -1511,9 +1955,6 @@ msgstr "インポート / エクスポート"
 
 msgid "Usage"
 msgstr "使用状況"
-
-msgid "Sessions"
-msgstr "セッション"
 
 msgid "Capacity"
 msgstr "キャパシティ"
@@ -1605,9 +2046,6 @@ msgstr "分類体系または用語集の JSON をインポート"
 msgid "Term"
 msgstr "用語"
 
-msgid "Industry"
-msgstr "業界"
-
 msgid "Never translate"
 msgstr "翻訳しない"
 
@@ -1680,11 +2118,8 @@ msgstr "最終アクセス"
 msgid "Referrer"
 msgstr "参照元"
 
-msgid "Browser"
-msgstr "ブラウザ"
-
-msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
-msgstr "閲覧セッションごとにまとめた全リクエストとレコード変更。内容は保存せず、パス・クエリパラメーター・ID・サイズのみです。"
+msgid "Requests and actions grouped by pseudonymous browsing session. Only route patterns, allowlisted fields and ids are stored — never search text, full URLs, user agents or IP addresses. Request samples are kept for 7 days, sessions and events for 90 days."
+msgstr "仮名化された閲覧セッションごとのリクエストと操作。保存するのはルートパターン、許可されたフィールド、ID のみで、検索テキスト・完全な URL・ユーザーエージェント・IP アドレスは保存しません。リクエストのサンプルは 7 日間、セッションとイベントは 90 日間保存します。"
 
 msgid "Sessions (24 h)"
 msgstr "セッション（24 時間）"
@@ -1701,20 +2136,14 @@ msgstr "レコード変更（24 時間）"
 msgid "session, visitor, user or path"
 msgstr "セッション、訪問者、ユーザー、パス"
 
-msgid "Include bots"
-msgstr "ボットを含める"
+msgid "Include non-human traffic"
+msgstr "人間以外のトラフィックを含める"
 
 msgid "Export 7 days (JSONL)"
 msgstr "7 日分をエクスポート（JSONL）"
 
 msgid "Export 30 days (JSONL)"
 msgstr "30 日分をエクスポート（JSONL）"
-
-msgid "Landing page"
-msgstr "ランディングページ"
-
-msgid "Requests"
-msgstr "リクエスト"
 
 msgid "Events"
 msgstr "イベント"
@@ -1767,9 +2196,6 @@ msgstr "カテゴリを追加"
 msgid "Merge categories"
 msgstr "カテゴリを統合"
 
-msgid "From"
-msgstr "統合元"
-
 msgid "Into"
 msgstr "統合先"
 
@@ -1817,9 +2243,6 @@ msgstr "失敗をすべて再試行（このフィルタ）"
 
 msgid "AI usage"
 msgstr "AI 使用状況"
-
-msgid "Period"
-msgstr "期間"
 
 msgid "Show"
 msgstr "表示"

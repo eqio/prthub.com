@@ -15,7 +15,7 @@ class Command(BaseCommand):
         parser.add_argument("--days", type=int, default=7, help="sessions started in the last N days")
         parser.add_argument("--since", help="YYYY-MM-DD (overrides --days)")
         parser.add_argument("--until", help="YYYY-MM-DD, exclusive")
-        parser.add_argument("--bots", action="store_true", help="include sessions flagged as bots")
+        parser.add_argument("--bots", action="store_true", help="include bot, staff, synthetic and internal traffic")
         parser.add_argument("-o", "--output", help="file path (default: stdout)")
 
     def handle(self, *args, **o):
@@ -26,7 +26,7 @@ class Command(BaseCommand):
                  if o["until"] else None)
         out = open(o["output"], "w", encoding="utf-8") if o["output"] else sys.stdout
         n = 0
-        for row in export_rows(since, until, include_bots=o["bots"]):
+        for row in export_rows(since, until, traffic=None if o["bots"] else ("human",)):
             out.write(json.dumps(row, ensure_ascii=False) + "\n")
             n += 1
         if o["output"]:

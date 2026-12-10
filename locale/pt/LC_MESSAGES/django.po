@@ -117,6 +117,18 @@ msgstr "Os favoritos guardam um link para o modelo original, assim você sempre 
 msgid "Sign in to use it on every device. You come back here afterwards."
 msgstr "Entre para usar em todos os seus dispositivos. Depois você volta para cá."
 
+msgid "Usage analytics is on in this browser."
+msgstr "A análise de uso está ativada neste navegador."
+
+msgid "Usage analytics is off in this browser."
+msgstr "A análise de uso está desativada neste navegador."
+
+msgid "Turn on"
+msgstr "Ativar"
+
+msgid "Turn off"
+msgstr "Desativar"
+
 msgid "The entry is empty."
 msgstr "A entrada está vazia."
 
@@ -275,6 +287,102 @@ msgstr "Cópia privada guardada. O original e o seu autor não foram alterados."
 
 msgid "Thank you. An operator will review this report."
 msgstr "Obrigado. Um operador irá analisar esta denúncia."
+
+msgid "Direct / unknown"
+msgstr "Direto / desconhecido"
+
+msgid "Organic search"
+msgstr "Pesquisa orgânica"
+
+msgid "Referral"
+msgstr "Referência"
+
+msgid "Campaign"
+msgstr "Campanha"
+
+msgid "Social"
+msgstr "Redes sociais"
+
+msgid "Internal"
+msgstr "Interno"
+
+msgid "Guest"
+msgstr "Convidado"
+
+msgid "Signed in"
+msgstr "Conectado"
+
+msgid "Small groups (suppressed)"
+msgstr "Grupos pequenos (ocultos)"
+
+msgid "Human"
+msgstr "Humano"
+
+msgid "Known crawlers"
+msgstr "Rastreadores conhecidos"
+
+msgid "Staff"
+msgstr "Equipe"
+
+msgid "Synthetic checks"
+msgstr "Verificações sintéticas"
+
+msgid "Search → copy from the list"
+msgstr "Pesquisa → cópia na lista"
+
+msgid "Search → detail → copy"
+msgstr "Pesquisa → detalhe → cópia"
+
+msgid "Composer: first input → composed → copied or saved"
+msgstr "Compositor: primeira entrada → composto → copiado ou salvo"
+
+msgid "Sign-in prompt → sign-in → favorite saved"
+msgstr "Aviso de login → login → favorito salvo"
+
+msgid "Sign-in prompt → sign-in → saved"
+msgstr "Aviso de login → login → salvo"
+
+msgid "Sign-in prompt → sign-in → clipboard"
+msgstr "Aviso de login → login → área de transferência"
+
+msgid "Sign-in prompt → sign-in → Composer"
+msgstr "Aviso de login → login → Compositor"
+
+msgid "Clipboard: saved → used again later"
+msgstr "Área de transferência: salvo → reutilizado depois"
+
+msgid "Searches"
+msgstr "Pesquisas"
+
+msgid "Copied from the list"
+msgstr "Copiado da lista"
+
+msgid "Opened a result"
+msgstr "Abriu um resultado"
+
+msgid "Copied in the detail page"
+msgstr "Copiado na página de detalhes"
+
+msgid "Drafts started"
+msgstr "Rascunhos iniciados"
+
+msgid "Two or more parts"
+msgstr "Duas ou mais partes"
+
+msgid "Copied or saved within 24 h"
+msgstr "Copiado ou salvo em 24 h"
+
+msgid "Sign-in prompts"
+msgstr "Avisos de login"
+
+msgid "Action completed"
+msgstr "Ação concluída"
+
+msgid "Saved an entry"
+msgstr "Salvou uma entrada"
+
+msgid "Used one again"
+msgstr "Usou novamente"
 
 msgid "Only site administrators can change roles."
 msgstr "Apenas os administradores do site podem alterar funções."
@@ -1278,6 +1386,12 @@ msgstr "Repetir"
 msgid "No translations scheduled for this revision."
 msgstr "Não há traduções agendadas para esta revisão."
 
+msgid "browsers"
+msgstr "navegadores"
+
+msgid "Zero results"
+msgstr "Sem resultados"
+
 msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
 msgstr "Estimativa pendente: ainda não há amostra de custo utilizável. Introduza tokens de exemplo na página de capacidade ou execute algumas tarefas."
 
@@ -1461,11 +1575,353 @@ msgstr "Moderação prévia à publicação"
 msgid "Paid AI enabled"
 msgstr "IA paga ativada"
 
-msgid "Audit log"
-msgstr "Registo de auditoria"
+msgid "Analytics"
+msgstr "Análises"
+
+msgid "Overview"
+msgstr "Resumo"
+
+msgid "Acquisition"
+msgstr "Aquisição"
+
+msgid "Pages and content"
+msgstr "Páginas e conteúdo"
+
+msgid "Search quality"
+msgstr "Qualidade da pesquisa"
+
+msgid "Funnels and retention"
+msgstr "Funis e retenção"
+
+msgid "Request health"
+msgstr "Saúde das requisições"
+
+msgid "Period"
+msgstr "Período"
+
+msgid "Today"
+msgstr "Hoje"
+
+msgid "Yesterday"
+msgstr "Ontem"
+
+msgid "Last 7 days"
+msgstr "Últimos 7 dias"
+
+msgid "Last 30 days"
+msgstr "Últimos 30 dias"
+
+msgid "Last 90 days"
+msgstr "Últimos 90 dias"
+
+msgid "Custom dates"
+msgstr "Datas personalizadas"
+
+msgid "From"
+msgstr "De"
+
+msgid "To"
+msgstr "Até"
+
+msgid "Granularity"
+msgstr "Granularidade"
+
+msgid "Hourly"
+msgstr "Por hora"
+
+msgid "Daily"
+msgstr "Por dia"
+
+msgid "Weekly"
+msgstr "Por semana"
+
+msgid "Monthly"
+msgstr "Por mês"
+
+msgid "Audience"
+msgstr "Público"
+
+msgid "All"
+msgstr "Todos"
+
+msgid "Traffic"
+msgstr "Tráfego"
+
+msgid "Retention by"
+msgstr "Retenção por"
+
+msgid "Browsers"
+msgstr "Navegadores"
+
+msgid "Signed-in accounts"
+msgstr "Contas conectadas"
+
+msgid "Apply"
+msgstr "Aplicar"
+
+msgid "Export CSV"
+msgstr "Exportar CSV"
+
+msgid "Time zone"
+msgstr "Fuso horário"
+
+msgid "Data available since"
+msgstr "Dados disponíveis desde"
+
+msgid "Last refresh"
+msgstr "Última atualização"
+
+msgid "Definitions"
+msgstr "Definições"
+
+msgid "No coverage"
+msgstr "Sem cobertura"
+
+msgid "Nothing was collected for this period (before collection started or after raw data expired)."
+msgstr "Nada foi coletado neste período (antes do início da coleta ou após a expiração dos dados brutos)."
+
+msgid "Unfinished period"
+msgstr "Período em andamento"
+
+msgid "Today is still in progress; numbers will grow."
+msgstr "O dia de hoje ainda está em andamento; os números vão aumentar."
+
+msgid "Partial coverage"
+msgstr "Cobertura parcial"
+
+msgid "Days without data"
+msgstr "Dias sem dados"
+
+msgid "Data may be stale"
+msgstr "Os dados podem estar desatualizados"
+
+msgid "Pages are being served but no events have arrived for 30 minutes."
+msgstr "Páginas estão sendo servidas, mas nenhum evento chegou em 30 minutos."
+
+msgid "Event storage failed in the last hour; browsers keep their events and retry."
+msgstr "O armazenamento de eventos falhou na última hora; os navegadores mantêm os eventos e tentam novamente."
+
+msgid "Daily totals have not been refreshed for over 3 hours."
+msgstr "Os totais diários não são atualizados há mais de 3 horas."
+
+msgid "This period reaches beyond raw-event retention: totals come from daily rollups; unique browsers, retention and exit pages are unavailable."
+msgstr "Este período ultrapassa a retenção de eventos brutos: os totais vêm de agregados diários; navegadores únicos, retenção e páginas de saída não estão disponíveis."
+
+msgid "Healthy zero"
+msgstr "Zero real"
+
+msgid "Collection was running; there was no activity."
+msgstr "A coleta estava funcionando; não houve atividade."
+
+msgid "Unavailable"
+msgstr "Indisponível"
+
+msgid "Pageviews"
+msgstr "Visualizações de página"
+
+msgid "Unique browsers"
+msgstr "Navegadores únicos"
+
+msgid "Sessions"
+msgstr "Sessões"
+
+msgid "Successful copies"
+msgstr "Cópias bem-sucedidas"
+
+msgid "Sign-ups"
+msgstr "Cadastros"
+
+msgid "vs previous period"
+msgstr "vs período anterior"
+
+msgid "Online now (last 5 minutes)"
+msgstr "On-line agora (últimos 5 minutos)"
+
+msgid "Bounce rate"
+msgstr "Taxa de rejeição"
+
+msgid "Engaged: 10 s visible, 2 pageviews or 1 successful use"
+msgstr "Engajada: 10 s visível, 2 visualizações ou 1 uso bem-sucedido"
+
+msgid "Copy success"
+msgstr "Sucesso de cópia"
+
+msgid "max"
+msgstr "máx."
 
 msgid "When"
 msgstr "Quando"
+
+msgid "Unique browsers (this row only)"
+msgstr "Navegadores únicos (somente esta linha)"
+
+msgid "Popular pages"
+msgstr "Páginas populares"
+
+msgid "Sources"
+msgstr "Fontes"
+
+msgid "Country"
+msgstr "País"
+
+msgid "Country is not derived yet (no geolocation database): sessions show as unknown."
+msgstr "O país ainda não é determinado (sem base de geolocalização): as sessões aparecem como desconhecidas."
+
+msgid "Each session keeps the source of its first page view; later links within the session never change it."
+msgstr "Cada sessão mantém a origem da primeira visualização de página; links posteriores na sessão nunca a alteram."
+
+msgid "Channel"
+msgstr "Canal"
+
+msgid "Referring domain"
+msgstr "Domínio de referência"
+
+msgid "Landing page"
+msgstr "Página de entrada"
+
+msgid "Exit page"
+msgstr "Página de saída"
+
+msgid "Device"
+msgstr "Dispositivo"
+
+msgid "Browser"
+msgstr "Navegador"
+
+msgid "Operating system"
+msgstr "Sistema operacional"
+
+msgid "Page routes"
+msgstr "Rotas de página"
+
+msgid "Interface vs. content language of copies"
+msgstr "Idioma da interface vs. do conteúdo copiado"
+
+msgid "Interface"
+msgstr "Interface"
+
+msgid "Content"
+msgstr "Conteúdo"
+
+msgid "Public content"
+msgstr "Conteúdo público"
+
+msgid "Views"
+msgstr "Visualizações"
+
+msgid "Favorites added"
+msgstr "Favoritos adicionados"
+
+msgid "Items seen by fewer than %(k)s browsers are not listed"
+msgstr "Itens vistos por menos de %(k)s navegadores não são listados"
+
+msgid "Personal areas (favorites, clipboard, Composer) are counted per feature only."
+msgstr "Áreas pessoais (favoritos, área de transferência, Compositor) são contadas apenas por recurso."
+
+msgid "Zero-result rate"
+msgstr "Taxa sem resultados"
+
+msgid "Search-to-use rate"
+msgstr "Taxa de pesquisa com uso"
+
+msgid "Results opened"
+msgstr "Resultados abertos"
+
+msgid "Search text is never stored. Queries are classed as identifier, alias, free text or none."
+msgstr "O texto da pesquisa nunca é armazenado. As consultas são classificadas como identificador, alias, texto livre ou nenhuma."
+
+msgid "Taxonomy"
+msgstr "Taxonomia"
+
+msgid "Results opened by rank"
+msgstr "Resultados abertos por posição"
+
+msgid "Query class"
+msgstr "Tipo de consulta"
+
+msgid "Industry"
+msgstr "Indústria"
+
+msgid "Step"
+msgstr "Etapa"
+
+msgid "Count"
+msgstr "Quantidade"
+
+msgid "Conversion from the first step"
+msgstr "Conversão desde a primeira etapa"
+
+msgid "Drop-off"
+msgstr "Abandono"
+
+msgid "Drafts still inside their 24-hour window (not counted yet)"
+msgstr "Rascunhos ainda na janela de 24 h (ainda não contados)"
+
+msgid "Retention"
+msgstr "Retenção"
+
+msgid "Unavailable for this period."
+msgstr "Indisponível para este período."
+
+msgid "Cohort: day of the first observed successful use (copy, Composer add, save or favorite). Day N: used again on that calendar day."
+msgstr "Coorte: dia do primeiro uso bem-sucedido observado (cópia, adição ao Compositor, salvamento ou favorito). Dia N: usou novamente nesse dia do calendário."
+
+msgid "Cohort"
+msgstr "Coorte"
+
+msgid "Size"
+msgstr "Tamanho"
+
+msgid "Suppressed (small cohort)"
+msgstr "Oculto (coorte pequena)"
+
+msgid "Immature"
+msgstr "Incompleto"
+
+msgid "Requests"
+msgstr "Pedidos"
+
+msgid "5xx rate"
+msgstr "Taxa de 5xx"
+
+msgid "Server latency p50 / p95"
+msgstr "Latência do servidor p50 / p95"
+
+msgid "Event delay p50 / p95"
+msgstr "Atraso de eventos p50 / p95"
+
+msgid "Requests are counted once at the origin server (Django), since %(since)s UTC; samples are kept for 7 days."
+msgstr "As requisições são contadas uma vez no servidor de origem (Django), desde %(since)s UTC; as amostras são mantidas por 7 dias."
+
+msgid "Status classes"
+msgstr "Classes de status"
+
+msgid "Traffic classes"
+msgstr "Classes de tráfego"
+
+msgid "Not measured (opted out)"
+msgstr "Não medido (recusado)"
+
+msgid "Event collection"
+msgstr "Coleta de eventos"
+
+msgid "Top 404 routes"
+msgstr "Rotas com mais 404"
+
+msgid "Top 5xx routes"
+msgstr "Rotas com mais 5xx"
+
+msgid "By source"
+msgstr "Por origem"
+
+msgid "Show recent requests"
+msgstr "Mostrar requisições recentes"
+
+msgid "Route"
+msgstr "Rota"
+
+msgid "Audit log"
+msgstr "Registo de auditoria"
 
 msgid "Who"
 msgstr "Quem"
@@ -1479,14 +1935,8 @@ msgstr "Alvo"
 msgid "Management"
 msgstr "Gestão"
 
-msgid "Overview"
-msgstr "Resumo"
-
 msgid "Users"
 msgstr "Utilizadores"
-
-msgid "Public content"
-msgstr "Conteúdo público"
 
 msgid "Moderation"
 msgstr "Moderação"
@@ -1494,14 +1944,8 @@ msgstr "Moderação"
 msgid "Reports"
 msgstr "Denúncias"
 
-msgid "Taxonomy"
-msgstr "Taxonomia"
-
 msgid "Glossary"
 msgstr "Glossário"
-
-msgid "Sources"
-msgstr "Fontes"
 
 msgid "Jobs"
 msgstr "Tarefas"
@@ -1511,9 +1955,6 @@ msgstr "Importar / exportar"
 
 msgid "Usage"
 msgstr "Utilização"
-
-msgid "Sessions"
-msgstr "Sessões"
 
 msgid "Capacity"
 msgstr "Capacidade"
@@ -1605,9 +2046,6 @@ msgstr "Importar JSON de taxonomia ou glossário"
 msgid "Term"
 msgstr "Termo"
 
-msgid "Industry"
-msgstr "Indústria"
-
 msgid "Never translate"
 msgstr "Não traduzir"
 
@@ -1680,11 +2118,8 @@ msgstr "Última atividade"
 msgid "Referrer"
 msgstr "Referenciador"
 
-msgid "Browser"
-msgstr "Navegador"
-
-msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
-msgstr "Cada pedido e alteração de registo, agrupados por sessão de navegação. Não se guarda conteúdo: apenas caminhos, parâmetros, identificadores e tamanhos."
+msgid "Requests and actions grouped by pseudonymous browsing session. Only route patterns, allowlisted fields and ids are stored — never search text, full URLs, user agents or IP addresses. Request samples are kept for 7 days, sessions and events for 90 days."
+msgstr "Requisições e ações agrupadas por sessão de navegação pseudônima. Somente padrões de rota, campos permitidos e IDs são armazenados — nunca texto de pesquisa, URLs completas, user agents ou endereços IP. Amostras de requisições ficam 7 dias; sessões e eventos, 90 dias."
 
 msgid "Sessions (24 h)"
 msgstr "Sessões (24 h)"
@@ -1701,20 +2136,14 @@ msgstr "Alterações de registos (24 h)"
 msgid "session, visitor, user or path"
 msgstr "sessão, visitante, utilizador ou caminho"
 
-msgid "Include bots"
-msgstr "Incluir bots"
+msgid "Include non-human traffic"
+msgstr "Incluir tráfego não humano"
 
 msgid "Export 7 days (JSONL)"
 msgstr "Exportar 7 dias (JSONL)"
 
 msgid "Export 30 days (JSONL)"
 msgstr "Exportar 30 dias (JSONL)"
-
-msgid "Landing page"
-msgstr "Página de entrada"
-
-msgid "Requests"
-msgstr "Pedidos"
 
 msgid "Events"
 msgstr "Eventos"
@@ -1767,9 +2196,6 @@ msgstr "Adicionar categoria"
 msgid "Merge categories"
 msgstr "Unir categorias"
 
-msgid "From"
-msgstr "De"
-
 msgid "Into"
 msgstr "Para"
 
@@ -1817,9 +2243,6 @@ msgstr "Repetir todos os falhados (este filtro)"
 
 msgid "AI usage"
 msgstr "Utilização de IA"
-
-msgid "Period"
-msgstr "Período"
 
 msgid "Show"
 msgstr "Mostrar"

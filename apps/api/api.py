@@ -5,6 +5,7 @@ Every read goes through the same access gates and services as the server-rendere
 Session auth with CSRF for writes; anonymous reads are cacheable only for public data."""
 from typing import Optional
 
+from django.conf import settings
 from django.contrib.auth import authenticate, login, logout
 from django.core.paginator import Paginator
 from django.http import Http404
@@ -33,6 +34,16 @@ PAGE_SIZE = 20
 
 def _loc(locale: Optional[str]) -> str:
     return locale if locale in CONTENT_LANGS else launch.DEFAULT_LOCALE
+
+
+def query_class(q):
+    from apps.analytics.schema import query_class as qc
+    return qc(q)
+
+
+def track_server(name, request, **kw):
+    from apps.analytics.services import server_event
+    server_event(name, request, **kw)
 
 
 # ---------- schemas ----------
@@ -90,6 +101,7 @@ class PageOut(Schema):
     elapsed_ms: Optional[float] = None
     filters: FiltersOut = FiltersOut()
     all_langs: bool = False
+    query_class: str = "none"  # identifier | alias | text | none — for search analytics (the text is never logged)
 
 
 class CategoryNode(Schema):
@@ -259,6 +271,7 @@ def items(request, locale: str = "en", q: str = "", category: str = "", tag: str
         cards = [_card(it) for it in decorate(rows, user, loc, q) if it.r]
     return {"results": cards, "count": pager.count, "page": pg.number, "pages": pager.num_pages,
             "elapsed_ms": round(elapsed, 1) if elapsed is not None else None, "all_langs": all_langs,
+            "query_class": query_class(q),
             "filters": _filter_labels(loc, category, tags)}
 
 
@@ -312,6 +325,7 @@ def suggestions(request, q: str, locale: str = "en"):
 def favorite(request, item_id: str):
     item = lib.get_viewable_item(request.user, item_id)
     on = fav_services.toggle(request.user, item)
+    track_server("favorite_added" if on else "favorite_removed", request, content=item.pk)
     item.refresh_from_db(fields=["favorite_count"])
     return {"favorite": on, "count": item.favorite_count}
 
@@ -360,6 +374,7 @@ def clipboard_add(request, data: ClipIn):
         raise HttpError(400, "empty")
     c = ClipEntry.objects.create(owner=request.user, title=data.title.strip()[:200], body=body,
                                  tags=_clip_tags(data.tags))
+    track_server("clipboard_action", request, action="create")
     return _clip(c)
 
 
@@ -376,6 +391,7 @@ def clipboard_update(request, clip_id: int, data: ClipIn):
         raise HttpError(400, "empty")
     c.title, c.body, c.tags = data.title.strip()[:200], body, _clip_tags(data.tags)
     c.save()
+    track_server("clipboard_action", request, action="update")
     return _clip(c)
 
 
@@ -384,6 +400,7 @@ def clipboard_pin(request, clip_id: int):
     c = _own_clip(request, clip_id)
     c.pinned = not c.pinned
     c.save(update_fields=["pinned", "updated_at"])
+    track_server("clipboard_action", request, action="pin" if c.pinned else "unpin")
     return _clip(c)
 
 
@@ -399,6 +416,7 @@ def clipboard_convert(request, clip_id: int, locale: str = "en"):
         c.converted_item = item
         c.save(update_fields=["converted_item"])
     audit(request.user, "clipboard.convert", item, request=request, clip=c.pk)
+    track_server("clipboard_action", request, action="convert")
     with translation.override(_ui(locale)):
         return {"item_id": item.pk, "edit_url": reverse("editor:edit", args=[item.pk])}
 
@@ -406,6 +424,7 @@ def clipboard_convert(request, clip_id: int, locale: str = "en"):
 @api.delete("/clipboard/{clip_id}", auth=django_auth)
 def clipboard_delete(request, clip_id: int):
     _own_clip(request, clip_id).delete()
+    track_server("clipboard_action", request, action="delete")
     return {"ok": True}
 
 
@@ -636,6 +655,7 @@ def composer_text(request, data: TextIn, locale: str = "en"):
     draft = composer.get_draft(request, create=True)
     if data.text.strip():
         composer.add_text(draft, data.text[:20000])
+        track_server("composer_text_added", request, draft=draft.pk)
     return _state(request, _ui(locale), draft=draft)
 
 
@@ -659,6 +679,7 @@ def composer_part_update(request, part_id: int, data: PartPatch, locale: str = "
 def composer_part_delete(request, part_id: int, locale: str = "en"):
     draft = _draft(request)
     _part(draft, part_id).delete()
+    track_server("composer_item_removed", request, draft=draft.pk)
     return _state(request, _ui(locale), draft=draft)
 
 
@@ -677,6 +698,7 @@ def composer_move(request, part_id: int, data: MoveIn, locale: str = "en"):
 def composer_reorder(request, data: ReorderIn, locale: str = "en"):
     draft = _draft(request)
     composer.reorder(draft, data.ids)
+    track_server("composer_reordered", request, draft=draft.pk)
     return _state(request, _ui(locale), draft=draft)
 
 
@@ -742,6 +764,7 @@ def composer_save(request, data: SaveIn, locale: str = "en"):
     if use_fused and not composer.fused_ok(draft) and not data.confirm_flagged:
         raise HttpError(409, "flagged")
     item = composer.save_composition(draft, request.user, use_fused, data.title)
+    track_server("composer_saved", request, draft=draft.pk, parts=draft.parts.count())
     return {"id": item.pk}
 
 
@@ -794,21 +817,68 @@ def composer_find(request, q: str = "", locale: str = "en"):
             "clips": [{"id": c.pk, "title": c.title, "body": c.body} for c in clips]}
 
 
-# ---------- analytics ----------
-class EventIn(Schema):
-    kind: str
+# ---------- analytics (R13) ----------
+class EventBatchIn(Schema):
+    events: list[dict] = []
+    # pre-R13 single-event shape (pages cached before the update)
+    kind: str = ""
     object_id: str = ""
     data: dict = {}
 
 
+def _same_origin(request):
+    """Same host, or an origin already trusted for CSRF (the web app's own origin behind a proxy)."""
+    origin = request.headers.get("Origin")
+    if origin and origin.split("://", 1)[-1] != request.get_host() and origin not in settings.CSRF_TRUSTED_ORIGINS:
+        raise HttpError(403, "cross_origin")
+
+
 @api.post("/events")
 @decorate_view(csrf_exempt)
-def event(request, ev: EventIn):
-    """Client-side usage events (copies, inserts). Same-origin only; nothing but ids and small fields is kept."""
-    from apps.analytics.services import client_event
-    origin = request.headers.get("Origin")
-    if origin and origin.split("://", 1)[-1] != request.get_host():
-        raise HttpError(403, "cross_origin")
-    if not client_event(request, ev.kind, ev.object_id, ev.data):
+def events(request, data: EventBatchIn):
+    """Client events, schema v1 (`{events: [{id, name, ts, nav, search, flow, props}]}`, at most 25). Same-origin
+    only. Unknown names and fields are dropped before storage; repeated ids are stored once. Opted-out visitors
+    get 200 with nothing stored. A storage failure answers 503 so the browser keeps the batch and retries."""
+    from apps.analytics.services import ingest
+    _same_origin(request)
+    batch = data.events
+    if not batch and data.kind:
+        import uuid
+        batch = [{"id": uuid.uuid4().hex, "name": data.kind, "object_id": data.object_id, "props": data.data}]
+    try:
+        out = ingest(request, batch)
+    except Exception:
+        raise HttpError(503, "unavailable")
+    if data.kind and not out.get("accepted") and out.get("rejected"):
         raise HttpError(400, "unknown_event")
-    return {"ok": True}
+    return {"ok": True, **out}
+
+
+@api.get("/analytics/status")
+def analytics_status(request):
+    from apps.analytics.middleware import measured
+    return {"measured": getattr(request, "analytics_session", None) is not None and measured(request),
+            "mode": settings.ANALYTICS_MODE}
+
+
+@api.post("/analytics/optout")
+@decorate_view(csrf_protect)
+def analytics_optout(request):
+    """Stop pseudonymous measurement in this browser: the ids are deleted and no behavioural events are kept."""
+    from django.http import JsonResponse
+    from apps.analytics.middleware import OPTOUT, SID, VID
+    resp = JsonResponse({"measured": False})
+    resp.set_cookie(OPTOUT, "1", max_age=365 * 86400, httponly=False, samesite="Lax", secure=not settings.DEBUG)
+    resp.delete_cookie(SID)
+    resp.delete_cookie(VID)
+    return resp
+
+
+@api.post("/analytics/optin")
+@decorate_view(csrf_protect)
+def analytics_optin(request):
+    from django.http import JsonResponse
+    from apps.analytics.middleware import OPTOUT
+    resp = JsonResponse({"measured": True})
+    resp.delete_cookie(OPTOUT)
+    return resp

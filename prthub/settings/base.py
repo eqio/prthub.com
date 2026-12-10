@@ -168,5 +168,17 @@ LOGGING = {
 # Per-session usage log (apps.analytics): requests, record changes, client events. No content is stored.
 ANALYTICS_ENABLED = env_bool("PRTHUB_ANALYTICS", True)
 ANALYTICS_SESSION_IDLE_MINUTES = 30
-ANALYTICS_RETENTION_DAYS = int(env("PRTHUB_ANALYTICS_RETENTION_DAYS", "365"))
+# R13 measurement. MODE: "full" (pseudonymous sessions + product events), "aggregate" (no browser ids or events,
+# only service counters) or "off". Visitors who send Global Privacy Control (or DNT when honoured) or opt out are
+# measured as "aggregate".
+ANALYTICS_MODE = env("PRTHUB_ANALYTICS_MODE", "full")
+ANALYTICS_HONOR_DNT = env_bool("PRTHUB_ANALYTICS_HONOR_DNT", True)
+ANALYTICS_TZ = env("PRTHUB_ANALYTICS_TZ", "Asia/Shanghai")          # IANA reporting timezone
+ANALYTICS_RETENTION_DAYS = int(env("PRTHUB_ANALYTICS_RETENTION_DAYS", "90"))        # pseudonymous events/sessions
+ANALYTICS_REQUEST_RETENTION_DAYS = int(env("PRTHUB_ANALYTICS_REQUEST_RETENTION_DAYS", "7"))  # request samples
+ANALYTICS_AGGREGATE_RETENTION_DAYS = int(env("PRTHUB_ANALYTICS_AGGREGATE_RETENTION_DAYS", "396"))  # ~13 months
+ANALYTICS_MIN_COHORT = int(env("PRTHUB_ANALYTICS_MIN_COHORT", "5"))  # small-cell suppression in breakdowns
+ANALYTICS_CAMPAIGNS = [c for c in env("PRTHUB_ANALYTICS_CAMPAIGNS", "").lower().split(",") if c]
+ANALYTICS_INTERNAL_NETS = [n for n in env("PRTHUB_ANALYTICS_INTERNAL_NETS", "").split(",") if n]
+ANALYTICS_SITE_HOST = env("PRTHUB_ANALYTICS_SITE_HOST", "prthub.com")
 ANALYTICS_TRUST_PROXY = env_bool("DJANGO_BEHIND_PROXY", False)

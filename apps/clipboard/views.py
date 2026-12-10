@@ -63,6 +63,8 @@ def quick_save(request):
     body = request.POST.get("body", "").replace("\r\n", "\n")
     if body:
         ClipEntry.objects.create(owner=request.user, body=body, title=request.POST.get("title", "")[:200])
+        from apps.analytics.services import server_event
+        server_event("clipboard_action", request, action="create")
     if request.htmx:
         return mark_private(render(request, "clipboard/_saved.html", {}))
     messages.success(request, _("Saved to My Clipboard."))

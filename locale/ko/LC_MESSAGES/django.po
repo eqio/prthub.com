@@ -117,6 +117,18 @@ msgstr "즐겨찾기는 원본 템플릿에 대한 링크를 저장하므로 항
 msgid "Sign in to use it on every device. You come back here afterwards."
 msgstr "로그인하면 모든 기기에서 사용할 수 있습니다. 로그인 후 이 페이지로 돌아옵니다."
 
+msgid "Usage analytics is on in this browser."
+msgstr "이 브라우저에서 사용 분석이 켜져 있습니다."
+
+msgid "Usage analytics is off in this browser."
+msgstr "이 브라우저에서 사용 분석이 꺼져 있습니다."
+
+msgid "Turn on"
+msgstr "켜기"
+
+msgid "Turn off"
+msgstr "끄기"
+
 msgid "The entry is empty."
 msgstr "항목이 비어 있습니다."
 
@@ -275,6 +287,102 @@ msgstr "비공개 사본을 저장했습니다. 원본과 작성자는 변경되
 
 msgid "Thank you. An operator will review this report."
 msgstr "감사합니다. 운영자가 이 신고를 검토합니다."
+
+msgid "Direct / unknown"
+msgstr "직접 / 알 수 없음"
+
+msgid "Organic search"
+msgstr "자연 검색"
+
+msgid "Referral"
+msgstr "추천 사이트"
+
+msgid "Campaign"
+msgstr "캠페인"
+
+msgid "Social"
+msgstr "소셜"
+
+msgid "Internal"
+msgstr "내부"
+
+msgid "Guest"
+msgstr "게스트"
+
+msgid "Signed in"
+msgstr "로그인함"
+
+msgid "Small groups (suppressed)"
+msgstr "소규모 그룹(숨김)"
+
+msgid "Human"
+msgstr "사람"
+
+msgid "Known crawlers"
+msgstr "알려진 크롤러"
+
+msgid "Staff"
+msgstr "직원"
+
+msgid "Synthetic checks"
+msgstr "합성 점검"
+
+msgid "Search → copy from the list"
+msgstr "검색 → 목록에서 복사"
+
+msgid "Search → detail → copy"
+msgstr "검색 → 상세 → 복사"
+
+msgid "Composer: first input → composed → copied or saved"
+msgstr "컴포저: 첫 입력 → 구성 → 복사 또는 저장"
+
+msgid "Sign-in prompt → sign-in → favorite saved"
+msgstr "로그인 안내 → 로그인 → 즐겨찾기 저장"
+
+msgid "Sign-in prompt → sign-in → saved"
+msgstr "로그인 안내 → 로그인 → 저장"
+
+msgid "Sign-in prompt → sign-in → clipboard"
+msgstr "로그인 안내 → 로그인 → 클립보드"
+
+msgid "Sign-in prompt → sign-in → Composer"
+msgstr "로그인 안내 → 로그인 → 컴포저"
+
+msgid "Clipboard: saved → used again later"
+msgstr "클립보드: 저장 → 나중에 다시 사용"
+
+msgid "Searches"
+msgstr "검색 수"
+
+msgid "Copied from the list"
+msgstr "목록에서 복사함"
+
+msgid "Opened a result"
+msgstr "결과를 열었음"
+
+msgid "Copied in the detail page"
+msgstr "상세 페이지에서 복사함"
+
+msgid "Drafts started"
+msgstr "시작한 초안"
+
+msgid "Two or more parts"
+msgstr "두 개 이상의 부분"
+
+msgid "Copied or saved within 24 h"
+msgstr "24시간 내 복사 또는 저장"
+
+msgid "Sign-in prompts"
+msgstr "로그인 안내"
+
+msgid "Action completed"
+msgstr "작업 완료"
+
+msgid "Saved an entry"
+msgstr "항목을 저장함"
+
+msgid "Used one again"
+msgstr "다시 사용함"
 
 msgid "Only site administrators can change roles."
 msgstr "사이트 관리자만 역할을 변경할 수 있습니다."
@@ -1278,6 +1386,12 @@ msgstr "재시도"
 msgid "No translations scheduled for this revision."
 msgstr "이 리비전에는 예약된 번역이 없습니다."
 
+msgid "browsers"
+msgstr "브라우저"
+
+msgid "Zero results"
+msgstr "결과 없음"
+
 msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
 msgstr "추정 대기 중: 사용할 수 있는 비용 표본이 없습니다. 용량 페이지에 표본 토큰 수를 입력하거나 몇 가지 작업을 실행하세요."
 
@@ -1461,11 +1575,353 @@ msgstr "게시 전 검토"
 msgid "Paid AI enabled"
 msgstr "유료 AI 사용"
 
-msgid "Audit log"
-msgstr "감사 로그"
+msgid "Analytics"
+msgstr "분석"
+
+msgid "Overview"
+msgstr "개요"
+
+msgid "Acquisition"
+msgstr "유입"
+
+msgid "Pages and content"
+msgstr "페이지 및 콘텐츠"
+
+msgid "Search quality"
+msgstr "검색 품질"
+
+msgid "Funnels and retention"
+msgstr "퍼널 및 리텐션"
+
+msgid "Request health"
+msgstr "요청 상태"
+
+msgid "Period"
+msgstr "기간"
+
+msgid "Today"
+msgstr "오늘"
+
+msgid "Yesterday"
+msgstr "어제"
+
+msgid "Last 7 days"
+msgstr "최근 7일"
+
+msgid "Last 30 days"
+msgstr "최근 30일"
+
+msgid "Last 90 days"
+msgstr "최근 90일"
+
+msgid "Custom dates"
+msgstr "사용자 지정 날짜"
+
+msgid "From"
+msgstr "원본"
+
+msgid "To"
+msgstr "종료일"
+
+msgid "Granularity"
+msgstr "단위"
+
+msgid "Hourly"
+msgstr "시간별"
+
+msgid "Daily"
+msgstr "일별"
+
+msgid "Weekly"
+msgstr "주별"
+
+msgid "Monthly"
+msgstr "월별"
+
+msgid "Audience"
+msgstr "대상"
+
+msgid "All"
+msgstr "전체"
+
+msgid "Traffic"
+msgstr "트래픽"
+
+msgid "Retention by"
+msgstr "리텐션 기준"
+
+msgid "Browsers"
+msgstr "브라우저"
+
+msgid "Signed-in accounts"
+msgstr "로그인한 계정"
+
+msgid "Apply"
+msgstr "적용"
+
+msgid "Export CSV"
+msgstr "CSV 내보내기"
+
+msgid "Time zone"
+msgstr "시간대"
+
+msgid "Data available since"
+msgstr "데이터 제공 시작일"
+
+msgid "Last refresh"
+msgstr "마지막 갱신"
+
+msgid "Definitions"
+msgstr "정의"
+
+msgid "No coverage"
+msgstr "수집 범위 없음"
+
+msgid "Nothing was collected for this period (before collection started or after raw data expired)."
+msgstr "이 기간에는 수집된 데이터가 없습니다(수집 시작 전이거나 원시 데이터가 만료됨)."
+
+msgid "Unfinished period"
+msgstr "진행 중인 기간"
+
+msgid "Today is still in progress; numbers will grow."
+msgstr "오늘은 아직 진행 중이므로 수치가 늘어납니다."
+
+msgid "Partial coverage"
+msgstr "일부만 수집됨"
+
+msgid "Days without data"
+msgstr "데이터 없는 일수"
+
+msgid "Data may be stale"
+msgstr "데이터가 오래되었을 수 있음"
+
+msgid "Pages are being served but no events have arrived for 30 minutes."
+msgstr "페이지는 제공되고 있지만 30분 동안 이벤트가 들어오지 않았습니다."
+
+msgid "Event storage failed in the last hour; browsers keep their events and retry."
+msgstr "지난 1시간 동안 이벤트 저장에 실패했습니다. 브라우저가 이벤트를 보관했다가 다시 보냅니다."
+
+msgid "Daily totals have not been refreshed for over 3 hours."
+msgstr "일별 합계가 3시간 넘게 갱신되지 않았습니다."
+
+msgid "This period reaches beyond raw-event retention: totals come from daily rollups; unique browsers, retention and exit pages are unavailable."
+msgstr "이 기간은 원시 이벤트 보관 기간을 넘습니다. 합계는 일별 집계에서 가져오며, 고유 브라우저 수·리텐션·이탈 페이지는 제공되지 않습니다."
+
+msgid "Healthy zero"
+msgstr "정상 0"
+
+msgid "Collection was running; there was no activity."
+msgstr "수집은 정상적으로 작동했고 활동이 없었습니다."
+
+msgid "Unavailable"
+msgstr "사용할 수 없음"
+
+msgid "Pageviews"
+msgstr "페이지뷰"
+
+msgid "Unique browsers"
+msgstr "고유 브라우저"
+
+msgid "Sessions"
+msgstr "세션"
+
+msgid "Successful copies"
+msgstr "복사 성공"
+
+msgid "Sign-ups"
+msgstr "가입"
+
+msgid "vs previous period"
+msgstr "이전 기간 대비"
+
+msgid "Online now (last 5 minutes)"
+msgstr "현재 접속 중(최근 5분)"
+
+msgid "Bounce rate"
+msgstr "이탈률"
+
+msgid "Engaged: 10 s visible, 2 pageviews or 1 successful use"
+msgstr "참여: 10초 표시, 페이지뷰 2회 또는 성공적 사용 1회"
+
+msgid "Copy success"
+msgstr "복사 성공률"
+
+msgid "max"
+msgstr "최대"
 
 msgid "When"
 msgstr "시간"
+
+msgid "Unique browsers (this row only)"
+msgstr "고유 브라우저(이 행만)"
+
+msgid "Popular pages"
+msgstr "인기 페이지"
+
+msgid "Sources"
+msgstr "출처"
+
+msgid "Country"
+msgstr "국가"
+
+msgid "Country is not derived yet (no geolocation database): sessions show as unknown."
+msgstr "국가는 아직 산출하지 않습니다(위치 데이터베이스 없음). 세션은 알 수 없음으로 표시됩니다."
+
+msgid "Each session keeps the source of its first page view; later links within the session never change it."
+msgstr "각 세션은 첫 페이지뷰의 유입원을 유지하며, 세션 중 이후 링크로 바뀌지 않습니다."
+
+msgid "Channel"
+msgstr "채널"
+
+msgid "Referring domain"
+msgstr "추천 도메인"
+
+msgid "Landing page"
+msgstr "랜딩 페이지"
+
+msgid "Exit page"
+msgstr "이탈 페이지"
+
+msgid "Device"
+msgstr "기기"
+
+msgid "Browser"
+msgstr "브라우저"
+
+msgid "Operating system"
+msgstr "운영체제"
+
+msgid "Page routes"
+msgstr "페이지 경로"
+
+msgid "Interface vs. content language of copies"
+msgstr "복사 시 인터페이스 언어와 콘텐츠 언어"
+
+msgid "Interface"
+msgstr "인터페이스"
+
+msgid "Content"
+msgstr "콘텐츠"
+
+msgid "Public content"
+msgstr "공개 콘텐츠"
+
+msgid "Views"
+msgstr "조회"
+
+msgid "Favorites added"
+msgstr "즐겨찾기 추가"
+
+msgid "Items seen by fewer than %(k)s browsers are not listed"
+msgstr "%(k)s개 미만의 브라우저에서 본 항목은 표시하지 않습니다"
+
+msgid "Personal areas (favorites, clipboard, Composer) are counted per feature only."
+msgstr "개인 영역(즐겨찾기, 클립보드, 컴포저)은 기능 단위로만 집계합니다."
+
+msgid "Zero-result rate"
+msgstr "결과 없음 비율"
+
+msgid "Search-to-use rate"
+msgstr "검색 후 사용률"
+
+msgid "Results opened"
+msgstr "열린 결과"
+
+msgid "Search text is never stored. Queries are classed as identifier, alias, free text or none."
+msgstr "검색어 원문은 저장하지 않습니다. 쿼리는 식별자, 별칭, 자유 텍스트, 없음으로만 분류됩니다."
+
+msgid "Taxonomy"
+msgstr "분류 체계"
+
+msgid "Results opened by rank"
+msgstr "순위별 열린 결과"
+
+msgid "Query class"
+msgstr "쿼리 유형"
+
+msgid "Industry"
+msgstr "산업"
+
+msgid "Step"
+msgstr "단계"
+
+msgid "Count"
+msgstr "수"
+
+msgid "Conversion from the first step"
+msgstr "첫 단계 대비 전환율"
+
+msgid "Drop-off"
+msgstr "이탈"
+
+msgid "Drafts still inside their 24-hour window (not counted yet)"
+msgstr "24시간 기간이 지나지 않은 초안(아직 집계 안 함)"
+
+msgid "Retention"
+msgstr "리텐션"
+
+msgid "Unavailable for this period."
+msgstr "이 기간에는 사용할 수 없습니다."
+
+msgid "Cohort: day of the first observed successful use (copy, Composer add, save or favorite). Day N: used again on that calendar day."
+msgstr "코호트: 처음 관측된 성공적 사용(복사, 컴포저 추가, 저장, 즐겨찾기)일. N일차: 해당 달력일에 다시 사용."
+
+msgid "Cohort"
+msgstr "코호트"
+
+msgid "Size"
+msgstr "크기"
+
+msgid "Suppressed (small cohort)"
+msgstr "숨김(소규모 코호트)"
+
+msgid "Immature"
+msgstr "미확정"
+
+msgid "Requests"
+msgstr "요청"
+
+msgid "5xx rate"
+msgstr "5xx 비율"
+
+msgid "Server latency p50 / p95"
+msgstr "서버 지연 p50 / p95"
+
+msgid "Event delay p50 / p95"
+msgstr "이벤트 지연 p50 / p95"
+
+msgid "Requests are counted once at the origin server (Django), since %(since)s UTC; samples are kept for 7 days."
+msgstr "요청은 원본 서버(Django)에서 한 번만 집계합니다(%(since)s UTC부터). 샘플은 7일간 보관합니다."
+
+msgid "Status classes"
+msgstr "상태 분류"
+
+msgid "Traffic classes"
+msgstr "트래픽 분류"
+
+msgid "Not measured (opted out)"
+msgstr "측정 안 함(거부함)"
+
+msgid "Event collection"
+msgstr "이벤트 수집"
+
+msgid "Top 404 routes"
+msgstr "404 상위 경로"
+
+msgid "Top 5xx routes"
+msgstr "5xx 상위 경로"
+
+msgid "By source"
+msgstr "출처별"
+
+msgid "Show recent requests"
+msgstr "최근 요청 보기"
+
+msgid "Route"
+msgstr "경로"
+
+msgid "Audit log"
+msgstr "감사 로그"
 
 msgid "Who"
 msgstr "실행자"
@@ -1479,14 +1935,8 @@ msgstr "대상"
 msgid "Management"
 msgstr "관리"
 
-msgid "Overview"
-msgstr "개요"
-
 msgid "Users"
 msgstr "사용자"
-
-msgid "Public content"
-msgstr "공개 콘텐츠"
 
 msgid "Moderation"
 msgstr "검수"
@@ -1494,14 +1944,8 @@ msgstr "검수"
 msgid "Reports"
 msgstr "신고"
 
-msgid "Taxonomy"
-msgstr "분류 체계"
-
 msgid "Glossary"
 msgstr "용어집"
-
-msgid "Sources"
-msgstr "출처"
 
 msgid "Jobs"
 msgstr "작업"
@@ -1511,9 +1955,6 @@ msgstr "가져오기 / 내보내기"
 
 msgid "Usage"
 msgstr "사용량"
-
-msgid "Sessions"
-msgstr "세션"
 
 msgid "Capacity"
 msgstr "용량"
@@ -1605,9 +2046,6 @@ msgstr "분류 체계 또는 용어집 JSON 가져오기"
 msgid "Term"
 msgstr "용어"
 
-msgid "Industry"
-msgstr "산업"
-
 msgid "Never translate"
 msgstr "번역하지 않음"
 
@@ -1680,11 +2118,8 @@ msgstr "마지막 활동"
 msgid "Referrer"
 msgstr "리퍼러"
 
-msgid "Browser"
-msgstr "브라우저"
-
-msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
-msgstr "브라우징 세션별로 묶은 모든 요청과 레코드 변경입니다. 내용은 저장하지 않으며 경로, 쿼리 매개변수, ID, 크기만 기록합니다."
+msgid "Requests and actions grouped by pseudonymous browsing session. Only route patterns, allowlisted fields and ids are stored — never search text, full URLs, user agents or IP addresses. Request samples are kept for 7 days, sessions and events for 90 days."
+msgstr "가명 처리된 탐색 세션별 요청과 작업입니다. 경로 패턴, 허용된 필드, ID만 저장하며 검색어, 전체 URL, 사용자 에이전트, IP 주소는 저장하지 않습니다. 요청 샘플은 7일, 세션과 이벤트는 90일간 보관합니다."
 
 msgid "Sessions (24 h)"
 msgstr "세션(24시간)"
@@ -1701,20 +2136,14 @@ msgstr "레코드 변경(24시간)"
 msgid "session, visitor, user or path"
 msgstr "세션, 방문자, 사용자 또는 경로"
 
-msgid "Include bots"
-msgstr "봇 포함"
+msgid "Include non-human traffic"
+msgstr "사람이 아닌 트래픽 포함"
 
 msgid "Export 7 days (JSONL)"
 msgstr "7일 내보내기(JSONL)"
 
 msgid "Export 30 days (JSONL)"
 msgstr "30일 내보내기(JSONL)"
-
-msgid "Landing page"
-msgstr "랜딩 페이지"
-
-msgid "Requests"
-msgstr "요청"
 
 msgid "Events"
 msgstr "이벤트"
@@ -1767,9 +2196,6 @@ msgstr "카테고리 추가"
 msgid "Merge categories"
 msgstr "카테고리 병합"
 
-msgid "From"
-msgstr "원본"
-
 msgid "Into"
 msgstr "대상"
 
@@ -1817,9 +2243,6 @@ msgstr "실패 항목 모두 재시도(현재 필터)"
 
 msgid "AI usage"
 msgstr "AI 사용량"
-
-msgid "Period"
-msgstr "기간"
 
 msgid "Show"
 msgstr "표시"

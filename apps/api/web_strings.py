@@ -21,4 +21,9 @@ WEB_STRINGS = [
     _("View other languages"),
     _("Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders."),
     _("Sign in to use it on every device. You come back here afterwards."),
+    # analytics opt-out (R13)
+    _("Usage analytics is on in this browser."),
+    _("Usage analytics is off in this browser."),
+    _("Turn on"),
+    _("Turn off"),
 ]

@@ -103,7 +103,7 @@ export function ClipboardList({ initial, q: q0, tag: tag0 }: { initial: Clip[]; 
             </div>
             <pre className="prompt-text mt-3 max-h-56 overflow-auto text-[13px]">{c.body}</pre>
             <div className="mt-3 flex flex-wrap items-center gap-2">
-              <CopyButton text={() => c.body} event={{ kind: "copy", id: `clip:${c.id}` }} />
+              <CopyButton text={() => c.body} ev={{ placement: "clipboard", mode: "entry" }} />
               <Button size="sm" disabled={busy === c.id} aria-pressed={c.pinned} onClick={() => pin(c)}>
                 {c.pinned ? <PinOff size={14} aria-hidden /> : <Pin size={14} aria-hidden />}{c.pinned ? t("Unpin") : t("Pin")}
               </Button>

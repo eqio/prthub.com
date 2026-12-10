@@ -1,7 +1,7 @@
 {% extends "manage/base.html" %}{% load i18n %}
 {% block manage %}
 <h1>{% translate "Sessions" %}</h1>
-<p class="muted">{% translate "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes." %}</p>
+<p class="muted">{% translate "Requests and actions grouped by pseudonymous browsing session. Only route patterns, allowlisted fields and ids are stored — never search text, full URLs, user agents or IP addresses. Request samples are kept for 7 days, sessions and events for 90 days." %}</p>
 <div class="stat-row">
   <div class="stat"><span class="n">{{ stats.sessions_24h }}</span><span>{% translate "Sessions (24 h)" %}</span></div>
   <div class="stat"><span class="n">{{ stats.requests_24h }}</span><span>{% translate "Requests (24 h)" %}</span></div>
@@ -10,15 +10,15 @@
 </div>
 <form method="get" class="toolbar">
   <label>{% translate "Search" %} <input type="search" name="q" value="{{ q }}" placeholder="{% translate 'session, visitor, user or path' %}"></label>
-  <label class="check"><input type="checkbox" name="bots" value="1" {% if request.GET.bots == "1" %}checked{% endif %}> {% translate "Include bots" %}</label>
+  <label class="check"><input type="checkbox" name="bots" value="1" {% if request.GET.bots == "1" %}checked{% endif %}> {% translate "Include non-human traffic" %}</label>
   <button class="btn">{% translate "Search" %}</button>
   <a class="btn" href="{% url 'manage:sessions_export' %}?days=7">{% translate "Export 7 days (JSONL)" %}</a>
   <a class="btn" href="{% url 'manage:sessions_export' %}?days=30">{% translate "Export 30 days (JSONL)" %}</a>
 </form>
 <table><thead><tr><th>{% translate "Started" %}</th><th>{% translate "User" %}</th><th>{% translate "Language" %}</th><th>{% translate "Landing page" %}</th><th>{% translate "Requests" %}</th><th>{% translate "Events" %}</th><th>{% translate "Duration" %}</th></tr></thead><tbody>
 {% for s in page %}<tr>
-  <td><a href="{% url 'manage:session' s.pk %}">{{ s.started_at|date:"Y-m-d H:i:s" }}</a>{% if s.is_bot %} <span class="badge">bot</span>{% endif %}</td>
-  <td>{{ s.user.username|default:"—" }}</td><td>{{ s.locale }}</td><td class="mono">{{ s.landing_path|truncatechars:60 }}</td>
+  <td><a href="{% url 'manage:session' s.pk %}">{{ s.started_at|date:"Y-m-d H:i:s" }}</a>{% if s.traffic != "human" %} <span class="badge">{{ s.traffic }}</span>{% endif %}</td>
+  <td>{{ s.user.username|default:"—" }}</td><td>{{ s.locale }}</td><td class="mono">{{ s.landing_route|default:"—"|truncatechars:60 }}</td>
   <td>{{ s.request_count }}</td><td>{{ s.event_count }}</td><td>{{ s.last_seen_at|timeuntil:s.started_at }}</td>
 </tr>{% empty %}<tr><td colspan="7">{% translate "No sessions yet." %}</td></tr>{% endfor %}
 </tbody></table>

@@ -21,7 +21,7 @@ export function PromptCard({ it, locale, t, signedIn = false, tagHref }: {
         {it.fallback && <Badge tone="warn">{it.lang_name} · {t("original")}</Badge>}
       </div>
       <h3 lang={it.lang} className="text-[16.5px] font-semibold leading-snug text-ink">
-        <Link href={`/${locale}/p/${it.id}/`} className="hover:text-brand-700 hover:underline">{it.title}</Link>
+        <Link href={`/${locale}/p/${it.id}/`} data-content={it.id} className="hover:text-brand-700 hover:underline">{it.title}</Link>
       </h3>
       <p lang={it.lang} className="mt-2 line-clamp-3 text-[14px] leading-relaxed text-ink-2">{it.snippet}</p>
       {it.tags.length > 0 && (

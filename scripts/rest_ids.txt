@@ -506,3 +506,146 @@ Try:
 View other languages
 Favorites keep a link to the original template, so you always get its latest published version. Sort them into folders.
 Sign in to use it on every device. You come back here afterwards.
+Usage analytics is on in this browser.
+Usage analytics is off in this browser.
+Turn on
+Turn off
+Direct / unknown
+Organic search
+Referral
+Campaign
+Social
+Internal
+Guest
+Signed in
+Small groups (suppressed)
+Human
+Known crawlers
+Staff
+Synthetic checks
+Search → copy from the list
+Search → detail → copy
+Composer: first input → composed → copied or saved
+Sign-in prompt → sign-in → favorite saved
+Sign-in prompt → sign-in → saved
+Sign-in prompt → sign-in → clipboard
+Sign-in prompt → sign-in → Composer
+Clipboard: saved → used again later
+Searches
+Copied from the list
+Opened a result
+Copied in the detail page
+Drafts started
+Two or more parts
+Copied or saved within 24 h
+Sign-in prompts
+Action completed
+Saved an entry
+Used one again
+browsers
+Zero results
+Analytics
+Acquisition
+Pages and content
+Search quality
+Funnels and retention
+Request health
+Today
+Yesterday
+Last 7 days
+Last 30 days
+Last 90 days
+Custom dates
+To
+Granularity
+Hourly
+Daily
+Weekly
+Monthly
+Audience
+All
+Traffic
+Retention by
+Browsers
+Signed-in accounts
+Apply
+Export CSV
+Time zone
+Data available since
+Last refresh
+Definitions
+No coverage
+Nothing was collected for this period (before collection started or after raw data expired).
+Unfinished period
+Today is still in progress; numbers will grow.
+Partial coverage
+Days without data
+Data may be stale
+Pages are being served but no events have arrived for 30 minutes.
+Event storage failed in the last hour; browsers keep their events and retry.
+Daily totals have not been refreshed for over 3 hours.
+This period reaches beyond raw-event retention: totals come from daily rollups; unique browsers, retention and exit pages are unavailable.
+Healthy zero
+Collection was running; there was no activity.
+Unavailable
+Pageviews
+Unique browsers
+Successful copies
+Sign-ups
+vs previous period
+Online now (last 5 minutes)
+Bounce rate
+Engaged: 10 s visible, 2 pageviews or 1 successful use
+Copy success
+max
+Unique browsers (this row only)
+Popular pages
+Country
+Country is not derived yet (no geolocation database): sessions show as unknown.
+Each session keeps the source of its first page view; later links within the session never change it.
+Channel
+Referring domain
+Exit page
+Device
+Operating system
+Page routes
+Interface vs. content language of copies
+Interface
+Content
+Views
+Favorites added
+Items seen by fewer than %(k)s browsers are not listed
+Personal areas (favorites, clipboard, Composer) are counted per feature only.
+Zero-result rate
+Search-to-use rate
+Results opened
+Search text is never stored. Queries are classed as identifier, alias, free text or none.
+Results opened by rank
+Query class
+Step
+Count
+Conversion from the first step
+Drop-off
+Drafts still inside their 24-hour window (not counted yet)
+Retention
+Unavailable for this period.
+Cohort: day of the first observed successful use (copy, Composer add, save or favorite). Day N: used again on that calendar day.
+Cohort
+Size
+Suppressed (small cohort)
+Immature
+5xx rate
+Server latency p50 / p95
+Event delay p50 / p95
+Requests are counted once at the origin server (Django), since %(since)s UTC; samples are kept for 7 days.
+Status classes
+Traffic classes
+Not measured (opted out)
+Event collection
+Top 404 routes
+Top 5xx routes
+By source
+Show recent requests
+Route
+Requests and actions grouped by pseudonymous browsing session. Only route patterns, allowlisted fields and ids are stored — never search text, full URLs, user agents or IP addresses. Request samples are kept for 7 days, sessions and events for 90 days.
+Include non-human traffic

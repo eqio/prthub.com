@@ -117,6 +117,18 @@ msgstr "收藏儲存的是原始範本的連結，因此您總能取得其最新
 msgid "Sign in to use it on every device. You come back here afterwards."
 msgstr "登入後即可在所有裝置上使用，登入完成後會回到此頁。"
 
+msgid "Usage analytics is on in this browser."
+msgstr "此瀏覽器已開啟使用情況統計。"
+
+msgid "Usage analytics is off in this browser."
+msgstr "此瀏覽器已關閉使用情況統計。"
+
+msgid "Turn on"
+msgstr "開啟"
+
+msgid "Turn off"
+msgstr "關閉"
+
 msgid "The entry is empty."
 msgstr "項目為空。"
 
@@ -275,6 +287,102 @@ msgstr "已儲存為私有副本，原件及其作者保持不變。"
 
 msgid "Thank you. An operator will review this report."
 msgstr "謝謝，營運人員將審核此檢舉。"
+
+msgid "Direct / unknown"
+msgstr "直接造訪 / 未知"
+
+msgid "Organic search"
+msgstr "自然搜尋"
+
+msgid "Referral"
+msgstr "外部引薦"
+
+msgid "Campaign"
+msgstr "推廣活動"
+
+msgid "Social"
+msgstr "社群媒體"
+
+msgid "Internal"
+msgstr "站內"
+
+msgid "Guest"
+msgstr "訪客"
+
+msgid "Signed in"
+msgstr "已登入"
+
+msgid "Small groups (suppressed)"
+msgstr "小群組（已隱藏）"
+
+msgid "Human"
+msgstr "真人"
+
+msgid "Known crawlers"
+msgstr "已知爬蟲"
+
+msgid "Staff"
+msgstr "工作人員"
+
+msgid "Synthetic checks"
+msgstr "自動化檢測"
+
+msgid "Search → copy from the list"
+msgstr "搜尋 → 從列表複製"
+
+msgid "Search → detail → copy"
+msgstr "搜尋 → 詳情 → 複製"
+
+msgid "Composer: first input → composed → copied or saved"
+msgstr "組合器：首次輸入 → 組合 → 複製或儲存"
+
+msgid "Sign-in prompt → sign-in → favorite saved"
+msgstr "登入提示 → 登入 → 已收藏"
+
+msgid "Sign-in prompt → sign-in → saved"
+msgstr "登入提示 → 登入 → 已儲存"
+
+msgid "Sign-in prompt → sign-in → clipboard"
+msgstr "登入提示 → 登入 → 剪貼簿"
+
+msgid "Sign-in prompt → sign-in → Composer"
+msgstr "登入提示 → 登入 → 組合器"
+
+msgid "Clipboard: saved → used again later"
+msgstr "剪貼簿：儲存 → 之後再次使用"
+
+msgid "Searches"
+msgstr "搜尋次數"
+
+msgid "Copied from the list"
+msgstr "從列表複製"
+
+msgid "Opened a result"
+msgstr "開啟了結果"
+
+msgid "Copied in the detail page"
+msgstr "在詳情頁複製"
+
+msgid "Drafts started"
+msgstr "已開始的草稿"
+
+msgid "Two or more parts"
+msgstr "兩個或更多部分"
+
+msgid "Copied or saved within 24 h"
+msgstr "24 小時內複製或儲存"
+
+msgid "Sign-in prompts"
+msgstr "登入提示次數"
+
+msgid "Action completed"
+msgstr "操作已完成"
+
+msgid "Saved an entry"
+msgstr "儲存了條目"
+
+msgid "Used one again"
+msgstr "再次使用了條目"
 
 msgid "Only site administrators can change roles."
 msgstr "只有網站管理員可以變更角色。"
@@ -1278,6 +1386,12 @@ msgstr "重試"
 msgid "No translations scheduled for this revision."
 msgstr "此修訂版沒有安排翻譯。"
 
+msgid "browsers"
+msgstr "個瀏覽器"
+
+msgid "Zero results"
+msgstr "零結果"
+
 msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
 msgstr "估算待定：尚無可用的成本樣本。請在容量頁輸入範例 token 數，或先執行幾個任務。"
 
@@ -1461,11 +1575,353 @@ msgstr "發布前審核"
 msgid "Paid AI enabled"
 msgstr "啟用付費 AI"
 
-msgid "Audit log"
-msgstr "稽核日誌"
+msgid "Analytics"
+msgstr "數據分析"
+
+msgid "Overview"
+msgstr "總覽"
+
+msgid "Acquisition"
+msgstr "流量來源"
+
+msgid "Pages and content"
+msgstr "頁面與內容"
+
+msgid "Search quality"
+msgstr "搜尋品質"
+
+msgid "Funnels and retention"
+msgstr "轉換漏斗與留存"
+
+msgid "Request health"
+msgstr "請求健康狀況"
+
+msgid "Period"
+msgstr "期間"
+
+msgid "Today"
+msgstr "今天"
+
+msgid "Yesterday"
+msgstr "昨天"
+
+msgid "Last 7 days"
+msgstr "最近 7 天"
+
+msgid "Last 30 days"
+msgstr "最近 30 天"
+
+msgid "Last 90 days"
+msgstr "最近 90 天"
+
+msgid "Custom dates"
+msgstr "自訂日期"
+
+msgid "From"
+msgstr "從"
+
+msgid "To"
+msgstr "至"
+
+msgid "Granularity"
+msgstr "粒度"
+
+msgid "Hourly"
+msgstr "按小時"
+
+msgid "Daily"
+msgstr "按天"
+
+msgid "Weekly"
+msgstr "按週"
+
+msgid "Monthly"
+msgstr "按月"
+
+msgid "Audience"
+msgstr "受眾"
+
+msgid "All"
+msgstr "全部"
+
+msgid "Traffic"
+msgstr "流量類型"
+
+msgid "Retention by"
+msgstr "留存統計對象"
+
+msgid "Browsers"
+msgstr "瀏覽器"
+
+msgid "Signed-in accounts"
+msgstr "已登入帳戶"
+
+msgid "Apply"
+msgstr "套用"
+
+msgid "Export CSV"
+msgstr "匯出 CSV"
+
+msgid "Time zone"
+msgstr "時區"
+
+msgid "Data available since"
+msgstr "資料起始日期"
+
+msgid "Last refresh"
+msgstr "上次重新整理"
+
+msgid "Definitions"
+msgstr "定義版本"
+
+msgid "No coverage"
+msgstr "無資料覆蓋"
+
+msgid "Nothing was collected for this period (before collection started or after raw data expired)."
+msgstr "此期間未收集任何資料（早於開始收集，或原始資料已過期）。"
+
+msgid "Unfinished period"
+msgstr "未結束的時段"
+
+msgid "Today is still in progress; numbers will grow."
+msgstr "今天尚未結束，數字還會增加。"
+
+msgid "Partial coverage"
+msgstr "部分覆蓋"
+
+msgid "Days without data"
+msgstr "無資料的天數"
+
+msgid "Data may be stale"
+msgstr "資料可能已過時"
+
+msgid "Pages are being served but no events have arrived for 30 minutes."
+msgstr "頁面仍在提供存取，但 30 分鐘內未收到任何事件。"
+
+msgid "Event storage failed in the last hour; browsers keep their events and retry."
+msgstr "過去一小時內事件儲存失敗；瀏覽器會保留事件並重試。"
+
+msgid "Daily totals have not been refreshed for over 3 hours."
+msgstr "每日彙總已超過 3 小時未重新整理。"
+
+msgid "This period reaches beyond raw-event retention: totals come from daily rollups; unique browsers, retention and exit pages are unavailable."
+msgstr "此期間超出原始事件的保留期：總數來自每日彙總；不重複瀏覽器數、留存和離開頁面無法提供。"
+
+msgid "Healthy zero"
+msgstr "正常零值"
+
+msgid "Collection was running; there was no activity."
+msgstr "資料收集正常運作，只是沒有活動。"
+
+msgid "Unavailable"
+msgstr "無法提供"
+
+msgid "Pageviews"
+msgstr "瀏覽量"
+
+msgid "Unique browsers"
+msgstr "不重複瀏覽器"
+
+msgid "Sessions"
+msgstr "工作階段"
+
+msgid "Successful copies"
+msgstr "成功複製"
+
+msgid "Sign-ups"
+msgstr "註冊"
+
+msgid "vs previous period"
+msgstr "與上一時段相比"
+
+msgid "Online now (last 5 minutes)"
+msgstr "目前線上（最近 5 分鐘）"
+
+msgid "Bounce rate"
+msgstr "跳出率"
+
+msgid "Engaged: 10 s visible, 2 pageviews or 1 successful use"
+msgstr "有效參與：可見 10 秒、2 次瀏覽或 1 次成功使用"
+
+msgid "Copy success"
+msgstr "複製成功率"
+
+msgid "max"
+msgstr "最大值"
 
 msgid "When"
 msgstr "時間"
+
+msgid "Unique browsers (this row only)"
+msgstr "不重複瀏覽器（僅本列）"
+
+msgid "Popular pages"
+msgstr "熱門頁面"
+
+msgid "Sources"
+msgstr "來源"
+
+msgid "Country"
+msgstr "國家/地區"
+
+msgid "Country is not derived yet (no geolocation database): sessions show as unknown."
+msgstr "尚未推斷國家/地區（沒有地理位置資料庫），工作階段顯示為未知。"
+
+msgid "Each session keeps the source of its first page view; later links within the session never change it."
+msgstr "每個工作階段保留其第一次頁面瀏覽的來源；工作階段內之後的連結不會改變它。"
+
+msgid "Channel"
+msgstr "管道"
+
+msgid "Referring domain"
+msgstr "引薦網域"
+
+msgid "Landing page"
+msgstr "到達頁"
+
+msgid "Exit page"
+msgstr "離開頁面"
+
+msgid "Device"
+msgstr "裝置"
+
+msgid "Browser"
+msgstr "瀏覽器"
+
+msgid "Operating system"
+msgstr "作業系統"
+
+msgid "Page routes"
+msgstr "頁面路由"
+
+msgid "Interface vs. content language of copies"
+msgstr "複製時的介面語言與內容語言"
+
+msgid "Interface"
+msgstr "介面"
+
+msgid "Content"
+msgstr "內容"
+
+msgid "Public content"
+msgstr "公開內容"
+
+msgid "Views"
+msgstr "瀏覽"
+
+msgid "Favorites added"
+msgstr "新增收藏"
+
+msgid "Items seen by fewer than %(k)s browsers are not listed"
+msgstr "被少於 %(k)s 個瀏覽器檢視的條目不予列出"
+
+msgid "Personal areas (favorites, clipboard, Composer) are counted per feature only."
+msgstr "個人區域（收藏、剪貼簿、組合器）僅按功能統計。"
+
+msgid "Zero-result rate"
+msgstr "零結果率"
+
+msgid "Search-to-use rate"
+msgstr "搜尋轉換使用率"
+
+msgid "Results opened"
+msgstr "開啟的結果"
+
+msgid "Search text is never stored. Queries are classed as identifier, alias, free text or none."
+msgstr "從不儲存搜尋文字。查詢僅被歸類為識別碼、別名、自由文字或無。"
+
+msgid "Taxonomy"
+msgstr "分類體系"
+
+msgid "Results opened by rank"
+msgstr "按排名開啟的結果"
+
+msgid "Query class"
+msgstr "查詢類別"
+
+msgid "Industry"
+msgstr "產業"
+
+msgid "Step"
+msgstr "步驟"
+
+msgid "Count"
+msgstr "數量"
+
+msgid "Conversion from the first step"
+msgstr "自第一步起的轉換率"
+
+msgid "Drop-off"
+msgstr "流失"
+
+msgid "Drafts still inside their 24-hour window (not counted yet)"
+msgstr "仍在 24 小時窗口內的草稿（暫不計入）"
+
+msgid "Retention"
+msgstr "留存"
+
+msgid "Unavailable for this period."
+msgstr "此期間無法提供。"
+
+msgid "Cohort: day of the first observed successful use (copy, Composer add, save or favorite). Day N: used again on that calendar day."
+msgstr "同期群：首次觀察到成功使用（複製、加入組合器、儲存或收藏）的日期。第 N 天：在該日曆日再次使用。"
+
+msgid "Cohort"
+msgstr "同期群"
+
+msgid "Size"
+msgstr "規模"
+
+msgid "Suppressed (small cohort)"
+msgstr "已隱藏（同期群過小）"
+
+msgid "Immature"
+msgstr "尚未成熟"
+
+msgid "Requests"
+msgstr "請求"
+
+msgid "5xx rate"
+msgstr "5xx 比例"
+
+msgid "Server latency p50 / p95"
+msgstr "伺服器延遲 p50 / p95"
+
+msgid "Event delay p50 / p95"
+msgstr "事件延遲 p50 / p95"
+
+msgid "Requests are counted once at the origin server (Django), since %(since)s UTC; samples are kept for 7 days."
+msgstr "請求在來源伺服器（Django）統計一次，自 %(since)s UTC 起；樣本保留 7 天。"
+
+msgid "Status classes"
+msgstr "狀態類別"
+
+msgid "Traffic classes"
+msgstr "流量類別"
+
+msgid "Not measured (opted out)"
+msgstr "未統計（已選擇退出）"
+
+msgid "Event collection"
+msgstr "事件收集"
+
+msgid "Top 404 routes"
+msgstr "404 最多的路由"
+
+msgid "Top 5xx routes"
+msgstr "5xx 最多的路由"
+
+msgid "By source"
+msgstr "按來源"
+
+msgid "Show recent requests"
+msgstr "顯示最近請求"
+
+msgid "Route"
+msgstr "路由"
+
+msgid "Audit log"
+msgstr "稽核日誌"
 
 msgid "Who"
 msgstr "操作者"
@@ -1479,14 +1935,8 @@ msgstr "對象"
 msgid "Management"
 msgstr "管理"
 
-msgid "Overview"
-msgstr "總覽"
-
 msgid "Users"
 msgstr "使用者"
-
-msgid "Public content"
-msgstr "公開內容"
 
 msgid "Moderation"
 msgstr "審核"
@@ -1494,14 +1944,8 @@ msgstr "審核"
 msgid "Reports"
 msgstr "檢舉"
 
-msgid "Taxonomy"
-msgstr "分類體系"
-
 msgid "Glossary"
 msgstr "術語表"
-
-msgid "Sources"
-msgstr "來源"
 
 msgid "Jobs"
 msgstr "任務"
@@ -1511,9 +1955,6 @@ msgstr "匯入 / 匯出"
 
 msgid "Usage"
 msgstr "用量"
-
-msgid "Sessions"
-msgstr "工作階段"
 
 msgid "Capacity"
 msgstr "容量"
@@ -1605,9 +2046,6 @@ msgstr "匯入分類體系或術語表 JSON"
 msgid "Term"
 msgstr "術語"
 
-msgid "Industry"
-msgstr "產業"
-
 msgid "Never translate"
 msgstr "不翻譯"
 
@@ -1680,11 +2118,8 @@ msgstr "最後活動"
 msgid "Referrer"
 msgstr "來源頁"
 
-msgid "Browser"
-msgstr "瀏覽器"
-
-msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
-msgstr "按瀏覽工作階段分組的每個請求和記錄變更。不儲存內容：只有路徑、查詢參數、ID 和大小。"
+msgid "Requests and actions grouped by pseudonymous browsing session. Only route patterns, allowlisted fields and ids are stored — never search text, full URLs, user agents or IP addresses. Request samples are kept for 7 days, sessions and events for 90 days."
+msgstr "按假名化瀏覽工作階段分組的請求和操作。僅儲存路由模式、白名單欄位和 ID——從不儲存搜尋文字、完整網址、使用者代理或 IP 位址。請求樣本保留 7 天，工作階段和事件保留 90 天。"
 
 msgid "Sessions (24 h)"
 msgstr "工作階段（24 小時）"
@@ -1701,20 +2136,14 @@ msgstr "記錄變更（24 小時）"
 msgid "session, visitor, user or path"
 msgstr "工作階段、訪客、使用者或路徑"
 
-msgid "Include bots"
-msgstr "包括機器人"
+msgid "Include non-human traffic"
+msgstr "包括非真人流量"
 
 msgid "Export 7 days (JSONL)"
 msgstr "匯出 7 天（JSONL）"
 
 msgid "Export 30 days (JSONL)"
 msgstr "匯出 30 天（JSONL）"
-
-msgid "Landing page"
-msgstr "到達頁"
-
-msgid "Requests"
-msgstr "請求"
 
 msgid "Events"
 msgstr "事件"
@@ -1767,9 +2196,6 @@ msgstr "新增分類"
 msgid "Merge categories"
 msgstr "合併分類"
 
-msgid "From"
-msgstr "從"
-
 msgid "Into"
 msgstr "併入"
 
@@ -1817,9 +2243,6 @@ msgstr "重試全部失敗項（目前篩選）"
 
 msgid "AI usage"
 msgstr "AI 用量"
-
-msgid "Period"
-msgstr "期間"
 
 msgid "Show"
 msgstr "顯示"

@@ -15,6 +15,7 @@
   <a href="{% url 'manage:translations' %}">{% translate "Translations" %}</a>
   <a href="{% url 'manage:jobs' %}">{% translate "Jobs" %}</a>
   <a href="{% url 'manage:audit' %}">{% translate "Audit log" %}</a>
+  <a href="{% url 'manage:analytics' %}">{% translate "Analytics" %}</a>
   <a href="{% url 'manage:export' %}">{% translate "Import / export" %}</a>
   {% if user.role == "admin" or user.is_superuser %}
   <a href="{% url 'manage:ai' %}">{% translate "AI settings" %}</a>

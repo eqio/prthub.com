@@ -14,9 +14,9 @@ export function CardActions({ it, signedIn }: { it: Card; signedIn: boolean }) {
   const dlg = useRef<HTMLDialogElement>(null);
   return (
     <div className="flex flex-wrap items-center gap-1.5">
-      <CopyButton text={() => it.body} label={t("Copy template")} event={{ kind: "copy", id: it.id }} />
+      <CopyButton text={() => it.body} label={t("Copy template")} ev={{ placement: "card", mode: "template", content: it.id, contentLocale: it.lang }} />
       <Button size="sm" variant="ghost" onClick={() => dlg.current?.showModal()} aria-haspopup="dialog"><Eye size={15} aria-hidden />{t("Preview")}</Button>
-      <AddToComposer id={it.id} lang={it.lang} variant="ghost" />
+      <AddToComposer id={it.id} lang={it.lang} variant="ghost" placement="card" />
       <FavoriteButton id={it.id} initial={it.is_favorite} count={it.favorite_count} signedIn={signedIn} compact />
       <dialog ref={dlg} aria-labelledby={`pv-${it.id}`} onClick={(e) => { if (e.target === dlg.current) dlg.current?.close(); }}
               className="m-auto w-[min(48rem,calc(100vw-2rem))] rounded-2xl border border-line bg-surface p-0 text-ink shadow-lift backdrop:bg-slate-900/40">
@@ -26,8 +26,8 @@ export function CardActions({ it, signedIn }: { it: Card; signedIn: boolean }) {
         </div>
         <pre lang={it.lang} className="prompt-text m-5 max-h-[60vh] overflow-auto">{it.body}</pre>
         <div className="flex flex-wrap gap-2 px-5 pb-5">
-          <CopyButton text={() => it.body} label={t("Copy template")} size="md" event={{ kind: "copy_preview", id: it.id }} />
-          <AddToComposer id={it.id} lang={it.lang} />
+          <CopyButton text={() => it.body} label={t("Copy template")} size="md" ev={{ placement: "preview", mode: "template", content: it.id, contentLocale: it.lang }} />
+          <AddToComposer id={it.id} lang={it.lang} placement="preview" />
         </div>
       </dialog>
     </div>

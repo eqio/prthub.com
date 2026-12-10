@@ -117,6 +117,18 @@ msgstr "Favorit menyimpan tautan ke templat asli, jadi Anda selalu mendapat vers
 msgid "Sign in to use it on every device. You come back here afterwards."
 msgstr "Masuk untuk menggunakannya di semua perangkat. Setelah itu Anda kembali ke sini."
 
+msgid "Usage analytics is on in this browser."
+msgstr "Analitik penggunaan aktif di browser ini."
+
+msgid "Usage analytics is off in this browser."
+msgstr "Analitik penggunaan nonaktif di browser ini."
+
+msgid "Turn on"
+msgstr "Aktifkan"
+
+msgid "Turn off"
+msgstr "Nonaktifkan"
+
 msgid "The entry is empty."
 msgstr "Entri kosong."
 
@@ -275,6 +287,102 @@ msgstr "Salinan pribadi disimpan. Item asli dan penulisnya tidak berubah."
 
 msgid "Thank you. An operator will review this report."
 msgstr "Terima kasih. Operator akan meninjau laporan ini."
+
+msgid "Direct / unknown"
+msgstr "Langsung / tidak diketahui"
+
+msgid "Organic search"
+msgstr "Pencarian organik"
+
+msgid "Referral"
+msgstr "Rujukan"
+
+msgid "Campaign"
+msgstr "Kampanye"
+
+msgid "Social"
+msgstr "Media sosial"
+
+msgid "Internal"
+msgstr "Internal"
+
+msgid "Guest"
+msgstr "Tamu"
+
+msgid "Signed in"
+msgstr "Sudah masuk"
+
+msgid "Small groups (suppressed)"
+msgstr "Kelompok kecil (disembunyikan)"
+
+msgid "Human"
+msgstr "Manusia"
+
+msgid "Known crawlers"
+msgstr "Crawler yang dikenal"
+
+msgid "Staff"
+msgstr "Staf"
+
+msgid "Synthetic checks"
+msgstr "Pemeriksaan sintetis"
+
+msgid "Search → copy from the list"
+msgstr "Pencarian → salin dari daftar"
+
+msgid "Search → detail → copy"
+msgstr "Pencarian → detail → salin"
+
+msgid "Composer: first input → composed → copied or saved"
+msgstr "Composer: input pertama → disusun → disalin atau disimpan"
+
+msgid "Sign-in prompt → sign-in → favorite saved"
+msgstr "Ajakan masuk → masuk → favorit disimpan"
+
+msgid "Sign-in prompt → sign-in → saved"
+msgstr "Ajakan masuk → masuk → disimpan"
+
+msgid "Sign-in prompt → sign-in → clipboard"
+msgstr "Ajakan masuk → masuk → papan klip"
+
+msgid "Sign-in prompt → sign-in → Composer"
+msgstr "Ajakan masuk → masuk → Composer"
+
+msgid "Clipboard: saved → used again later"
+msgstr "Papan klip: disimpan → dipakai lagi nanti"
+
+msgid "Searches"
+msgstr "Pencarian"
+
+msgid "Copied from the list"
+msgstr "Disalin dari daftar"
+
+msgid "Opened a result"
+msgstr "Membuka hasil"
+
+msgid "Copied in the detail page"
+msgstr "Disalin di halaman detail"
+
+msgid "Drafts started"
+msgstr "Draf dimulai"
+
+msgid "Two or more parts"
+msgstr "Dua bagian atau lebih"
+
+msgid "Copied or saved within 24 h"
+msgstr "Disalin atau disimpan dalam 24 jam"
+
+msgid "Sign-in prompts"
+msgstr "Ajakan masuk"
+
+msgid "Action completed"
+msgstr "Tindakan selesai"
+
+msgid "Saved an entry"
+msgstr "Menyimpan entri"
+
+msgid "Used one again"
+msgstr "Menggunakan lagi"
 
 msgid "Only site administrators can change roles."
 msgstr "Hanya administrator situs yang dapat mengubah peran."
@@ -1278,6 +1386,12 @@ msgstr "Coba lagi"
 msgid "No translations scheduled for this revision."
 msgstr "Tidak ada terjemahan terjadwal untuk revisi ini."
 
+msgid "browsers"
+msgstr "browser"
+
+msgid "Zero results"
+msgstr "Tanpa hasil"
+
 msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
 msgstr "Estimasi tertunda: belum ada sampel biaya yang dapat dipakai. Masukkan jumlah token contoh di halaman kapasitas atau jalankan beberapa tugas."
 
@@ -1461,11 +1575,353 @@ msgstr "Moderasi pra-publikasi"
 msgid "Paid AI enabled"
 msgstr "AI berbayar aktif"
 
-msgid "Audit log"
-msgstr "Log audit"
+msgid "Analytics"
+msgstr "Analitik"
+
+msgid "Overview"
+msgstr "Ikhtisar"
+
+msgid "Acquisition"
+msgstr "Akuisisi"
+
+msgid "Pages and content"
+msgstr "Halaman dan konten"
+
+msgid "Search quality"
+msgstr "Kualitas pencarian"
+
+msgid "Funnels and retention"
+msgstr "Corong dan retensi"
+
+msgid "Request health"
+msgstr "Kesehatan permintaan"
+
+msgid "Period"
+msgstr "Periode"
+
+msgid "Today"
+msgstr "Hari ini"
+
+msgid "Yesterday"
+msgstr "Kemarin"
+
+msgid "Last 7 days"
+msgstr "7 hari terakhir"
+
+msgid "Last 30 days"
+msgstr "30 hari terakhir"
+
+msgid "Last 90 days"
+msgstr "90 hari terakhir"
+
+msgid "Custom dates"
+msgstr "Tanggal khusus"
+
+msgid "From"
+msgstr "Dari"
+
+msgid "To"
+msgstr "Sampai"
+
+msgid "Granularity"
+msgstr "Granularitas"
+
+msgid "Hourly"
+msgstr "Per jam"
+
+msgid "Daily"
+msgstr "Harian"
+
+msgid "Weekly"
+msgstr "Mingguan"
+
+msgid "Monthly"
+msgstr "Bulanan"
+
+msgid "Audience"
+msgstr "Audiens"
+
+msgid "All"
+msgstr "Semua"
+
+msgid "Traffic"
+msgstr "Lalu lintas"
+
+msgid "Retention by"
+msgstr "Retensi menurut"
+
+msgid "Browsers"
+msgstr "Browser"
+
+msgid "Signed-in accounts"
+msgstr "Akun yang masuk"
+
+msgid "Apply"
+msgstr "Terapkan"
+
+msgid "Export CSV"
+msgstr "Ekspor CSV"
+
+msgid "Time zone"
+msgstr "Zona waktu"
+
+msgid "Data available since"
+msgstr "Data tersedia sejak"
+
+msgid "Last refresh"
+msgstr "Terakhir diperbarui"
+
+msgid "Definitions"
+msgstr "Definisi"
+
+msgid "No coverage"
+msgstr "Tidak ada cakupan"
+
+msgid "Nothing was collected for this period (before collection started or after raw data expired)."
+msgstr "Tidak ada data yang dikumpulkan untuk periode ini (sebelum pengumpulan dimulai atau setelah data mentah kedaluwarsa)."
+
+msgid "Unfinished period"
+msgstr "Periode belum selesai"
+
+msgid "Today is still in progress; numbers will grow."
+msgstr "Hari ini masih berlangsung; angka akan bertambah."
+
+msgid "Partial coverage"
+msgstr "Cakupan sebagian"
+
+msgid "Days without data"
+msgstr "Hari tanpa data"
+
+msgid "Data may be stale"
+msgstr "Data mungkin usang"
+
+msgid "Pages are being served but no events have arrived for 30 minutes."
+msgstr "Halaman tetap dilayani tetapi tidak ada peristiwa masuk selama 30 menit."
+
+msgid "Event storage failed in the last hour; browsers keep their events and retry."
+msgstr "Penyimpanan peristiwa gagal dalam satu jam terakhir; browser menyimpan peristiwanya dan mencoba lagi."
+
+msgid "Daily totals have not been refreshed for over 3 hours."
+msgstr "Total harian belum diperbarui lebih dari 3 jam."
+
+msgid "This period reaches beyond raw-event retention: totals come from daily rollups; unique browsers, retention and exit pages are unavailable."
+msgstr "Periode ini melewati masa simpan peristiwa mentah: total berasal dari rekap harian; browser unik, retensi, dan halaman keluar tidak tersedia."
+
+msgid "Healthy zero"
+msgstr "Nol yang valid"
+
+msgid "Collection was running; there was no activity."
+msgstr "Pengumpulan berjalan; tidak ada aktivitas."
+
+msgid "Unavailable"
+msgstr "Tidak tersedia"
+
+msgid "Pageviews"
+msgstr "Tayangan halaman"
+
+msgid "Unique browsers"
+msgstr "Browser unik"
+
+msgid "Sessions"
+msgstr "Sesi"
+
+msgid "Successful copies"
+msgstr "Salinan berhasil"
+
+msgid "Sign-ups"
+msgstr "Pendaftaran"
+
+msgid "vs previous period"
+msgstr "vs periode sebelumnya"
+
+msgid "Online now (last 5 minutes)"
+msgstr "Online sekarang (5 menit terakhir)"
+
+msgid "Bounce rate"
+msgstr "Rasio pentalan"
+
+msgid "Engaged: 10 s visible, 2 pageviews or 1 successful use"
+msgstr "Terlibat: 10 dtk terlihat, 2 tayangan halaman, atau 1 penggunaan berhasil"
+
+msgid "Copy success"
+msgstr "Keberhasilan salin"
+
+msgid "max"
+msgstr "maks."
 
 msgid "When"
 msgstr "Kapan"
+
+msgid "Unique browsers (this row only)"
+msgstr "Browser unik (baris ini saja)"
+
+msgid "Popular pages"
+msgstr "Halaman populer"
+
+msgid "Sources"
+msgstr "Sumber"
+
+msgid "Country"
+msgstr "Negara"
+
+msgid "Country is not derived yet (no geolocation database): sessions show as unknown."
+msgstr "Negara belum ditentukan (tidak ada basis data geolokasi): sesi ditampilkan sebagai tidak diketahui."
+
+msgid "Each session keeps the source of its first page view; later links within the session never change it."
+msgstr "Setiap sesi mempertahankan sumber tayangan halaman pertamanya; tautan berikutnya dalam sesi tidak mengubahnya."
+
+msgid "Channel"
+msgstr "Saluran"
+
+msgid "Referring domain"
+msgstr "Domain perujuk"
+
+msgid "Landing page"
+msgstr "Halaman masuk"
+
+msgid "Exit page"
+msgstr "Halaman keluar"
+
+msgid "Device"
+msgstr "Perangkat"
+
+msgid "Browser"
+msgstr "Peramban"
+
+msgid "Operating system"
+msgstr "Sistem operasi"
+
+msgid "Page routes"
+msgstr "Rute halaman"
+
+msgid "Interface vs. content language of copies"
+msgstr "Bahasa antarmuka vs. bahasa konten salinan"
+
+msgid "Interface"
+msgstr "Antarmuka"
+
+msgid "Content"
+msgstr "Konten"
+
+msgid "Public content"
+msgstr "Konten publik"
+
+msgid "Views"
+msgstr "Tayangan"
+
+msgid "Favorites added"
+msgstr "Favorit ditambahkan"
+
+msgid "Items seen by fewer than %(k)s browsers are not listed"
+msgstr "Item yang dilihat kurang dari %(k)s browser tidak dicantumkan"
+
+msgid "Personal areas (favorites, clipboard, Composer) are counted per feature only."
+msgstr "Area pribadi (favorit, papan klip, Composer) hanya dihitung per fitur."
+
+msgid "Zero-result rate"
+msgstr "Rasio tanpa hasil"
+
+msgid "Search-to-use rate"
+msgstr "Rasio pencarian ke penggunaan"
+
+msgid "Results opened"
+msgstr "Hasil dibuka"
+
+msgid "Search text is never stored. Queries are classed as identifier, alias, free text or none."
+msgstr "Teks pencarian tidak pernah disimpan. Kueri dikelompokkan sebagai pengenal, alias, teks bebas, atau tidak ada."
+
+msgid "Taxonomy"
+msgstr "Taksonomi"
+
+msgid "Results opened by rank"
+msgstr "Hasil dibuka menurut peringkat"
+
+msgid "Query class"
+msgstr "Kelas kueri"
+
+msgid "Industry"
+msgstr "Industri"
+
+msgid "Step"
+msgstr "Langkah"
+
+msgid "Count"
+msgstr "Jumlah"
+
+msgid "Conversion from the first step"
+msgstr "Konversi dari langkah pertama"
+
+msgid "Drop-off"
+msgstr "Penurunan"
+
+msgid "Drafts still inside their 24-hour window (not counted yet)"
+msgstr "Draf yang masih dalam jendela 24 jam (belum dihitung)"
+
+msgid "Retention"
+msgstr "Retensi"
+
+msgid "Unavailable for this period."
+msgstr "Tidak tersedia untuk periode ini."
+
+msgid "Cohort: day of the first observed successful use (copy, Composer add, save or favorite). Day N: used again on that calendar day."
+msgstr "Kohort: hari penggunaan berhasil pertama yang teramati (salin, tambah ke Composer, simpan, atau favorit). Hari N: digunakan lagi pada hari kalender tersebut."
+
+msgid "Cohort"
+msgstr "Kohort"
+
+msgid "Size"
+msgstr "Ukuran"
+
+msgid "Suppressed (small cohort)"
+msgstr "Disembunyikan (kohort kecil)"
+
+msgid "Immature"
+msgstr "Belum matang"
+
+msgid "Requests"
+msgstr "Permintaan"
+
+msgid "5xx rate"
+msgstr "Rasio 5xx"
+
+msgid "Server latency p50 / p95"
+msgstr "Latensi server p50 / p95"
+
+msgid "Event delay p50 / p95"
+msgstr "Penundaan peristiwa p50 / p95"
+
+msgid "Requests are counted once at the origin server (Django), since %(since)s UTC; samples are kept for 7 days."
+msgstr "Permintaan dihitung sekali di server asal (Django), sejak %(since)s UTC; sampel disimpan 7 hari."
+
+msgid "Status classes"
+msgstr "Kelas status"
+
+msgid "Traffic classes"
+msgstr "Kelas lalu lintas"
+
+msgid "Not measured (opted out)"
+msgstr "Tidak diukur (menolak)"
+
+msgid "Event collection"
+msgstr "Pengumpulan peristiwa"
+
+msgid "Top 404 routes"
+msgstr "Rute 404 teratas"
+
+msgid "Top 5xx routes"
+msgstr "Rute 5xx teratas"
+
+msgid "By source"
+msgstr "Menurut sumber"
+
+msgid "Show recent requests"
+msgstr "Tampilkan permintaan terbaru"
+
+msgid "Route"
+msgstr "Rute"
+
+msgid "Audit log"
+msgstr "Log audit"
 
 msgid "Who"
 msgstr "Siapa"
@@ -1479,14 +1935,8 @@ msgstr "Target"
 msgid "Management"
 msgstr "Manajemen"
 
-msgid "Overview"
-msgstr "Ikhtisar"
-
 msgid "Users"
 msgstr "Pengguna"
-
-msgid "Public content"
-msgstr "Konten publik"
 
 msgid "Moderation"
 msgstr "Moderasi"
@@ -1494,14 +1944,8 @@ msgstr "Moderasi"
 msgid "Reports"
 msgstr "Laporan"
 
-msgid "Taxonomy"
-msgstr "Taksonomi"
-
 msgid "Glossary"
 msgstr "Glosarium"
-
-msgid "Sources"
-msgstr "Sumber"
 
 msgid "Jobs"
 msgstr "Pekerjaan"
@@ -1511,9 +1955,6 @@ msgstr "Impor / ekspor"
 
 msgid "Usage"
 msgstr "Penggunaan"
-
-msgid "Sessions"
-msgstr "Sesi"
 
 msgid "Capacity"
 msgstr "Kapasitas"
@@ -1605,9 +2046,6 @@ msgstr "Impor JSON taksonomi atau glosarium"
 msgid "Term"
 msgstr "Istilah"
 
-msgid "Industry"
-msgstr "Industri"
-
 msgid "Never translate"
 msgstr "Jangan terjemahkan"
 
@@ -1680,11 +2118,8 @@ msgstr "Terakhir terlihat"
 msgid "Referrer"
 msgstr "Perujuk"
 
-msgid "Browser"
-msgstr "Peramban"
-
-msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
-msgstr "Setiap permintaan dan perubahan data, dikelompokkan per sesi penjelajahan. Konten tidak disimpan: hanya jalur, parameter kueri, ID, dan ukuran."
+msgid "Requests and actions grouped by pseudonymous browsing session. Only route patterns, allowlisted fields and ids are stored — never search text, full URLs, user agents or IP addresses. Request samples are kept for 7 days, sessions and events for 90 days."
+msgstr "Permintaan dan tindakan dikelompokkan per sesi penjelajahan berpseudonim. Hanya pola rute, bidang yang diizinkan, dan ID yang disimpan — tidak pernah teks pencarian, URL lengkap, user agent, atau alamat IP. Sampel permintaan disimpan 7 hari, sesi dan peristiwa 90 hari."
 
 msgid "Sessions (24 h)"
 msgstr "Sesi (24 jam)"
@@ -1701,20 +2136,14 @@ msgstr "Perubahan data (24 jam)"
 msgid "session, visitor, user or path"
 msgstr "sesi, pengunjung, pengguna, atau jalur"
 
-msgid "Include bots"
-msgstr "Sertakan bot"
+msgid "Include non-human traffic"
+msgstr "Sertakan lalu lintas non-manusia"
 
 msgid "Export 7 days (JSONL)"
 msgstr "Ekspor 7 hari (JSONL)"
 
 msgid "Export 30 days (JSONL)"
 msgstr "Ekspor 30 hari (JSONL)"
-
-msgid "Landing page"
-msgstr "Halaman masuk"
-
-msgid "Requests"
-msgstr "Permintaan"
 
 msgid "Events"
 msgstr "Peristiwa"
@@ -1767,9 +2196,6 @@ msgstr "Tambah kategori"
 msgid "Merge categories"
 msgstr "Gabungkan kategori"
 
-msgid "From"
-msgstr "Dari"
-
 msgid "Into"
 msgstr "Ke"
 
@@ -1817,9 +2243,6 @@ msgstr "Coba lagi semua yang gagal (filter ini)"
 
 msgid "AI usage"
 msgstr "Penggunaan AI"
-
-msgid "Period"
-msgstr "Periode"
 
 msgid "Show"
 msgstr "Tampilkan"

@@ -35,3 +35,10 @@ description: Entry point for any change to PRTHub (prthub.com). Use at the start
    For web/: `cd web && npx tsc --noEmit && npm run build && npm run audit:assets`, then `/prthub-ui-check`.
 4. **Report honestly** — separate live provider calls from test doubles; say what was not measured.
 5. **Ship** — commit + push the branch, then `/prthub-deploy` only when the user asks for production.
+
+## Analytics (R13)
+New user actions get a schema-v1 event: add the name and its allowlisted fields to `EVENTS` in
+`apps/analytics/schema.py`. A browser event is emitted with `emit()` (`web/src/lib/analytics.ts`), and only after the
+action succeeded. A persisted action is recorded with `server_event()` (`apps/analytics/services.py`), which runs on commit.
+Never put free text, URLs, emails or values in event props. Metric definitions live only in `apps/analytics/metrics.py`.
+For the full dictionary, see `docs/ANALYTICS.md`.

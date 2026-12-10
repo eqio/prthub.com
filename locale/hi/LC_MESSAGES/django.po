@@ -117,6 +117,18 @@ msgstr "पसंदीदा मूल टेम्पलेट का लि�
 msgid "Sign in to use it on every device. You come back here afterwards."
 msgstr "हर डिवाइस पर उपयोग करने के लिए साइन इन करें। उसके बाद आप यहीं लौटेंगे।"
 
+msgid "Usage analytics is on in this browser."
+msgstr "इस ब्राउज़र में उपयोग विश्लेषण चालू है।"
+
+msgid "Usage analytics is off in this browser."
+msgstr "इस ब्राउज़र में उपयोग विश्लेषण बंद है।"
+
+msgid "Turn on"
+msgstr "चालू करें"
+
+msgid "Turn off"
+msgstr "बंद करें"
+
 msgid "The entry is empty."
 msgstr "प्रविष्टि खाली है।"
 
@@ -275,6 +287,102 @@ msgstr "निजी प्रति सहेजी गई। मूल और 
 
 msgid "Thank you. An operator will review this report."
 msgstr "धन्यवाद। ऑपरेटर इस रिपोर्ट की समीक्षा करेगा।"
+
+msgid "Direct / unknown"
+msgstr "सीधे / अज्ञात"
+
+msgid "Organic search"
+msgstr "ऑर्गेनिक सर्च"
+
+msgid "Referral"
+msgstr "रेफ़रल"
+
+msgid "Campaign"
+msgstr "अभियान"
+
+msgid "Social"
+msgstr "सोशल"
+
+msgid "Internal"
+msgstr "आंतरिक"
+
+msgid "Guest"
+msgstr "अतिथि"
+
+msgid "Signed in"
+msgstr "साइन इन"
+
+msgid "Small groups (suppressed)"
+msgstr "छोटे समूह (छिपाए गए)"
+
+msgid "Human"
+msgstr "मानव"
+
+msgid "Known crawlers"
+msgstr "ज्ञात क्रॉलर"
+
+msgid "Staff"
+msgstr "स्टाफ़"
+
+msgid "Synthetic checks"
+msgstr "सिंथेटिक जाँच"
+
+msgid "Search → copy from the list"
+msgstr "खोज → सूची से कॉपी"
+
+msgid "Search → detail → copy"
+msgstr "खोज → विवरण → कॉपी"
+
+msgid "Composer: first input → composed → copied or saved"
+msgstr "कंपोज़र: पहला इनपुट → संयोजित → कॉपी या सहेजा"
+
+msgid "Sign-in prompt → sign-in → favorite saved"
+msgstr "साइन-इन संकेत → साइन इन → पसंदीदा सहेजा"
+
+msgid "Sign-in prompt → sign-in → saved"
+msgstr "साइन-इन संकेत → साइन इन → सहेजा"
+
+msgid "Sign-in prompt → sign-in → clipboard"
+msgstr "साइन-इन संकेत → साइन इन → क्लिपबोर्ड"
+
+msgid "Sign-in prompt → sign-in → Composer"
+msgstr "साइन-इन संकेत → साइन इन → कंपोज़र"
+
+msgid "Clipboard: saved → used again later"
+msgstr "क्लिपबोर्ड: सहेजा → बाद में फिर उपयोग"
+
+msgid "Searches"
+msgstr "खोजें"
+
+msgid "Copied from the list"
+msgstr "सूची से कॉपी किया"
+
+msgid "Opened a result"
+msgstr "परिणाम खोला"
+
+msgid "Copied in the detail page"
+msgstr "विवरण पृष्ठ में कॉपी किया"
+
+msgid "Drafts started"
+msgstr "शुरू किए गए ड्राफ़्ट"
+
+msgid "Two or more parts"
+msgstr "दो या अधिक भाग"
+
+msgid "Copied or saved within 24 h"
+msgstr "24 घंटे में कॉपी या सहेजा"
+
+msgid "Sign-in prompts"
+msgstr "साइन-इन संकेत"
+
+msgid "Action completed"
+msgstr "कार्य पूरा हुआ"
+
+msgid "Saved an entry"
+msgstr "एक प्रविष्टि सहेजी"
+
+msgid "Used one again"
+msgstr "फिर से उपयोग किया"
 
 msgid "Only site administrators can change roles."
 msgstr "केवल साइट प्रशासक भूमिकाएँ बदल सकते हैं।"
@@ -1278,6 +1386,12 @@ msgstr "पुनः प्रयास करें"
 msgid "No translations scheduled for this revision."
 msgstr "इस संशोधन के लिए कोई अनुवाद निर्धारित नहीं है।"
 
+msgid "browsers"
+msgstr "ब्राउज़र"
+
+msgid "Zero results"
+msgstr "कोई परिणाम नहीं"
+
 msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
 msgstr "अनुमान लंबित: कोई उपयोगी लागत नमूना नहीं है। क्षमता पृष्ठ पर नमूना टोकन संख्या दर्ज करें या कुछ कार्य चलाएँ।"
 
@@ -1461,11 +1575,353 @@ msgstr "प्रकाशन-पूर्व मॉडरेशन"
 msgid "Paid AI enabled"
 msgstr "सशुल्क AI सक्षम"
 
-msgid "Audit log"
-msgstr "ऑडिट लॉग"
+msgid "Analytics"
+msgstr "विश्लेषण"
+
+msgid "Overview"
+msgstr "अवलोकन"
+
+msgid "Acquisition"
+msgstr "अधिग्रहण"
+
+msgid "Pages and content"
+msgstr "पृष्ठ और सामग्री"
+
+msgid "Search quality"
+msgstr "खोज गुणवत्ता"
+
+msgid "Funnels and retention"
+msgstr "फ़नल और प्रतिधारण"
+
+msgid "Request health"
+msgstr "अनुरोध स्वास्थ्य"
+
+msgid "Period"
+msgstr "अवधि"
+
+msgid "Today"
+msgstr "आज"
+
+msgid "Yesterday"
+msgstr "कल"
+
+msgid "Last 7 days"
+msgstr "पिछले 7 दिन"
+
+msgid "Last 30 days"
+msgstr "पिछले 30 दिन"
+
+msgid "Last 90 days"
+msgstr "पिछले 90 दिन"
+
+msgid "Custom dates"
+msgstr "कस्टम तिथियाँ"
+
+msgid "From"
+msgstr "से"
+
+msgid "To"
+msgstr "तक"
+
+msgid "Granularity"
+msgstr "विस्तार स्तर"
+
+msgid "Hourly"
+msgstr "प्रति घंटा"
+
+msgid "Daily"
+msgstr "दैनिक"
+
+msgid "Weekly"
+msgstr "साप्ताहिक"
+
+msgid "Monthly"
+msgstr "मासिक"
+
+msgid "Audience"
+msgstr "दर्शक"
+
+msgid "All"
+msgstr "सभी"
+
+msgid "Traffic"
+msgstr "ट्रैफ़िक"
+
+msgid "Retention by"
+msgstr "प्रतिधारण आधार"
+
+msgid "Browsers"
+msgstr "ब्राउज़र"
+
+msgid "Signed-in accounts"
+msgstr "साइन-इन खाते"
+
+msgid "Apply"
+msgstr "लागू करें"
+
+msgid "Export CSV"
+msgstr "CSV निर्यात करें"
+
+msgid "Time zone"
+msgstr "समय क्षेत्र"
+
+msgid "Data available since"
+msgstr "डेटा उपलब्ध है"
+
+msgid "Last refresh"
+msgstr "अंतिम रीफ़्रेश"
+
+msgid "Definitions"
+msgstr "परिभाषाएँ"
+
+msgid "No coverage"
+msgstr "कोई कवरेज नहीं"
+
+msgid "Nothing was collected for this period (before collection started or after raw data expired)."
+msgstr "इस अवधि के लिए कुछ भी एकत्र नहीं हुआ (संग्रह शुरू होने से पहले या कच्चा डेटा समाप्त होने के बाद)।"
+
+msgid "Unfinished period"
+msgstr "अधूरी अवधि"
+
+msgid "Today is still in progress; numbers will grow."
+msgstr "आज अभी जारी है; संख्याएँ बढ़ेंगी।"
+
+msgid "Partial coverage"
+msgstr "आंशिक कवरेज"
+
+msgid "Days without data"
+msgstr "बिना डेटा वाले दिन"
+
+msgid "Data may be stale"
+msgstr "डेटा पुराना हो सकता है"
+
+msgid "Pages are being served but no events have arrived for 30 minutes."
+msgstr "पृष्ठ दिखाए जा रहे हैं लेकिन 30 मिनट से कोई इवेंट नहीं आया।"
+
+msgid "Event storage failed in the last hour; browsers keep their events and retry."
+msgstr "पिछले घंटे इवेंट सहेजना विफल रहा; ब्राउज़र इवेंट रखते हैं और फिर से भेजते हैं।"
+
+msgid "Daily totals have not been refreshed for over 3 hours."
+msgstr "दैनिक योग 3 घंटे से अधिक समय से रीफ़्रेश नहीं हुए।"
+
+msgid "This period reaches beyond raw-event retention: totals come from daily rollups; unique browsers, retention and exit pages are unavailable."
+msgstr "यह अवधि कच्चे इवेंट की अवधारण सीमा से आगे जाती है: योग दैनिक सारांश से आते हैं; अद्वितीय ब्राउज़र, प्रतिधारण और निकास पृष्ठ उपलब्ध नहीं हैं।"
+
+msgid "Healthy zero"
+msgstr "वास्तविक शून्य"
+
+msgid "Collection was running; there was no activity."
+msgstr "संग्रह चल रहा था; कोई गतिविधि नहीं हुई।"
+
+msgid "Unavailable"
+msgstr "उपलब्ध नहीं"
+
+msgid "Pageviews"
+msgstr "पेज व्यू"
+
+msgid "Unique browsers"
+msgstr "अद्वितीय ब्राउज़र"
+
+msgid "Sessions"
+msgstr "सत्र"
+
+msgid "Successful copies"
+msgstr "सफल कॉपी"
+
+msgid "Sign-ups"
+msgstr "साइन-अप"
+
+msgid "vs previous period"
+msgstr "पिछली अवधि की तुलना में"
+
+msgid "Online now (last 5 minutes)"
+msgstr "अभी ऑनलाइन (पिछले 5 मिनट)"
+
+msgid "Bounce rate"
+msgstr "बाउंस दर"
+
+msgid "Engaged: 10 s visible, 2 pageviews or 1 successful use"
+msgstr "सक्रिय: 10 सेकंड दिखाई दिया, 2 पेज व्यू या 1 सफल उपयोग"
+
+msgid "Copy success"
+msgstr "कॉपी सफलता"
+
+msgid "max"
+msgstr "अधिकतम"
 
 msgid "When"
 msgstr "कब"
+
+msgid "Unique browsers (this row only)"
+msgstr "अद्वितीय ब्राउज़र (केवल यह पंक्ति)"
+
+msgid "Popular pages"
+msgstr "लोकप्रिय पृष्ठ"
+
+msgid "Sources"
+msgstr "स्रोत"
+
+msgid "Country"
+msgstr "देश"
+
+msgid "Country is not derived yet (no geolocation database): sessions show as unknown."
+msgstr "देश अभी निर्धारित नहीं होता (कोई जियोलोकेशन डेटाबेस नहीं): सत्र अज्ञात दिखते हैं।"
+
+msgid "Each session keeps the source of its first page view; later links within the session never change it."
+msgstr "हर सत्र अपने पहले पेज व्यू का स्रोत रखता है; सत्र के बाद के लिंक उसे नहीं बदलते।"
+
+msgid "Channel"
+msgstr "चैनल"
+
+msgid "Referring domain"
+msgstr "रेफ़र करने वाला डोमेन"
+
+msgid "Landing page"
+msgstr "लैंडिंग पेज"
+
+msgid "Exit page"
+msgstr "निकास पृष्ठ"
+
+msgid "Device"
+msgstr "डिवाइस"
+
+msgid "Browser"
+msgstr "ब्राउज़र"
+
+msgid "Operating system"
+msgstr "ऑपरेटिंग सिस्टम"
+
+msgid "Page routes"
+msgstr "पेज रूट"
+
+msgid "Interface vs. content language of copies"
+msgstr "कॉपी में इंटरफ़ेस बनाम सामग्री की भाषा"
+
+msgid "Interface"
+msgstr "इंटरफ़ेस"
+
+msgid "Content"
+msgstr "सामग्री"
+
+msgid "Public content"
+msgstr "सार्वजनिक सामग्री"
+
+msgid "Views"
+msgstr "व्यू"
+
+msgid "Favorites added"
+msgstr "जोड़े गए पसंदीदा"
+
+msgid "Items seen by fewer than %(k)s browsers are not listed"
+msgstr "%(k)s से कम ब्राउज़र द्वारा देखे गए आइटम सूचीबद्ध नहीं हैं"
+
+msgid "Personal areas (favorites, clipboard, Composer) are counted per feature only."
+msgstr "व्यक्तिगत क्षेत्र (पसंदीदा, क्लिपबोर्ड, कंपोज़र) केवल सुविधा स्तर पर गिने जाते हैं।"
+
+msgid "Zero-result rate"
+msgstr "शून्य-परिणाम दर"
+
+msgid "Search-to-use rate"
+msgstr "खोज-से-उपयोग दर"
+
+msgid "Results opened"
+msgstr "खोले गए परिणाम"
+
+msgid "Search text is never stored. Queries are classed as identifier, alias, free text or none."
+msgstr "खोज टेक्स्ट कभी संग्रहीत नहीं होता। क्वेरी को पहचानकर्ता, उपनाम, मुक्त टेक्स्ट या कोई नहीं में वर्गीकृत किया जाता है।"
+
+msgid "Taxonomy"
+msgstr "वर्गीकरण"
+
+msgid "Results opened by rank"
+msgstr "रैंक के अनुसार खोले गए परिणाम"
+
+msgid "Query class"
+msgstr "क्वेरी वर्ग"
+
+msgid "Industry"
+msgstr "उद्योग"
+
+msgid "Step"
+msgstr "चरण"
+
+msgid "Count"
+msgstr "गिनती"
+
+msgid "Conversion from the first step"
+msgstr "पहले चरण से रूपांतरण"
+
+msgid "Drop-off"
+msgstr "ड्रॉप-ऑफ़"
+
+msgid "Drafts still inside their 24-hour window (not counted yet)"
+msgstr "अभी 24 घंटे की अवधि में ड्राफ़्ट (अभी नहीं गिने गए)"
+
+msgid "Retention"
+msgstr "प्रतिधारण"
+
+msgid "Unavailable for this period."
+msgstr "इस अवधि के लिए उपलब्ध नहीं।"
+
+msgid "Cohort: day of the first observed successful use (copy, Composer add, save or favorite). Day N: used again on that calendar day."
+msgstr "समूह: पहले देखे गए सफल उपयोग (कॉपी, कंपोज़र में जोड़ना, सहेजना या पसंदीदा) का दिन। दिन N: उस कैलेंडर दिन फिर से उपयोग।"
+
+msgid "Cohort"
+msgstr "समूह"
+
+msgid "Size"
+msgstr "आकार"
+
+msgid "Suppressed (small cohort)"
+msgstr "छिपाया गया (छोटा समूह)"
+
+msgid "Immature"
+msgstr "अपरिपक्व"
+
+msgid "Requests"
+msgstr "अनुरोध"
+
+msgid "5xx rate"
+msgstr "5xx दर"
+
+msgid "Server latency p50 / p95"
+msgstr "सर्वर विलंब p50 / p95"
+
+msgid "Event delay p50 / p95"
+msgstr "इवेंट विलंब p50 / p95"
+
+msgid "Requests are counted once at the origin server (Django), since %(since)s UTC; samples are kept for 7 days."
+msgstr "अनुरोध मूल सर्वर (Django) पर एक बार गिने जाते हैं, %(since)s UTC से; नमूने 7 दिन रखे जाते हैं।"
+
+msgid "Status classes"
+msgstr "स्थिति वर्ग"
+
+msgid "Traffic classes"
+msgstr "ट्रैफ़िक वर्ग"
+
+msgid "Not measured (opted out)"
+msgstr "मापा नहीं गया (ऑप्ट आउट)"
+
+msgid "Event collection"
+msgstr "इवेंट संग्रह"
+
+msgid "Top 404 routes"
+msgstr "सबसे अधिक 404 वाले रूट"
+
+msgid "Top 5xx routes"
+msgstr "सबसे अधिक 5xx वाले रूट"
+
+msgid "By source"
+msgstr "स्रोत के अनुसार"
+
+msgid "Show recent requests"
+msgstr "हाल के अनुरोध दिखाएँ"
+
+msgid "Route"
+msgstr "रूट"
+
+msgid "Audit log"
+msgstr "ऑडिट लॉग"
 
 msgid "Who"
 msgstr "कौन"
@@ -1479,14 +1935,8 @@ msgstr "लक्ष्य"
 msgid "Management"
 msgstr "प्रबंधन"
 
-msgid "Overview"
-msgstr "अवलोकन"
-
 msgid "Users"
 msgstr "उपयोगकर्ता"
-
-msgid "Public content"
-msgstr "सार्वजनिक सामग्री"
 
 msgid "Moderation"
 msgstr "मॉडरेशन"
@@ -1494,14 +1944,8 @@ msgstr "मॉडरेशन"
 msgid "Reports"
 msgstr "रिपोर्टें"
 
-msgid "Taxonomy"
-msgstr "वर्गीकरण"
-
 msgid "Glossary"
 msgstr "शब्दावली"
-
-msgid "Sources"
-msgstr "स्रोत"
 
 msgid "Jobs"
 msgstr "जॉब"
@@ -1511,9 +1955,6 @@ msgstr "आयात / निर्यात"
 
 msgid "Usage"
 msgstr "उपयोग"
-
-msgid "Sessions"
-msgstr "सत्र"
 
 msgid "Capacity"
 msgstr "क्षमता"
@@ -1605,9 +2046,6 @@ msgstr "वर्गीकरण या शब्दावली JSON आया�
 msgid "Term"
 msgstr "शब्द"
 
-msgid "Industry"
-msgstr "उद्योग"
-
 msgid "Never translate"
 msgstr "अनुवाद न करें"
 
@@ -1680,11 +2118,8 @@ msgstr "अंतिम गतिविधि"
 msgid "Referrer"
 msgstr "रेफ़रर"
 
-msgid "Browser"
-msgstr "ब्राउज़र"
-
-msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
-msgstr "ब्राउज़िंग सत्र के अनुसार समूहित हर अनुरोध और रिकॉर्ड परिवर्तन। सामग्री संग्रहीत नहीं होती: केवल पथ, क्वेरी पैरामीटर, आईडी और आकार।"
+msgid "Requests and actions grouped by pseudonymous browsing session. Only route patterns, allowlisted fields and ids are stored — never search text, full URLs, user agents or IP addresses. Request samples are kept for 7 days, sessions and events for 90 days."
+msgstr "छद्मनामी ब्राउज़िंग सत्र के अनुसार समूहित अनुरोध और कार्य। केवल रूट पैटर्न, अनुमत फ़ील्ड और आईडी संग्रहीत होते हैं — खोज टेक्स्ट, पूरे URL, यूज़र एजेंट या IP पते कभी नहीं। अनुरोध नमूने 7 दिन और सत्र व इवेंट 90 दिन रखे जाते हैं।"
 
 msgid "Sessions (24 h)"
 msgstr "सत्र (24 घंटे)"
@@ -1701,20 +2136,14 @@ msgstr "रिकॉर्ड परिवर्तन (24 घंटे)"
 msgid "session, visitor, user or path"
 msgstr "सत्र, आगंतुक, उपयोगकर्ता या पथ"
 
-msgid "Include bots"
-msgstr "बॉट शामिल करें"
+msgid "Include non-human traffic"
+msgstr "गैर-मानव ट्रैफ़िक शामिल करें"
 
 msgid "Export 7 days (JSONL)"
 msgstr "7 दिन निर्यात करें (JSONL)"
 
 msgid "Export 30 days (JSONL)"
 msgstr "30 दिन निर्यात करें (JSONL)"
-
-msgid "Landing page"
-msgstr "लैंडिंग पेज"
-
-msgid "Requests"
-msgstr "अनुरोध"
 
 msgid "Events"
 msgstr "घटनाएँ"
@@ -1767,9 +2196,6 @@ msgstr "श्रेणी जोड़ें"
 msgid "Merge categories"
 msgstr "श्रेणियाँ मर्ज करें"
 
-msgid "From"
-msgstr "से"
-
 msgid "Into"
 msgstr "में"
 
@@ -1817,9 +2243,6 @@ msgstr "सभी विफल पुनः प्रयास करें (य
 
 msgid "AI usage"
 msgstr "AI उपयोग"
-
-msgid "Period"
-msgstr "अवधि"
 
 msgid "Show"
 msgstr "दिखाएँ"

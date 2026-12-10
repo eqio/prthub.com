@@ -748,15 +748,17 @@ def sessions(request):
     from apps.analytics.models import EventLog, RequestLog, VisitSession
     qs = VisitSession.objects.select_related("user")
     if request.GET.get("bots") != "1":
-        qs = qs.filter(is_bot=False)
+        qs = qs.filter(traffic="human")
     q = request.GET.get("q", "").strip()
     if q:
-        qs = qs.filter(Q(pk=q) | Q(visitor_id=q) | Q(user__username__iexact=q) | Q(landing_path__icontains=q))
+        qs = qs.filter(Q(pk=q) | Q(visitor_id=q) | Q(user__username__iexact=q) | Q(landing_route__icontains=q))
     since = timezone.now() - timezone.timedelta(days=1)
     stats = {
-        "sessions_24h": VisitSession.objects.filter(started_at__gte=since, is_bot=False).count(),
+        "sessions_24h": VisitSession.objects.filter(started_at__gte=since, traffic="human").count(),
         "requests_24h": RequestLog.objects.filter(at__gte=since).count(),
-        "copies_24h": EventLog.objects.filter(at__gte=since, kind__startswith="copy").count(),
+        "copies_24h": EventLog.objects.filter(at__gte=since, traffic="human",
+                                              kind__in=("copy_succeeded", "copy", "copy_with_values", "copy_template",
+                                                        "copy_preview", "copy_ordered", "copy_fused")).count(),
         "records_24h": EventLog.objects.filter(at__gte=since, kind__startswith="record.").count(),
     }
     page = Paginator(qs, 50).get_page(request.GET.get("page"))
@@ -780,7 +782,8 @@ def sessions_export(request):
     days = max(1, min(int(request.GET.get("days", "7") or 7), 366))
     since = timezone.now() - timezone.timedelta(days=days)
     audit(request.user, "analytics.export", None, request=request, days=days)
-    resp = StreamingHttpResponse((json.dumps(r, ensure_ascii=False) + "\n" for r in export_rows(since)),
+    traffic = None if request.GET.get("bots") == "1" else ("human",)
+    resp = StreamingHttpResponse((json.dumps(r, ensure_ascii=False) + "\n" for r in export_rows(since, traffic=traffic)),
                                  content_type="application/x-ndjson")
     resp["Content-Disposition"] = f'attachment; filename="prthub-sessions-{days}d.jsonl"'
     return mark_private(resp)

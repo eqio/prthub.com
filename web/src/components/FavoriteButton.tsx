@@ -2,6 +2,7 @@
 import { Star } from "lucide-react";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
+import { completeFlow, startFlow } from "@/lib/analytics";
 import { call } from "@/lib/client";
 import { useI18n } from "./I18nProvider";
 import { useToast } from "./Toaster";
@@ -27,6 +28,7 @@ export function FavoriteButton({ id, initial, count, signedIn, compact = false }
   async function toggle() {
     if (!signedIn) {
       try { sessionStorage.setItem(PENDING, id); } catch { /* private mode: the visitor just signs in */ }
+      startFlow("favorite");
       router.push(`/${locale}/login?next=${encodeURIComponent(window.location.pathname + window.location.search)}`);
       return;
     }
@@ -36,6 +38,7 @@ export function FavoriteButton({ id, initial, count, signedIn, compact = false }
     try {
       const r = await call<{ favorite: boolean; count: number }>(`/items/${id}/favorite`, { method: "POST" });
       setOn(r.favorite); setN(r.count);
+      if (r.favorite) completeFlow("favorite");
       toast(r.favorite ? t("Added to favorites") : t("Removed from favorites"));
     } catch {
       setOn(prev); setN((x) => x + (prev ? 1 : -1)); toast(t("Something went wrong. Please try again."), "error");

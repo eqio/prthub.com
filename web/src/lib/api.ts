@@ -11,7 +11,7 @@ export type Card = {
   is_favorite: boolean; is_owner: boolean; state: string;
 };
 export type Page = {
-  results: Card[]; count: number; page: number; pages: number; elapsed_ms: number | null; all_langs: boolean;
+  results: Card[]; count: number; page: number; pages: number; elapsed_ms: number | null; all_langs: boolean; query_class: string;
   filters: { category: Tag | null; tags: Tag[] };
 };
 export type CategoryNode = { id: string; name: string; count: number; children: CategoryNode[] };

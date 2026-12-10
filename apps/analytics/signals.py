@@ -34,8 +34,11 @@ def _write(kind, instance):
             break
     if label == "accounts.user":
         uid = instance.pk
-    EventLog.objects.create(session_id=sid, user_id=uid, at=timezone.now(), kind=kind, model=label,
-                            object_id=str(instance.pk)[:64], source="web" if sid else "worker", data=data)
+    now = timezone.now()
+    sess = VisitSession.objects.filter(pk=sid).values("visitor_id", "traffic").first() if sid else None
+    EventLog.objects.create(session_id=sid, user_id=uid, at=now, received_at=now, kind=kind, model=label,
+                            object_id=str(instance.pk)[:64], source="web" if sid else "worker", data=data,
+                            visitor_id=sess["visitor_id"] if sess else "", traffic=sess["traffic"] if sess else "human")
     if sid:
         from django.db.models import F
         VisitSession.objects.filter(pk=sid).update(event_count=F("event_count") + 1)
@@ -63,3 +66,14 @@ for model in apps.get_models():
     if model._meta.app_label in LOGGED_APPS:
         post_save.connect(on_save, sender=model, dispatch_uid=f"analytics-save-{model._meta.label}")
         post_delete.connect(on_delete, sender=model, dispatch_uid=f"analytics-del-{model._meta.label}")
+
+
+def on_login(sender, request, user, **kw):
+    from .services import server_event
+    if request is not None:
+        server_event("signin_completed", request, user=user)
+
+
+from django.contrib.auth.signals import user_logged_in  # noqa: E402
+
+user_logged_in.connect(on_login, dispatch_uid="analytics-signin")

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { PromptCard } from "@/components/PromptCard";
 import { SearchBox } from "@/components/SearchBox";
+import { SearchTracker } from "@/components/Trackers";
 import { Empty, buttonClass } from "@/components/ui";
 import { getCategories, getItems, getMeta, NotFound, type CategoryNode } from "@/lib/api";
 import { isLocale, loadCatalog, makeT, type Locale, type T } from "@/lib/i18n";
@@ -101,6 +102,8 @@ export default async function SearchPage({ params, searchParams }: { params: Pro
       </aside>
       <section className="min-w-0">
         <h1 className="sr-only">{t("Search prompts")}</h1>
+        <SearchTracker results={data.count} ids={data.results.map((r) => r.id)} offset={(data.page - 1) * 20} qclass={data.query_class}
+                       category={sp.category} tags={tagsOf(sp)} kind={sp.kind} sort={sp.sort} allLangs={sp.langs === "all"} page={data.page} />
         <SearchBox key={sp.q ?? ""} initial={sp.q ?? ""} keep={{ category: sp.category, tag: sp.tag, kind: sp.kind, sort: sp.sort, langs: sp.langs }} />
         <details className="mt-3 rounded-xl border border-line bg-surface lg:hidden">
           <summary className="flex cursor-pointer list-none items-center justify-between px-4 py-2.5 text-[14px] font-semibold [&::-webkit-details-marker]:hidden">

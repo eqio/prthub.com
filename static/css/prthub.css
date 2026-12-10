@@ -527,3 +527,17 @@ input.narrow { inline-size: 5em; }
 .part .title a { display: block; min-inline-size: 0; }
 .part .title small { flex: none; }
 @media (max-width: 640px) { .part .title small { display: none; } }
+
+/* ---------- analytics (manage) ---------- */
+.tabs a[aria-current=page] { color: var(--brand-700); border-color: var(--brand); }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--s-5); align-items: start; }
+.analytics-filters fieldset.checks { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-3); border: 0; padding: 0; margin: 0; }
+.analytics-filters fieldset.checks legend { font-size: var(--t-sm); color: var(--muted); padding: 0; margin-block-end: 6px; }
+.stat .delta { font-size: 12px; color: var(--muted); }
+.chart { margin: 0 0 var(--s-5); }
+.chart svg { display: block; inline-size: 100%; block-size: auto; max-block-size: 220px; background: var(--surface);
+  border: 1px solid var(--line); border-radius: var(--r-lg); }
+.chart rect.bar { fill: var(--brand); }
+.chart rect.bar:hover { fill: var(--brand-700); }
+table.rows th { font-weight: 500; }
+.status-line:empty { display: none; }

@@ -87,7 +87,7 @@ export function ResultColumn({ s, act, busy }: { s: ComposerState; act: Act; bus
               )}
               <div className="mt-3">
                 <CopyButton text={() => fill(s.assembled, values)} label={t("Copy ordered original")} size="md"
-                            event={{ kind: "copy_ordered", id: `draft:${d.id}` }} />
+                            ev={{ placement: "composer", mode: "composition", draft: d.id }} />
               </div>
             </>
           ) : <Fusion s={s} act={act} busy={busy} values={values} />}
@@ -158,7 +158,7 @@ function Fusion({ s, act, busy, values }: { s: ComposerState; act: Act; busy: bo
           <textarea id="fused" ref={ref} value={text} onChange={(e) => setText(e.target.value)} rows={14}
                     className={clsx(areaClass, "min-h-72 font-mono text-[13.5px]")} />
           <div className="mt-3 flex flex-wrap gap-2">
-            <CopyButton text={() => fill(text, values)} label={t("Copy fused prompt")} size="md" event={{ kind: "copy_fused", id: `draft:${d.id}` }} />
+            <CopyButton text={() => fill(text, values)} label={t("Copy fused prompt")} size="md" ev={{ placement: "fused", mode: "ai_result", draft: d.id }} />
             <Button disabled={busy || text === server} onClick={() => act("/composer/accept", { method: "POST", json: { text } })}>{t("Accept edits")}</Button>
           </div>
         </>

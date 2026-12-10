@@ -2,11 +2,17 @@
 import json
 
 from django.core.management import call_command
-from django.test import Client
+from django.test import Client as _Client
 from django.utils import timezone
 
 from apps.analytics.models import EventLog, RequestLog, VisitSession
 from apps.library.models import Item
+
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36"
+
+
+def Client(**kw):  # a real browser's user agent (an empty one is classed as bot traffic)
+    return _Client(HTTP_USER_AGENT=UA, **kw)
 
 
 def test_page_and_api_requests_share_a_session(seeded):
@@ -17,8 +23,9 @@ def test_page_and_api_requests_share_a_session(seeded):
     s = VisitSession.objects.get(pk=sid)
     reqs = list(RequestLog.objects.filter(session=s).order_by("at", "pk"))
     assert [r.source for r in reqs] == ["page", "api"] and s.request_count == 2
-    assert reqs[0].route == "library:home" and reqs[1].query == {"locale": "en", "q": "rs-485"}
-    assert reqs[0].status == 200 and reqs[0].duration_ms >= 0 and s.landing_path == "/en/"
+    assert reqs[0].route == "library:home" and reqs[1].query == {"locale": "en", "q": "<text>"}
+    assert reqs[0].status == 200 and reqs[0].duration_ms >= 0 and s.landing_route == "/:locale/"
+    assert reqs[0].path == "/:locale/" and s.traffic == "human" and s.browser == "Chrome" and s.os == "Linux"
 
 
 def test_idle_session_rotates_and_visitor_stays(seeded):
@@ -35,15 +42,15 @@ def test_ssr_calls_with_web_app_session_id(seeded):
     sid = "ab" * 16
     c = Client()
     c.cookies["prt_sid"] = sid
-    c.get("/api/v1/meta", HTTP_X_PRTHUB_SSR="1", HTTP_X_PRTHUB_PAGE="/en/search?q=x")
+    c.get("/api/v1/meta", HTTP_X_PRTHUB_SSR="1", HTTP_X_PRTHUB_PAGE="/en/search?q=secret+words")
     r = RequestLog.objects.get(session_id=sid)
-    assert r.source == "ssr" and r.page == "/en/search?q=x"
+    assert r.source == "ssr" and r.page == "/:locale/search" and "secret" not in json.dumps(r.query)
 
 
 def test_sensitive_query_keys_are_not_logged(seeded):
     c = Client()
     c.get("/en/", {"token": "abc", "password": "x", "q": "ok"})
-    assert RequestLog.objects.get().query == {"q": "ok"}
+    assert RequestLog.objects.get().query == {"q": "<text>"}
 
 
 def test_record_changes_are_attributed_to_the_session(seeded, alice):
@@ -58,13 +65,14 @@ def test_record_changes_are_attributed_to_the_session(seeded, alice):
     assert VisitSession.objects.get(pk=sid).user_id == alice.pk
 
 
-def test_client_events(seeded):
+def test_legacy_client_events_are_mapped(seeded):
     c = Client()
-    ok = c.post("/api/v1/events", json.dumps({"kind": "copy_with_values", "object_id": "abc", "data": {"chars": 120}}),
+    item = Item.objects.public().first()
+    ok = c.post("/api/v1/events", json.dumps({"kind": "copy_with_values", "object_id": item.pk, "data": {"chars": 120}}),
                 content_type="application/json", HTTP_ORIGIN="http://testserver")
     assert ok.status_code == 200
-    ev = EventLog.objects.get(kind="copy_with_values")
-    assert ev.object_id == "abc" and ev.data == {"chars": 120} and ev.session_id == c.cookies["prt_sid"].value
+    ev = EventLog.objects.get(kind="copy_succeeded")
+    assert ev.content_id == item.pk and ev.data == {"mode": "values"} and ev.session_id == c.cookies["prt_sid"].value
     assert c.post("/api/v1/events", json.dumps({"kind": "evil"}), content_type="application/json").status_code == 400
     bad = c.post("/api/v1/events", json.dumps({"kind": "copy"}), content_type="application/json",
                  HTTP_ORIGIN="https://elsewhere.example")
@@ -77,12 +85,12 @@ def test_export_and_admin_page(seeded, admin, tmp_path):
     out = tmp_path / "s.jsonl"
     call_command("export_analytics", "--days", "1", "-o", str(out))
     rows = [json.loads(x) for x in out.read_text().splitlines()]
-    assert rows and rows[0]["requests"][0]["path"] == "/en/"
+    assert rows and rows[0]["requests"][0]["route_pattern"] == "/:locale/"
     a = Client()
     a.force_login(admin)
     assert a.get("/en/manage/sessions/").status_code == 200
     assert a.get(f"/en/manage/sessions/{rows[0]['session']}/").status_code == 200
-    assert b"/en/" in b"".join(a.get("/en/manage/sessions/export/?days=1").streaming_content)
+    assert b"/:locale/" in b"".join(a.get("/en/manage/sessions/export/?days=1").streaming_content)
     assert Client().get("/en/manage/sessions/").status_code in (302, 403)
 
 

@@ -86,3 +86,26 @@ def locale_url(name, locale, *args):
 def label(bound_field):
     """<label> for a form field without Django's trailing ':' suffix (cleaner in every language)."""
     return bound_field.label_tag(label_suffix="")
+
+
+@register.filter
+def pct(rate, digits=1):
+    """A ratio as a percentage; '—' when undefined (no denominator)."""
+    if rate is None or rate == "":
+        return "—"
+    return f"{rate * 100:.{int(digits)}f}%"
+
+
+@register.filter
+def signed_pct(rate):
+    if rate is None:
+        return "—"
+    return f"{'+' if rate >= 0 else ''}{rate * 100:.0f}%"
+
+
+@register.filter
+def label_of(labels, key):
+    """Display label for a metric key; the key itself when no label exists."""
+    if key is None:
+        return labels.get("small", "")
+    return labels.get(key, key)

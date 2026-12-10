@@ -1,5 +1,6 @@
 from django.urls import path
 
+from . import analytics_views as av
 from . import views as v
 
 app_name = "manage"
@@ -19,6 +20,9 @@ urlpatterns = [
     path("translations/<int:tr_id>/", v.translation_edit, name="translation_edit"),
     path("jobs/", v.jobs, name="jobs"),
     path("audit/", v.audit_log, name="audit"),
+    path("analytics/", av.analytics, name="analytics"),
+    path("analytics/<slug:section>/", av.analytics, name="analytics_section"),
+    path("analytics/<slug:section>/export.csv", av.analytics_export, name="analytics_export"),
     path("sessions/", v.sessions, name="sessions"),
     path("sessions/export/", v.sessions_export, name="sessions_export"),
     path("sessions/<str:sid>/", v.session_detail, name="session"),

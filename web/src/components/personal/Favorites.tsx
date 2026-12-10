@@ -134,7 +134,7 @@ function FavRow({ it, folders, busy, onMove }: {
       </h2>
       {it.snippet && <p className="mt-1 line-clamp-2 text-[13.5px] leading-relaxed text-ink-2">{it.snippet}</p>}
       <div className="mt-3 flex flex-wrap items-center gap-2">
-        <CopyText text={it.body} id={it.id} />
+        <CopyText text={it.body} id={it.id} lang={it.lang} />
         <FavoriteButton id={it.id} initial={it.is_favorite} count={it.favorite_count} signedIn />
         <AddToComposer id={it.id} lang={it.lang} />
         <span className="hidden flex-1 sm:block" />

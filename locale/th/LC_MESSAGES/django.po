@@ -117,6 +117,18 @@ msgstr "รายการโปรดเก็บลิงก์ไปยัง
 msgid "Sign in to use it on every device. You come back here afterwards."
 msgstr "ลงชื่อเข้าใช้เพื่อใช้งานได้ทุกอุปกรณ์ จากนั้นคุณจะกลับมาที่หน้านี้"
 
+msgid "Usage analytics is on in this browser."
+msgstr "การวิเคราะห์การใช้งานเปิดอยู่ในเบราว์เซอร์นี้"
+
+msgid "Usage analytics is off in this browser."
+msgstr "การวิเคราะห์การใช้งานปิดอยู่ในเบราว์เซอร์นี้"
+
+msgid "Turn on"
+msgstr "เปิด"
+
+msgid "Turn off"
+msgstr "ปิด"
+
 msgid "The entry is empty."
 msgstr "รายการว่างเปล่า"
 
@@ -275,6 +287,102 @@ msgstr "บันทึกสำเนาส่วนตัวแล้ว ต�
 
 msgid "Thank you. An operator will review this report."
 msgstr "ขอบคุณ ผู้ดูแลจะตรวจสอบรายงานนี้"
+
+msgid "Direct / unknown"
+msgstr "เข้าตรง / ไม่ทราบ"
+
+msgid "Organic search"
+msgstr "การค้นหาแบบออร์แกนิก"
+
+msgid "Referral"
+msgstr "เว็บไซต์อ้างอิง"
+
+msgid "Campaign"
+msgstr "แคมเปญ"
+
+msgid "Social"
+msgstr "โซเชียล"
+
+msgid "Internal"
+msgstr "ภายใน"
+
+msgid "Guest"
+msgstr "ผู้เยี่ยมชม"
+
+msgid "Signed in"
+msgstr "ลงชื่อเข้าใช้แล้ว"
+
+msgid "Small groups (suppressed)"
+msgstr "กลุ่มเล็ก (ซ่อนไว้)"
+
+msgid "Human"
+msgstr "มนุษย์"
+
+msgid "Known crawlers"
+msgstr "โปรแกรมรวบรวมข้อมูลที่รู้จัก"
+
+msgid "Staff"
+msgstr "เจ้าหน้าที่"
+
+msgid "Synthetic checks"
+msgstr "การตรวจสอบสังเคราะห์"
+
+msgid "Search → copy from the list"
+msgstr "ค้นหา → คัดลอกจากรายการ"
+
+msgid "Search → detail → copy"
+msgstr "ค้นหา → รายละเอียด → คัดลอก"
+
+msgid "Composer: first input → composed → copied or saved"
+msgstr "ตัวประกอบ: ป้อนครั้งแรก → ประกอบแล้ว → คัดลอกหรือบันทึก"
+
+msgid "Sign-in prompt → sign-in → favorite saved"
+msgstr "ข้อความให้ลงชื่อเข้าใช้ → ลงชื่อเข้าใช้ → บันทึกรายการโปรดแล้ว"
+
+msgid "Sign-in prompt → sign-in → saved"
+msgstr "ข้อความให้ลงชื่อเข้าใช้ → ลงชื่อเข้าใช้ → บันทึกแล้ว"
+
+msgid "Sign-in prompt → sign-in → clipboard"
+msgstr "ข้อความให้ลงชื่อเข้าใช้ → ลงชื่อเข้าใช้ → คลิปบอร์ด"
+
+msgid "Sign-in prompt → sign-in → Composer"
+msgstr "ข้อความให้ลงชื่อเข้าใช้ → ลงชื่อเข้าใช้ → ตัวประกอบ"
+
+msgid "Clipboard: saved → used again later"
+msgstr "คลิปบอร์ด: บันทึก → ใช้อีกครั้งภายหลัง"
+
+msgid "Searches"
+msgstr "การค้นหา"
+
+msgid "Copied from the list"
+msgstr "คัดลอกจากรายการ"
+
+msgid "Opened a result"
+msgstr "เปิดผลลัพธ์"
+
+msgid "Copied in the detail page"
+msgstr "คัดลอกในหน้ารายละเอียด"
+
+msgid "Drafts started"
+msgstr "ฉบับร่างที่เริ่มแล้ว"
+
+msgid "Two or more parts"
+msgstr "ตั้งแต่สองส่วนขึ้นไป"
+
+msgid "Copied or saved within 24 h"
+msgstr "คัดลอกหรือบันทึกภายใน 24 ชม."
+
+msgid "Sign-in prompts"
+msgstr "ข้อความให้ลงชื่อเข้าใช้"
+
+msgid "Action completed"
+msgstr "ดำเนินการเสร็จแล้ว"
+
+msgid "Saved an entry"
+msgstr "บันทึกรายการ"
+
+msgid "Used one again"
+msgstr "ใช้อีกครั้ง"
 
 msgid "Only site administrators can change roles."
 msgstr "เฉพาะผู้ดูแลเว็บไซต์เท่านั้นที่เปลี่ยนบทบาทได้"
@@ -1278,6 +1386,12 @@ msgstr "ลองใหม่"
 msgid "No translations scheduled for this revision."
 msgstr "ไม่มีการแปลที่กำหนดไว้สำหรับรุ่นนี้"
 
+msgid "browsers"
+msgstr "เบราว์เซอร์"
+
+msgid "Zero results"
+msgstr "ไม่มีผลลัพธ์"
+
 msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
 msgstr "การประเมินรอดำเนินการ: ยังไม่มีตัวอย่างต้นทุนที่ใช้ได้ กรอกจำนวนโทเค็นตัวอย่างในหน้าความจุหรือรันงานสักสองสามงาน"
 
@@ -1461,11 +1575,353 @@ msgstr "การตรวจก่อนเผยแพร่"
 msgid "Paid AI enabled"
 msgstr "เปิดใช้ AI แบบเสียเงิน"
 
-msgid "Audit log"
-msgstr "บันทึกการตรวจสอบ"
+msgid "Analytics"
+msgstr "การวิเคราะห์"
+
+msgid "Overview"
+msgstr "ภาพรวม"
+
+msgid "Acquisition"
+msgstr "การได้มาซึ่งผู้ใช้"
+
+msgid "Pages and content"
+msgstr "หน้าและเนื้อหา"
+
+msgid "Search quality"
+msgstr "คุณภาพการค้นหา"
+
+msgid "Funnels and retention"
+msgstr "ช่องทางและการรักษาผู้ใช้"
+
+msgid "Request health"
+msgstr "สถานะคำขอ"
+
+msgid "Period"
+msgstr "ช่วงเวลา"
+
+msgid "Today"
+msgstr "วันนี้"
+
+msgid "Yesterday"
+msgstr "เมื่อวาน"
+
+msgid "Last 7 days"
+msgstr "7 วันล่าสุด"
+
+msgid "Last 30 days"
+msgstr "30 วันล่าสุด"
+
+msgid "Last 90 days"
+msgstr "90 วันล่าสุด"
+
+msgid "Custom dates"
+msgstr "กำหนดวันที่เอง"
+
+msgid "From"
+msgstr "จาก"
+
+msgid "To"
+msgstr "ถึง"
+
+msgid "Granularity"
+msgstr "ความละเอียด"
+
+msgid "Hourly"
+msgstr "รายชั่วโมง"
+
+msgid "Daily"
+msgstr "รายวัน"
+
+msgid "Weekly"
+msgstr "รายสัปดาห์"
+
+msgid "Monthly"
+msgstr "รายเดือน"
+
+msgid "Audience"
+msgstr "กลุ่มผู้ใช้"
+
+msgid "All"
+msgstr "ทั้งหมด"
+
+msgid "Traffic"
+msgstr "ทราฟฟิก"
+
+msgid "Retention by"
+msgstr "การรักษาผู้ใช้ตาม"
+
+msgid "Browsers"
+msgstr "เบราว์เซอร์"
+
+msgid "Signed-in accounts"
+msgstr "บัญชีที่ลงชื่อเข้าใช้"
+
+msgid "Apply"
+msgstr "ใช้"
+
+msgid "Export CSV"
+msgstr "ส่งออก CSV"
+
+msgid "Time zone"
+msgstr "เขตเวลา"
+
+msgid "Data available since"
+msgstr "มีข้อมูลตั้งแต่"
+
+msgid "Last refresh"
+msgstr "รีเฟรชล่าสุด"
+
+msgid "Definitions"
+msgstr "คำจำกัดความ"
+
+msgid "No coverage"
+msgstr "ไม่มีข้อมูลครอบคลุม"
+
+msgid "Nothing was collected for this period (before collection started or after raw data expired)."
+msgstr "ไม่มีการเก็บข้อมูลในช่วงนี้ (ก่อนเริ่มเก็บข้อมูลหรือหลังข้อมูลดิบหมดอายุ)"
+
+msgid "Unfinished period"
+msgstr "ช่วงเวลาที่ยังไม่สิ้นสุด"
+
+msgid "Today is still in progress; numbers will grow."
+msgstr "วันนี้ยังไม่สิ้นสุด ตัวเลขจะเพิ่มขึ้นอีก"
+
+msgid "Partial coverage"
+msgstr "ข้อมูลครอบคลุมบางส่วน"
+
+msgid "Days without data"
+msgstr "จำนวนวันที่ไม่มีข้อมูล"
+
+msgid "Data may be stale"
+msgstr "ข้อมูลอาจไม่เป็นปัจจุบัน"
+
+msgid "Pages are being served but no events have arrived for 30 minutes."
+msgstr "ยังมีการให้บริการหน้าเว็บ แต่ไม่มีเหตุการณ์เข้ามาเป็นเวลา 30 นาที"
+
+msgid "Event storage failed in the last hour; browsers keep their events and retry."
+msgstr "การจัดเก็บเหตุการณ์ล้มเหลวในชั่วโมงที่ผ่านมา เบราว์เซอร์จะเก็บเหตุการณ์ไว้และส่งใหม่"
+
+msgid "Daily totals have not been refreshed for over 3 hours."
+msgstr "ยอดรวมรายวันไม่ได้รีเฟรชมากกว่า 3 ชั่วโมงแล้ว"
+
+msgid "This period reaches beyond raw-event retention: totals come from daily rollups; unique browsers, retention and exit pages are unavailable."
+msgstr "ช่วงเวลานี้เกินระยะเก็บเหตุการณ์ดิบ ยอดรวมมาจากสรุปรายวัน ไม่มีข้อมูลเบราว์เซอร์ที่ไม่ซ้ำ การรักษาผู้ใช้ และหน้าออก"
+
+msgid "Healthy zero"
+msgstr "ศูนย์จริง"
+
+msgid "Collection was running; there was no activity."
+msgstr "การเก็บข้อมูลทำงานอยู่ แต่ไม่มีกิจกรรม"
+
+msgid "Unavailable"
+msgstr "ไม่พร้อมใช้งาน"
+
+msgid "Pageviews"
+msgstr "การดูหน้า"
+
+msgid "Unique browsers"
+msgstr "เบราว์เซอร์ที่ไม่ซ้ำ"
+
+msgid "Sessions"
+msgstr "เซสชัน"
+
+msgid "Successful copies"
+msgstr "การคัดลอกที่สำเร็จ"
+
+msgid "Sign-ups"
+msgstr "การสมัครใช้งาน"
+
+msgid "vs previous period"
+msgstr "เทียบกับช่วงก่อนหน้า"
+
+msgid "Online now (last 5 minutes)"
+msgstr "ออนไลน์ตอนนี้ (5 นาทีล่าสุด)"
+
+msgid "Bounce rate"
+msgstr "อัตราตีกลับ"
+
+msgid "Engaged: 10 s visible, 2 pageviews or 1 successful use"
+msgstr "มีส่วนร่วม: แสดงผล 10 วินาที ดู 2 หน้า หรือใช้งานสำเร็จ 1 ครั้ง"
+
+msgid "Copy success"
+msgstr "ความสำเร็จในการคัดลอก"
+
+msgid "max"
+msgstr "สูงสุด"
 
 msgid "When"
 msgstr "เมื่อไหร่"
+
+msgid "Unique browsers (this row only)"
+msgstr "เบราว์เซอร์ที่ไม่ซ้ำ (เฉพาะแถวนี้)"
+
+msgid "Popular pages"
+msgstr "หน้ายอดนิยม"
+
+msgid "Sources"
+msgstr "แหล่งที่มา"
+
+msgid "Country"
+msgstr "ประเทศ"
+
+msgid "Country is not derived yet (no geolocation database): sessions show as unknown."
+msgstr "ยังไม่ได้ระบุประเทศ (ไม่มีฐานข้อมูลตำแหน่ง) เซสชันจึงแสดงเป็นไม่ทราบ"
+
+msgid "Each session keeps the source of its first page view; later links within the session never change it."
+msgstr "แต่ละเซสชันเก็บแหล่งที่มาของการดูหน้าแรกไว้ ลิงก์ภายหลังในเซสชันจะไม่เปลี่ยนแปลง"
+
+msgid "Channel"
+msgstr "ช่องทาง"
+
+msgid "Referring domain"
+msgstr "โดเมนที่อ้างอิง"
+
+msgid "Landing page"
+msgstr "หน้าแรกที่เข้า"
+
+msgid "Exit page"
+msgstr "หน้าที่ออก"
+
+msgid "Device"
+msgstr "อุปกรณ์"
+
+msgid "Browser"
+msgstr "เบราว์เซอร์"
+
+msgid "Operating system"
+msgstr "ระบบปฏิบัติการ"
+
+msgid "Page routes"
+msgstr "เส้นทางหน้า"
+
+msgid "Interface vs. content language of copies"
+msgstr "ภาษาอินเทอร์เฟซเทียบกับภาษาเนื้อหาที่คัดลอก"
+
+msgid "Interface"
+msgstr "อินเทอร์เฟซ"
+
+msgid "Content"
+msgstr "เนื้อหา"
+
+msgid "Public content"
+msgstr "เนื้อหาสาธารณะ"
+
+msgid "Views"
+msgstr "การดู"
+
+msgid "Favorites added"
+msgstr "รายการโปรดที่เพิ่ม"
+
+msgid "Items seen by fewer than %(k)s browsers are not listed"
+msgstr "รายการที่เบราว์เซอร์เห็นน้อยกว่า %(k)s ตัวจะไม่แสดง"
+
+msgid "Personal areas (favorites, clipboard, Composer) are counted per feature only."
+msgstr "พื้นที่ส่วนตัว (รายการโปรด คลิปบอร์ด ตัวประกอบ) นับเฉพาะระดับฟีเจอร์"
+
+msgid "Zero-result rate"
+msgstr "อัตราไม่มีผลลัพธ์"
+
+msgid "Search-to-use rate"
+msgstr "อัตราค้นหาแล้วใช้งาน"
+
+msgid "Results opened"
+msgstr "ผลลัพธ์ที่เปิด"
+
+msgid "Search text is never stored. Queries are classed as identifier, alias, free text or none."
+msgstr "ไม่เก็บข้อความค้นหาเลย คำค้นจะจัดเป็นตัวระบุ ชื่อแทน ข้อความอิสระ หรือไม่มี"
+
+msgid "Taxonomy"
+msgstr "อนุกรมวิธาน"
+
+msgid "Results opened by rank"
+msgstr "ผลลัพธ์ที่เปิดตามอันดับ"
+
+msgid "Query class"
+msgstr "ประเภทคำค้น"
+
+msgid "Industry"
+msgstr "อุตสาหกรรม"
+
+msgid "Step"
+msgstr "ขั้นตอน"
+
+msgid "Count"
+msgstr "จำนวน"
+
+msgid "Conversion from the first step"
+msgstr "อัตราแปลงจากขั้นแรก"
+
+msgid "Drop-off"
+msgstr "การหลุดออก"
+
+msgid "Drafts still inside their 24-hour window (not counted yet)"
+msgstr "ฉบับร่างที่ยังอยู่ในช่วง 24 ชั่วโมง (ยังไม่นับ)"
+
+msgid "Retention"
+msgstr "การรักษาผู้ใช้"
+
+msgid "Unavailable for this period."
+msgstr "ไม่มีสำหรับช่วงเวลานี้"
+
+msgid "Cohort: day of the first observed successful use (copy, Composer add, save or favorite). Day N: used again on that calendar day."
+msgstr "กลุ่ม: วันที่พบการใช้งานสำเร็จครั้งแรก (คัดลอก เพิ่มในตัวประกอบ บันทึก หรือรายการโปรด) วันที่ N: ใช้อีกครั้งในวันปฏิทินนั้น"
+
+msgid "Cohort"
+msgstr "กลุ่ม"
+
+msgid "Size"
+msgstr "ขนาด"
+
+msgid "Suppressed (small cohort)"
+msgstr "ซ่อนไว้ (กลุ่มเล็ก)"
+
+msgid "Immature"
+msgstr "ยังไม่ครบกำหนด"
+
+msgid "Requests"
+msgstr "คำขอ"
+
+msgid "5xx rate"
+msgstr "อัตรา 5xx"
+
+msgid "Server latency p50 / p95"
+msgstr "เวลาแฝงของเซิร์ฟเวอร์ p50 / p95"
+
+msgid "Event delay p50 / p95"
+msgstr "ความล่าช้าของเหตุการณ์ p50 / p95"
+
+msgid "Requests are counted once at the origin server (Django), since %(since)s UTC; samples are kept for 7 days."
+msgstr "นับคำขอครั้งเดียวที่เซิร์ฟเวอร์ต้นทาง (Django) ตั้งแต่ %(since)s UTC เก็บตัวอย่างไว้ 7 วัน"
+
+msgid "Status classes"
+msgstr "กลุ่มสถานะ"
+
+msgid "Traffic classes"
+msgstr "กลุ่มทราฟฟิก"
+
+msgid "Not measured (opted out)"
+msgstr "ไม่วัดผล (ไม่ยินยอม)"
+
+msgid "Event collection"
+msgstr "การเก็บเหตุการณ์"
+
+msgid "Top 404 routes"
+msgstr "เส้นทาง 404 สูงสุด"
+
+msgid "Top 5xx routes"
+msgstr "เส้นทาง 5xx สูงสุด"
+
+msgid "By source"
+msgstr "ตามแหล่งที่มา"
+
+msgid "Show recent requests"
+msgstr "แสดงคำขอล่าสุด"
+
+msgid "Route"
+msgstr "เส้นทาง"
+
+msgid "Audit log"
+msgstr "บันทึกการตรวจสอบ"
 
 msgid "Who"
 msgstr "ใคร"
@@ -1479,14 +1935,8 @@ msgstr "เป้าหมาย"
 msgid "Management"
 msgstr "การจัดการ"
 
-msgid "Overview"
-msgstr "ภาพรวม"
-
 msgid "Users"
 msgstr "ผู้ใช้"
-
-msgid "Public content"
-msgstr "เนื้อหาสาธารณะ"
 
 msgid "Moderation"
 msgstr "การตรวจสอบเนื้อหา"
@@ -1494,14 +1944,8 @@ msgstr "การตรวจสอบเนื้อหา"
 msgid "Reports"
 msgstr "รายงาน"
 
-msgid "Taxonomy"
-msgstr "อนุกรมวิธาน"
-
 msgid "Glossary"
 msgstr "อภิธานศัพท์"
-
-msgid "Sources"
-msgstr "แหล่งที่มา"
 
 msgid "Jobs"
 msgstr "งาน"
@@ -1511,9 +1955,6 @@ msgstr "นำเข้า / ส่งออก"
 
 msgid "Usage"
 msgstr "การใช้งาน"
-
-msgid "Sessions"
-msgstr "เซสชัน"
 
 msgid "Capacity"
 msgstr "ความจุ"
@@ -1605,9 +2046,6 @@ msgstr "นำเข้า JSON อนุกรมวิธานหรืออ
 msgid "Term"
 msgstr "ศัพท์"
 
-msgid "Industry"
-msgstr "อุตสาหกรรม"
-
 msgid "Never translate"
 msgstr "ไม่แปล"
 
@@ -1680,11 +2118,8 @@ msgstr "ใช้งานล่าสุด"
 msgid "Referrer"
 msgstr "ผู้อ้างอิง"
 
-msgid "Browser"
-msgstr "เบราว์เซอร์"
-
-msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
-msgstr "ทุกคำขอและการเปลี่ยนแปลงระเบียน จัดกลุ่มตามเซสชัน ไม่เก็บเนื้อหา: เก็บเฉพาะเส้นทาง พารามิเตอร์ ID และขนาด"
+msgid "Requests and actions grouped by pseudonymous browsing session. Only route patterns, allowlisted fields and ids are stored — never search text, full URLs, user agents or IP addresses. Request samples are kept for 7 days, sessions and events for 90 days."
+msgstr "คำขอและการกระทำจัดกลุ่มตามเซสชันการท่องเว็บแบบใช้นามแฝง เก็บเฉพาะรูปแบบเส้นทาง ฟิลด์ที่อนุญาต และรหัส ไม่เก็บข้อความค้นหา URL เต็ม user agent หรือที่อยู่ IP เก็บตัวอย่างคำขอ 7 วัน เซสชันและเหตุการณ์ 90 วัน"
 
 msgid "Sessions (24 h)"
 msgstr "เซสชัน (24 ชม.)"
@@ -1701,20 +2136,14 @@ msgstr "การเปลี่ยนแปลงระเบียน (24 ช�
 msgid "session, visitor, user or path"
 msgstr "เซสชัน ผู้เยี่ยมชม ผู้ใช้ หรือเส้นทาง"
 
-msgid "Include bots"
-msgstr "รวมบอท"
+msgid "Include non-human traffic"
+msgstr "รวมทราฟฟิกที่ไม่ใช่มนุษย์"
 
 msgid "Export 7 days (JSONL)"
 msgstr "ส่งออก 7 วัน (JSONL)"
 
 msgid "Export 30 days (JSONL)"
 msgstr "ส่งออก 30 วัน (JSONL)"
-
-msgid "Landing page"
-msgstr "หน้าแรกที่เข้า"
-
-msgid "Requests"
-msgstr "คำขอ"
 
 msgid "Events"
 msgstr "เหตุการณ์"
@@ -1767,9 +2196,6 @@ msgstr "เพิ่มหมวดหมู่"
 msgid "Merge categories"
 msgstr "รวมหมวดหมู่"
 
-msgid "From"
-msgstr "จาก"
-
 msgid "Into"
 msgstr "ไปยัง"
 
@@ -1817,9 +2243,6 @@ msgstr "ลองใหม่ทั้งหมดที่ล้มเหลว
 
 msgid "AI usage"
 msgstr "การใช้งาน AI"
-
-msgid "Period"
-msgstr "ช่วงเวลา"
 
 msgid "Show"
 msgstr "แสดง"

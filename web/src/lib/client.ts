@@ -24,12 +24,3 @@ export async function call<T>(path: string, init: RequestInit & { json?: unknown
   return (await res.json()) as T;
 }
 
-/** Usage event (ids and sizes only; copied text is never sent). */
-export function track(kind: string, objectId = "", data: Record<string, string | number | boolean> = {}) {
-  try {
-    const body = new Blob([JSON.stringify({ kind, object_id: objectId, data })], { type: "application/json" });
-    if (!(navigator.sendBeacon && navigator.sendBeacon("/api/v1/events", body))) {
-      void fetch("/api/v1/events", { method: "POST", body, credentials: "same-origin", keepalive: true });
-    }
-  } catch { /* never block the UI */ }
-}

@@ -117,6 +117,18 @@ msgstr "Favoriler özgün şablona bağlantı tutar; böylece her zaman en son y
 msgid "Sign in to use it on every device. You come back here afterwards."
 msgstr "Tüm cihazlarınızda kullanmak için oturum açın. Ardından buraya dönersiniz."
 
+msgid "Usage analytics is on in this browser."
+msgstr "Bu tarayıcıda kullanım analizi açık."
+
+msgid "Usage analytics is off in this browser."
+msgstr "Bu tarayıcıda kullanım analizi kapalı."
+
+msgid "Turn on"
+msgstr "Aç"
+
+msgid "Turn off"
+msgstr "Kapat"
+
 msgid "The entry is empty."
 msgstr "Girdi boş."
 
@@ -275,6 +287,102 @@ msgstr "Özel kopya kaydedildi. Orijinal ve yazarı değişmedi."
 
 msgid "Thank you. An operator will review this report."
 msgstr "Teşekkürler. Bir operatör bu bildirimi inceleyecek."
+
+msgid "Direct / unknown"
+msgstr "Doğrudan / bilinmiyor"
+
+msgid "Organic search"
+msgstr "Organik arama"
+
+msgid "Referral"
+msgstr "Yönlendirme"
+
+msgid "Campaign"
+msgstr "Kampanya"
+
+msgid "Social"
+msgstr "Sosyal medya"
+
+msgid "Internal"
+msgstr "Dahili"
+
+msgid "Guest"
+msgstr "Misafir"
+
+msgid "Signed in"
+msgstr "Oturum açık"
+
+msgid "Small groups (suppressed)"
+msgstr "Küçük gruplar (gizlendi)"
+
+msgid "Human"
+msgstr "İnsan"
+
+msgid "Known crawlers"
+msgstr "Bilinen tarayıcı botlar"
+
+msgid "Staff"
+msgstr "Personel"
+
+msgid "Synthetic checks"
+msgstr "Sentetik kontroller"
+
+msgid "Search → copy from the list"
+msgstr "Arama → listeden kopyalama"
+
+msgid "Search → detail → copy"
+msgstr "Arama → ayrıntı → kopyalama"
+
+msgid "Composer: first input → composed → copied or saved"
+msgstr "Oluşturucu: ilk giriş → oluşturuldu → kopyalandı veya kaydedildi"
+
+msgid "Sign-in prompt → sign-in → favorite saved"
+msgstr "Oturum açma istemi → oturum açma → favori kaydedildi"
+
+msgid "Sign-in prompt → sign-in → saved"
+msgstr "Oturum açma istemi → oturum açma → kaydedildi"
+
+msgid "Sign-in prompt → sign-in → clipboard"
+msgstr "Oturum açma istemi → oturum açma → pano"
+
+msgid "Sign-in prompt → sign-in → Composer"
+msgstr "Oturum açma istemi → oturum açma → Oluşturucu"
+
+msgid "Clipboard: saved → used again later"
+msgstr "Pano: kaydedildi → sonra yeniden kullanıldı"
+
+msgid "Searches"
+msgstr "Aramalar"
+
+msgid "Copied from the list"
+msgstr "Listeden kopyalandı"
+
+msgid "Opened a result"
+msgstr "Bir sonuç açıldı"
+
+msgid "Copied in the detail page"
+msgstr "Ayrıntı sayfasında kopyalandı"
+
+msgid "Drafts started"
+msgstr "Başlatılan taslaklar"
+
+msgid "Two or more parts"
+msgstr "İki veya daha fazla parça"
+
+msgid "Copied or saved within 24 h"
+msgstr "24 saat içinde kopyalandı veya kaydedildi"
+
+msgid "Sign-in prompts"
+msgstr "Oturum açma istemleri"
+
+msgid "Action completed"
+msgstr "İşlem tamamlandı"
+
+msgid "Saved an entry"
+msgstr "Bir giriş kaydetti"
+
+msgid "Used one again"
+msgstr "Yeniden kullandı"
 
 msgid "Only site administrators can change roles."
 msgstr "Rolleri yalnızca site yöneticileri değiştirebilir."
@@ -1278,6 +1386,12 @@ msgstr "Yeniden dene"
 msgid "No translations scheduled for this revision."
 msgstr "Bu revizyon için planlanmış çeviri yok."
 
+msgid "browsers"
+msgstr "tarayıcı"
+
+msgid "Zero results"
+msgstr "Sonuç yok"
+
 msgid "Estimate pending: no usable cost sample yet. Enter sample token counts on the capacity page or run a few jobs."
 msgstr "Tahmin bekliyor: kullanılabilir maliyet örneği yok. Kapasite sayfasında örnek token sayıları girin veya birkaç iş çalıştırın."
 
@@ -1461,11 +1575,353 @@ msgstr "Yayın öncesi moderasyon"
 msgid "Paid AI enabled"
 msgstr "Ücretli yapay zekâ etkin"
 
-msgid "Audit log"
-msgstr "Denetim günlüğü"
+msgid "Analytics"
+msgstr "Analizler"
+
+msgid "Overview"
+msgstr "Genel bakış"
+
+msgid "Acquisition"
+msgstr "Edinme"
+
+msgid "Pages and content"
+msgstr "Sayfalar ve içerik"
+
+msgid "Search quality"
+msgstr "Arama kalitesi"
+
+msgid "Funnels and retention"
+msgstr "Hunilar ve elde tutma"
+
+msgid "Request health"
+msgstr "İstek durumu"
+
+msgid "Period"
+msgstr "Dönem"
+
+msgid "Today"
+msgstr "Bugün"
+
+msgid "Yesterday"
+msgstr "Dün"
+
+msgid "Last 7 days"
+msgstr "Son 7 gün"
+
+msgid "Last 30 days"
+msgstr "Son 30 gün"
+
+msgid "Last 90 days"
+msgstr "Son 90 gün"
+
+msgid "Custom dates"
+msgstr "Özel tarihler"
+
+msgid "From"
+msgstr "Kaynak"
+
+msgid "To"
+msgstr "Bitiş"
+
+msgid "Granularity"
+msgstr "Ayrıntı düzeyi"
+
+msgid "Hourly"
+msgstr "Saatlik"
+
+msgid "Daily"
+msgstr "Günlük"
+
+msgid "Weekly"
+msgstr "Haftalık"
+
+msgid "Monthly"
+msgstr "Aylık"
+
+msgid "Audience"
+msgstr "Kitle"
+
+msgid "All"
+msgstr "Tümü"
+
+msgid "Traffic"
+msgstr "Trafik"
+
+msgid "Retention by"
+msgstr "Elde tutma ölçütü"
+
+msgid "Browsers"
+msgstr "Tarayıcılar"
+
+msgid "Signed-in accounts"
+msgstr "Oturum açmış hesaplar"
+
+msgid "Apply"
+msgstr "Uygula"
+
+msgid "Export CSV"
+msgstr "CSV dışa aktar"
+
+msgid "Time zone"
+msgstr "Saat dilimi"
+
+msgid "Data available since"
+msgstr "Veriler şu tarihten beri mevcut"
+
+msgid "Last refresh"
+msgstr "Son yenileme"
+
+msgid "Definitions"
+msgstr "Tanımlar"
+
+msgid "No coverage"
+msgstr "Kapsam yok"
+
+msgid "Nothing was collected for this period (before collection started or after raw data expired)."
+msgstr "Bu dönem için veri toplanmadı (toplama başlamadan önce veya ham verilerin süresi dolduktan sonra)."
+
+msgid "Unfinished period"
+msgstr "Tamamlanmamış dönem"
+
+msgid "Today is still in progress; numbers will grow."
+msgstr "Bugün henüz bitmedi; sayılar artacak."
+
+msgid "Partial coverage"
+msgstr "Kısmi kapsam"
+
+msgid "Days without data"
+msgstr "Verisi olmayan günler"
+
+msgid "Data may be stale"
+msgstr "Veriler güncel olmayabilir"
+
+msgid "Pages are being served but no events have arrived for 30 minutes."
+msgstr "Sayfalar sunuluyor ancak 30 dakikadır hiç olay gelmedi."
+
+msgid "Event storage failed in the last hour; browsers keep their events and retry."
+msgstr "Son bir saatte olaylar kaydedilemedi; tarayıcılar olayları saklayıp yeniden dener."
+
+msgid "Daily totals have not been refreshed for over 3 hours."
+msgstr "Günlük toplamlar 3 saatten uzun süredir yenilenmedi."
+
+msgid "This period reaches beyond raw-event retention: totals come from daily rollups; unique browsers, retention and exit pages are unavailable."
+msgstr "Bu dönem ham olayların saklama süresini aşıyor: toplamlar günlük özetlerden gelir; tekil tarayıcılar, elde tutma ve çıkış sayfaları kullanılamaz."
+
+msgid "Healthy zero"
+msgstr "Gerçek sıfır"
+
+msgid "Collection was running; there was no activity."
+msgstr "Toplama çalışıyordu; etkinlik yoktu."
+
+msgid "Unavailable"
+msgstr "Kullanılamıyor"
+
+msgid "Pageviews"
+msgstr "Sayfa görüntüleme"
+
+msgid "Unique browsers"
+msgstr "Tekil tarayıcılar"
+
+msgid "Sessions"
+msgstr "Oturumlar"
+
+msgid "Successful copies"
+msgstr "Başarılı kopyalamalar"
+
+msgid "Sign-ups"
+msgstr "Kayıtlar"
+
+msgid "vs previous period"
+msgstr "önceki döneme göre"
+
+msgid "Online now (last 5 minutes)"
+msgstr "Şu an çevrimiçi (son 5 dakika)"
+
+msgid "Bounce rate"
+msgstr "Hemen çıkma oranı"
+
+msgid "Engaged: 10 s visible, 2 pageviews or 1 successful use"
+msgstr "Etkileşimli: 10 sn görünür, 2 sayfa görüntüleme veya 1 başarılı kullanım"
+
+msgid "Copy success"
+msgstr "Kopyalama başarısı"
+
+msgid "max"
+msgstr "en fazla"
 
 msgid "When"
 msgstr "Ne zaman"
+
+msgid "Unique browsers (this row only)"
+msgstr "Tekil tarayıcılar (yalnızca bu satır)"
+
+msgid "Popular pages"
+msgstr "Popüler sayfalar"
+
+msgid "Sources"
+msgstr "Kaynaklar"
+
+msgid "Country"
+msgstr "Ülke"
+
+msgid "Country is not derived yet (no geolocation database): sessions show as unknown."
+msgstr "Ülke henüz belirlenmiyor (konum veritabanı yok): oturumlar bilinmiyor olarak görünür."
+
+msgid "Each session keeps the source of its first page view; later links within the session never change it."
+msgstr "Her oturum ilk sayfa görüntülemesinin kaynağını korur; oturumdaki sonraki bağlantılar onu değiştirmez."
+
+msgid "Channel"
+msgstr "Kanal"
+
+msgid "Referring domain"
+msgstr "Yönlendiren alan adı"
+
+msgid "Landing page"
+msgstr "Giriş sayfası"
+
+msgid "Exit page"
+msgstr "Çıkış sayfası"
+
+msgid "Device"
+msgstr "Cihaz"
+
+msgid "Browser"
+msgstr "Tarayıcı"
+
+msgid "Operating system"
+msgstr "İşletim sistemi"
+
+msgid "Page routes"
+msgstr "Sayfa rotaları"
+
+msgid "Interface vs. content language of copies"
+msgstr "Kopyalarda arayüz ve içerik dili"
+
+msgid "Interface"
+msgstr "Arayüz"
+
+msgid "Content"
+msgstr "İçerik"
+
+msgid "Public content"
+msgstr "Herkese açık içerik"
+
+msgid "Views"
+msgstr "Görüntülemeler"
+
+msgid "Favorites added"
+msgstr "Eklenen favoriler"
+
+msgid "Items seen by fewer than %(k)s browsers are not listed"
+msgstr "%(k)s tarayıcıdan azının gördüğü öğeler listelenmez"
+
+msgid "Personal areas (favorites, clipboard, Composer) are counted per feature only."
+msgstr "Kişisel alanlar (favoriler, pano, Oluşturucu) yalnızca özellik bazında sayılır."
+
+msgid "Zero-result rate"
+msgstr "Sonuçsuz arama oranı"
+
+msgid "Search-to-use rate"
+msgstr "Aramadan kullanıma oranı"
+
+msgid "Results opened"
+msgstr "Açılan sonuçlar"
+
+msgid "Search text is never stored. Queries are classed as identifier, alias, free text or none."
+msgstr "Arama metni asla saklanmaz. Sorgular tanımlayıcı, takma ad, serbest metin veya yok olarak sınıflandırılır."
+
+msgid "Taxonomy"
+msgstr "Taksonomi"
+
+msgid "Results opened by rank"
+msgstr "Sıraya göre açılan sonuçlar"
+
+msgid "Query class"
+msgstr "Sorgu sınıfı"
+
+msgid "Industry"
+msgstr "Sektör"
+
+msgid "Step"
+msgstr "Adım"
+
+msgid "Count"
+msgstr "Sayı"
+
+msgid "Conversion from the first step"
+msgstr "İlk adımdan dönüşüm"
+
+msgid "Drop-off"
+msgstr "Kayıp"
+
+msgid "Drafts still inside their 24-hour window (not counted yet)"
+msgstr "24 saatlik süresi dolmamış taslaklar (henüz sayılmadı)"
+
+msgid "Retention"
+msgstr "Elde tutma"
+
+msgid "Unavailable for this period."
+msgstr "Bu dönem için kullanılamıyor."
+
+msgid "Cohort: day of the first observed successful use (copy, Composer add, save or favorite). Day N: used again on that calendar day."
+msgstr "Kohort: ilk gözlenen başarılı kullanımın günü (kopyalama, Oluşturucuya ekleme, kaydetme veya favori). N. gün: o takvim gününde yeniden kullanım."
+
+msgid "Cohort"
+msgstr "Kohort"
+
+msgid "Size"
+msgstr "Boyut"
+
+msgid "Suppressed (small cohort)"
+msgstr "Gizlendi (küçük kohort)"
+
+msgid "Immature"
+msgstr "Tamamlanmadı"
+
+msgid "Requests"
+msgstr "İstekler"
+
+msgid "5xx rate"
+msgstr "5xx oranı"
+
+msgid "Server latency p50 / p95"
+msgstr "Sunucu gecikmesi p50 / p95"
+
+msgid "Event delay p50 / p95"
+msgstr "Olay gecikmesi p50 / p95"
+
+msgid "Requests are counted once at the origin server (Django), since %(since)s UTC; samples are kept for 7 days."
+msgstr "İstekler kaynak sunucuda (Django) bir kez sayılır, %(since)s UTC itibarıyla; örnekler 7 gün saklanır."
+
+msgid "Status classes"
+msgstr "Durum sınıfları"
+
+msgid "Traffic classes"
+msgstr "Trafik sınıfları"
+
+msgid "Not measured (opted out)"
+msgstr "Ölçülmedi (reddedildi)"
+
+msgid "Event collection"
+msgstr "Olay toplama"
+
+msgid "Top 404 routes"
+msgstr "En çok 404 veren rotalar"
+
+msgid "Top 5xx routes"
+msgstr "En çok 5xx veren rotalar"
+
+msgid "By source"
+msgstr "Kaynağa göre"
+
+msgid "Show recent requests"
+msgstr "Son istekleri göster"
+
+msgid "Route"
+msgstr "Rota"
+
+msgid "Audit log"
+msgstr "Denetim günlüğü"
 
 msgid "Who"
 msgstr "Kim"
@@ -1479,14 +1935,8 @@ msgstr "Hedef"
 msgid "Management"
 msgstr "Yönetim"
 
-msgid "Overview"
-msgstr "Genel bakış"
-
 msgid "Users"
 msgstr "Kullanıcılar"
-
-msgid "Public content"
-msgstr "Herkese açık içerik"
 
 msgid "Moderation"
 msgstr "Moderasyon"
@@ -1494,14 +1944,8 @@ msgstr "Moderasyon"
 msgid "Reports"
 msgstr "Bildirimler"
 
-msgid "Taxonomy"
-msgstr "Taksonomi"
-
 msgid "Glossary"
 msgstr "Sözlük"
-
-msgid "Sources"
-msgstr "Kaynaklar"
 
 msgid "Jobs"
 msgstr "İşler"
@@ -1511,9 +1955,6 @@ msgstr "İçe / dışa aktar"
 
 msgid "Usage"
 msgstr "Kullanım"
-
-msgid "Sessions"
-msgstr "Oturumlar"
 
 msgid "Capacity"
 msgstr "Kapasite"
@@ -1605,9 +2046,6 @@ msgstr "Taksonomi veya sözlük JSON'unu içe aktar"
 msgid "Term"
 msgstr "Terim"
 
-msgid "Industry"
-msgstr "Sektör"
-
 msgid "Never translate"
 msgstr "Çevirme"
 
@@ -1680,11 +2118,8 @@ msgstr "Son görülme"
 msgid "Referrer"
 msgstr "Yönlendiren"
 
-msgid "Browser"
-msgstr "Tarayıcı"
-
-msgid "Every request and record change, grouped by browsing session. Content is not stored: only paths, query parameters, ids and sizes."
-msgstr "Tarama oturumuna göre gruplanmış her istek ve kayıt değişikliği. İçerik saklanmaz: yalnızca yollar, sorgu parametreleri, kimlikler ve boyutlar."
+msgid "Requests and actions grouped by pseudonymous browsing session. Only route patterns, allowlisted fields and ids are stored — never search text, full URLs, user agents or IP addresses. Request samples are kept for 7 days, sessions and events for 90 days."
+msgstr "Takma adlı tarama oturumuna göre gruplanmış istekler ve işlemler. Yalnızca rota kalıpları, izin verilen alanlar ve kimlikler saklanır; arama metni, tam URL, kullanıcı aracısı veya IP adresi asla saklanmaz. İstek örnekleri 7 gün, oturumlar ve olaylar 90 gün tutulur."
 
 msgid "Sessions (24 h)"
 msgstr "Oturumlar (24 sa)"
@@ -1701,20 +2136,14 @@ msgstr "Kayıt değişiklikleri (24 sa)"
 msgid "session, visitor, user or path"
 msgstr "oturum, ziyaretçi, kullanıcı veya yol"
 
-msgid "Include bots"
-msgstr "Botları dahil et"
+msgid "Include non-human traffic"
+msgstr "İnsan dışı trafiği dahil et"
 
 msgid "Export 7 days (JSONL)"
 msgstr "7 günü dışa aktar (JSONL)"
 
 msgid "Export 30 days (JSONL)"
 msgstr "30 günü dışa aktar (JSONL)"
-
-msgid "Landing page"
-msgstr "Giriş sayfası"
-
-msgid "Requests"
-msgstr "İstekler"
 
 msgid "Events"
 msgstr "Olaylar"
@@ -1767,9 +2196,6 @@ msgstr "Kategori ekle"
 msgid "Merge categories"
 msgstr "Kategorileri birleştir"
 
-msgid "From"
-msgstr "Kaynak"
-
 msgid "Into"
 msgstr "Hedef"
 
@@ -1817,9 +2243,6 @@ msgstr "Tüm başarısızları yeniden dene (bu filtre)"
 
 msgid "AI usage"
 msgstr "Yapay zekâ kullanımı"
-
-msgid "Period"
-msgstr "Dönem"
 
 msgid "Show"
 msgstr "Göster"

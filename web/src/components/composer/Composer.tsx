@@ -2,6 +2,7 @@
 import clsx from "clsx";
 import { Link2, Plus, Star, X } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { emit } from "@/lib/analytics";
 import { call } from "@/lib/client";
 import { pending, type ComposerState } from "@/lib/composer";
 import { CopyButton } from "../CopyButton";
@@ -39,7 +40,8 @@ function ComposerInner({ initial }: { initial: ComposerState }) {
 
   const addItem = useCallback(async (id: string) => {
     try {
-      const r = await call<{ parts: number }>(`/composer/add/${id}?locale=${locale}`, { method: "POST" });
+      const r = await call<{ parts: number; draft: number; lang: string }>(`/composer/add/${id}?locale=${locale}`, { method: "POST" });
+      emit("composer_item_added", { content: id, placement: "composer", content_locale: r.lang, draft: r.draft });
       toast(`${t("Added to Composer")} (${r.parts})`);
       await act("/composer", { method: "GET" });
     } catch { toast(t("Something went wrong. Please try again."), "error"); }

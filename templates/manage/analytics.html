@@ -1,0 +1,134 @@
+{% extends "manage/base.html" %}{% load i18n prthub_tags %}
+{% block manage %}
+<h1>{% translate "Analytics" %}</h1>
+<nav class="tabs" aria-label="{% translate 'Analytics' %}">
+  {% for s in sections %}<a href="{% url 'manage:analytics_section' s %}?{{ query }}"{% if s == tab %} aria-current="page"{% endif %}>{% if s == "overview" %}{% translate "Overview" %}{% elif s == "acquisition" %}{% translate "Acquisition" %}{% elif s == "pages" %}{% translate "Pages and content" %}{% elif s == "search" %}{% translate "Search quality" %}{% elif s == "funnels" %}{% translate "Funnels and retention" %}{% else %}{% translate "Request health" %}{% endif %}</a>{% endfor %}
+</nav>
+
+<form method="get" class="toolbar analytics-filters">
+  <label>{% translate "Period" %}
+    <select name="range">{% for r in ranges %}<option value="{{ r }}"{% if request.GET.range == r or not request.GET.range and r == "7d" %} selected{% endif %}>{% if r == "today" %}{% translate "Today" %}{% elif r == "yesterday" %}{% translate "Yesterday" %}{% elif r == "7d" %}{% translate "Last 7 days" %}{% elif r == "30d" %}{% translate "Last 30 days" %}{% elif r == "90d" %}{% translate "Last 90 days" %}{% else %}{% translate "Custom dates" %}{% endif %}</option>{% endfor %}</select></label>
+  <label>{% translate "From" %} <input type="date" name="from" value="{{ p.first|date:'Y-m-d' }}"></label>
+  <label>{% translate "To" %} <input type="date" name="to" value="{{ p.last|date:'Y-m-d' }}"></label>
+  <label>{% translate "Granularity" %}
+    <select name="gran">{% for g in grans %}<option value="{{ g }}"{% if g == gran %} selected{% endif %}>{% if g == "hour" %}{% translate "Hourly" %}{% elif g == "day" %}{% translate "Daily" %}{% elif g == "week" %}{% translate "Weekly" %}{% else %}{% translate "Monthly" %}{% endif %}</option>{% endfor %}</select></label>
+  <label>{% translate "Audience" %}
+    <select name="audience"><option value="">{% translate "All" %}</option><option value="guest"{% if p.filters.audience == "guest" %} selected{% endif %}>{{ labels.guest }}</option><option value="signed_in"{% if p.filters.audience == "signed_in" %} selected{% endif %}>{{ labels.signed_in }}</option></select></label>
+  <fieldset class="checks"><legend>{% translate "Traffic" %}</legend>
+    {% for t in traffic_classes %}<label class="check"><input type="checkbox" name="traffic" value="{{ t }}"{% if t in p.traffic %} checked{% endif %}> {{ labels|label_of:t }}</label>{% endfor %}</fieldset>
+  {% if tab == "funnels" %}<label>{% translate "Retention by" %}
+    <select name="subject"><option value="browser">{% translate "Browsers" %}</option><option value="account"{% if subject == "account" %} selected{% endif %}>{% translate "Signed-in accounts" %}</option></select></label>{% endif %}
+  <button class="btn">{% translate "Apply" %}</button>
+  {% if can_export %}<a class="btn" href="{% url 'manage:analytics_export' tab %}?{{ query }}">{% translate "Export CSV" %}</a>{% endif %}
+</form>
+
+<p class="muted analytics-meta">
+  {{ p.first|date:"Y-m-d" }} – {{ p.last|date:"Y-m-d" }} · {% translate "Time zone" %}: {{ tz }} ·
+  {% translate "Data available since" %}: {{ cov.data_since|default:"—" }} ·
+  {% translate "Last refresh" %}: {% if fresh.last_rollup %}{{ fresh.last_rollup|date:"Y-m-d H:i" }} UTC{% else %}—{% endif %} ·
+  {% translate "Definitions" %} {{ definitions }}
+</p>
+{% if cov.state == "none" %}<p class="notice warn" role="status"><b>{% translate "No coverage" %}</b> — {% translate "Nothing was collected for this period (before collection started or after raw data expired)." %}</p>
+{% elif cov.unfinished %}<p class="notice" role="status"><b>{% translate "Unfinished period" %}</b> — {% translate "Today is still in progress; numbers will grow." %}</p>
+{% elif cov.state == "partial" %}<p class="notice warn" role="status"><b>{% translate "Partial coverage" %}</b> — {% translate "Days without data" %}: {{ cov.missing_days|length }}</p>{% endif %}
+{% if fresh.stale %}<p class="notice warn" role="alert"><b>{% translate "Data may be stale" %}</b> —
+  {% if fresh.collection_stalled %}{% translate "Pages are being served but no events have arrived for 30 minutes." %}{% endif %}
+  {% if fresh.ingest_failing %}{% translate "Event storage failed in the last hour; browsers keep their events and retry." %}{% endif %}
+  {% if fresh.stale_rollup %}{% translate "Daily totals have not been refreshed for over 3 hours." %}{% endif %}</p>{% endif %}
+{% if not raw %}<p class="notice" role="status">{% translate "This period reaches beyond raw-event retention: totals come from daily rollups; unique browsers, retention and exit pages are unavailable." %}</p>{% endif %}
+
+{% if tab == "overview" %}
+<p class="status-line">{% if status == "healthy_zero" %}<span class="badge">{% translate "Healthy zero" %}</span> {% translate "Collection was running; there was no activity." %}{% endif %}</p>
+<div class="stat-row">
+  {% for key, cur, prev, delta in cards %}<div class="stat"><span class="n">{% if cov.state == "none" %}—{% elif cur is None %}{% translate "Unavailable" %}{% else %}{{ cur }}{% endif %}</span>
+    <span>{% if key == "pageviews" %}{% translate "Pageviews" %}{% elif key == "uv" %}{% translate "Unique browsers" %}{% elif key == "sessions" %}{% translate "Sessions" %}{% elif key == "copies" %}{% translate "Successful copies" %}{% elif key == "signups" %}{% translate "Sign-ups" %}{% else %}{% translate "Searches" %}{% endif %}</span>
+    <span class="delta">{% translate "vs previous period" %}: {{ delta|signed_pct }} ({{ prev|default_if_none:"—" }})</span></div>{% endfor %}
+  <div class="stat"><span class="n">{{ online }}</span><span>{% translate "Online now (last 5 minutes)" %}</span></div>
+  <div class="stat"><span class="n">{{ totals.bounce_rate|pct }}</span><span>{% translate "Bounce rate" %}</span><span class="delta">{% translate "Engaged: 10 s visible, 2 pageviews or 1 successful use" %}</span></div>
+  <div class="stat"><span class="n">{{ totals.copy_success_rate|pct }}</span><span>{% translate "Copy success" %}</span><span class="delta">{{ totals.copies }} / {{ totals.copy_attempts }}</span></div>
+</div>
+<figure class="chart">
+  <svg viewBox="0 0 {{ chart.w }} {{ chart.h }}" role="img" aria-label="{% translate 'Pageviews' %}">
+    {% for b in chart.bars %}<rect class="bar" x="{{ b.x }}" y="{{ b.y }}" width="{{ b.w }}" height="{{ b.h }}"><title>{{ b.at|date:"Y-m-d H:i" }} · {{ b.v }}</title></rect>{% endfor %}
+  </svg>
+  <figcaption class="muted">{% translate "Pageviews" %} · {% translate "max" %} {{ chart.top }}</figcaption>
+</figure>
+<table><thead><tr><th>{% translate "When" %}</th><th>{% translate "Pageviews" %}</th><th>{% translate "Sessions" %}</th><th>{% translate "Successful copies" %}</th><th>{% translate "Unique browsers (this row only)" %}</th></tr></thead><tbody>
+{% for r in series %}<tr><td>{% if gran == "hour" %}{{ r.at|date:"m-d H:i" }}{% else %}{{ r.at|date:"Y-m-d" }}{% endif %}</td><td>{{ r.pageviews }}</td><td>{{ r.sessions }}</td><td>{{ r.copies }}</td><td>{{ r.uv|default_if_none:"—" }}</td></tr>{% endfor %}
+</tbody></table>
+<div class="grid-2">
+  <section><h2>{% translate "Popular pages" %}</h2>{% include "manage/_analytics_rows.html" with rows=top_pages unit="pv" %}</section>
+  <section><h2>{% translate "Sources" %}</h2>{% include "manage/_analytics_rows.html" with rows=channels %}
+    <h2>{% translate "Country" %}</h2>{% include "manage/_analytics_rows.html" with rows=countries %}
+    <p class="muted">{% translate "Country is not derived yet (no geolocation database): sessions show as unknown." %}</p></section>
+</div>
+
+{% elif tab == "acquisition" %}
+<p class="muted">{% translate "Each session keeps the source of its first page view; later links within the session never change it." %}</p>
+<div class="grid-2">{% for dim, rows in dims %}<section><h2>{% if dim == "channel" %}{% translate "Channel" %}{% elif dim == "ref_domain" %}{% translate "Referring domain" %}{% elif dim == "campaign" %}{% translate "Campaign" %}{% elif dim == "landing_route" %}{% translate "Landing page" %}{% elif dim == "exit_route" %}{% translate "Exit page" %}{% elif dim == "device" %}{% translate "Device" %}{% elif dim == "browser" %}{% translate "Browser" %}{% elif dim == "os" %}{% translate "Operating system" %}{% elif dim == "country" %}{% translate "Country" %}{% elif dim == "locale" %}{% translate "Interface language" %}{% else %}{% translate "Audience" %}{% endif %}</h2>
+  {% include "manage/_analytics_rows.html" %}</section>{% endfor %}</div>
+
+{% elif tab == "pages" %}
+<div class="grid-2">
+  <section><h2>{% translate "Page routes" %}</h2>{% include "manage/_analytics_rows.html" with rows=routes unit="pv" %}</section>
+  <section><h2>{% translate "Interface vs. content language of copies" %}</h2>
+    <table><thead><tr><th>{% translate "Interface" %}</th><th>{% translate "Content" %}</th><th>{% translate "Successful copies" %}</th></tr></thead><tbody>
+    {% for r in locales %}<tr><td>{{ r.ui }}</td><td>{{ r.content }}</td><td>{{ r.value }}</td></tr>{% empty %}<tr><td colspan="3">—</td></tr>{% endfor %}</tbody></table></section>
+</div>
+<h2>{% translate "Public content" %}</h2>
+<table><thead><tr><th>{% translate "Title" %}</th><th>{% translate "Type" %}</th><th>{% translate "Language" %}</th><th>{% translate "Views" %}</th><th>{% translate "Successful copies" %}</th><th>{% translate "Favorites added" %}</th><th>{% translate "Added to Composer" %}</th><th>{% translate "Browsers" %}</th></tr></thead><tbody>
+{% for r in content %}<tr><td><a href="/{{ LANGUAGE_CODE }}/p/{{ r.key }}/">{{ r.title }}</a> <a class="muted" href="/{{ LANGUAGE_CODE }}/edit/{{ r.key }}/">{% translate "Edit" %}</a></td><td>{{ r.kind }}</td><td>{{ r.lang }}</td><td>{{ r.value }}</td><td>{{ r.copies }}</td><td>{{ r.favorites }}</td><td>{{ r.adds }}</td><td>{{ r.browsers }}</td></tr>
+{% empty %}<tr><td colspan="8">—</td></tr>{% endfor %}</tbody></table>
+{% if content_extra.small_items %}<p class="muted">{% blocktranslate with k=min_cohort %}Items seen by fewer than {{ k }} browsers are not listed{% endblocktranslate %}: {{ content_extra.small_items }}</p>{% endif %}
+<p class="muted">{% translate "Personal areas (favorites, clipboard, Composer) are counted per feature only." %}</p>
+
+{% elif tab == "search" %}
+<div class="stat-row">
+  <div class="stat"><span class="n">{{ s.searches }}</span><span>{% translate "Searches" %}</span></div>
+  <div class="stat"><span class="n">{{ s.zero_rate|pct }}</span><span>{% translate "Zero-result rate" %}</span><span class="delta">{{ s.zero }} / {{ s.searches }}</span></div>
+  <div class="stat"><span class="n">{{ s.use_rate|pct }}</span><span>{% translate "Search-to-use rate" %}</span><span class="delta">{{ s.used }} / {{ s.searches }}</span></div>
+  <div class="stat"><span class="n">{{ s.opens }}</span><span>{% translate "Results opened" %}</span></div>
+</div>
+<p class="muted">{% translate "Search text is never stored. Queries are classed as identifier, alias, free text or none." %} <a href="{% url 'manage:taxonomy' %}">{% translate "Taxonomy" %}</a></p>
+<div class="grid-2">
+  <section><h2>{% translate "Results opened by rank" %}</h2><table><tbody>{% for r in s.opens_by_rank %}<tr><th scope="row">{{ r.key }}</th><td>{{ r.value }}</td></tr>{% endfor %}</tbody></table></section>
+  <section><h2>{% translate "Query class" %}</h2>{% include "manage/_analytics_search.html" with rows=s.by_class %}</section>
+  <section><h2>{% translate "Industry" %}</h2>{% include "manage/_analytics_search.html" with rows=s.by_category %}</section>
+  <section><h2>{% translate "Interface language" %}</h2>{% include "manage/_analytics_search.html" with rows=s.by_language %}</section>
+</div>
+
+{% elif tab == "funnels" %}
+{% for f in funnels %}<section><h2>{{ labels|label_of:f.name }}</h2>
+<table><thead><tr><th>{% translate "Step" %}</th><th>{% translate "Count" %}</th><th>{% translate "Conversion from the first step" %}</th><th>{% translate "Drop-off" %}</th></tr></thead><tbody>
+{% for st in f.steps %}<tr><td>{{ labels|label_of:st.key }}</td><td>{{ st.value }}</td><td>{{ st.rate|pct }}</td><td>{{ st.drop|default_if_none:"—" }}</td></tr>{% endfor %}</tbody></table>
+{% if f.in_progress %}<p class="muted">{% translate "Drafts still inside their 24-hour window (not counted yet)" %}: {{ f.in_progress }}</p>{% endif %}</section>{% endfor %}
+<section><h2>{% translate "Retention" %}</h2>
+{% if not retention.available %}<p>{% translate "Unavailable for this period." %}</p>{% else %}
+<p class="muted">{% translate "Cohort: day of the first observed successful use (copy, Composer add, save or favorite). Day N: used again on that calendar day." %}</p>
+<table><thead><tr><th>{% translate "Cohort" %}</th><th>{% translate "Size" %}</th><th>D1</th><th>D7</th><th>D30</th></tr></thead><tbody>
+{% for r in retention.cohorts %}<tr><td>{{ r.day|date:"Y-m-d" }}</td>{% if r.suppressed %}<td>&lt;{{ min_cohort }}</td><td colspan="3">{% translate "Suppressed (small cohort)" %}</td>{% else %}<td>{{ r.size }}</td>
+  <td>{% if r.d1 is None %}{% translate "Immature" %}{% else %}{{ r.d1|pct }}{% endif %}</td><td>{% if r.d7 is None %}{% translate "Immature" %}{% else %}{{ r.d7|pct }}{% endif %}</td><td>{% if r.d30 is None %}{% translate "Immature" %}{% else %}{{ r.d30|pct }}{% endif %}</td>{% endif %}</tr>
+{% empty %}<tr><td colspan="5">—</td></tr>{% endfor %}</tbody></table>{% endif %}</section>
+
+{% else %}
+<div class="stat-row">
+  <div class="stat"><span class="n">{{ h.requests }}</span><span>{% translate "Requests" %}</span></div>
+  <div class="stat"><span class="n">{{ h.rate_5xx|pct:2 }}</span><span>{% translate "5xx rate" %}</span></div>
+  <div class="stat"><span class="n">{{ h.p50|floatformat:0|default:"—" }} / {{ h.p95|floatformat:0|default:"—" }} ms</span><span>{% translate "Server latency p50 / p95" %}</span></div>
+  <div class="stat"><span class="n">{{ h.delay_p50_s|floatformat:1|default:"—" }} / {{ h.delay_p95_s|floatformat:1|default:"—" }} s</span><span>{% translate "Event delay p50 / p95" %}</span></div>
+</div>
+<p class="muted">{% blocktranslate with since=h.since|date:"Y-m-d H:i" %}Requests are counted once at the origin server (Django), since {{ since }} UTC; samples are kept for 7 days.{% endblocktranslate %}</p>
+<div class="grid-2">
+  <section><h2>{% translate "Status classes" %}</h2><table><tbody>{% for k, v in h.classes.items %}<tr><th scope="row">{{ k }}</th><td>{{ v }}</td></tr>{% endfor %}</tbody></table>
+    <h2>{% translate "Traffic classes" %}</h2><table><tbody>{% for k, v in h.by_traffic.items %}<tr><th scope="row">{{ labels|label_of:k }}</th><td>{{ v }}</td></tr>{% endfor %}
+    <tr><th scope="row">{% translate "Not measured (opted out)" %}</th><td>{{ h.unmeasured }}</td></tr></tbody></table>
+    <h2>{% translate "Event collection" %}</h2><table><tbody>{% for k, v in h.ingest.items %}<tr><th scope="row">{{ k }}</th><td>{{ v }}</td></tr>{% endfor %}</tbody></table></section>
+  <section><h2>{% translate "Top 404 routes" %}</h2>{% include "manage/_analytics_rows.html" with rows=h.top_404 %}
+    <h2>{% translate "Top 5xx routes" %}</h2>{% include "manage/_analytics_rows.html" with rows=h.top_5xx %}
+    <h2>{% translate "By source" %}</h2><table><tbody>{% for r in h.by_source %}<tr><th scope="row">{{ r.key }}</th><td>{{ r.value }}</td><td>{{ r.p50|floatformat:0 }} / {{ r.p95|floatformat:0 }} ms</td></tr>{% endfor %}</tbody></table></section>
+</div>
+{% if can_see_requests %}<p><a class="btn" href="?{{ query }}&amp;recent=1">{% translate "Show recent requests" %}</a></p>{% endif %}
+{% if recent %}<table><thead><tr><th>{% translate "When" %}</th><th>{% translate "Route" %}</th><th>{% translate "Status" %}</th><th>ms</th><th>{% translate "Source" %}</th><th>{% translate "Traffic" %}</th><th>ID</th></tr></thead><tbody>
+{% for r in recent %}<tr><td>{{ r.at|date:"m-d H:i:s" }}</td><td class="mono">{{ r.method }} {{ r.path }}</td><td>{{ r.status }}</td><td>{{ r.duration_ms }}</td><td>{{ r.source }}</td><td>{{ r.traffic }}</td><td class="mono">{{ r.request_id }}</td></tr>{% endfor %}</tbody></table>{% endif %}
+{% endif %}
+{% endblock %}

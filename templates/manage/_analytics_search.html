@@ -1,0 +1,2 @@
+{% load i18n prthub_tags %}<table class="rows"><thead><tr><th></th><th>{% translate "Searches" %}</th><th>{% translate "Zero results" %}</th></tr></thead><tbody>
+{% for r in rows %}<tr><th scope="row">{{ labels|label_of:r.key }}</th><td>{{ r.value }}</td><td>{{ r.zero }}</td></tr>{% empty %}<tr><td colspan="3">—</td></tr>{% endfor %}</tbody></table>

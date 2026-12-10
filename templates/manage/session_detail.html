@@ -8,14 +8,16 @@
   <dt>{% translate "Started" %}</dt><dd>{{ s.started_at|date:"Y-m-d H:i:s" }}</dd>
   <dt>{% translate "Last seen" %}</dt><dd>{{ s.last_seen_at|date:"Y-m-d H:i:s" }}</dd>
   <dt>{% translate "Language" %}</dt><dd>{{ s.locale }}</dd>
-  <dt>{% translate "Referrer" %}</dt><dd class="mono">{{ s.referrer|default:"—" }}</dd>
-  <dt>{% translate "Browser" %}</dt><dd class="mono">{{ s.user_agent|truncatechars:120 }}</dd>
+  <dt>{% translate "Referrer" %}</dt><dd class="mono">{{ s.channel }}{% if s.ref_domain %} · {{ s.ref_domain }}{% endif %}{% if s.campaign %} · {{ s.campaign }}{% endif %}</dd>
+  <dt>{% translate "Landing page" %}</dt><dd class="mono">{{ s.landing_route|default:"—" }}</dd>
+  <dt>{% translate "Browser" %}</dt><dd>{{ s.device }} · {{ s.browser }} · {{ s.os }}</dd>
+  <dt>{% translate "Traffic" %}</dt><dd>{{ s.traffic }}</dd>
 </dl>
 <table><thead><tr><th>{% translate "When" %}</th><th>{% translate "Type" %}</th><th>{% translate "What" %}</th><th>{% translate "Status" %}</th><th>ms</th></tr></thead><tbody>
 {% for kind, at, r in rows %}<tr>
   <td>{{ at|date:"H:i:s" }}</td>
   {% if kind == "request" %}<td>{{ r.source }}</td><td class="mono">{{ r.method }} {{ r.path }}{% if r.query %} {{ r.query }}{% endif %}{% if r.page %} ← {{ r.page }}{% endif %}</td><td>{{ r.status }}</td><td>{{ r.duration_ms }}</td>
-  {% else %}<td>{{ r.kind }}</td><td class="mono">{{ r.model }} {{ r.object_id }}{% if r.data %} {{ r.data }}{% endif %}</td><td></td><td></td>{% endif %}
+  {% else %}<td>{{ r.kind }}</td><td class="mono">{{ r.model }} {{ r.object_id }}{% if r.content_id %} {{ r.content_id }}{% endif %}{% if r.route %} {{ r.route }}{% endif %}{% if r.data %} {{ r.data }}{% endif %}</td><td></td><td></td>{% endif %}
 </tr>{% endfor %}
 </tbody></table>
 {% endblock %}

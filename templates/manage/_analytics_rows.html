@@ -1,0 +1,3 @@
+{% load i18n prthub_tags %}<table class="rows"><tbody>
+{% for r in rows %}<tr{% if r.suppressed %} class="muted"{% endif %}><th scope="row" class="mono">{% if r.suppressed %}{{ labels.small }}{% else %}{{ labels|label_of:r.key }}{% endif %}</th><td>{{ r.value }}</td><td class="muted">{% if r.browsers is not None %}{{ r.browsers }} {% translate "browsers" %}{% endif %}</td></tr>
+{% empty %}<tr><td colspan="3">—</td></tr>{% endfor %}</tbody></table>

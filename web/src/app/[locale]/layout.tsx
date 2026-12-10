@@ -1,7 +1,9 @@
 import "../globals.css";
 import type { Metadata, Viewport } from "next";
 import { notFound } from "next/navigation";
-import type { ReactNode } from "react";
+import { Suspense, type ReactNode } from "react";
+import { AnalyticsChoice } from "@/components/AnalyticsChoice";
+import { PageViewTracker } from "@/components/Trackers";
 import { Header } from "@/components/Header";
 import { I18nProvider } from "@/components/I18nProvider";
 import { Toaster } from "@/components/Toaster";
@@ -39,11 +41,13 @@ export default async function LocaleLayout({ children, params }: { children: Rea
           <Toaster>
             <Header locale={locale} t={t} user={user} names={names} />
             <main id="main" className="flex-1">{children}</main>
+            <Suspense fallback={null}><PageViewTracker /></Suspense>
             <footer className="mt-16 border-t border-line bg-surface">
               <div className="container-page flex flex-col gap-2 py-8 text-[13px] leading-relaxed text-muted">
                 <p><span className="font-semibold text-ink-2">PRTHub</span> · {t("Prompts you can copy, save and combine.")}</p>
                 <p className="max-w-3xl">{t("AI features send only the text needed for the task to the configured provider (OpenAI by default). Browsing, searching, favorites, copying and reading translations never call a model.")}</p>
                 <p className="max-w-3xl">{t("To improve PRTHub we log page requests and actions per browsing session (paths, ids and timings — never the text of your prompts or clipboard).")}</p>
+                <AnalyticsChoice />
               </div>
             </footer>
           </Toaster>
